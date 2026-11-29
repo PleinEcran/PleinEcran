@@ -1,6 +1,6 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "28/11/2026 à 21h40",
+  "collecte": "29/11/2026 à 02h58",
   "seuil": 14,
   "sujets": [
     {
@@ -14,8 +14,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 4,
-      "heures": 9.3,
-      "chaleur": 16,
+      "heures": 14.6,
+      "chaleur": 15,
       "liens": [
         {
           "source": "PC Gamer",
@@ -40,44 +40,62 @@ const VEILLE = {
       ]
     },
     {
-      "id": "hollow-knight-silksong-s-sea-of-sorrow-dlc-launches-next-mon",
-      "titre": "Hollow Knight: Silksong's Sea of Sorrow DLC Launches Next Month, and It's Free",
-      "url": "https://www.pushsquare.com/news/2026/11/hollow-knight-silksongs-sea-of-sorrow-dlc-launches-next-month-and-its-free",
+      "id": "iron-man-ps5-dev-s-website-updated-before-the-game-awards",
+      "titre": "Iron Man PS5 Dev's Website Updated Before The Game Awards",
+      "url": "https://www.pushsquare.com/news/2026/11/iron-man-ps5-devs-website-updated-before-the-game-awards",
       "sources": [
         "Eurogamer",
-        "Nintendo Life",
-        "Push Square",
-        "Rock Paper Shotgun",
-        "VGC"
+        "Push Square"
       ],
-      "reprises": 5,
-      "heures": 29.2,
-      "chaleur": 15,
+      "reprises": 2,
+      "heures": 1.7,
+      "chaleur": 9,
       "liens": [
         {
           "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/11/hollow-knight-silksongs-sea-of-sorrow-dlc-launches-next-month-and-its-free",
-          "titre": "Hollow Knight: Silksong's Sea of Sorrow DLC Launches Next Month, and It's Free"
-        },
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/hollow-knight-silksongs-first-expansion-sea-of-sorrow-is-officially-out-next-month/",
-          "titre": "Hollow Knight: Silksong’s first expansion, Sea of Sorrow, is officially out next month"
-        },
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/go-fishing-and-fire-hornet-out-of-a-cannon-in-silksongs-december-bound-sea-of-sorrow-expansion-which-team-cherry-say-is-unlike-anything-weve-done-before",
-          "titre": "Go fishing and fire Hornet out of a cannon in Silksong's December-bound Sea of Sorrow expansion, which Team Cherry say is \"unlike anything we’ve done before\""
+          "url": "https://www.pushsquare.com/news/2026/11/iron-man-ps5-devs-website-updated-before-the-game-awards",
+          "titre": "Iron Man PS5 Dev's Website Updated Before The Game Awards"
         },
         {
           "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/hollow-knight-silksongs-first-big-expansion-sea-of-sorrows-comes-out-in-two-weeks-and-seems-to-include-a-fishing-minigame",
-          "titre": "Hollow Knight: Silksong's first big expansion, Sea of Sorrow, comes out in two weeks - and seems to include a fishing minigame"
-        },
+          "url": "https://www.eurogamer.net/iron-man-game-awards-ea-motive",
+          "titre": "Marvel's Iron Man might be planning to rear its head at The Game Awards, if EA Motive's updated website is any indication"
+        }
+      ]
+    },
+    {
+      "id": "gta-6-fans-fear-drone-racing-may-stand-between-them-and-the",
+      "titre": "GTA 6 Fans Fear Drone Racing May Stand Between Them and the Game's Platinum Trophy",
+      "url": "https://www.pushsquare.com/news/2026/11/gta-6-fans-fear-drone-racing-may-stand-between-them-and-the-games-platinum-trophy",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 2.0,
+      "chaleur": 9,
+      "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/11/hollow-knight-silksong-sea-of-sorrow-dlc-finally-has-a-release-date",
-          "titre": "Hollow Knight: Silksong - Sea Of Sorrow DLC Finally Has A Release Date"
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/11/gta-6-fans-fear-drone-racing-may-stand-between-them-and-the-games-platinum-trophy",
+          "titre": "GTA 6 Fans Fear Drone Racing May Stand Between Them and the Game's Platinum Trophy"
+        }
+      ]
+    },
+    {
+      "id": "gta-6-another-life-walkthrough",
+      "titre": "GTA 6 Another Life walkthrough",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-another-life-walkthrough/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 3.7,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-another-life-walkthrough/",
+          "titre": "GTA 6 Another Life walkthrough"
         }
       ]
     },
@@ -89,8 +107,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 10.9,
-      "chaleur": 10,
+      "heures": 16.2,
+      "chaleur": 9,
       "liens": [
         {
           "source": "Eurogamer",
@@ -109,8 +127,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 3,
-      "heures": 11.7,
-      "chaleur": 10,
+      "heures": 17.0,
+      "chaleur": 9,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -130,6 +148,60 @@ const VEILLE = {
       ]
     },
     {
+      "id": "hollow-knight-silksong-s-sea-of-sorrow-dlc-launches-next-mon",
+      "titre": "Hollow Knight: Silksong's Sea of Sorrow DLC Launches Next Month, and It's Free",
+      "url": "https://www.pushsquare.com/news/2026/11/hollow-knight-silksongs-sea-of-sorrow-dlc-launches-next-month-and-its-free",
+      "sources": [
+        "Eurogamer",
+        "Nintendo Life",
+        "Push Square"
+      ],
+      "reprises": 3,
+      "heures": 34.5,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/11/hollow-knight-silksongs-sea-of-sorrow-dlc-launches-next-month-and-its-free",
+          "titre": "Hollow Knight: Silksong's Sea of Sorrow DLC Launches Next Month, and It's Free"
+        },
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/hollow-knight-silksongs-first-big-expansion-sea-of-sorrows-comes-out-in-two-weeks-and-seems-to-include-a-fishing-minigame",
+          "titre": "Hollow Knight: Silksong's first big expansion, Sea of Sorrow, comes out in two weeks - and seems to include a fishing minigame"
+        },
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/11/hollow-knight-silksong-sea-of-sorrow-dlc-finally-has-a-release-date",
+          "titre": "Hollow Knight: Silksong - Sea Of Sorrow DLC Finally Has A Release Date"
+        }
+      ]
+    },
+    {
+      "id": "earn-cashback-on-ps5-games-in-sony-s-black-friday-sale",
+      "titre": "Earn Cashback on PS5 Games in Sony's Black Friday Sale",
+      "url": "https://www.pushsquare.com/news/2026/11/earn-cashback-on-ps5-games-in-sonys-black-friday-sale",
+      "sources": [
+        "Nintendo Life",
+        "Push Square"
+      ],
+      "reprises": 2,
+      "heures": 25.5,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/11/earn-cashback-on-ps5-games-in-sonys-black-friday-sale",
+          "titre": "Earn Cashback on PS5 Games in Sony's Black Friday Sale"
+        },
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/11/site-news-nintendo-lifes-black-friday-sale",
+          "titre": "Site News: Nintendo Life's Black Friday Sale"
+        }
+      ]
+    },
+    {
       "id": "rockstar-knows-gta-6-players-might-reject-the-morality-syste",
       "titre": "Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be'",
       "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/",
@@ -137,8 +209,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 0.9,
-      "chaleur": 9,
+      "heures": 6.2,
+      "chaleur": 7,
       "liens": [
         {
           "source": "PC Gamer",
@@ -155,8 +227,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 2.3,
-      "chaleur": 9,
+      "heures": 7.6,
+      "chaleur": 7,
       "liens": [
         {
           "source": "VGC",
@@ -173,8 +245,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 3.2,
-      "chaleur": 9,
+      "heures": 8.5,
+      "chaleur": 7,
       "liens": [
         {
           "source": "PC Gamer",
@@ -191,97 +263,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 3.7,
-      "chaleur": 9,
+      "heures": 9.0,
+      "chaleur": 7,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/grand-theft-auto/every-gta-game-that-never-came-to-pc-ranked/",
           "titre": "Every GTA game that never came to PC, ranked"
-        }
-      ]
-    },
-    {
-      "id": "while-you-wait-for-the-next-deltarune-chapter-check-out-of-t",
-      "titre": "While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang",
-      "url": "https://www.rockpapershotgun.com/while-you-wait-for-the-next-deltarune-chapter-check-out-of-the-world-an-otherworldly-and-dreamy-zelda-ish-romp-from-lead-undertale-artist-temmie-chang",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 0.2,
-      "chaleur": 8,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/while-you-wait-for-the-next-deltarune-chapter-check-out-of-the-world-an-otherworldly-and-dreamy-zelda-ish-romp-from-lead-undertale-artist-temmie-chang",
-          "titre": "While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang"
-        }
-      ]
-    },
-    {
-      "id": "earn-cashback-on-ps5-games-in-sony-s-black-friday-sale",
-      "titre": "Earn Cashback on PS5 Games in Sony's Black Friday Sale",
-      "url": "https://www.pushsquare.com/news/2026/11/earn-cashback-on-ps5-games-in-sonys-black-friday-sale",
-      "sources": [
-        "Nintendo Life",
-        "Push Square"
-      ],
-      "reprises": 2,
-      "heures": 20.2,
-      "chaleur": 8,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/11/earn-cashback-on-ps5-games-in-sonys-black-friday-sale",
-          "titre": "Earn Cashback on PS5 Games in Sony's Black Friday Sale"
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/11/site-news-nintendo-lifes-black-friday-sale",
-          "titre": "Site News: Nintendo Life's Black Friday Sale"
-        }
-      ]
-    },
-    {
-      "id": "site-news-save-5-on-ps5-games-with-push-square-s-black-frida",
-      "titre": "Site News: Save 5% on PS5 Games with Push Square's Black Friday Deals",
-      "url": "https://www.pushsquare.com/news/2026/11/site-news-save-5percent-on-ps5-games-with-push-squares-black-friday-deals",
-      "sources": [
-        "Nintendo Life",
-        "Push Square"
-      ],
-      "reprises": 2,
-      "heures": 21.7,
-      "chaleur": 8,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/11/site-news-save-5percent-on-ps5-games-with-push-squares-black-friday-deals",
-          "titre": "Site News: Save 5% on PS5 Games with Push Square's Black Friday Deals"
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/11/heres-a-handful-of-the-spiciest-black-friday-switch-2-deals",
-          "titre": "Here's A Handful Of The Spiciest Black Friday Switch 2 Deals"
-        }
-      ]
-    },
-    {
-      "id": "podcast-gta-6-smashed-records-but-will-other-games-benefit",
-      "titre": "Podcast: GTA 6 smashed records, but will other games benefit?",
-      "url": "https://www.videogameschronicle.com/blog/podcast/podcast-gta-6-smashed-records-but-will-other-games-benefit/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 31.4,
-      "chaleur": 8,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/blog/podcast/podcast-gta-6-smashed-records-but-will-other-games-benefit/",
-          "titre": "Podcast: GTA 6 smashed records, but will other games benefit?"
         }
       ]
     },
@@ -293,7 +281,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 5.5,
+      "heures": 10.8,
       "chaleur": 7,
       "liens": [
         {
@@ -311,7 +299,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 5.7,
+      "heures": 11.0,
       "chaleur": 7,
       "liens": [
         {
@@ -329,13 +317,49 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.7,
+      "heures": 11.0,
       "chaleur": 7,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-has-successfully-done-what-only-one-other-game-has-ever-managed-a-good-nightclub/",
           "titre": "GTA 6 has successfully done what only one other game has ever managed: a good nightclub"
+        }
+      ]
+    },
+    {
+      "id": "no-you-won-t-be-able-to-kill-the-alien-in-alien-isolation-2",
+      "titre": "No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'",
+      "url": "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 1.6,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/",
+          "titre": "No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'"
+        }
+      ]
+    },
+    {
+      "id": "while-you-wait-for-the-next-deltarune-chapter-check-out-of-t",
+      "titre": "While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang",
+      "url": "https://www.rockpapershotgun.com/while-you-wait-for-the-next-deltarune-chapter-check-out-of-the-world-an-otherworldly-and-dreamy-zelda-ish-romp-from-lead-undertale-artist-temmie-chang",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 5.5,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/while-you-wait-for-the-next-deltarune-chapter-check-out-of-the-world-an-otherworldly-and-dreamy-zelda-ish-romp-from-lead-undertale-artist-temmie-chang",
+          "titre": "While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang"
         }
       ]
     },
@@ -347,8 +371,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 8.6,
-      "chaleur": 7,
+      "heures": 13.9,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Eurogamer",
@@ -365,67 +389,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 10.8,
-      "chaleur": 7,
+      "heures": 16.1,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/fps/the-cancelled-doom-4-was-actually-a-fun-game-according-to-a-former-id-software-developer-but-it-had-one-big-problem/",
           "titre": "The cancelled Doom 4 was 'actually a fun game', according to a former id Software developer, but it had one big problem"
-        }
-      ]
-    },
-    {
-      "id": "ea-s-always-wanted-everything-to-be-a-live-service-bioware",
-      "titre": "\"EA's always wanted everything to be a live service\": BioWare vet Mark Darrah on EA treating the Mass Effect dev as \"just an afterthought\"",
-      "url": "https://www.rockpapershotgun.com/eas-always-wanted-everything-to-be-a-live-service-bioware-vet-mark-darrah-on-ea-treating-the-mass-effect-dev-as-just-an-afterthought",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 2.8,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/eas-always-wanted-everything-to-be-a-live-service-bioware-vet-mark-darrah-on-ea-treating-the-mass-effect-dev-as-just-an-afterthought",
-          "titre": "\"EA's always wanted everything to be a live service\": BioWare vet Mark Darrah on EA treating the Mass Effect dev as \"just an afterthought\""
-        }
-      ]
-    },
-    {
-      "id": "no-man-s-sky-s-qssr-upgrade-on-ps5-is-night-and-day-says-hel",
-      "titre": "No Man's Sky's QSSR upgrade on PS5 is \"night and day\", says Hello Games developer",
-      "url": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 3.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
-          "titre": "No Man's Sky's QSSR upgrade on PS5 is \"night and day\", says Hello Games developer"
-        }
-      ]
-    },
-    {
-      "id": "warframe-is-ready-to-welcome-you-to-its-second-solar-system",
-      "titre": "Warframe is ready to welcome you to its second solar system, as its big free Tau update gets an early December release date",
-      "url": "https://www.rockpapershotgun.com/warframe-is-ready-to-welcome-you-to-its-second-solar-system-as-its-big-free-tau-update-gets-an-early-december-release-date",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 3.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/warframe-is-ready-to-welcome-you-to-its-second-solar-system-as-its-big-free-tau-update-gets-an-early-december-release-date",
-          "titre": "Warframe is ready to welcome you to its second solar system, as its big free Tau update gets an early December release date"
         }
       ]
     },
@@ -437,7 +407,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 25.9,
+      "heures": 31.2,
       "chaleur": 6,
       "liens": [
         {
@@ -455,7 +425,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 26.3,
+      "heures": 31.6,
       "chaleur": 6,
       "liens": [
         {
@@ -473,7 +443,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 28.7,
+      "heures": 34.0,
       "chaleur": 6,
       "liens": [
         {
@@ -491,7 +461,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 28.9,
+      "heures": 34.2,
       "chaleur": 6,
       "liens": [
         {
@@ -509,103 +479,13 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 29.0,
+      "heures": 34.3,
       "chaleur": 6,
       "liens": [
         {
           "source": "GamesIndustry.biz",
           "url": "https://www.gamesindustry.biz/one-week-on-heres-the-impact-gta-6s-launch-had-on-the-industry-so-far",
           "titre": "One week on, here's the impact GTA 6's launch had on the industry so far"
-        }
-      ]
-    },
-    {
-      "id": "gta-6-s-pirate-pc-ports-new-tools-old-problem-opinion",
-      "titre": "GTA 6's pirate PC ports: new tools, old problem | Opinion",
-      "url": "https://www.gamesindustry.biz/gta-6s-pirate-pc-ports-new-tools-old-problem-opinion",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 30.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/gta-6s-pirate-pc-ports-new-tools-old-problem-opinion",
-          "titre": "GTA 6's pirate PC ports: new tools, old problem | Opinion"
-        }
-      ]
-    },
-    {
-      "id": "if-you-re-not-using-auto-drive-and-cinematic-camera-in-gta-6",
-      "titre": "If you're not using Auto Drive and Cinematic Camera in GTA 6, you're missing out on some of the best experiences in the game",
-      "url": "https://www.eurogamer.net/gta-6-cinematic-camera-hidden-gem",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 31.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/gta-6-cinematic-camera-hidden-gem",
-          "titre": "If you're not using Auto Drive and Cinematic Camera in GTA 6, you're missing out on some of the best experiences in the game"
-        }
-      ]
-    },
-    {
-      "id": "life-has-been-a-whirlwind-gta-6-s-lucia-actress-says-thank",
-      "titre": "'Life Has Been a Whirlwind': GTA 6's Lucia Actress Says Thank You to Fans",
-      "url": "https://www.pushsquare.com/news/2026/11/life-has-been-a-whirlwind-gta-6s-lucia-actress-says-thank-you-to-fans",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 31.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/11/life-has-been-a-whirlwind-gta-6s-lucia-actress-says-thank-you-to-fans",
-          "titre": "'Life Has Been a Whirlwind': GTA 6's Lucia Actress Says Thank You to Fans"
-        }
-      ]
-    },
-    {
-      "id": "indie-puzzle-adventure-rhell-beats-gta-6-to-win-best-game-ma",
-      "titre": "Indie puzzle adventure Rhell beats GTA 6 to win Best Game Made in The North at the Game Republic Awards",
-      "url": "https://www.gamesindustry.biz/indie-puzzle-adventure-rhell-beats-gta-6-to-win-best-game-made-in-the-north-at-the-game-republic-awards",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 32.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/indie-puzzle-adventure-rhell-beats-gta-6-to-win-best-game-made-in-the-north-at-the-game-republic-awards",
-          "titre": "Indie puzzle adventure Rhell beats GTA 6 to win Best Game Made in The North at the Game Republic Awards"
-        }
-      ]
-    },
-    {
-      "id": "does-changing-where-games-run-cross-a-legal-line-microsoft",
-      "titre": "\"Does changing where games run cross a legal line?\" Microsoft-owned Github ask in now-deleted post celebrating GTA 6's effect on PC port-focused PS5 emulator",
-      "url": "https://www.rockpapershotgun.com/does-changing-where-games-run-cross-a-legal-line-microsoft-owned-github-ask-in-now-deleted-post-celebrating-gta-6s-effect-on-pc-port-focused-ps5-emulator",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 34.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/does-changing-where-games-run-cross-a-legal-line-microsoft-owned-github-ask-in-now-deleted-post-celebrating-gta-6s-effect-on-pc-port-focused-ps5-emulator",
-          "titre": "\"Does changing where games run cross a legal line?\" Microsoft-owned Github ask in now-deleted post celebrating GTA 6's effect on PC port-focused PS5 emulator"
         }
       ]
     },
@@ -617,7 +497,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 19.6,
+      "heures": 24.9,
       "chaleur": 5,
       "liens": [
         {
@@ -635,13 +515,85 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 26.5,
+      "heures": 31.8,
       "chaleur": 5,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/yooka-laylee-skipping-xbox-costs",
           "titre": "Yooka-Laylee studio explains upcoming Definitive Edition's absence on Xbox to 'frustrated' fans"
+        }
+      ]
+    },
+    {
+      "id": "subnautica-2-will-be-getting-its-first-big-update-next-week",
+      "titre": "Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more",
+      "url": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 4.1,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
+          "titre": "Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more"
+        }
+      ]
+    },
+    {
+      "id": "ea-s-always-wanted-everything-to-be-a-live-service-bioware",
+      "titre": "\"EA's always wanted everything to be a live service\": BioWare vet Mark Darrah on EA treating the Mass Effect dev as \"just an afterthought\"",
+      "url": "https://www.rockpapershotgun.com/eas-always-wanted-everything-to-be-a-live-service-bioware-vet-mark-darrah-on-ea-treating-the-mass-effect-dev-as-just-an-afterthought",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 8.1,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/eas-always-wanted-everything-to-be-a-live-service-bioware-vet-mark-darrah-on-ea-treating-the-mass-effect-dev-as-just-an-afterthought",
+          "titre": "\"EA's always wanted everything to be a live service\": BioWare vet Mark Darrah on EA treating the Mass Effect dev as \"just an afterthought\""
+        }
+      ]
+    },
+    {
+      "id": "no-man-s-sky-s-qssr-upgrade-on-ps5-is-night-and-day-says-hel",
+      "titre": "No Man's Sky's QSSR upgrade on PS5 is \"night and day\", says Hello Games developer",
+      "url": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 8.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
+          "titre": "No Man's Sky's QSSR upgrade on PS5 is \"night and day\", says Hello Games developer"
+        }
+      ]
+    },
+    {
+      "id": "warframe-is-ready-to-welcome-you-to-its-second-solar-system",
+      "titre": "Warframe is ready to welcome you to its second solar system, as its big free Tau update gets an early December release date",
+      "url": "https://www.rockpapershotgun.com/warframe-is-ready-to-welcome-you-to-its-second-solar-system-as-its-big-free-tau-update-gets-an-early-december-release-date",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 9.2,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/warframe-is-ready-to-welcome-you-to-its-second-solar-system-as-its-big-free-tau-update-gets-an-early-december-release-date",
+          "titre": "Warframe is ready to welcome you to its second solar system, as its big free Tau update gets an early December release date"
         }
       ]
     },
@@ -653,7 +605,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.1,
+      "heures": 9.4,
       "chaleur": 4,
       "liens": [
         {
@@ -671,7 +623,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.7,
+      "heures": 10.0,
       "chaleur": 4,
       "liens": [
         {
@@ -689,7 +641,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 4.8,
+      "heures": 10.1,
       "chaleur": 4,
       "liens": [
         {
@@ -707,7 +659,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 5.1,
+      "heures": 10.4,
       "chaleur": 4,
       "liens": [
         {
@@ -725,7 +677,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 5.7,
+      "heures": 11.0,
       "chaleur": 4,
       "liens": [
         {
@@ -743,7 +695,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.7,
+      "heures": 12.0,
       "chaleur": 4,
       "liens": [
         {
@@ -761,7 +713,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.7,
+      "heures": 12.0,
       "chaleur": 4,
       "liens": [
         {
@@ -779,8 +731,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.5,
-      "chaleur": 4,
+      "heures": 12.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -797,8 +749,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 9.7,
-      "chaleur": 4,
+      "heures": 15.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -815,8 +767,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 11.7,
-      "chaleur": 4,
+      "heures": 17.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -833,7 +785,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 13.7,
+      "heures": 19.0,
       "chaleur": 3,
       "liens": [
         {
@@ -851,7 +803,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 20.6,
+      "heures": 25.9,
       "chaleur": 3,
       "liens": [
         {
@@ -869,13 +821,31 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 21.2,
+      "heures": 26.5,
       "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/11/splatoon-3-version-12-0-1-update-out-now-here-are-the-patch-notes",
           "titre": "Splatoon 3 Version 12.0.1 Update Out Now, Here Are The Patch Notes"
+        }
+      ]
+    },
+    {
+      "id": "site-news-save-5-on-ps5-games-with-push-square-s-black-frida",
+      "titre": "Site News: Save 5% on PS5 Games with Push Square's Black Friday Deals",
+      "url": "https://www.pushsquare.com/news/2026/11/site-news-save-5percent-on-ps5-games-with-push-squares-black-friday-deals",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 27.0,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/11/site-news-save-5percent-on-ps5-games-with-push-squares-black-friday-deals",
+          "titre": "Site News: Save 5% on PS5 Games with Push Square's Black Friday Deals"
         }
       ]
     },
@@ -887,7 +857,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 22.7,
+      "heures": 28.0,
       "chaleur": 3,
       "liens": [
         {
@@ -905,49 +875,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 23.3,
+      "heures": 28.6,
       "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/action/all-i-want-for-christmas-is-plastic-crap-based-on-armored-core/",
           "titre": "All I want for Christmas is plastic crap based on Armored Core"
-        }
-      ]
-    },
-    {
-      "id": "skate-is-dropping-seasons-and-season-passes-in-favor-of-regu",
-      "titre": "Skate is dropping seasons and season passes in favor of 'regular, agile content updates'",
-      "url": "https://www.pcgamer.com/games/sports/skate-is-dropping-seasons-and-season-passes-in-favor-of-regular-agile-content-updates/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 23.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/sports/skate-is-dropping-seasons-and-season-passes-in-favor-of-regular-agile-content-updates/",
-          "titre": "Skate is dropping seasons and season passes in favor of 'regular, agile content updates'"
-        }
-      ]
-    },
-    {
-      "id": "marvel-s-iron-man-might-be-planning-to-rear-its-head-at-the",
-      "titre": "Marvel's Iron Man might be planning to rear its head at The Game Awards, if EA Motive's updated website is any indication",
-      "url": "https://www.eurogamer.net/iron-man-game-awards-ea-motive",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 25.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/iron-man-game-awards-ea-motive",
-          "titre": "Marvel's Iron Man might be planning to rear its head at The Game Awards, if EA Motive's updated website is any indication"
         }
       ]
     },
@@ -959,7 +893,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 25.7,
+      "heures": 31.0,
       "chaleur": 3,
       "liens": [
         {
@@ -977,7 +911,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 25.7,
+      "heures": 31.0,
       "chaleur": 3,
       "liens": [
         {
@@ -995,7 +929,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 28.2,
+      "heures": 33.5,
       "chaleur": 3,
       "liens": [
         {
@@ -1013,7 +947,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 29.2,
+      "heures": 34.5,
       "chaleur": 3,
       "liens": [
         {
@@ -1031,7 +965,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 29.3,
+      "heures": 34.6,
       "chaleur": 3,
       "liens": [
         {
@@ -1049,7 +983,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 29.4,
+      "heures": 34.7,
       "chaleur": 3,
       "liens": [
         {
@@ -1067,13 +1001,31 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 29.7,
+      "heures": 35.0,
       "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/reviews/ps5/zero-parades-directors-cut",
           "titre": "Review: Zero Parades: Director's Cut (PS5) - A Riveting Spy Thriller That Still Lacks Disco Elysium's Bite"
+        }
+      ]
+    },
+    {
+      "id": "go-fishing-and-fire-hornet-out-of-a-cannon-in-silksong-s-dec",
+      "titre": "Go fishing and fire Hornet out of a cannon in Silksong's December-bound Sea of Sorrow expansion, which Team Cherry say is \"unlike anything we’ve done before\"",
+      "url": "https://www.rockpapershotgun.com/go-fishing-and-fire-hornet-out-of-a-cannon-in-silksongs-december-bound-sea-of-sorrow-expansion-which-team-cherry-say-is-unlike-anything-weve-done-before",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 35.0,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/go-fishing-and-fire-hornet-out-of-a-cannon-in-silksongs-december-bound-sea-of-sorrow-expansion-which-team-cherry-say-is-unlike-anything-weve-done-before",
+          "titre": "Go fishing and fire Hornet out of a cannon in Silksong's December-bound Sea of Sorrow expansion, which Team Cherry say is \"unlike anything we’ve done before\""
         }
       ]
     },
@@ -1085,7 +1037,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 30.3,
+      "heures": 35.6,
       "chaleur": 3,
       "liens": [
         {
@@ -1094,63 +1046,7 @@ const VEILLE = {
           "titre": "Keep the lighthouse on and the villagers obedient in Glagstone, an eerie island city-builder with Macintosh-style graphics"
         }
       ]
-    },
-    {
-      "id": "story-of-seasons-studio-marvelous-offering-voluntary-resigna",
-      "titre": "Story of Seasons studio Marvelous offering voluntary resignations to reduce headcount by 65 roles",
-      "url": "https://www.gamesindustry.biz/story-of-seasons-studio-marvelous-offering-voluntary-resignations-to-reduce-headcount-by-65-roles",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 31.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/story-of-seasons-studio-marvelous-offering-voluntary-resignations-to-reduce-headcount-by-65-roles",
-          "titre": "Story of Seasons studio Marvelous offering voluntary resignations to reduce headcount by 65 roles"
-        }
-      ]
-    },
-    {
-      "id": "guide-all-ps-plus-games-available-now",
-      "titre": "Guide: All PS Plus Games Available Now",
-      "url": "https://www.pushsquare.com/guides/all-ps-plus-games-available-now",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 31.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/guides/all-ps-plus-games-available-now",
-          "titre": "Guide: All PS Plus Games Available Now"
-        }
-      ]
-    },
-    {
-      "id": "a-new-era-for-vermintide-2-modding-dawneth-as-fatshark-rele",
-      "titre": "\"A new era\" for Vermintide 2 modding dawneth, as Fatshark release powerful new tools for custom levels, models and animations",
-      "url": "https://www.rockpapershotgun.com/a-new-era-for-vermintide-2-modding-dawneth-as-fatshark-release-powerful-new-tools-for-custom-levels-models-and-animations",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 32.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/a-new-era-for-vermintide-2-modding-dawneth-as-fatshark-release-powerful-new-tools-for-custom-levels-models-and-animations",
-          "titre": "\"A new era\" for Vermintide 2 modding dawneth, as Fatshark release powerful new tools for custom levels, models and animations"
-        }
-      ]
     }
   ],
-  "alertes": [
-    "Hollow Knight: Silksong's Sea of Sorrow DLC Launches Next Month, and It's Free"
-  ]
+  "alertes": []
 };
