@@ -1,29 +1,47 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "29/11/2026 à 13h13",
+  "collecte": "29/11/2026 à 21h40",
   "seuil": 14,
   "sujets": [
     {
-      "id": "subnautica-2-s-first-major-update-surfaces-next-week-bringin",
-      "titre": "Subnautica 2's first major update surfaces next week, bringing a hulking mech suit and a new region that's home to the survival sim's scariest creature",
-      "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/",
+      "id": "leaked-footage-reportedly-shows-orca-ea-s-cancelled-open-wor",
+      "titre": "Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game",
+      "url": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag",
       "sources": [
-        "PC Gamer",
-        "Rock Paper Shotgun"
+        "Eurogamer",
+        "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 0.6,
+      "heures": 6.1,
+      "chaleur": 12,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag",
+          "titre": "Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game"
+        },
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
+          "titre": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled"
+        }
+      ]
+    },
+    {
+      "id": "gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam",
+      "titre": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 1.9,
       "chaleur": 9,
       "liens": [
         {
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/",
-          "titre": "Subnautica 2's first major update surfaces next week, bringing a hulking mech suit and a new region that's home to the survival sim's scariest creature"
-        },
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
-          "titre": "Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more"
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
+          "titre": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever"
         }
       ]
     },
@@ -35,13 +53,91 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 26.5,
+      "heures": 34.9,
       "chaleur": 9,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure",
           "titre": "ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales"
+        }
+      ]
+    },
+    {
+      "id": "subnautica-2-s-first-major-update-surfaces-next-week-bringin",
+      "titre": "Subnautica 2's first major update surfaces next week, bringing a hulking mech suit and a new region that's home to the survival sim's scariest creature",
+      "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/",
+      "sources": [
+        "PC Gamer",
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 2,
+      "heures": 9.0,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/",
+          "titre": "Subnautica 2's first major update surfaces next week, bringing a hulking mech suit and a new region that's home to the survival sim's scariest creature"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
+          "titre": "Subnautica 2 will be getting its first big update next week, with a Leviathan overhaul, an amphibious mech suit and more"
+        }
+      ]
+    },
+    {
+      "id": "poll-10-years-later-does-final-fantasy-15-still-split-opinio",
+      "titre": "Poll: 10 Years Later, Does Final Fantasy 15 Still Split Opinion?",
+      "url": "https://www.pushsquare.com/features/poll-10-years-later-does-final-fantasy-15-still-split-opinion",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 3.7,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/poll-10-years-later-does-final-fantasy-15-still-split-opinion",
+          "titre": "Poll: 10 Years Later, Does Final Fantasy 15 Still Split Opinion?"
+        }
+      ]
+    },
+    {
+      "id": "queen-s-domain-s-one-of-a-kind-soundtrack-came-from-a-first",
+      "titre": "Queen's Domain's one-of-a-kind soundtrack came from a first-time composer",
+      "url": "https://www.pcgamer.com/games/rpg/queens-domains-one-of-a-kind-soundtrack-came-from-a-first-time-composer/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 3.8,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/queens-domains-one-of-a-kind-soundtrack-came-from-a-first-time-composer/",
+          "titre": "Queen's Domain's one-of-a-kind soundtrack came from a first-time composer"
+        }
+      ]
+    },
+    {
+      "id": "feature-here-are-our-3-best-switch-eshop-games-from-november",
+      "titre": "Feature: Here Are Our 3 Best Switch eShop Games From November 2026",
+      "url": "https://www.nintendolife.com/features/here-are-our-3-best-switch-eshop-games-from-november-2026",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 5.7,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/here-are-our-3-best-switch-eshop-games-from-november-2026",
+          "titre": "Feature: Here Are Our 3 Best Switch eShop Games From November 2026"
         }
       ]
     },
@@ -53,139 +149,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 0.2,
-      "chaleur": 8,
+      "heures": 8.7,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/features/great-games-get-buried-all-the-time-will-mouse-work-devs-switch-2-gamble-pay-off",
           "titre": "Feature: \"Great Games Get Buried All The Time\" - Will Mouse Work Dev's Switch 2 Gamble Pay Off?"
-        }
-      ]
-    },
-    {
-      "id": "grand-theft-auto-6-is-what-happens-when-fidelity-becomes-gam",
-      "titre": "Grand Theft Auto 6 is what happens when fidelity becomes game design",
-      "url": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 0.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
-          "titre": "Grand Theft Auto 6 is what happens when fidelity becomes game design"
-        }
-      ]
-    },
-    {
-      "id": "youtuber-sued-by-mindseye-developer-build-a-rocket-boy-says",
-      "titre": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins",
-      "url": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 1.5,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
-          "titre": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins"
-        }
-      ]
-    },
-    {
-      "id": "the-sunday-papers",
-      "titre": "The Sunday Papers",
-      "url": "https://www.rockpapershotgun.com/the-sunday-papers-838",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 2.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-sunday-papers-838",
-          "titre": "The Sunday Papers"
-        }
-      ]
-    },
-    {
-      "id": "grand-theft-auto-6-took-so-long-to-make-partly-because-of-al",
-      "titre": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 2.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
-          "titre": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'"
-        }
-      ]
-    },
-    {
-      "id": "poll-which-kirby-canvas-curse-box-art-is-the-best",
-      "titre": "Poll: Which Kirby: Canvas Curse Box Art Is The Best?",
-      "url": "https://www.nintendolife.com/features/poll-which-kirby-canvas-curse-box-art-is-the-best",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 3.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/poll-which-kirby-canvas-curse-box-art-is-the-best",
-          "titre": "Poll: Which Kirby: Canvas Curse Box Art Is The Best?"
-        }
-      ]
-    },
-    {
-      "id": "the-eminence-in-shadow-phantom-echoes-brings-anime-roguelite",
-      "titre": "The Eminence In Shadow: Phantom Echoes Brings Anime Roguelite Action To Switch 2 In 2027",
-      "url": "https://www.nintendolife.com/news/2026/11/the-eminence-in-shadow-phantom-echoes-brings-anime-roguelite-action-to-switch-2-in-2027",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 5.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/11/the-eminence-in-shadow-phantom-echoes-brings-anime-roguelite-action-to-switch-2-in-2027",
-          "titre": "The Eminence In Shadow: Phantom Echoes Brings Anime Roguelite Action To Switch 2 In 2027"
-        }
-      ]
-    },
-    {
-      "id": "rayman-legends-retold-reveals-rabbids-outfit-exclusive-to-sw",
-      "titre": "Rayman Legends Retold Reveals Rabbids Outfit Exclusive To Switch 2",
-      "url": "https://www.nintendolife.com/news/2026/11/rayman-legends-retold-reveals-rabbids-outfit-exclusive-to-switch-2",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 7.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/11/rayman-legends-retold-reveals-rabbids-outfit-exclusive-to-switch-2",
-          "titre": "Rayman Legends Retold Reveals Rabbids Outfit Exclusive To Switch 2"
         }
       ]
     },
@@ -197,7 +167,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 12.2,
+      "heures": 20.7,
       "chaleur": 6,
       "liens": [
         {
@@ -215,7 +185,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 14.0,
+      "heures": 22.4,
       "chaleur": 6,
       "liens": [
         {
@@ -233,7 +203,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 16.5,
+      "heures": 24.9,
       "chaleur": 6,
       "liens": [
         {
@@ -251,7 +221,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 17.9,
+      "heures": 26.3,
       "chaleur": 6,
       "liens": [
         {
@@ -269,7 +239,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 18.7,
+      "heures": 27.2,
       "chaleur": 6,
       "liens": [
         {
@@ -287,7 +257,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 19.2,
+      "heures": 27.7,
       "chaleur": 6,
       "liens": [
         {
@@ -305,7 +275,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 21.1,
+      "heures": 29.5,
       "chaleur": 6,
       "liens": [
         {
@@ -323,7 +293,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 21.2,
+      "heures": 29.7,
       "chaleur": 6,
       "liens": [
         {
@@ -341,7 +311,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 21.2,
+      "heures": 29.7,
       "chaleur": 6,
       "liens": [
         {
@@ -359,31 +329,13 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 24.1,
+      "heures": 32.6,
       "chaleur": 6,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue",
           "titre": "An easy-to-miss GTA 6 scene sheds new light on Mandy and Jason"
-        }
-      ]
-    },
-    {
-      "id": "the-cancelled-doom-4-was-actually-a-fun-game-according-to-a",
-      "titre": "The cancelled Doom 4 was 'actually a fun game', according to a former id Software developer, but it had one big problem",
-      "url": "https://www.pcgamer.com/games/fps/the-cancelled-doom-4-was-actually-a-fun-game-according-to-a-former-id-software-developer-but-it-had-one-big-problem/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 26.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/the-cancelled-doom-4-was-actually-a-fun-game-according-to-a-former-id-software-developer-but-it-had-one-big-problem/",
-          "titre": "The cancelled Doom 4 was 'actually a fun game', according to a former id Software developer, but it had one big problem"
         }
       ]
     },
@@ -396,7 +348,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 2,
-      "heures": 27.2,
+      "heures": 35.7,
       "chaleur": 6,
       "liens": [
         {
@@ -412,6 +364,42 @@ const VEILLE = {
       ]
     },
     {
+      "id": "the-eminence-in-shadow-phantom-echoes-brings-anime-roguelite",
+      "titre": "The Eminence In Shadow: Phantom Echoes Brings Anime Roguelite Action To Switch 2 In 2027",
+      "url": "https://www.nintendolife.com/news/2026/11/the-eminence-in-shadow-phantom-echoes-brings-anime-roguelite-action-to-switch-2-in-2027",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 14.2,
+      "chaleur": 5,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/11/the-eminence-in-shadow-phantom-echoes-brings-anime-roguelite-action-to-switch-2-in-2027",
+          "titre": "The Eminence In Shadow: Phantom Echoes Brings Anime Roguelite Action To Switch 2 In 2027"
+        }
+      ]
+    },
+    {
+      "id": "rayman-legends-retold-reveals-rabbids-outfit-exclusive-to-sw",
+      "titre": "Rayman Legends Retold Reveals Rabbids Outfit Exclusive To Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/11/rayman-legends-retold-reveals-rabbids-outfit-exclusive-to-switch-2",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 16.1,
+      "chaleur": 5,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/11/rayman-legends-retold-reveals-rabbids-outfit-exclusive-to-switch-2",
+          "titre": "Rayman Legends Retold Reveals Rabbids Outfit Exclusive To Switch 2"
+        }
+      ]
+    },
+    {
       "id": "while-you-wait-for-the-next-deltarune-chapter-check-out-of-t",
       "titre": "While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang",
       "url": "https://www.rockpapershotgun.com/while-you-wait-for-the-next-deltarune-chapter-check-out-of-the-world-an-otherworldly-and-dreamy-zelda-ish-romp-from-lead-undertale-artist-temmie-chang",
@@ -419,7 +407,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 15.8,
+      "heures": 24.2,
       "chaleur": 5,
       "liens": [
         {
@@ -430,20 +418,200 @@ const VEILLE = {
       ]
     },
     {
-      "id": "tomodachi-life-living-the-dream-soundtrack-added-to-nintendo",
-      "titre": "Tomodachi Life: Living The Dream Soundtrack Added To Nintendo Music, Here's Every Song Included",
-      "url": "https://www.nintendolife.com/news/2026/11/tomodachi-life-living-the-dream-soundtrack-added-to-nintendo-music-heres-every-song-included",
+      "id": "prokop-jirsa-lead-designer-on-kingdom-come-deliverance-2-tal",
+      "titre": "Prokop Jirsa, lead designer on Kingdom Come: Deliverance 2, talks us through the games on his PC and reveals the MMO that had a surprising influence on Warhorse's RPG: 'I really hate filler content with a passion'.",
+      "url": "https://www.pcgamer.com/gaming-industry/prokop-jirsa-lead-designer-on-kingdom-come-deliverance-2-talks-us-through-the-games-on-his-pc-and-reveals-the-mmo-that-had-a-surprising-influence-on-warhorses-rpg-i-really-hate-filler-content-with-a-passion/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 4.7,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/prokop-jirsa-lead-designer-on-kingdom-come-deliverance-2-talks-us-through-the-games-on-his-pc-and-reveals-the-mmo-that-had-a-surprising-influence-on-warhorses-rpg-i-really-hate-filler-content-with-a-passion/",
+          "titre": "Prokop Jirsa, lead designer on Kingdom Come: Deliverance 2, talks us through the games on his PC and reveals the MMO that had a surprising influence on Warhorse's RPG: 'I really hate filler content with a passion'."
+        }
+      ]
+    },
+    {
+      "id": "supermassive-hasn-t-given-up-on-horror-as-job-listing-reveal",
+      "titre": "Supermassive hasn't given up on horror, as job listing reveals unannounced \"psychological horror adventure\"",
+      "url": "https://www.eurogamer.net/supermassive-games-unannounced-psychological-horror-job-listing",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 4.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/supermassive-games-unannounced-psychological-horror-job-listing",
+          "titre": "Supermassive hasn't given up on horror, as job listing reveals unannounced \"psychological horror adventure\""
+        }
+      ]
+    },
+    {
+      "id": "runescape-developer-jagex-confirms-data-breach-urges-players",
+      "titre": "RuneScape developer Jagex confirms data breach, urges players to change their passwords ASAP",
+      "url": "https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 5.4,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap",
+          "titre": "RuneScape developer Jagex confirms data breach, urges players to change their passwords ASAP"
+        }
+      ]
+    },
+    {
+      "id": "wow-forever-s-1-60-journey-is-wonderful-but-it-ll-need-to-ge",
+      "titre": "WoW: Forever's 1-60 journey is wonderful, but it'll need to get its endgame itemisation right to be completely whole",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-1-60-journey-is-wonderful-but-itll-need-to-get-its-endgame-itemisation-right-to-be-completely-whole/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 5.7,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-1-60-journey-is-wonderful-but-itll-need-to-get-its-endgame-itemisation-right-to-be-completely-whole/",
+          "titre": "WoW: Forever's 1-60 journey is wonderful, but it'll need to get its endgame itemisation right to be completely whole"
+        }
+      ]
+    },
+    {
+      "id": "ubisoft-has-buried-500-000-of-treasure-in-the-caribbean-for",
+      "titre": "Ubisoft has buried $500,000 of treasure in the Caribbean for a real-life Assassin's Creed Black Flag Resynced hunt",
+      "url": "https://www.eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 5.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000",
+          "titre": "Ubisoft has buried $500,000 of treasure in the Caribbean for a real-life Assassin's Creed Black Flag Resynced hunt"
+        }
+      ]
+    },
+    {
+      "id": "john-romero-is-thrilled-by-what-id-software-is-currently-doi",
+      "titre": "John Romero is thrilled by what id Software is currently doing with Doom, but he'd like to see Quake get some love too: 'That's a really good IP. You don't want to throw it away.'",
+      "url": "https://www.pcgamer.com/games/fps/john-romero-is-thrilled-by-what-id-software-is-currently-doing-with-doom-but-hed-like-to-see-quake-get-some-love-too-thats-a-really-good-ip-you-dont-want-to-throw-it-away/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 7.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/john-romero-is-thrilled-by-what-id-software-is-currently-doing-with-doom-but-hed-like-to-see-quake-get-some-love-too-thats-a-really-good-ip-you-dont-want-to-throw-it-away/",
+          "titre": "John Romero is thrilled by what id Software is currently doing with Doom, but he'd like to see Quake get some love too: 'That's a really good IP. You don't want to throw it away.'"
+        }
+      ]
+    },
+    {
+      "id": "grand-theft-auto-6-is-what-happens-when-fidelity-becomes-gam",
+      "titre": "Grand Theft Auto 6 is what happens when fidelity becomes game design",
+      "url": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 8.6,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
+          "titre": "Grand Theft Auto 6 is what happens when fidelity becomes game design"
+        }
+      ]
+    },
+    {
+      "id": "youtuber-sued-by-mindseye-developer-build-a-rocket-boy-says",
+      "titre": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins",
+      "url": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 10.0,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
+          "titre": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins"
+        }
+      ]
+    },
+    {
+      "id": "the-sunday-papers",
+      "titre": "The Sunday Papers",
+      "url": "https://www.rockpapershotgun.com/the-sunday-papers-838",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 10.7,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-sunday-papers-838",
+          "titre": "The Sunday Papers"
+        }
+      ]
+    },
+    {
+      "id": "grand-theft-auto-6-took-so-long-to-make-partly-because-of-al",
+      "titre": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 10.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
+          "titre": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'"
+        }
+      ]
+    },
+    {
+      "id": "poll-which-kirby-canvas-curse-box-art-is-the-best",
+      "titre": "Poll: Which Kirby: Canvas Curse Box Art Is The Best?",
+      "url": "https://www.nintendolife.com/features/poll-which-kirby-canvas-curse-box-art-is-the-best",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 35.1,
-      "chaleur": 5,
+      "heures": 11.7,
+      "chaleur": 4,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/11/tomodachi-life-living-the-dream-soundtrack-added-to-nintendo-music-heres-every-song-included",
-          "titre": "Tomodachi Life: Living The Dream Soundtrack Added To Nintendo Music, Here's Every Song Included"
+          "url": "https://www.nintendolife.com/features/poll-which-kirby-canvas-curse-box-art-is-the-best",
+          "titre": "Poll: Which Kirby: Canvas Curse Box Art Is The Best?"
         }
       ]
     },
@@ -455,31 +623,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 8.5,
-      "chaleur": 4,
+      "heures": 16.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/11/rayman-2-and-3-revivals-could-happen-but-nothing-is-planned-right-now",
           "titre": "Rayman 2 And 3 Revivals Could Happen, But Nothing Is Planned Right Now"
-        }
-      ]
-    },
-    {
-      "id": "leaked-footage-shows-an-early-look-at-ea-s-canceled-star-war",
-      "titre": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
-      "url": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 9.6,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
-          "titre": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled"
         }
       ]
     },
@@ -491,8 +641,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 11.9,
-      "chaleur": 4,
+      "heures": 20.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -509,8 +659,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 12.0,
-      "chaleur": 4,
+      "heures": 20.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -527,7 +677,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 18.3,
+      "heures": 26.8,
       "chaleur": 3,
       "liens": [
         {
@@ -545,7 +695,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 19.2,
+      "heures": 27.6,
       "chaleur": 3,
       "liens": [
         {
@@ -563,7 +713,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 19.4,
+      "heures": 27.9,
       "chaleur": 3,
       "liens": [
         {
@@ -581,7 +731,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 19.6,
+      "heures": 28.1,
       "chaleur": 3,
       "liens": [
         {
@@ -599,7 +749,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 20.2,
+      "heures": 28.7,
       "chaleur": 3,
       "liens": [
         {
@@ -617,7 +767,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 20.4,
+      "heures": 28.8,
       "chaleur": 3,
       "liens": [
         {
@@ -635,7 +785,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 20.7,
+      "heures": 29.1,
       "chaleur": 3,
       "liens": [
         {
@@ -653,85 +803,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 21.2,
+      "heures": 29.7,
       "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/features/poll-are-you-happy-with-your-ps-plus-essential-games-for-december-2026",
           "titre": "Poll: Are You Happy with Your PS Plus Essential Games for December 2026?"
-        }
-      ]
-    },
-    {
-      "id": "queen-s-domain-review-the-finest-metroidvania-ever-made",
-      "titre": "Queen's Domain review: The finest metroidvania ever made",
-      "url": "https://www.pcgamer.com/games/rpg/queens-domain-review/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 22.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/queens-domain-review/",
-          "titre": "Queen's Domain review: The finest metroidvania ever made"
-        }
-      ]
-    },
-    {
-      "id": "the-imagine-dragons-capture-the-flag-game-last-flag-is-one-o",
-      "titre": "The Imagine Dragons capture-the-flag game, Last Flag, is one of the most innovative shooters of 2026 and deserved better",
-      "url": "https://www.pcgamer.com/games/third-person-shooter/the-imagine-dragons-capture-the-flag-game-last-flag-is-one-of-the-most-innovative-shooters-of-2026-and-deserved-better/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 22.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/third-person-shooter/the-imagine-dragons-capture-the-flag-game-last-flag-is-one-of-the-most-innovative-shooters-of-2026-and-deserved-better/",
-          "titre": "The Imagine Dragons capture-the-flag game, Last Flag, is one of the most innovative shooters of 2026 and deserved better"
-        }
-      ]
-    },
-    {
-      "id": "team-ninja-producer-says-the-nioh-studio-uses-ai-to-streamli",
-      "titre": "Team Ninja producer says the Nioh studio uses AI 'to streamline certain workflows', but insists 'deciding how to craft the game and what makes it enjoyable must be done by humans'",
-      "url": "https://www.pcgamer.com/gaming-industry/game-development/team-ninja-producer-says-the-nioh-studio-uses-ai-to-streamline-certain-workflows-but-insists-deciding-how-to-craft-the-game-and-what-makes-it-enjoyable-must-be-done-by-humans/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 23.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/game-development/team-ninja-producer-says-the-nioh-studio-uses-ai-to-streamline-certain-workflows-but-insists-deciding-how-to-craft-the-game-and-what-makes-it-enjoyable-must-be-done-by-humans/",
-          "titre": "Team Ninja producer says the Nioh studio uses AI 'to streamline certain workflows', but insists 'deciding how to craft the game and what makes it enjoyable must be done by humans'"
-        }
-      ]
-    },
-    {
-      "id": "a-purported-remake-of-the-simpsons-hit-run-may-have-been-scr",
-      "titre": "A purported remake of The Simpsons: Hit & Run may have been scrapped, after a developer says their project was part of 'a gaggle of cancellations'",
-      "url": "https://www.pcgamer.com/gaming-industry/a-purported-remake-of-the-simpsons-hit-and-run-may-have-been-scrapped-after-a-developer-says-their-project-was-part-of-a-gaggle-of-cancellations/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 24.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/a-purported-remake-of-the-simpsons-hit-and-run-may-have-been-scrapped-after-a-developer-says-their-project-was-part-of-a-gaggle-of-cancellations/",
-          "titre": "A purported remake of The Simpsons: Hit & Run may have been scrapped, after a developer says their project was part of 'a gaggle of cancellations'"
         }
       ]
     },
@@ -743,7 +821,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 25.2,
+      "heures": 33.7,
       "chaleur": 3,
       "liens": [
         {
@@ -761,49 +839,13 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 27.2,
+      "heures": 35.7,
       "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/all-will-rise-speculative-agency-preview",
           "titre": "A game of cards that could change the world - All Will Rise appeals because it's unafraid to have a perspective"
-        }
-      ]
-    },
-    {
-      "id": "what-we-ve-been-playing-it-is-2014-and-a-woman-on-a-bus-call",
-      "titre": "What we've been playing - \"It is 2014 and a woman on a bus calls me disgusting and a charlatan\"",
-      "url": "https://www.eurogamer.net/what-weve-been-playing-woman-on-a-bus",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 29.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/what-weve-been-playing-woman-on-a-bus",
-          "titre": "What we've been playing - \"It is 2014 and a woman on a bus calls me disgusting and a charlatan\""
-        }
-      ]
-    },
-    {
-      "id": "earn-cashback-on-ps5-games-in-sony-s-black-friday-sale",
-      "titre": "Earn Cashback on PS5 Games in Sony's Black Friday Sale",
-      "url": "https://www.pushsquare.com/news/2026/11/earn-cashback-on-ps5-games-in-sonys-black-friday-sale",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 35.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/11/earn-cashback-on-ps5-games-in-sonys-black-friday-sale",
-          "titre": "Earn Cashback on PS5 Games in Sony's Black Friday Sale"
         }
       ]
     }
