@@ -1,65 +1,191 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "29/11/2026 à 02h58",
+  "collecte": "29/11/2026 à 13h13",
   "seuil": 14,
   "sujets": [
     {
-      "id": "a-purported-remake-of-the-simpsons-hit-run-may-have-been-scr",
-      "titre": "A purported remake of The Simpsons: Hit & Run may have been scrapped, after a developer says their project was part of 'a gaggle of cancellations'",
-      "url": "https://www.pcgamer.com/gaming-industry/a-purported-remake-of-the-simpsons-hit-and-run-may-have-been-scrapped-after-a-developer-says-their-project-was-part-of-a-gaggle-of-cancellations/",
+      "id": "subnautica-2-s-first-major-update-surfaces-next-week-bringin",
+      "titre": "Subnautica 2's first major update surfaces next week, bringing a hulking mech suit and a new region that's home to the survival sim's scariest creature",
+      "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/",
       "sources": [
-        "Eurogamer",
         "PC Gamer",
-        "Push Square",
         "Rock Paper Shotgun"
       ],
-      "reprises": 4,
-      "heures": 14.6,
-      "chaleur": 15,
+      "reprises": 2,
+      "heures": 0.6,
+      "chaleur": 9,
       "liens": [
         {
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/a-purported-remake-of-the-simpsons-hit-and-run-may-have-been-scrapped-after-a-developer-says-their-project-was-part-of-a-gaggle-of-cancellations/",
-          "titre": "A purported remake of The Simpsons: Hit & Run may have been scrapped, after a developer says their project was part of 'a gaggle of cancellations'"
-        },
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/simpsons-hit-and-run-remake-rumored-cancelled",
-          "titre": "Rumoured The Simpsons: Hit & Run remake may be in trouble after one developer says their \"mind-blowingly awesome\" project is cancelled"
-        },
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/11/the-much-rumoured-simpsons-hit-and-run-remake-may-have-been-cancelled",
-          "titre": "The Much-Rumoured Simpsons Hit & Run Remake May Have Been Cancelled"
+          "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/",
+          "titre": "Subnautica 2's first major update surfaces next week, bringing a hulking mech suit and a new region that's home to the survival sim's scariest creature"
         },
         {
           "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/rumoured-simpsons-hit-run-remake-could-be-dead-in-the-water-as-new-radical-games-devs-suggest-their-unannounced-games-been-cancelled",
-          "titre": "Rumoured Simpsons: Hit & Run remake could be dead in the water, as New Radical Games devs suggest their unannounced game's been cancelled"
+          "url": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
+          "titre": "Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more"
         }
       ]
     },
     {
-      "id": "iron-man-ps5-dev-s-website-updated-before-the-game-awards",
-      "titre": "Iron Man PS5 Dev's Website Updated Before The Game Awards",
-      "url": "https://www.pushsquare.com/news/2026/11/iron-man-ps5-devs-website-updated-before-the-game-awards",
+      "id": "archeage-chronicles-developer-xl-games-faces-major-layoffs-a",
+      "titre": "ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales",
+      "url": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure",
       "sources": [
-        "Eurogamer",
-        "Push Square"
+        "Eurogamer"
       ],
-      "reprises": 2,
-      "heures": 1.7,
+      "reprises": 1,
+      "heures": 26.5,
       "chaleur": 9,
       "liens": [
         {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/11/iron-man-ps5-devs-website-updated-before-the-game-awards",
-          "titre": "Iron Man PS5 Dev's Website Updated Before The Game Awards"
-        },
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure",
+          "titre": "ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales"
+        }
+      ]
+    },
+    {
+      "id": "feature-great-games-get-buried-all-the-time-will-mouse-work",
+      "titre": "Feature: \"Great Games Get Buried All The Time\" - Will Mouse Work Dev's Switch 2 Gamble Pay Off?",
+      "url": "https://www.nintendolife.com/features/great-games-get-buried-all-the-time-will-mouse-work-devs-switch-2-gamble-pay-off",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 0.2,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/great-games-get-buried-all-the-time-will-mouse-work-devs-switch-2-gamble-pay-off",
+          "titre": "Feature: \"Great Games Get Buried All The Time\" - Will Mouse Work Dev's Switch 2 Gamble Pay Off?"
+        }
+      ]
+    },
+    {
+      "id": "grand-theft-auto-6-is-what-happens-when-fidelity-becomes-gam",
+      "titre": "Grand Theft Auto 6 is what happens when fidelity becomes game design",
+      "url": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 0.1,
+      "chaleur": 6,
+      "liens": [
         {
           "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/iron-man-game-awards-ea-motive",
-          "titre": "Marvel's Iron Man might be planning to rear its head at The Game Awards, if EA Motive's updated website is any indication"
+          "url": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
+          "titre": "Grand Theft Auto 6 is what happens when fidelity becomes game design"
+        }
+      ]
+    },
+    {
+      "id": "youtuber-sued-by-mindseye-developer-build-a-rocket-boy-says",
+      "titre": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins",
+      "url": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 1.5,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
+          "titre": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins"
+        }
+      ]
+    },
+    {
+      "id": "the-sunday-papers",
+      "titre": "The Sunday Papers",
+      "url": "https://www.rockpapershotgun.com/the-sunday-papers-838",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 2.2,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-sunday-papers-838",
+          "titre": "The Sunday Papers"
+        }
+      ]
+    },
+    {
+      "id": "grand-theft-auto-6-took-so-long-to-make-partly-because-of-al",
+      "titre": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 2.4,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
+          "titre": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'"
+        }
+      ]
+    },
+    {
+      "id": "poll-which-kirby-canvas-curse-box-art-is-the-best",
+      "titre": "Poll: Which Kirby: Canvas Curse Box Art Is The Best?",
+      "url": "https://www.nintendolife.com/features/poll-which-kirby-canvas-curse-box-art-is-the-best",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 3.2,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/poll-which-kirby-canvas-curse-box-art-is-the-best",
+          "titre": "Poll: Which Kirby: Canvas Curse Box Art Is The Best?"
+        }
+      ]
+    },
+    {
+      "id": "the-eminence-in-shadow-phantom-echoes-brings-anime-roguelite",
+      "titre": "The Eminence In Shadow: Phantom Echoes Brings Anime Roguelite Action To Switch 2 In 2027",
+      "url": "https://www.nintendolife.com/news/2026/11/the-eminence-in-shadow-phantom-echoes-brings-anime-roguelite-action-to-switch-2-in-2027",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 5.7,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/11/the-eminence-in-shadow-phantom-echoes-brings-anime-roguelite-action-to-switch-2-in-2027",
+          "titre": "The Eminence In Shadow: Phantom Echoes Brings Anime Roguelite Action To Switch 2 In 2027"
+        }
+      ]
+    },
+    {
+      "id": "rayman-legends-retold-reveals-rabbids-outfit-exclusive-to-sw",
+      "titre": "Rayman Legends Retold Reveals Rabbids Outfit Exclusive To Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/11/rayman-legends-retold-reveals-rabbids-outfit-exclusive-to-switch-2",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 7.6,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/11/rayman-legends-retold-reveals-rabbids-outfit-exclusive-to-switch-2",
+          "titre": "Rayman Legends Retold Reveals Rabbids Outfit Exclusive To Switch 2"
         }
       ]
     },
@@ -71,8 +197,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 2.0,
-      "chaleur": 9,
+      "heures": 12.2,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Push Square",
@@ -89,115 +215,13 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 3.7,
-      "chaleur": 9,
+      "heures": 14.0,
+      "chaleur": 6,
       "liens": [
         {
           "source": "VGC",
           "url": "https://www.videogameschronicle.com/guide/gta-6-another-life-walkthrough/",
           "titre": "GTA 6 Another Life walkthrough"
-        }
-      ]
-    },
-    {
-      "id": "archeage-chronicles-developer-xl-games-faces-major-layoffs-a",
-      "titre": "ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales",
-      "url": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 16.2,
-      "chaleur": 9,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure",
-          "titre": "ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales"
-        }
-      ]
-    },
-    {
-      "id": "what-are-we-all-playing-this-weekend",
-      "titre": "What are we all playing this weekend?",
-      "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-410",
-      "sources": [
-        "Nintendo Life",
-        "Push Square",
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 3,
-      "heures": 17.0,
-      "chaleur": 9,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-410",
-          "titre": "What are we all playing this weekend?"
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-28th-november",
-          "titre": "Talking Point: What Are You Playing This Weekend? (28th November)"
-        },
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-660",
-          "titre": "Talking Point: What Are You Playing This Weekend? - Issue 660"
-        }
-      ]
-    },
-    {
-      "id": "hollow-knight-silksong-s-sea-of-sorrow-dlc-launches-next-mon",
-      "titre": "Hollow Knight: Silksong's Sea of Sorrow DLC Launches Next Month, and It's Free",
-      "url": "https://www.pushsquare.com/news/2026/11/hollow-knight-silksongs-sea-of-sorrow-dlc-launches-next-month-and-its-free",
-      "sources": [
-        "Eurogamer",
-        "Nintendo Life",
-        "Push Square"
-      ],
-      "reprises": 3,
-      "heures": 34.5,
-      "chaleur": 9,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/11/hollow-knight-silksongs-sea-of-sorrow-dlc-launches-next-month-and-its-free",
-          "titre": "Hollow Knight: Silksong's Sea of Sorrow DLC Launches Next Month, and It's Free"
-        },
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/hollow-knight-silksongs-first-big-expansion-sea-of-sorrows-comes-out-in-two-weeks-and-seems-to-include-a-fishing-minigame",
-          "titre": "Hollow Knight: Silksong's first big expansion, Sea of Sorrow, comes out in two weeks - and seems to include a fishing minigame"
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/11/hollow-knight-silksong-sea-of-sorrow-dlc-finally-has-a-release-date",
-          "titre": "Hollow Knight: Silksong - Sea Of Sorrow DLC Finally Has A Release Date"
-        }
-      ]
-    },
-    {
-      "id": "earn-cashback-on-ps5-games-in-sony-s-black-friday-sale",
-      "titre": "Earn Cashback on PS5 Games in Sony's Black Friday Sale",
-      "url": "https://www.pushsquare.com/news/2026/11/earn-cashback-on-ps5-games-in-sonys-black-friday-sale",
-      "sources": [
-        "Nintendo Life",
-        "Push Square"
-      ],
-      "reprises": 2,
-      "heures": 25.5,
-      "chaleur": 8,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/11/earn-cashback-on-ps5-games-in-sonys-black-friday-sale",
-          "titre": "Earn Cashback on PS5 Games in Sony's Black Friday Sale"
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/11/site-news-nintendo-lifes-black-friday-sale",
-          "titre": "Site News: Nintendo Life's Black Friday Sale"
         }
       ]
     },
@@ -209,8 +233,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.2,
-      "chaleur": 7,
+      "heures": 16.5,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
@@ -227,8 +251,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 7.6,
-      "chaleur": 7,
+      "heures": 17.9,
+      "chaleur": 6,
       "liens": [
         {
           "source": "VGC",
@@ -245,8 +269,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 8.5,
-      "chaleur": 7,
+      "heures": 18.7,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
@@ -263,8 +287,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 9.0,
-      "chaleur": 7,
+      "heures": 19.2,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
@@ -281,8 +305,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 10.8,
-      "chaleur": 7,
+      "heures": 21.1,
+      "chaleur": 6,
       "liens": [
         {
           "source": "VGC",
@@ -299,8 +323,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 11.0,
-      "chaleur": 7,
+      "heures": 21.2,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -317,49 +341,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 11.0,
-      "chaleur": 7,
+      "heures": 21.2,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-has-successfully-done-what-only-one-other-game-has-ever-managed-a-good-nightclub/",
           "titre": "GTA 6 has successfully done what only one other game has ever managed: a good nightclub"
-        }
-      ]
-    },
-    {
-      "id": "no-you-won-t-be-able-to-kill-the-alien-in-alien-isolation-2",
-      "titre": "No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'",
-      "url": "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 1.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/",
-          "titre": "No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'"
-        }
-      ]
-    },
-    {
-      "id": "while-you-wait-for-the-next-deltarune-chapter-check-out-of-t",
-      "titre": "While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang",
-      "url": "https://www.rockpapershotgun.com/while-you-wait-for-the-next-deltarune-chapter-check-out-of-the-world-an-otherworldly-and-dreamy-zelda-ish-romp-from-lead-undertale-artist-temmie-chang",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 5.5,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/while-you-wait-for-the-next-deltarune-chapter-check-out-of-the-world-an-otherworldly-and-dreamy-zelda-ish-romp-from-lead-undertale-artist-temmie-chang",
-          "titre": "While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang"
         }
       ]
     },
@@ -371,7 +359,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 13.9,
+      "heures": 24.1,
       "chaleur": 6,
       "liens": [
         {
@@ -389,7 +377,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 16.1,
+      "heures": 26.4,
       "chaleur": 6,
       "liens": [
         {
@@ -400,92 +388,44 @@ const VEILLE = {
       ]
     },
     {
-      "id": "gta-6-full-find-cars-for-wyman-mission-walkthrough",
-      "titre": "GTA 6: Full Find Cars for Wyman mission walkthrough",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-find-cars-wyman-mission-walkthrough/",
+      "id": "what-are-we-all-playing-this-weekend",
+      "titre": "What are we all playing this weekend?",
+      "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-410",
       "sources": [
-        "VGC"
+        "Nintendo Life",
+        "Rock Paper Shotgun"
       ],
-      "reprises": 1,
-      "heures": 31.2,
+      "reprises": 2,
+      "heures": 27.2,
       "chaleur": 6,
       "liens": [
         {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/guide/gta-6-find-cars-wyman-mission-walkthrough/",
-          "titre": "GTA 6: Full Find Cars for Wyman mission walkthrough"
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-410",
+          "titre": "What are we all playing this weekend?"
+        },
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-28th-november",
+          "titre": "Talking Point: What Are You Playing This Weekend? (28th November)"
         }
       ]
     },
     {
-      "id": "after-drawing-ire-for-selling-new-mass-effect-merch-followin",
-      "titre": "After drawing ire for selling new Mass Effect merch following BioWare closure, EA is now flogging new Dragon Age tat too",
-      "url": "https://www.eurogamer.net/dragon-age-mass-effect-bioware-closure-ea-new-merchandise",
+      "id": "while-you-wait-for-the-next-deltarune-chapter-check-out-of-t",
+      "titre": "While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang",
+      "url": "https://www.rockpapershotgun.com/while-you-wait-for-the-next-deltarune-chapter-check-out-of-the-world-an-otherworldly-and-dreamy-zelda-ish-romp-from-lead-undertale-artist-temmie-chang",
       "sources": [
-        "Eurogamer"
+        "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 31.6,
-      "chaleur": 6,
+      "heures": 15.8,
+      "chaleur": 5,
       "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/dragon-age-mass-effect-bioware-closure-ea-new-merchandise",
-          "titre": "After drawing ire for selling new Mass Effect merch following BioWare closure, EA is now flogging new Dragon Age tat too"
-        }
-      ]
-    },
-    {
-      "id": "poll-what-review-score-would-you-give-gta-6",
-      "titre": "Poll: What Review Score Would You Give GTA 6?",
-      "url": "https://www.pushsquare.com/features/poll-what-review-score-would-you-give-gta-6",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 34.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/poll-what-review-score-would-you-give-gta-6",
-          "titre": "Poll: What Review Score Would You Give GTA 6?"
-        }
-      ]
-    },
-    {
-      "id": "don-t-expect-a-gta-set-outside-the-usa-anytime-soon-as-rocks",
-      "titre": "Don't expect a GTA set outside the USA anytime soon, as Rockstar has \"not had a lot of conversations over doing it anywhere else\"",
-      "url": "https://www.eurogamer.net/gta-outside-usa-unlikely-rockstar-not-had-conversations-over-anywhere-else",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 34.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/gta-outside-usa-unlikely-rockstar-not-had-conversations-over-anywhere-else",
-          "titre": "Don't expect a GTA set outside the USA anytime soon, as Rockstar has \"not had a lot of conversations over doing it anywhere else\""
-        }
-      ]
-    },
-    {
-      "id": "one-week-on-here-s-the-impact-gta-6-s-launch-had-on-the-indu",
-      "titre": "One week on, here's the impact GTA 6's launch had on the industry so far",
-      "url": "https://www.gamesindustry.biz/one-week-on-heres-the-impact-gta-6s-launch-had-on-the-industry-so-far",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 34.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/one-week-on-heres-the-impact-gta-6s-launch-had-on-the-industry-so-far",
-          "titre": "One week on, here's the impact GTA 6's launch had on the industry so far"
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/while-you-wait-for-the-next-deltarune-chapter-check-out-of-the-world-an-otherworldly-and-dreamy-zelda-ish-romp-from-lead-undertale-artist-temmie-chang",
+          "titre": "While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang"
         }
       ]
     },
@@ -497,7 +437,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 24.9,
+      "heures": 35.1,
       "chaleur": 5,
       "liens": [
         {
@@ -508,38 +448,74 @@ const VEILLE = {
       ]
     },
     {
-      "id": "yooka-laylee-studio-explains-upcoming-definitive-edition-s-a",
-      "titre": "Yooka-Laylee studio explains upcoming Definitive Edition's absence on Xbox to 'frustrated' fans",
-      "url": "https://www.eurogamer.net/yooka-laylee-skipping-xbox-costs",
+      "id": "rayman-2-and-3-revivals-could-happen-but-nothing-is-planned",
+      "titre": "Rayman 2 And 3 Revivals Could Happen, But Nothing Is Planned Right Now",
+      "url": "https://www.nintendolife.com/news/2026/11/rayman-2-and-3-revivals-could-happen-but-nothing-is-planned-right-now",
       "sources": [
-        "Eurogamer"
+        "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 31.8,
-      "chaleur": 5,
+      "heures": 8.5,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/yooka-laylee-skipping-xbox-costs",
-          "titre": "Yooka-Laylee studio explains upcoming Definitive Edition's absence on Xbox to 'frustrated' fans"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/11/rayman-2-and-3-revivals-could-happen-but-nothing-is-planned-right-now",
+          "titre": "Rayman 2 And 3 Revivals Could Happen, But Nothing Is Planned Right Now"
         }
       ]
     },
     {
-      "id": "subnautica-2-will-be-getting-its-first-big-update-next-week",
-      "titre": "Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more",
-      "url": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
+      "id": "leaked-footage-shows-an-early-look-at-ea-s-canceled-star-war",
+      "titre": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
+      "url": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
       "sources": [
-        "Rock Paper Shotgun"
+        "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.1,
+      "heures": 9.6,
       "chaleur": 4,
       "liens": [
         {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
-          "titre": "Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
+          "titre": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled"
+        }
+      ]
+    },
+    {
+      "id": "no-you-won-t-be-able-to-kill-the-alien-in-alien-isolation-2",
+      "titre": "No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'",
+      "url": "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 11.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/",
+          "titre": "No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'"
+        }
+      ]
+    },
+    {
+      "id": "iron-man-ps5-dev-s-website-updated-before-the-game-awards",
+      "titre": "Iron Man PS5 Dev's Website Updated Before The Game Awards",
+      "url": "https://www.pushsquare.com/news/2026/11/iron-man-ps5-devs-website-updated-before-the-game-awards",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 12.0,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/11/iron-man-ps5-devs-website-updated-before-the-game-awards",
+          "titre": "Iron Man PS5 Dev's Website Updated Before The Game Awards"
         }
       ]
     },
@@ -551,8 +527,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 8.1,
-      "chaleur": 4,
+      "heures": 18.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -569,8 +545,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 8.9,
-      "chaleur": 4,
+      "heures": 19.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -587,8 +563,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 9.2,
-      "chaleur": 4,
+      "heures": 19.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -605,8 +581,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 9.4,
-      "chaleur": 4,
+      "heures": 19.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -623,8 +599,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 10.0,
-      "chaleur": 4,
+      "heures": 20.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -641,8 +617,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 10.1,
-      "chaleur": 4,
+      "heures": 20.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -659,8 +635,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 10.4,
-      "chaleur": 4,
+      "heures": 20.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -677,8 +653,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 11.0,
-      "chaleur": 4,
+      "heures": 21.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -695,8 +671,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 12.0,
-      "chaleur": 4,
+      "heures": 22.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -713,8 +689,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 12.0,
-      "chaleur": 4,
+      "heures": 22.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -731,13 +707,31 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 12.9,
+      "heures": 23.1,
       "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/gaming-industry/game-development/team-ninja-producer-says-the-nioh-studio-uses-ai-to-streamline-certain-workflows-but-insists-deciding-how-to-craft-the-game-and-what-makes-it-enjoyable-must-be-done-by-humans/",
           "titre": "Team Ninja producer says the Nioh studio uses AI 'to streamline certain workflows', but insists 'deciding how to craft the game and what makes it enjoyable must be done by humans'"
+        }
+      ]
+    },
+    {
+      "id": "a-purported-remake-of-the-simpsons-hit-run-may-have-been-scr",
+      "titre": "A purported remake of The Simpsons: Hit & Run may have been scrapped, after a developer says their project was part of 'a gaggle of cancellations'",
+      "url": "https://www.pcgamer.com/gaming-industry/a-purported-remake-of-the-simpsons-hit-and-run-may-have-been-scrapped-after-a-developer-says-their-project-was-part-of-a-gaggle-of-cancellations/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 24.8,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/a-purported-remake-of-the-simpsons-hit-and-run-may-have-been-scrapped-after-a-developer-says-their-project-was-part-of-a-gaggle-of-cancellations/",
+          "titre": "A purported remake of The Simpsons: Hit & Run may have been scrapped, after a developer says their project was part of 'a gaggle of cancellations'"
         }
       ]
     },
@@ -749,7 +743,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 15.0,
+      "heures": 25.2,
       "chaleur": 3,
       "liens": [
         {
@@ -767,7 +761,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 17.0,
+      "heures": 27.2,
       "chaleur": 3,
       "liens": [
         {
@@ -785,7 +779,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 19.0,
+      "heures": 29.2,
       "chaleur": 3,
       "liens": [
         {
@@ -796,254 +790,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "pok-mon-winds-waves-starter-pok-mon-plush-revealed",
-      "titre": "Pokémon Winds & Waves Starter Pokémon Plush Revealed",
-      "url": "https://www.nintendolife.com/news/2026/11/pokemon-winds-and-waves-starter-pokemon-plush-revealed",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 25.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/11/pokemon-winds-and-waves-starter-pokemon-plush-revealed",
-          "titre": "Pokémon Winds & Waves Starter Pokémon Plush Revealed"
-        }
-      ]
-    },
-    {
-      "id": "splatoon-3-version-12-0-1-update-out-now-here-are-the-patch",
-      "titre": "Splatoon 3 Version 12.0.1 Update Out Now, Here Are The Patch Notes",
-      "url": "https://www.nintendolife.com/news/2026/11/splatoon-3-version-12-0-1-update-out-now-here-are-the-patch-notes",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 26.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/11/splatoon-3-version-12-0-1-update-out-now-here-are-the-patch-notes",
-          "titre": "Splatoon 3 Version 12.0.1 Update Out Now, Here Are The Patch Notes"
-        }
-      ]
-    },
-    {
-      "id": "site-news-save-5-on-ps5-games-with-push-square-s-black-frida",
-      "titre": "Site News: Save 5% on PS5 Games with Push Square's Black Friday Deals",
-      "url": "https://www.pushsquare.com/news/2026/11/site-news-save-5percent-on-ps5-games-with-push-squares-black-friday-deals",
+      "id": "earn-cashback-on-ps5-games-in-sony-s-black-friday-sale",
+      "titre": "Earn Cashback on PS5 Games in Sony's Black Friday Sale",
+      "url": "https://www.pushsquare.com/news/2026/11/earn-cashback-on-ps5-games-in-sonys-black-friday-sale",
       "sources": [
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 27.0,
+      "heures": 35.7,
       "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/11/site-news-save-5percent-on-ps5-games-with-push-squares-black-friday-deals",
-          "titre": "Site News: Save 5% on PS5 Games with Push Square's Black Friday Deals"
-        }
-      ]
-    },
-    {
-      "id": "the-canonical-usb-microphone-is-still-great-and-now-a-total",
-      "titre": "The canonical USB microphone is still great, and now a total steal for $70",
-      "url": "https://www.pcgamer.com/hardware/the-canonical-usb-microphone-is-still-great-and-now-a-total-steal-for-usd70/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 28.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/the-canonical-usb-microphone-is-still-great-and-now-a-total-steal-for-usd70/",
-          "titre": "The canonical USB microphone is still great, and now a total steal for $70"
-        }
-      ]
-    },
-    {
-      "id": "all-i-want-for-christmas-is-plastic-crap-based-on-armored-co",
-      "titre": "All I want for Christmas is plastic crap based on Armored Core",
-      "url": "https://www.pcgamer.com/games/action/all-i-want-for-christmas-is-plastic-crap-based-on-armored-core/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 28.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/all-i-want-for-christmas-is-plastic-crap-based-on-armored-core/",
-          "titre": "All I want for Christmas is plastic crap based on Armored Core"
-        }
-      ]
-    },
-    {
-      "id": "grand-theft-auto-6-complete-walkthrough-hub",
-      "titre": "Grand Theft Auto 6 complete walkthrough hub",
-      "url": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 31.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-          "titre": "Grand Theft Auto 6 complete walkthrough hub"
-        }
-      ]
-    },
-    {
-      "id": "digital-extremes-says-warframe-s-imminent-tau-update-is-prac",
-      "titre": "Digital Extremes says Warframe's imminent Tau update is practically big enough to be a sequel as it reveals new details, including dog walking",
-      "url": "https://www.eurogamer.net/warframe-tau-dev-stream-december-9th",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 31.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/warframe-tau-dev-stream-december-9th",
-          "titre": "Digital Extremes says Warframe's imminent Tau update is practically big enough to be a sequel as it reveals new details, including dog walking"
-        }
-      ]
-    },
-    {
-      "id": "the-pc-specs-for-mass-effect-like-rpg-exodus-are-basically-b",
-      "titre": "The PC specs for Mass Effect-like RPG Exodus are basically bearable for a blockbuster space opera in 2026",
-      "url": "https://www.rockpapershotgun.com/the-pc-specs-for-mass-effect-like-rpg-exodus-are-basically-bearable-for-a-blockbuster-space-opera-in-2026",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 33.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-pc-specs-for-mass-effect-like-rpg-exodus-are-basically-bearable-for-a-blockbuster-space-opera-in-2026",
-          "titre": "The PC specs for Mass Effect-like RPG Exodus are basically bearable for a blockbuster space opera in 2026"
-        }
-      ]
-    },
-    {
-      "id": "warhammer-40-000-dawn-of-war-4-gets-a-model-painter-demo-so",
-      "titre": "Warhammer 40,000: Dawn of War 4 gets a model painter demo, so you can make a mess of your Orks, Necrons, Space Marines and AdMech before they even hit the battlefield",
-      "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4-gets-a-model-painter-demo-so-you-can-make-a-mess-of-your-orks-necrons-space-marines-and-admech-before-they-even-hit-the-battlefield",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 34.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4-gets-a-model-painter-demo-so-you-can-make-a-mess-of-your-orks-necrons-space-marines-and-admech-before-they-even-hit-the-battlefield",
-          "titre": "Warhammer 40,000: Dawn of War 4 gets a model painter demo, so you can make a mess of your Orks, Necrons, Space Marines and AdMech before they even hit the battlefield"
-        }
-      ]
-    },
-    {
-      "id": "fanatical-is-celebrating-black-friday-with-20-flash-deals-fo",
-      "titre": "Fanatical is celebrating Black Friday with 20 flash deals for one day only, offering up to 96% off",
-      "url": "https://www.videogameschronicle.com/news/fanatical-is-celebrating-black-friday-with-20-flash-deals-for-one-day-only-offering-up-to-96-off/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 34.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/fanatical-is-celebrating-black-friday-with-20-flash-deals-for-one-day-only-offering-up-to-96-off/",
-          "titre": "Fanatical is celebrating Black Friday with 20 flash deals for one day only, offering up to 96% off"
-        }
-      ]
-    },
-    {
-      "id": "team-cherry-uses-the-pull-of-silksong-to-highlight-a-trio-of",
-      "titre": "Team Cherry Uses The Pull Of Silksong To Highlight A Trio Of Wonderful-Looking Indies",
-      "url": "https://www.nintendolife.com/news/2026/11/team-cherry-uses-the-pull-of-silksong-to-highlight-a-trio-of-wonderful-looking-indies",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 34.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/11/team-cherry-uses-the-pull-of-silksong-to-highlight-a-trio-of-wonderful-looking-indies",
-          "titre": "Team Cherry Uses The Pull Of Silksong To Highlight A Trio Of Wonderful-Looking Indies"
-        }
-      ]
-    },
-    {
-      "id": "review-zero-parades-director-s-cut-ps5-a-riveting-spy-thrill",
-      "titre": "Review: Zero Parades: Director's Cut (PS5) - A Riveting Spy Thriller That Still Lacks Disco Elysium's Bite",
-      "url": "https://www.pushsquare.com/reviews/ps5/zero-parades-directors-cut",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 35.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/reviews/ps5/zero-parades-directors-cut",
-          "titre": "Review: Zero Parades: Director's Cut (PS5) - A Riveting Spy Thriller That Still Lacks Disco Elysium's Bite"
-        }
-      ]
-    },
-    {
-      "id": "go-fishing-and-fire-hornet-out-of-a-cannon-in-silksong-s-dec",
-      "titre": "Go fishing and fire Hornet out of a cannon in Silksong's December-bound Sea of Sorrow expansion, which Team Cherry say is \"unlike anything we’ve done before\"",
-      "url": "https://www.rockpapershotgun.com/go-fishing-and-fire-hornet-out-of-a-cannon-in-silksongs-december-bound-sea-of-sorrow-expansion-which-team-cherry-say-is-unlike-anything-weve-done-before",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 35.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/go-fishing-and-fire-hornet-out-of-a-cannon-in-silksongs-december-bound-sea-of-sorrow-expansion-which-team-cherry-say-is-unlike-anything-weve-done-before",
-          "titre": "Go fishing and fire Hornet out of a cannon in Silksong's December-bound Sea of Sorrow expansion, which Team Cherry say is \"unlike anything we’ve done before\""
-        }
-      ]
-    },
-    {
-      "id": "keep-the-lighthouse-on-and-the-villagers-obedient-in-glagsto",
-      "titre": "Keep the lighthouse on and the villagers obedient in Glagstone, an eerie island city-builder with Macintosh-style graphics",
-      "url": "https://www.rockpapershotgun.com/keep-the-lighthouse-on-and-the-villagers-obedient-in-glagstone-an-eerie-island-city-builder-with-macintosh-style-graphics",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 35.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/keep-the-lighthouse-on-and-the-villagers-obedient-in-glagstone-an-eerie-island-city-builder-with-macintosh-style-graphics",
-          "titre": "Keep the lighthouse on and the villagers obedient in Glagstone, an eerie island city-builder with Macintosh-style graphics"
+          "url": "https://www.pushsquare.com/news/2026/11/earn-cashback-on-ps5-games-in-sonys-black-friday-sale",
+          "titre": "Earn Cashback on PS5 Games in Sony's Black Friday Sale"
         }
       ]
     }
