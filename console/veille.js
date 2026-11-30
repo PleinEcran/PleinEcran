@@ -1,6 +1,6 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "29/11/2026 à 21h40",
+  "collecte": "30/11/2026 à 03h19",
   "seuil": 14,
   "sujets": [
     {
@@ -12,7 +12,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 6.1,
+      "heures": 11.8,
       "chaleur": 12,
       "liens": [
         {
@@ -28,6 +28,24 @@ const VEILLE = {
       ]
     },
     {
+      "id": "rockstar-completely-rewrote-gta-6-s-vehicle-simulation-and-i",
+      "titre": "Rockstar 'completely rewrote' GTA 6's vehicle simulation and it's why flying planes is harder than ever before",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 4.1,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
+          "titre": "Rockstar 'completely rewrote' GTA 6's vehicle simulation and it's why flying planes is harder than ever before"
+        }
+      ]
+    },
+    {
       "id": "gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam",
       "titre": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
       "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
@@ -35,8 +53,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 1.9,
-      "chaleur": 9,
+      "heures": 7.5,
+      "chaleur": 7,
       "liens": [
         {
           "source": "PC Gamer",
@@ -46,20 +64,74 @@ const VEILLE = {
       ]
     },
     {
-      "id": "archeage-chronicles-developer-xl-games-faces-major-layoffs-a",
-      "titre": "ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales",
-      "url": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure",
+      "id": "i-wouldn-t-hold-my-breath-for-the-elder-scrolls-6-sentinel-b",
+      "titre": "I wouldn't hold my breath for The Elder Scrolls 6: Sentinel, but Todd Howard says, 'We are creating a lot of it at a really good clip, playing the game every day'",
+      "url": "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/",
       "sources": [
-        "Eurogamer"
+        "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 34.9,
-      "chaleur": 9,
+      "heures": 1.9,
+      "chaleur": 6,
       "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure",
-          "titre": "ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/",
+          "titre": "I wouldn't hold my breath for The Elder Scrolls 6: Sentinel, but Todd Howard says, 'We are creating a lot of it at a really good clip, playing the game every day'"
+        }
+      ]
+    },
+    {
+      "id": "as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-t",
+      "titre": "As Obsidian is bounced from its planned Avowed sequel over to Fallout, Bethesda's president says, 'Nobody's forcing anybody to build anything they don't want to build'",
+      "url": "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 2.9,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/",
+          "titre": "As Obsidian is bounced from its planned Avowed sequel over to Fallout, Bethesda's president says, 'Nobody's forcing anybody to build anything they don't want to build'"
+        }
+      ]
+    },
+    {
+      "id": "fatal-fury-city-of-the-wolves-announces-tekken-collab",
+      "titre": "Fatal Fury: City Of The Wolves Announces Tekken Collab",
+      "url": "https://www.nintendolife.com/news/2026/11/fatal-fury-city-of-the-wolves-announces-tekken-collab",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 3.4,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/11/fatal-fury-city-of-the-wolves-announces-tekken-collab",
+          "titre": "Fatal Fury: City Of The Wolves Announces Tekken Collab"
+        }
+      ]
+    },
+    {
+      "id": "feature-here-are-our-3-best-switch-eshop-games-from-november",
+      "titre": "Feature: Here Are Our 3 Best Switch eShop Games From November 2026",
+      "url": "https://www.nintendolife.com/features/here-are-our-3-best-switch-eshop-games-from-november-2026",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 11.3,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/here-are-our-3-best-switch-eshop-games-from-november-2026",
+          "titre": "Feature: Here Are Our 3 Best Switch eShop Games From November 2026"
         }
       ]
     },
@@ -72,8 +144,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 2,
-      "heures": 9.0,
-      "chaleur": 7,
+      "heures": 14.7,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
@@ -88,78 +160,6 @@ const VEILLE = {
       ]
     },
     {
-      "id": "poll-10-years-later-does-final-fantasy-15-still-split-opinio",
-      "titre": "Poll: 10 Years Later, Does Final Fantasy 15 Still Split Opinion?",
-      "url": "https://www.pushsquare.com/features/poll-10-years-later-does-final-fantasy-15-still-split-opinion",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 3.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/poll-10-years-later-does-final-fantasy-15-still-split-opinion",
-          "titre": "Poll: 10 Years Later, Does Final Fantasy 15 Still Split Opinion?"
-        }
-      ]
-    },
-    {
-      "id": "queen-s-domain-s-one-of-a-kind-soundtrack-came-from-a-first",
-      "titre": "Queen's Domain's one-of-a-kind soundtrack came from a first-time composer",
-      "url": "https://www.pcgamer.com/games/rpg/queens-domains-one-of-a-kind-soundtrack-came-from-a-first-time-composer/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 3.8,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/queens-domains-one-of-a-kind-soundtrack-came-from-a-first-time-composer/",
-          "titre": "Queen's Domain's one-of-a-kind soundtrack came from a first-time composer"
-        }
-      ]
-    },
-    {
-      "id": "feature-here-are-our-3-best-switch-eshop-games-from-november",
-      "titre": "Feature: Here Are Our 3 Best Switch eShop Games From November 2026",
-      "url": "https://www.nintendolife.com/features/here-are-our-3-best-switch-eshop-games-from-november-2026",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 5.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/here-are-our-3-best-switch-eshop-games-from-november-2026",
-          "titre": "Feature: Here Are Our 3 Best Switch eShop Games From November 2026"
-        }
-      ]
-    },
-    {
-      "id": "feature-great-games-get-buried-all-the-time-will-mouse-work",
-      "titre": "Feature: \"Great Games Get Buried All The Time\" - Will Mouse Work Dev's Switch 2 Gamble Pay Off?",
-      "url": "https://www.nintendolife.com/features/great-games-get-buried-all-the-time-will-mouse-work-devs-switch-2-gamble-pay-off",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 8.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/great-games-get-buried-all-the-time-will-mouse-work-devs-switch-2-gamble-pay-off",
-          "titre": "Feature: \"Great Games Get Buried All The Time\" - Will Mouse Work Dev's Switch 2 Gamble Pay Off?"
-        }
-      ]
-    },
-    {
       "id": "gta-6-fans-fear-drone-racing-may-stand-between-them-and-the",
       "titre": "GTA 6 Fans Fear Drone Racing May Stand Between Them and the Game's Platinum Trophy",
       "url": "https://www.pushsquare.com/news/2026/11/gta-6-fans-fear-drone-racing-may-stand-between-them-and-the-games-platinum-trophy",
@@ -167,7 +167,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 20.7,
+      "heures": 26.3,
       "chaleur": 6,
       "liens": [
         {
@@ -185,7 +185,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 22.4,
+      "heures": 28.1,
       "chaleur": 6,
       "liens": [
         {
@@ -203,7 +203,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 24.9,
+      "heures": 30.6,
       "chaleur": 6,
       "liens": [
         {
@@ -221,7 +221,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 26.3,
+      "heures": 32.0,
       "chaleur": 6,
       "liens": [
         {
@@ -239,7 +239,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 27.2,
+      "heures": 32.8,
       "chaleur": 6,
       "liens": [
         {
@@ -257,7 +257,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 27.7,
+      "heures": 33.3,
       "chaleur": 6,
       "liens": [
         {
@@ -275,7 +275,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 29.5,
+      "heures": 35.2,
       "chaleur": 6,
       "liens": [
         {
@@ -293,7 +293,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 29.7,
+      "heures": 35.3,
       "chaleur": 6,
       "liens": [
         {
@@ -304,62 +304,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "gta-6-has-successfully-done-what-only-one-other-game-has-eve",
-      "titre": "GTA 6 has successfully done what only one other game has ever managed: a good nightclub",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-has-successfully-done-what-only-one-other-game-has-ever-managed-a-good-nightclub/",
+      "id": "feature-great-games-get-buried-all-the-time-will-mouse-work",
+      "titre": "Feature: \"Great Games Get Buried All The Time\" - Will Mouse Work Dev's Switch 2 Gamble Pay Off?",
+      "url": "https://www.nintendolife.com/features/great-games-get-buried-all-the-time-will-mouse-work-devs-switch-2-gamble-pay-off",
       "sources": [
-        "PC Gamer"
+        "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 29.7,
-      "chaleur": 6,
+      "heures": 14.3,
+      "chaleur": 5,
       "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-has-successfully-done-what-only-one-other-game-has-ever-managed-a-good-nightclub/",
-          "titre": "GTA 6 has successfully done what only one other game has ever managed: a good nightclub"
-        }
-      ]
-    },
-    {
-      "id": "an-easy-to-miss-gta-6-scene-sheds-new-light-on-mandy-and-jas",
-      "titre": "An easy-to-miss GTA 6 scene sheds new light on Mandy and Jason",
-      "url": "https://www.eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 32.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue",
-          "titre": "An easy-to-miss GTA 6 scene sheds new light on Mandy and Jason"
-        }
-      ]
-    },
-    {
-      "id": "what-are-we-all-playing-this-weekend",
-      "titre": "What are we all playing this weekend?",
-      "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-410",
-      "sources": [
-        "Nintendo Life",
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 2,
-      "heures": 35.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-410",
-          "titre": "What are we all playing this weekend?"
-        },
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-28th-november",
-          "titre": "Talking Point: What Are You Playing This Weekend? (28th November)"
+          "url": "https://www.nintendolife.com/features/great-games-get-buried-all-the-time-will-mouse-work-devs-switch-2-gamble-pay-off",
+          "titre": "Feature: \"Great Games Get Buried All The Time\" - Will Mouse Work Dev's Switch 2 Gamble Pay Off?"
         }
       ]
     },
@@ -371,7 +329,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 14.2,
+      "heures": 19.8,
       "chaleur": 5,
       "liens": [
         {
@@ -389,7 +347,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 16.1,
+      "heures": 21.7,
       "chaleur": 5,
       "liens": [
         {
@@ -407,13 +365,49 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 24.2,
+      "heures": 29.9,
       "chaleur": 5,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/while-you-wait-for-the-next-deltarune-chapter-check-out-of-the-world-an-otherworldly-and-dreamy-zelda-ish-romp-from-lead-undertale-artist-temmie-chang",
           "titre": "While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang"
+        }
+      ]
+    },
+    {
+      "id": "poll-10-years-later-does-final-fantasy-15-still-split-opinio",
+      "titre": "Poll: 10 Years Later, Does Final Fantasy 15 Still Split Opinion?",
+      "url": "https://www.pushsquare.com/features/poll-10-years-later-does-final-fantasy-15-still-split-opinion",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 9.3,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/poll-10-years-later-does-final-fantasy-15-still-split-opinion",
+          "titre": "Poll: 10 Years Later, Does Final Fantasy 15 Still Split Opinion?"
+        }
+      ]
+    },
+    {
+      "id": "queen-s-domain-s-one-of-a-kind-soundtrack-came-from-a-first",
+      "titre": "Queen's Domain's one-of-a-kind soundtrack came from a first-time composer",
+      "url": "https://www.pcgamer.com/games/rpg/queens-domains-one-of-a-kind-soundtrack-came-from-a-first-time-composer/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 9.4,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/queens-domains-one-of-a-kind-soundtrack-came-from-a-first-time-composer/",
+          "titre": "Queen's Domain's one-of-a-kind soundtrack came from a first-time composer"
         }
       ]
     },
@@ -425,7 +419,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.7,
+      "heures": 10.3,
       "chaleur": 4,
       "liens": [
         {
@@ -443,7 +437,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 4.9,
+      "heures": 10.6,
       "chaleur": 4,
       "liens": [
         {
@@ -461,7 +455,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 5.4,
+      "heures": 11.0,
       "chaleur": 4,
       "liens": [
         {
@@ -479,7 +473,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.7,
+      "heures": 11.3,
       "chaleur": 4,
       "liens": [
         {
@@ -497,7 +491,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 5.8,
+      "heures": 11.5,
       "chaleur": 4,
       "liens": [
         {
@@ -515,8 +509,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.9,
-      "chaleur": 4,
+      "heures": 13.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -533,8 +527,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 8.6,
-      "chaleur": 4,
+      "heures": 14.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -551,8 +545,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 10.0,
-      "chaleur": 4,
+      "heures": 15.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -569,8 +563,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 10.7,
-      "chaleur": 4,
+      "heures": 16.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -587,8 +581,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 10.8,
-      "chaleur": 4,
+      "heures": 16.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -605,8 +599,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 11.7,
-      "chaleur": 4,
+      "heures": 17.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -623,7 +617,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 16.9,
+      "heures": 22.6,
       "chaleur": 3,
       "liens": [
         {
@@ -641,7 +635,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 20.3,
+      "heures": 26.0,
       "chaleur": 3,
       "liens": [
         {
@@ -659,7 +653,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 20.4,
+      "heures": 26.1,
       "chaleur": 3,
       "liens": [
         {
@@ -677,7 +671,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 26.8,
+      "heures": 32.4,
       "chaleur": 3,
       "liens": [
         {
@@ -695,7 +689,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 27.6,
+      "heures": 33.3,
       "chaleur": 3,
       "liens": [
         {
@@ -713,49 +707,13 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 27.9,
+      "heures": 33.5,
       "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/warframe-is-ready-to-welcome-you-to-its-second-solar-system-as-its-big-free-tau-update-gets-an-early-december-release-date",
           "titre": "Warframe is ready to welcome you to its second solar system, as its big free Tau update gets an early December release date"
-        }
-      ]
-    },
-    {
-      "id": "this-rtx-5070-gaming-laptop-just-dropped-in-price-again-for",
-      "titre": "This RTX 5070 gaming laptop just dropped in price again for Cyber Monday – Ryzen 7, 1 TB SSD, and 16 GB of DDR5",
-      "url": "https://www.pcgamer.com/hardware/gaming-laptops/forget-the-turkey-the-best-thing-on-your-plate-this-thanksgiving-is-this-rtx-5070-laptop-for-just-usd1-299/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 28.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/gaming-laptops/forget-the-turkey-the-best-thing-on-your-plate-this-thanksgiving-is-this-rtx-5070-laptop-for-just-usd1-299/",
-          "titre": "This RTX 5070 gaming laptop just dropped in price again for Cyber Monday – Ryzen 7, 1 TB SSD, and 16 GB of DDR5"
-        }
-      ]
-    },
-    {
-      "id": "do-you-think-3-4-hour-long-mmo-dungeons-should-make-a-comeba",
-      "titre": "Do you think 3-4 hour long MMO dungeons should make a comeback?",
-      "url": "https://www.pcgamer.com/games/mmo/do-you-think-3-4-hour-long-mmo-dungeons-should-make-a-comeback/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 28.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/mmo/do-you-think-3-4-hour-long-mmo-dungeons-should-make-a-comeback/",
-          "titre": "Do you think 3-4 hour long MMO dungeons should make a comeback?"
         }
       ]
     },
@@ -767,7 +725,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 28.8,
+      "heures": 34.5,
       "chaleur": 3,
       "liens": [
         {
@@ -785,7 +743,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 29.1,
+      "heures": 34.8,
       "chaleur": 3,
       "liens": [
         {
@@ -803,49 +761,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 29.7,
+      "heures": 35.3,
       "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/features/poll-are-you-happy-with-your-ps-plus-essential-games-for-december-2026",
           "titre": "Poll: Are You Happy with Your PS Plus Essential Games for December 2026?"
-        }
-      ]
-    },
-    {
-      "id": "guide-these-25-ps5-ps-plus-games-are-coming-out-next-week-30",
-      "titre": "Guide: These 25+ PS5 & PS Plus Games Are Coming Out Next Week (30th-6th December)",
-      "url": "https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-next-week-30th-6th-december",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 33.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-next-week-30th-6th-december",
-          "titre": "Guide: These 25+ PS5 & PS Plus Games Are Coming Out Next Week (30th-6th December)"
-        }
-      ]
-    },
-    {
-      "id": "a-game-of-cards-that-could-change-the-world-all-will-rise-ap",
-      "titre": "A game of cards that could change the world - All Will Rise appeals because it's unafraid to have a perspective",
-      "url": "https://www.eurogamer.net/all-will-rise-speculative-agency-preview",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 35.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/all-will-rise-speculative-agency-preview",
-          "titre": "A game of cards that could change the world - All Will Rise appeals because it's unafraid to have a perspective"
         }
       ]
     }
