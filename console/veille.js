@@ -1,29 +1,575 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "30/11/2026 à 03h19",
+  "collecte": "30/11/2026 à 15h13",
   "seuil": 14,
   "sujets": [
+    {
+      "id": "nobody-s-forcing-anybody-to-build-anything-they-don-t-want",
+      "titre": "\"Nobody's forcing anybody to build anything they don't want to\", Bethesda exec says in latest attempt to suggest everything's hunky dory amid Xbox's layoff-heavy overhaul",
+      "url": "https://www.rockpapershotgun.com/nobodys-forcing-anybody-to-build-anything-they-dont-want-to-bethesda-exec-says-in-latest-attempt-to-suggest-everythings-hunky-dory-amid-xboxs-layoff-heavy-overhaul",
+      "sources": [
+        "PC Gamer",
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 2,
+      "heures": 1.7,
+      "chaleur": 14,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/nobodys-forcing-anybody-to-build-anything-they-dont-want-to-bethesda-exec-says-in-latest-attempt-to-suggest-everythings-hunky-dory-amid-xboxs-layoff-heavy-overhaul",
+          "titre": "\"Nobody's forcing anybody to build anything they don't want to\", Bethesda exec says in latest attempt to suggest everything's hunky dory amid Xbox's layoff-heavy overhaul"
+        },
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/",
+          "titre": "As Obsidian is bounced from its planned Avowed sequel over to Fallout, Bethesda's president says, 'Nobody's forcing anybody to build anything they don't want to build'"
+        }
+      ]
+    },
+    {
+      "id": "rayman-legends-retold-will-set-up-new-foundations-for-future",
+      "titre": "Rayman Legends Retold will \"set up new foundations for future Rayman projects\"",
+      "url": "https://www.gamesindustry.biz/rayman-legends-retold-will-set-up-new-foundations-for-future-rayman-projects",
+      "sources": [
+        "GamesIndustry.biz",
+        "Nintendo Life",
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 3,
+      "heures": 2.1,
+      "chaleur": 14,
+      "liens": [
+        {
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/rayman-legends-retold-will-set-up-new-foundations-for-future-rayman-projects",
+          "titre": "Rayman Legends Retold will \"set up new foundations for future Rayman projects\""
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/this-week-in-pc-games-dawn-of-war-4-nightdives-thief-remaster-rayman-legends-retold-and-a-potentially-murderous-birthday-party",
+          "titre": "This week in PC games: Dawn of War 4, Nightdive's Thief remaster, Rayman Legends Retold and a potentially murderous birthday party"
+        },
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/11/rayman-legends-retold-reveals-rabbids-outfit-exclusive-to-switch-2",
+          "titre": "Rayman Legends Retold Reveals Rabbids Outfit Exclusive To Switch 2"
+        }
+      ]
+    },
+    {
+      "id": "as-pc-players-continue-to-wait-for-gta-6-red-dead-redemption",
+      "titre": "As PC players continue to wait for GTA 6, Red Dead Redemption 2 hits its all-time highest Steam concurrent player count",
+      "url": "https://www.videogameschronicle.com/news/as-pc-players-continue-to-wait-for-gta-6-red-dead-redemption-hits-its-all-time-highest-steam-concurrent-player-count/",
+      "sources": [
+        "Eurogamer",
+        "PC Gamer",
+        "VGC"
+      ],
+      "reprises": 3,
+      "heures": 4.7,
+      "chaleur": 13,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/as-pc-players-continue-to-wait-for-gta-6-red-dead-redemption-hits-its-all-time-highest-steam-concurrent-player-count/",
+          "titre": "As PC players continue to wait for GTA 6, Red Dead Redemption 2 hits its all-time highest Steam concurrent player count"
+        },
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
+          "titre": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever"
+        },
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
+          "titre": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever"
+        }
+      ]
+    },
+    {
+      "id": "gta-6-has-a-new-update-which-fixes-around-120-bugs-and-other",
+      "titre": "GTA 6 has a new update which fixes around 120 bugs and other issues",
+      "url": "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-around-120-bugs-and-other-issues/",
+      "sources": [
+        "Eurogamer",
+        "VGC"
+      ],
+      "reprises": 2,
+      "heures": 2.8,
+      "chaleur": 12,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-around-120-bugs-and-other-issues/",
+          "titre": "GTA 6 has a new update which fixes around 120 bugs and other issues"
+        },
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/grand-theft-auto-6-30th-november-patch-notes-fixes",
+          "titre": "GTA 6 receives its biggest update yet, and here's what it fixes"
+        }
+      ]
+    },
+    {
+      "id": "review-dragon-quest-monsters-the-withered-world-switch-2-a-c",
+      "titre": "Review: Dragon Quest Monsters: The Withered World (Switch 2) - A Cute, Cosy Catch-'Em-All, But A Little Bare",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/dragon-quest-monsters-the-withered-world",
+      "sources": [
+        "Nintendo Life",
+        "Push Square"
+      ],
+      "reprises": 2,
+      "heures": 0.2,
+      "chaleur": 11,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/dragon-quest-monsters-the-withered-world",
+          "titre": "Review: Dragon Quest Monsters: The Withered World (Switch 2) - A Cute, Cosy Catch-'Em-All, But A Little Bare"
+        },
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/reviews/ps5/dragon-quest-monsters-the-withered-world",
+          "titre": "Review: Dragon Quest Monsters: The Withered World (PS5) - Relentless Grinding Makes This Charming RPG an Acquired Taste"
+        }
+      ]
+    },
+    {
+      "id": "metro-s-gamecentral-shuts-down-after-23-years",
+      "titre": "Metro's GameCentral shuts down after 23 years",
+      "url": "https://www.gamesindustry.biz/metros-gamecentral-shuts-down-after-23-years",
+      "sources": [
+        "GamesIndustry.biz",
+        "VGC"
+      ],
+      "reprises": 2,
+      "heures": 0.4,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/metros-gamecentral-shuts-down-after-23-years",
+          "titre": "Metro's GameCentral shuts down after 23 years"
+        },
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/metro-closes-gamecentral-after-16-years-of-coverage/",
+          "titre": "Metro closes GameCentral after 16 years of coverage"
+        }
+      ]
+    },
+    {
+      "id": "guide-when-is-the-game-awards-2026",
+      "titre": "Guide: When Is The Game Awards 2026?",
+      "url": "https://www.pushsquare.com/guides/when-is-the-game-awards-2026",
+      "sources": [
+        "Nintendo Life",
+        "Push Square"
+      ],
+      "reprises": 2,
+      "heures": 1.2,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/guides/when-is-the-game-awards-2026",
+          "titre": "Guide: When Is The Game Awards 2026?"
+        },
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/guides/the-game-awards-2026-time-date-and-how-to-watch",
+          "titre": "Guide: The Game Awards 2026: Time, Date & How To Watch"
+        }
+      ]
+    },
+    {
+      "id": "gta-6-players-on-xbox-series-x-s-are-already-100-percenting",
+      "titre": "GTA 6 players on Xbox Series X/S are already 100 percenting Rockstar's massive game and unlocking its 55 achievements, just nine days after release",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-xbox-first-mythic-achivement-unlocked",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 1.3,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/grand-theft-auto-6-xbox-first-mythic-achivement-unlocked",
+          "titre": "GTA 6 players on Xbox Series X/S are already 100 percenting Rockstar's massive game and unlocking its 55 achievements, just nine days after release"
+        }
+      ]
+    },
+    {
+      "id": "should-you-help-mattia-or-not-in-gta-6",
+      "titre": "Should you help Mattia or not in GTA 6?",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-help-mattia-vc-baby/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 1.4,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-help-mattia-vc-baby/",
+          "titre": "Should you help Mattia or not in GTA 6?"
+        }
+      ]
+    },
+    {
+      "id": "todd-howard-says-the-elder-scrolls-6-sentinel-s-progress-is",
+      "titre": "Todd Howard says The Elder Scrolls 6: Sentinel’s progress is ‘where we planned to be’, with most of the studio now on it",
+      "url": "https://www.videogameschronicle.com/news/todd-howard-says-the-elder-scrolls-6-sentinels-progress-is-where-we-planned-to-be-with-most-of-the-studio-now-on-it/",
+      "sources": [
+        "Eurogamer",
+        "VGC"
+      ],
+      "reprises": 2,
+      "heures": 1.8,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/todd-howard-says-the-elder-scrolls-6-sentinels-progress-is-where-we-planned-to-be-with-most-of-the-studio-now-on-it/",
+          "titre": "Todd Howard says The Elder Scrolls 6: Sentinel’s progress is ‘where we planned to be’, with most of the studio now on it"
+        },
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map",
+          "titre": "Todd Howard confirms The Elder Scrolls 6: Sentinel definitely takes place in Hammerfell, insists Bethesda's progress is \"where we planned to be\""
+        }
+      ]
+    },
+    {
+      "id": "gta-6-manhunt-mission-how-to-find-hyde-island-and-kill-the-h",
+      "titre": "GTA 6 Manhunt mission: How to find Hyde Island and kill the Hunter",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-manhunt-mission-how-to-find-hyde-island-and-kill-the-hunter/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 2.6,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-manhunt-mission-how-to-find-hyde-island-and-kill-the-hunter/",
+          "titre": "GTA 6 Manhunt mission: How to find Hyde Island and kill the Hunter"
+        }
+      ]
+    },
+    {
+      "id": "random-someone-made-an-actual-figure-of-lank-from-zelda-ocar",
+      "titre": "Random: Someone Made An Actual Figure Of 'Lank' From Zelda: Ocarina Of Time",
+      "url": "https://www.nintendolife.com/news/2026/11/random-someone-made-an-actual-figure-of-lank-from-zelda-ocarina-of-time",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 4.0,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/11/random-someone-made-an-actual-figure-of-lank-from-zelda-ocarina-of-time",
+          "titre": "Random: Someone Made An Actual Figure Of 'Lank' From Zelda: Ocarina Of Time"
+        }
+      ]
+    },
     {
       "id": "leaked-footage-reportedly-shows-orca-ea-s-cancelled-open-wor",
       "titre": "Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game",
       "url": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag",
       "sources": [
-        "Eurogamer",
-        "PC Gamer"
+        "Eurogamer"
       ],
-      "reprises": 2,
-      "heures": 11.8,
-      "chaleur": 12,
+      "reprises": 1,
+      "heures": 23.7,
+      "chaleur": 8,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag",
           "titre": "Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game"
+        }
+      ]
+    },
+    {
+      "id": "how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife",
+      "titre": "How to Open the Evergreen Cabin and Get the Tallaloko Knife in GTA 6",
+      "url": "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 4.3,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/",
+          "titre": "How to Open the Evergreen Cabin and Get the Tallaloko Knife in GTA 6"
+        }
+      ]
+    },
+    {
+      "id": "gta-6-ps5-patch-1-003-out-now-get-all-the-details-here",
+      "titre": "GTA 6 PS5 Patch 1.003 Out Now, Get All the Details Here",
+      "url": "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 4.6,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here",
+          "titre": "GTA 6 PS5 Patch 1.003 Out Now, Get All the Details Here"
+        }
+      ]
+    },
+    {
+      "id": "runescape-devs-jagex-suffer-data-breach-recommend-players-ch",
+      "titre": "RuneScape devs Jagex suffer data breach, recommend players change passwords and watch out for phishing",
+      "url": "https://www.rockpapershotgun.com/runescape-devs-jagex-suffer-data-breach-recommend-players-change-passwords-and-watch-out-for-phishing",
+      "sources": [
+        "Eurogamer",
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 2,
+      "heures": 4.8,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/runescape-devs-jagex-suffer-data-breach-recommend-players-change-passwords-and-watch-out-for-phishing",
+          "titre": "RuneScape devs Jagex suffer data breach, recommend players change passwords and watch out for phishing"
         },
         {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap",
+          "titre": "RuneScape developer Jagex confirms data breach, urges players to change their passwords ASAP"
+        }
+      ]
+    },
+    {
+      "id": "stranger-than-heaven-boss-says-the-game-s-controversial-figh",
+      "titre": "Stranger Than Heaven boss says the game's controversial fighting controls are \"common sense\", despite how unusual they are",
+      "url": "https://www.eurogamer.net/stranger-than-heaven-unusual-controls-rgg-studio-explantion",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 0.3,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/stranger-than-heaven-unusual-controls-rgg-studio-explantion",
+          "titre": "Stranger Than Heaven boss says the game's controversial fighting controls are \"common sense\", despite how unusual they are"
+        }
+      ]
+    },
+    {
+      "id": "fanatical-s-latest-build-your-own-killer-bundle-lets-you-pic",
+      "titre": "Fanatical’s latest Build Your Own Killer Bundle lets you pick and choose from 30 games for as low as $0.95 per title",
+      "url": "https://www.videogameschronicle.com/news/fanaticals-latest-build-your-own-killer-bundle-lets-you-pick-and-choose-from-30-games-for-as-low-as-0-95-per-title/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 0.4,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/fanaticals-latest-build-your-own-killer-bundle-lets-you-pick-and-choose-from-30-games-for-as-low-as-0-95-per-title/",
+          "titre": "Fanatical’s latest Build Your Own Killer Bundle lets you pick and choose from 30 games for as low as $0.95 per title"
+        }
+      ]
+    },
+    {
+      "id": "cult-ps1-survival-horror-games-overblood-and-overblood-2-are",
+      "titre": "Cult PS1 Survival Horror Games OverBlood and OverBlood 2 Are Being Remastered on PS5",
+      "url": "https://www.pushsquare.com/news/2026/11/cult-ps1-survival-horror-games-overblood-and-overblood-2-are-being-remastered-on-ps5",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 0.7,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/11/cult-ps1-survival-horror-games-overblood-and-overblood-2-are-being-remastered-on-ps5",
+          "titre": "Cult PS1 Survival Horror Games OverBlood and OverBlood 2 Are Being Remastered on PS5"
+        }
+      ]
+    },
+    {
+      "id": "pok-mon-s-mysterious-social-media-countdown-wraps-up-with-a",
+      "titre": "Pokémon's Mysterious Social Media Countdown Wraps Up With A Very Sweet Music Video",
+      "url": "https://www.nintendolife.com/news/2026/11/pokemons-mysterious-social-media-countdown-wraps-up-with-a-very-sweet-music-video",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 0.9,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/11/pokemons-mysterious-social-media-countdown-wraps-up-with-a-very-sweet-music-video",
+          "titre": "Pokémon's Mysterious Social Media Countdown Wraps Up With A Very Sweet Music Video"
+        }
+      ]
+    },
+    {
+      "id": "milki-delivery-captures-the-quiet-magic-of-a-good-bicycle-an",
+      "titre": "Milki Delivery captures the quiet magic of a good bicycle and a close community",
+      "url": "https://www.eurogamer.net/milki-delivery-now-playing",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 1.1,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/milki-delivery-now-playing",
+          "titre": "Milki Delivery captures the quiet magic of a good bicycle and a close community"
+        }
+      ]
+    },
+    {
+      "id": "here-s-the-dawn-of-war-4-release-time-for-your-region",
+      "titre": "Here's the Dawn of War 4 release time for your region",
+      "url": "https://www.pcgamer.com/games/strategy/dawn-of-war-4-release-date-launch-times/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 1.7,
+      "chaleur": 6,
+      "liens": [
+        {
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
-          "titre": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled"
+          "url": "https://www.pcgamer.com/games/strategy/dawn-of-war-4-release-date-launch-times/",
+          "titre": "Here's the Dawn of War 4 release time for your region"
+        }
+      ]
+    },
+    {
+      "id": "fatal-fury-s-unprecedented-ps5-support-continues-in-2027",
+      "titre": "Fatal Fury's Unprecedented PS5 Support Continues in 2027",
+      "url": "https://www.pushsquare.com/news/2026/11/fatal-furys-unprecedented-ps5-support-continues-in-2027",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 1.7,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/11/fatal-furys-unprecedented-ps5-support-continues-in-2027",
+          "titre": "Fatal Fury's Unprecedented PS5 Support Continues in 2027"
+        }
+      ]
+    },
+    {
+      "id": "cd-projekt-red-s-witcher-ip-experiences-44-revenue-growth-in",
+      "titre": "CD Projekt Red's Witcher IP experiences 44% revenue growth in Q3",
+      "url": "https://www.gamesindustry.biz/cd-projekt-reds-witcher-ip-experiences-44-revenue-growth-in-q3",
+      "sources": [
+        "GamesIndustry.biz"
+      ],
+      "reprises": 1,
+      "heures": 2.1,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/cd-projekt-reds-witcher-ip-experiences-44-revenue-growth-in-q3",
+          "titre": "CD Projekt Red's Witcher IP experiences 44% revenue growth in Q3"
+        }
+      ]
+    },
+    {
+      "id": "guide-these-25-ps5-ps-plus-games-are-coming-out-this-week-30",
+      "titre": "Guide: These 25+ PS5 & PS Plus Games Are Coming Out This Week (30th-6th December)",
+      "url": "https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-this-week-30th-6th-december",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 2.7,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-this-week-30th-6th-december",
+          "titre": "Guide: These 25+ PS5 & PS Plus Games Are Coming Out This Week (30th-6th December)"
+        }
+      ]
+    },
+    {
+      "id": "skyrim-lead-says-players-hardly-ever-play-the-bad-guy-but-it",
+      "titre": "Skyrim lead says players hardly ever play the bad guy, but it would be fatal not to give them the option anyway",
+      "url": "https://www.pcgamer.com/games/the-elder-scrolls/skyrim-lead-says-players-hardly-ever-play-the-bad-guy-but-it-would-be-fatal-not-to-give-them-the-option-anyway/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 3.0,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-elder-scrolls/skyrim-lead-says-players-hardly-ever-play-the-bad-guy-but-it-would-be-fatal-not-to-give-them-the-option-anyway/",
+          "titre": "Skyrim lead says players hardly ever play the bad guy, but it would be fatal not to give them the option anyway"
+        }
+      ]
+    },
+    {
+      "id": "random-did-you-spot-this-heartbreaking-enemy-detail-in-ocari",
+      "titre": "Random: Did You Spot This Heartbreaking Enemy Detail In Ocarina Of Time Remake?",
+      "url": "https://www.nintendolife.com/news/2026/11/random-did-you-spot-this-heartbreaking-enemy-detail-in-ocarina-of-time-remake",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 3.2,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/11/random-did-you-spot-this-heartbreaking-enemy-detail-in-ocarina-of-time-remake",
+          "titre": "Random: Did You Spot This Heartbreaking Enemy Detail In Ocarina Of Time Remake?"
+        }
+      ]
+    },
+    {
+      "id": "here-s-a-handful-of-the-spiciest-cyber-monday-switch-2-deals",
+      "titre": "Here's A Handful Of The Spiciest Cyber Monday Switch 2 Deals",
+      "url": "https://www.nintendolife.com/news/2026/11/heres-a-handful-of-the-spiciest-cyber-monday-switch-2-deals",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 5.1,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/11/heres-a-handful-of-the-spiciest-cyber-monday-switch-2-deals",
+          "titre": "Here's A Handful Of The Spiciest Cyber Monday Switch 2 Deals"
         }
       ]
     },
@@ -35,85 +581,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.1,
-      "chaleur": 7,
+      "heures": 16.0,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
           "titre": "Rockstar 'completely rewrote' GTA 6's vehicle simulation and it's why flying planes is harder than ever before"
-        }
-      ]
-    },
-    {
-      "id": "gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam",
-      "titre": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 7.5,
-      "chaleur": 7,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
-          "titre": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever"
-        }
-      ]
-    },
-    {
-      "id": "i-wouldn-t-hold-my-breath-for-the-elder-scrolls-6-sentinel-b",
-      "titre": "I wouldn't hold my breath for The Elder Scrolls 6: Sentinel, but Todd Howard says, 'We are creating a lot of it at a really good clip, playing the game every day'",
-      "url": "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 1.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/",
-          "titre": "I wouldn't hold my breath for The Elder Scrolls 6: Sentinel, but Todd Howard says, 'We are creating a lot of it at a really good clip, playing the game every day'"
-        }
-      ]
-    },
-    {
-      "id": "as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-t",
-      "titre": "As Obsidian is bounced from its planned Avowed sequel over to Fallout, Bethesda's president says, 'Nobody's forcing anybody to build anything they don't want to build'",
-      "url": "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 2.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/",
-          "titre": "As Obsidian is bounced from its planned Avowed sequel over to Fallout, Bethesda's president says, 'Nobody's forcing anybody to build anything they don't want to build'"
-        }
-      ]
-    },
-    {
-      "id": "fatal-fury-city-of-the-wolves-announces-tekken-collab",
-      "titre": "Fatal Fury: City Of The Wolves Announces Tekken Collab",
-      "url": "https://www.nintendolife.com/news/2026/11/fatal-fury-city-of-the-wolves-announces-tekken-collab",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 3.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/11/fatal-fury-city-of-the-wolves-announces-tekken-collab",
-          "titre": "Fatal Fury: City Of The Wolves Announces Tekken Collab"
         }
       ]
     },
@@ -125,181 +599,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 11.3,
-      "chaleur": 6,
+      "heures": 23.2,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/features/here-are-our-3-best-switch-eshop-games-from-november-2026",
           "titre": "Feature: Here Are Our 3 Best Switch eShop Games From November 2026"
-        }
-      ]
-    },
-    {
-      "id": "subnautica-2-s-first-major-update-surfaces-next-week-bringin",
-      "titre": "Subnautica 2's first major update surfaces next week, bringing a hulking mech suit and a new region that's home to the survival sim's scariest creature",
-      "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/",
-      "sources": [
-        "PC Gamer",
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 2,
-      "heures": 14.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/",
-          "titre": "Subnautica 2's first major update surfaces next week, bringing a hulking mech suit and a new region that's home to the survival sim's scariest creature"
-        },
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
-          "titre": "Subnautica 2 will be getting its first big update next week, with a Leviathan overhaul, an amphibious mech suit and more"
-        }
-      ]
-    },
-    {
-      "id": "gta-6-fans-fear-drone-racing-may-stand-between-them-and-the",
-      "titre": "GTA 6 Fans Fear Drone Racing May Stand Between Them and the Game's Platinum Trophy",
-      "url": "https://www.pushsquare.com/news/2026/11/gta-6-fans-fear-drone-racing-may-stand-between-them-and-the-games-platinum-trophy",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 26.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/11/gta-6-fans-fear-drone-racing-may-stand-between-them-and-the-games-platinum-trophy",
-          "titre": "GTA 6 Fans Fear Drone Racing May Stand Between Them and the Game's Platinum Trophy"
-        }
-      ]
-    },
-    {
-      "id": "gta-6-another-life-walkthrough",
-      "titre": "GTA 6 Another Life walkthrough",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-another-life-walkthrough/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 28.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/guide/gta-6-another-life-walkthrough/",
-          "titre": "GTA 6 Another Life walkthrough"
-        }
-      ]
-    },
-    {
-      "id": "rockstar-knows-gta-6-players-might-reject-the-morality-syste",
-      "titre": "Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be'",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 30.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/",
-          "titre": "Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be'"
-        }
-      ]
-    },
-    {
-      "id": "gta-6-the-cartel-heist-walkthrough-how-to-get-the-perfect-he",
-      "titre": "GTA 6 The Cartel Heist walkthrough: How to get the Perfect Heist ending and save Nicole",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 32.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/",
-          "titre": "GTA 6 The Cartel Heist walkthrough: How to get the Perfect Heist ending and save Nicole"
-        }
-      ]
-    },
-    {
-      "id": "gta-6-money-glitch-earns-you-1m-in-5-minutes-but-it-s-so-eas",
-      "titre": "GTA 6 money glitch earns you $1M in 5 minutes, but it's so easy it'll probably be fixed soon",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 32.8,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/",
-          "titre": "GTA 6 money glitch earns you $1M in 5 minutes, but it's so easy it'll probably be fixed soon"
-        }
-      ]
-    },
-    {
-      "id": "every-gta-game-that-never-came-to-pc-ranked",
-      "titre": "Every GTA game that never came to PC, ranked",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/every-gta-game-that-never-came-to-pc-ranked/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 33.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/every-gta-game-that-never-came-to-pc-ranked/",
-          "titre": "Every GTA game that never came to PC, ranked"
-        }
-      ]
-    },
-    {
-      "id": "all-paranormal-and-creepy-missions-in-gta-6",
-      "titre": "All Paranormal and Creepy missions in GTA 6",
-      "url": "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 35.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/",
-          "titre": "All Paranormal and Creepy missions in GTA 6"
-        }
-      ]
-    },
-    {
-      "id": "opinion-zelda-ocarina-of-time-is-still-nintendo-s-best-credi",
-      "titre": "Opinion: Zelda: Ocarina Of Time Is Still Nintendo's Best Credits Sequence",
-      "url": "https://www.nintendolife.com/features/opinion-zelda-ocarina-of-time-is-still-nintendos-best-credits-sequence",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 35.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/opinion-zelda-ocarina-of-time-is-still-nintendos-best-credits-sequence",
-          "titre": "Opinion: Zelda: Ocarina Of Time Is Still Nintendo's Best Credits Sequence"
         }
       ]
     },
@@ -311,7 +617,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 14.3,
+      "heures": 26.2,
       "chaleur": 5,
       "liens": [
         {
@@ -329,7 +635,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 19.8,
+      "heures": 31.7,
       "chaleur": 5,
       "liens": [
         {
@@ -340,38 +646,92 @@ const VEILLE = {
       ]
     },
     {
-      "id": "rayman-legends-retold-reveals-rabbids-outfit-exclusive-to-sw",
-      "titre": "Rayman Legends Retold Reveals Rabbids Outfit Exclusive To Switch 2",
-      "url": "https://www.nintendolife.com/news/2026/11/rayman-legends-retold-reveals-rabbids-outfit-exclusive-to-switch-2",
+      "id": "book-nook-is-the-perfect-cozy-game-to-play-as-the-winter-nig",
+      "titre": "Book Nook is the perfect cozy game to play as the winter nights start to roll in",
+      "url": "https://www.pcgamer.com/games/puzzle/book-nook-is-the-perfect-cozy-game-to-play-as-the-winter-nights-start-to-roll-in/",
       "sources": [
-        "Nintendo Life"
+        "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 21.7,
-      "chaleur": 5,
+      "heures": 4.1,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/11/rayman-legends-retold-reveals-rabbids-outfit-exclusive-to-switch-2",
-          "titre": "Rayman Legends Retold Reveals Rabbids Outfit Exclusive To Switch 2"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/puzzle/book-nook-is-the-perfect-cozy-game-to-play-as-the-winter-nights-start-to-roll-in/",
+          "titre": "Book Nook is the perfect cozy game to play as the winter nights start to roll in"
         }
       ]
     },
     {
-      "id": "while-you-wait-for-the-next-deltarune-chapter-check-out-of-t",
-      "titre": "While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang",
-      "url": "https://www.rockpapershotgun.com/while-you-wait-for-the-next-deltarune-chapter-check-out-of-the-world-an-otherworldly-and-dreamy-zelda-ish-romp-from-lead-undertale-artist-temmie-chang",
+      "id": "feature-last-chance-to-buy-these-80-ps5-ps4-games-in-ps-stor",
+      "titre": "Feature: Last Chance to Buy These 80+ PS5, PS4 Games in PS Store's Black Friday Sale",
+      "url": "https://www.pushsquare.com/features/last-chance-to-buy-these-80plus-ps5-ps4-games-in-ps-stores-black-friday-sale",
       "sources": [
-        "Rock Paper Shotgun"
+        "Push Square"
       ],
       "reprises": 1,
-      "heures": 29.9,
-      "chaleur": 5,
+      "heures": 4.2,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/while-you-wait-for-the-next-deltarune-chapter-check-out-of-the-world-an-otherworldly-and-dreamy-zelda-ish-romp-from-lead-undertale-artist-temmie-chang",
-          "titre": "While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang"
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/last-chance-to-buy-these-80plus-ps5-ps4-games-in-ps-stores-black-friday-sale",
+          "titre": "Feature: Last Chance to Buy These 80+ PS5, PS4 Games in PS Store's Black Friday Sale"
+        }
+      ]
+    },
+    {
+      "id": "make-the-pc-gamer-in-your-life-very-happy-with-the-best-cybe",
+      "titre": "Make the PC gamer in your life very happy with the best Cyber Monday gift ideas under $50",
+      "url": "https://www.pcgamer.com/hardware/make-the-pc-gamer-in-your-life-very-happy-with-the-best-cyber-monday-gift-ideas-under-usd50/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 6.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/make-the-pc-gamer-in-your-life-very-happy-with-the-best-cyber-monday-gift-ideas-under-usd50/",
+          "titre": "Make the PC gamer in your life very happy with the best Cyber Monday gift ideas under $50"
+        }
+      ]
+    },
+    {
+      "id": "i-wouldn-t-hold-my-breath-for-the-elder-scrolls-6-sentinel-b",
+      "titre": "I wouldn't hold my breath for The Elder Scrolls 6: Sentinel, but Todd Howard says, 'We are creating a lot of it at a really good clip, playing the game every day'",
+      "url": "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 13.8,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/",
+          "titre": "I wouldn't hold my breath for The Elder Scrolls 6: Sentinel, but Todd Howard says, 'We are creating a lot of it at a really good clip, playing the game every day'"
+        }
+      ]
+    },
+    {
+      "id": "fatal-fury-city-of-the-wolves-announces-tekken-collab",
+      "titre": "Fatal Fury: City Of The Wolves Announces Tekken Collab",
+      "url": "https://www.nintendolife.com/news/2026/11/fatal-fury-city-of-the-wolves-announces-tekken-collab",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 15.3,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/11/fatal-fury-city-of-the-wolves-announces-tekken-collab",
+          "titre": "Fatal Fury: City Of The Wolves Announces Tekken Collab"
         }
       ]
     },
@@ -383,8 +743,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 9.3,
-      "chaleur": 4,
+      "heures": 21.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -401,8 +761,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 9.4,
-      "chaleur": 4,
+      "heures": 21.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -419,8 +779,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 10.3,
-      "chaleur": 4,
+      "heures": 22.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -437,31 +797,13 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 10.6,
-      "chaleur": 4,
+      "heures": 22.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/supermassive-games-unannounced-psychological-horror-job-listing",
           "titre": "Supermassive hasn't given up on horror, as job listing reveals unannounced \"psychological horror adventure\""
-        }
-      ]
-    },
-    {
-      "id": "runescape-developer-jagex-confirms-data-breach-urges-players",
-      "titre": "RuneScape developer Jagex confirms data breach, urges players to change their passwords ASAP",
-      "url": "https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 11.0,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap",
-          "titre": "RuneScape developer Jagex confirms data breach, urges players to change their passwords ASAP"
         }
       ]
     },
@@ -473,8 +815,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 11.3,
-      "chaleur": 4,
+      "heures": 23.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -491,8 +833,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 11.5,
-      "chaleur": 4,
+      "heures": 23.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -509,7 +851,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 13.6,
+      "heures": 25.5,
       "chaleur": 3,
       "liens": [
         {
@@ -527,13 +869,31 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 14.2,
+      "heures": 26.1,
       "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
           "titre": "Grand Theft Auto 6 is what happens when fidelity becomes game design"
+        }
+      ]
+    },
+    {
+      "id": "subnautica-2-s-first-major-update-surfaces-next-week-bringin",
+      "titre": "Subnautica 2's first major update surfaces next week, bringing a hulking mech suit and a new region that's home to the survival sim's scariest creature",
+      "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 26.6,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2s-first-major-update-surfaces-next-week-bringing-a-hulking-mech-suit-and-a-new-region-thats-home-to-the-survival-sims-scariest-creature/",
+          "titre": "Subnautica 2's first major update surfaces next week, bringing a hulking mech suit and a new region that's home to the survival sim's scariest creature"
         }
       ]
     },
@@ -545,7 +905,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 15.6,
+      "heures": 27.5,
       "chaleur": 3,
       "liens": [
         {
@@ -563,31 +923,13 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 16.3,
+      "heures": 28.2,
       "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/the-sunday-papers-838",
           "titre": "The Sunday Papers"
-        }
-      ]
-    },
-    {
-      "id": "grand-theft-auto-6-took-so-long-to-make-partly-because-of-al",
-      "titre": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 16.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
-          "titre": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'"
         }
       ]
     },
@@ -599,7 +941,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 17.3,
+      "heures": 29.2,
       "chaleur": 3,
       "liens": [
         {
@@ -617,7 +959,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 22.6,
+      "heures": 34.5,
       "chaleur": 3,
       "liens": [
         {
@@ -626,151 +968,10 @@ const VEILLE = {
           "titre": "Rayman 2 And 3 Revivals Could Happen, But Nothing Is Planned Right Now"
         }
       ]
-    },
-    {
-      "id": "no-you-won-t-be-able-to-kill-the-alien-in-alien-isolation-2",
-      "titre": "No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'",
-      "url": "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 26.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/",
-          "titre": "No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'"
-        }
-      ]
-    },
-    {
-      "id": "iron-man-ps5-dev-s-website-updated-before-the-game-awards",
-      "titre": "Iron Man PS5 Dev's Website Updated Before The Game Awards",
-      "url": "https://www.pushsquare.com/news/2026/11/iron-man-ps5-devs-website-updated-before-the-game-awards",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 26.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/11/iron-man-ps5-devs-website-updated-before-the-game-awards",
-          "titre": "Iron Man PS5 Dev's Website Updated Before The Game Awards"
-        }
-      ]
-    },
-    {
-      "id": "ea-s-always-wanted-everything-to-be-a-live-service-bioware",
-      "titre": "\"EA's always wanted everything to be a live service\": BioWare vet Mark Darrah on EA treating the Mass Effect dev as \"just an afterthought\"",
-      "url": "https://www.rockpapershotgun.com/eas-always-wanted-everything-to-be-a-live-service-bioware-vet-mark-darrah-on-ea-treating-the-mass-effect-dev-as-just-an-afterthought",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 32.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/eas-always-wanted-everything-to-be-a-live-service-bioware-vet-mark-darrah-on-ea-treating-the-mass-effect-dev-as-just-an-afterthought",
-          "titre": "\"EA's always wanted everything to be a live service\": BioWare vet Mark Darrah on EA treating the Mass Effect dev as \"just an afterthought\""
-        }
-      ]
-    },
-    {
-      "id": "no-man-s-sky-s-qssr-upgrade-on-ps5-is-night-and-day-says-hel",
-      "titre": "No Man's Sky's QSSR upgrade on PS5 is \"night and day\", says Hello Games developer",
-      "url": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 33.3,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
-          "titre": "No Man's Sky's QSSR upgrade on PS5 is \"night and day\", says Hello Games developer"
-        }
-      ]
-    },
-    {
-      "id": "warframe-is-ready-to-welcome-you-to-its-second-solar-system",
-      "titre": "Warframe is ready to welcome you to its second solar system, as its big free Tau update gets an early December release date",
-      "url": "https://www.rockpapershotgun.com/warframe-is-ready-to-welcome-you-to-its-second-solar-system-as-its-big-free-tau-update-gets-an-early-december-release-date",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 33.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/warframe-is-ready-to-welcome-you-to-its-second-solar-system-as-its-big-free-tau-update-gets-an-early-december-release-date",
-          "titre": "Warframe is ready to welcome you to its second solar system, as its big free Tau update gets an early December release date"
-        }
-      ]
-    },
-    {
-      "id": "the-botanist-and-the-translator-is-a-planet-wide-plant-myste",
-      "titre": "The Botanist and the Translator is a planet-wide plant mystery puzzle game published by Team Cherry and made by Hollow Knight: Silksong's own Hornet",
-      "url": "https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-planet-wide-plant-mystery-puzzle-game-published-by-team-cherry-and-made-by-hollow-knight-silksongs-own-hornet",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 34.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-planet-wide-plant-mystery-puzzle-game-published-by-team-cherry-and-made-by-hollow-knight-silksongs-own-hornet",
-          "titre": "The Botanist and the Translator is a planet-wide plant mystery puzzle game published by Team Cherry and made by Hollow Knight: Silksong's own Hornet"
-        }
-      ]
-    },
-    {
-      "id": "call-of-duty-movie-will-probably-feature-captain-price",
-      "titre": "Call of Duty movie will \"probably\" feature Captain Price",
-      "url": "https://www.eurogamer.net/call-of-duty-movie-captain-price-peter-berg",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 34.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/call-of-duty-movie-captain-price-peter-berg",
-          "titre": "Call of Duty movie will \"probably\" feature Captain Price"
-        }
-      ]
-    },
-    {
-      "id": "poll-are-you-happy-with-your-ps-plus-essential-games-for-dec",
-      "titre": "Poll: Are You Happy with Your PS Plus Essential Games for December 2026?",
-      "url": "https://www.pushsquare.com/features/poll-are-you-happy-with-your-ps-plus-essential-games-for-december-2026",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 35.3,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/poll-are-you-happy-with-your-ps-plus-essential-games-for-december-2026",
-          "titre": "Poll: Are You Happy with Your PS Plus Essential Games for December 2026?"
-        }
-      ]
     }
   ],
-  "alertes": []
+  "alertes": [
+    "\"Nobody's forcing anybody to build anything they don't want to\", Bethesda exec says in latest attempt to suggest everything's hunky dory amid Xbox's layoff-heavy overhaul",
+    "Rayman Legends Retold will \"set up new foundations for future Rayman projects\""
+  ]
 };
