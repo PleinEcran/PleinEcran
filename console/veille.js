@@ -1,6 +1,6 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "05/12/2026 à 10h32",
+  "collecte": "05/12/2026 à 20h20",
   "seuil": 14,
   "sujets": [
     {
@@ -13,8 +13,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 3,
-      "heures": 0.5,
-      "chaleur": 12,
+      "heures": 10.3,
+      "chaleur": 10,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -34,6 +34,48 @@ const VEILLE = {
       ]
     },
     {
+      "id": "how-would-dan-houser-have-tackled-gta-6-american-caper-offer",
+      "titre": "How would Dan Houser have tackled GTA 6? American Caper offers one possible answer",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/how-would-dan-houser-have-tackled-gta-6-american-caper-offers-one-possible-answer/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 3.3,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/how-would-dan-houser-have-tackled-gta-6-american-caper-offers-one-possible-answer/",
+          "titre": "How would Dan Houser have tackled GTA 6? American Caper offers one possible answer"
+        }
+      ]
+    },
+    {
+      "id": "power-rangers-fighting-game-battle-for-the-grid-is-being-pul",
+      "titre": "Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month",
+      "url": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/",
+      "sources": [
+        "Nintendo Life",
+        "PC Gamer"
+      ],
+      "reprises": 2,
+      "heures": 4.7,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/",
+          "titre": "Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month"
+        },
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today",
+          "titre": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop Today"
+        }
+      ]
+    },
+    {
       "id": "activision-acquires-methodical-games-to-lead-development-on",
       "titre": "Activision acquires Methodical Games to lead development on next Halo title",
       "url": "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title",
@@ -42,7 +84,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 2,
-      "heures": 20.3,
+      "heures": 30.1,
       "chaleur": 8,
       "liens": [
         {
@@ -58,6 +100,54 @@ const VEILLE = {
       ]
     },
     {
+      "id": "game-of-the-month-grand-theft-auto-6-november-2026",
+      "titre": "Game of the Month: Grand Theft Auto 6 (November 2026)",
+      "url": "https://www.pushsquare.com/features/game-of-the-month-grand-theft-auto-6-november-2026",
+      "sources": [
+        "Push Square",
+        "VGC"
+      ],
+      "reprises": 2,
+      "heures": 5.3,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/game-of-the-month-grand-theft-auto-6-november-2026",
+          "titre": "Game of the Month: Grand Theft Auto 6 (November 2026)"
+        },
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
+          "titre": "Grand Theft Auto 6 complete walkthrough hub"
+        }
+      ]
+    },
+    {
+      "id": "crusader-kings-3-game-director-admits-to-using-ai-in-writing",
+      "titre": "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'",
+      "url": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
+      "sources": [
+        "Eurogamer",
+        "PC Gamer"
+      ],
+      "reprises": 2,
+      "heures": 7.7,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
+          "titre": "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'"
+        },
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
+          "titre": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\""
+        }
+      ]
+    },
+    {
       "id": "report-indicates-that-physical-switch-2-games-are-very-expen",
       "titre": "Report Indicates That Physical Switch 2 Games Are Very Expensive To Produce",
       "url": "https://www.nintendolife.com/news/2026/12/report-indicates-that-physical-switch-2-games-are-very-expensive-to-produce",
@@ -65,7 +155,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 19.8,
+      "heures": 29.6,
       "chaleur": 7,
       "liens": [
         {
@@ -76,38 +166,146 @@ const VEILLE = {
       ]
     },
     {
-      "id": "what-we-ve-been-playing-it-was-deliriously-ridiculous-in-a-w",
-      "titre": "What we've been playing - \"it was deliriously ridiculous in a way that reminded me sharply of TV series 24\"",
-      "url": "https://www.eurogamer.net/what-weve-been-playing-reminded-me-of-24",
+      "id": "fortnite-goes-first-person-in-new-infinite-season-on-ps5",
+      "titre": "Fortnite Goes First-Person in New Infinite Season on PS5",
+      "url": "https://www.pushsquare.com/news/2026/12/fortnite-goes-first-person-in-new-infinite-season-on-ps5",
       "sources": [
-        "Eurogamer"
+        "Push Square"
       ],
       "reprises": 1,
-      "heures": 2.5,
+      "heures": 0.1,
       "chaleur": 6,
       "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/what-weve-been-playing-reminded-me-of-24",
-          "titre": "What we've been playing - \"it was deliriously ridiculous in a way that reminded me sharply of TV series 24\""
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/fortnite-goes-first-person-in-new-infinite-season-on-ps5",
+          "titre": "Fortnite Goes First-Person in New Infinite Season on PS5"
         }
       ]
     },
     {
-      "id": "round-up-the-first-impressions-of-xenoblade-chronicles-3-swi",
-      "titre": "Round Up: The First Impressions Of Xenoblade Chronicles 3 - Switch 2 Edition Are In",
-      "url": "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in",
+      "id": "gran-turismo-7-s-free-ps5-update-adds-family-mode-for-parent",
+      "titre": "Gran Turismo 7's Free PS5 Update Adds Family Mode for Parents",
+      "url": "https://www.pushsquare.com/news/2026/12/gran-turismo-7s-free-ps5-update-adds-family-mode-for-parents",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 0.6,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/gran-turismo-7s-free-ps5-update-adds-family-mode-for-parents",
+          "titre": "Gran Turismo 7's Free PS5 Update Adds Family Mode for Parents"
+        }
+      ]
+    },
+    {
+      "id": "capcom-s-bringing-resident-evil-veronica-to-the-game-awards",
+      "titre": "Capcom's Bringing Resident Evil Veronica to The Game Awards",
+      "url": "https://www.pushsquare.com/news/2026/12/capcoms-bringing-resident-evil-veronica-to-the-game-awards",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 1.8,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/capcoms-bringing-resident-evil-veronica-to-the-game-awards",
+          "titre": "Capcom's Bringing Resident Evil Veronica to The Game Awards"
+        }
+      ]
+    },
+    {
+      "id": "wow-forever-s-profession-overhaul-needs-a-lot-more-care-befo",
+      "titre": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 2.3,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/",
+          "titre": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised"
+        }
+      ]
+    },
+    {
+      "id": "deus-ex-invisible-war-devs-had-to-sacrifice-huge-gigantic-le",
+      "titre": "Deus Ex: Invisible War devs had to sacrifice 'huge, gigantic levels' just like the first game's when they realised how limited console tech was",
+      "url": "https://www.pcgamer.com/games/sim/deus-ex-invisible-war-devs-had-to-sacrifice-huge-gigantic-levels-just-like-the-first-games-when-they-realised-how-limited-console-tech-was/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 2.3,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/sim/deus-ex-invisible-war-devs-had-to-sacrifice-huge-gigantic-levels-just-like-the-first-games-when-they-realised-how-limited-console-tech-was/",
+          "titre": "Deus Ex: Invisible War devs had to sacrifice 'huge, gigantic levels' just like the first game's when they realised how limited console tech was"
+        }
+      ]
+    },
+    {
+      "id": "tiny-glade-inspired-cozy-building-games-are-on-the-rise-judg",
+      "titre": "Tiny Glade-inspired cozy building games are on the rise, judging by this year's Wholesome Snack",
+      "url": "https://www.pcgamer.com/games/life-sim/tiny-glade-inspired-cozy-building-games-are-on-the-rise-judging-by-this-years-wholesome-snack/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 2.8,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/life-sim/tiny-glade-inspired-cozy-building-games-are-on-the-rise-judging-by-this-years-wholesome-snack/",
+          "titre": "Tiny Glade-inspired cozy building games are on the rise, judging by this year's Wholesome Snack"
+        }
+      ]
+    },
+    {
+      "id": "beloved-power-rangers-ps4-fighter-suddenly-delisted-going-of",
+      "titre": "Beloved Power Rangers PS4 Fighter Suddenly Delisted, Going Offline",
+      "url": "https://www.pushsquare.com/news/2026/12/beloved-power-rangers-ps4-fighter-suddenly-delisted-going-offline",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 3.3,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/beloved-power-rangers-ps4-fighter-suddenly-delisted-going-offline",
+          "titre": "Beloved Power Rangers PS4 Fighter Suddenly Delisted, Going Offline"
+        }
+      ]
+    },
+    {
+      "id": "poll-a-question-for-zelda-ocarina-of-time-newbies-who-have-n",
+      "titre": "Poll: A Question For Zelda: Ocarina Of Time Newbies Who Have Now Finished The Game",
+      "url": "https://www.nintendolife.com/features/poll-a-question-for-zelda-ocarina-of-time-newbies-who-have-now-finished-the-game",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 8.0,
+      "heures": 4.3,
       "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in",
-          "titre": "Round Up: The First Impressions Of Xenoblade Chronicles 3 - Switch 2 Edition Are In"
+          "url": "https://www.nintendolife.com/features/poll-a-question-for-zelda-ocarina-of-time-newbies-who-have-now-finished-the-game",
+          "titre": "Poll: A Question For Zelda: Ocarina Of Time Newbies Who Have Now Finished The Game"
         }
       ]
     },
@@ -120,7 +318,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 12.3,
+      "heures": 22.1,
       "chaleur": 6,
       "liens": [
         {
@@ -143,37 +341,13 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 15.3,
+      "heures": 25.1,
       "chaleur": 6,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
           "titre": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City"
-        }
-      ]
-    },
-    {
-      "id": "a-marvel-s-wolverine-update-expands-the-game-s-combat-adds-p",
-      "titre": "A Marvel's Wolverine update expands the game's combat, adds permadeath, introduces a beefy boss rush trial, and much more",
-      "url": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush",
-      "sources": [
-        "Eurogamer",
-        "Push Square"
-      ],
-      "reprises": 2,
-      "heures": 16.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush",
-          "titre": "A Marvel's Wolverine update expands the game's combat, adds permadeath, introduces a beefy boss rush trial, and much more"
-        },
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/new-wolverine-ps5-patch-adds-suit-more-combat-trials-and-permadeath-mode-for-free",
-          "titre": "New Wolverine PS5 Patch Adds Suit, More Combat Trials, and Permadeath Mode for Free"
         }
       ]
     },
@@ -185,37 +359,13 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 17.1,
+      "heures": 26.9,
       "chaleur": 6,
       "liens": [
         {
           "source": "VGC",
           "url": "https://www.videogameschronicle.com/guide/gta-6-sahara-driver-secret-mission-walkthrough/",
           "titre": "GTA 6 Full Sahara Driver secret mission walkthrough"
-        }
-      ]
-    },
-    {
-      "id": "alien-trilogy-the-90s-shooter-which-handed-you-a-gun-pointed",
-      "titre": "Alien Trilogy, the 90s shooter which handed you a gun, pointed at the Xenomorph and said good luck, is getting the Nightdive remaster treatment",
-      "url": "https://www.rockpapershotgun.com/alien-trilogy-the-90s-shooter-which-handed-you-a-gun-pointed-at-the-xenomorph-and-said-good-luck-is-getting-the-nightdive-remaster-treatment",
-      "sources": [
-        "Push Square",
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 2,
-      "heures": 17.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/alien-trilogy-the-90s-shooter-which-handed-you-a-gun-pointed-at-the-xenomorph-and-said-good-luck-is-getting-the-nightdive-remaster-treatment",
-          "titre": "Alien Trilogy, the 90s shooter which handed you a gun, pointed at the Xenomorph and said good luck, is getting the Nightdive remaster treatment"
-        },
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/ps1-fps-alien-trilogy-revived-by-nightdive-for-ps5",
-          "titre": "PS1 FPS Alien Trilogy Revived by Nightdive for PS5"
         }
       ]
     },
@@ -227,7 +377,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 17.8,
+      "heures": 27.6,
       "chaleur": 6,
       "liens": [
         {
@@ -245,7 +395,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 18.4,
+      "heures": 28.2,
       "chaleur": 6,
       "liens": [
         {
@@ -263,7 +413,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 18.5,
+      "heures": 28.3,
       "chaleur": 6,
       "liens": [
         {
@@ -282,7 +432,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 18.5,
+      "heures": 28.3,
       "chaleur": 6,
       "liens": [
         {
@@ -305,7 +455,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 19.0,
+      "heures": 28.8,
       "chaleur": 6,
       "liens": [
         {
@@ -324,7 +474,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 2,
-      "heures": 19.3,
+      "heures": 29.1,
       "chaleur": 6,
       "liens": [
         {
@@ -348,7 +498,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 2,
-      "heures": 19.6,
+      "heures": 29.4,
       "chaleur": 6,
       "liens": [
         {
@@ -364,26 +514,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "resident-evil-requiem-s-dlc-expansion-is-progressing-smoothl",
-      "titre": "Resident Evil Requiem's DLC Expansion Is \"Progressing Smoothly\"",
-      "url": "https://www.nintendolife.com/news/2026/12/resident-evil-requiems-dlc-expansion-is-progressing-smoothly",
+      "id": "round-up-the-first-impressions-of-xenoblade-chronicles-3-swi",
+      "titre": "Round Up: The First Impressions Of Xenoblade Chronicles 3 - Switch 2 Edition Are In",
+      "url": "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in",
       "sources": [
-        "Nintendo Life",
-        "PC Gamer"
+        "Nintendo Life"
       ],
-      "reprises": 2,
-      "heures": 22.8,
-      "chaleur": 6,
+      "reprises": 1,
+      "heures": 17.8,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/resident-evil-requiems-dlc-expansion-is-progressing-smoothly",
-          "titre": "Resident Evil Requiem's DLC Expansion Is \"Progressing Smoothly\""
-        },
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-requiem-producer-confirms-that-development-is-proceeding-smoothly-for-its-upcoming-mystery-dlc/",
-          "titre": "Resident Evil Requiem producer confirms that 'development is proceeding smoothly' for its upcoming mystery DLC"
+          "url": "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in",
+          "titre": "Round Up: The First Impressions Of Xenoblade Chronicles 3 - Switch 2 Edition Are In"
         }
       ]
     },
@@ -395,7 +539,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 15.5,
+      "heures": 25.3,
       "chaleur": 5,
       "liens": [
         {
@@ -413,7 +557,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 17.6,
+      "heures": 27.4,
       "chaleur": 5,
       "liens": [
         {
@@ -431,7 +575,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 18.1,
+      "heures": 27.9,
       "chaleur": 5,
       "liens": [
         {
@@ -449,7 +593,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 20.5,
+      "heures": 30.3,
       "chaleur": 5,
       "liens": [
         {
@@ -467,7 +611,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 21.0,
+      "heures": 30.8,
       "chaleur": 5,
       "liens": [
         {
@@ -485,7 +629,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 23.4,
+      "heures": 33.2,
       "chaleur": 5,
       "liens": [
         {
@@ -496,38 +640,128 @@ const VEILLE = {
       ]
     },
     {
-      "id": "expansive-fate-extra-record-demo-lets-you-try-the-long-awai",
-      "titre": "'Expansive' Fate/Extra Record Demo Lets You Try the Long-Awaited PS5 RPG for Yourself",
-      "url": "https://www.pushsquare.com/news/2026/12/expansive-fateextra-record-demo-lets-you-try-the-long-awaited-ps5-rpg-for-yourself",
+      "id": "the-great-rpg-debate-should-we-give-crafting-in-rpgs-the-boo",
+      "titre": "The great RPG debate: Should we give crafting in RPGs the boot?",
+      "url": "https://www.pcgamer.com/games/rpg/the-great-rpg-debate-should-we-give-crafting-in-rpgs-the-boot/",
       "sources": [
-        "Push Square"
+        "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 34.5,
-      "chaleur": 5,
+      "heures": 4.3,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/expansive-fateextra-record-demo-lets-you-try-the-long-awaited-ps5-rpg-for-yourself",
-          "titre": "'Expansive' Fate/Extra Record Demo Lets You Try the Long-Awaited PS5 RPG for Yourself"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/the-great-rpg-debate-should-we-give-crafting-in-rpgs-the-boot/",
+          "titre": "The great RPG debate: Should we give crafting in RPGs the boot?"
         }
       ]
     },
     {
-      "id": "psa-power-rangers-battle-for-the-grid-is-getting-delisted-fr",
-      "titre": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop Today",
-      "url": "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today",
+      "id": "ken-levine-s-long-awaited-judas-looking-like-a-lock-for-the",
+      "titre": "Ken Levine's Long-Awaited Judas Looking Like a Lock for The Game Awards",
+      "url": "https://www.pushsquare.com/news/2026/12/ken-levines-long-awaited-judas-looking-like-a-lock-for-the-game-awards",
       "sources": [
-        "Nintendo Life"
+        "Push Square"
       ],
       "reprises": 1,
-      "heures": 4.5,
+      "heures": 4.8,
       "chaleur": 4,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today",
-          "titre": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop Today"
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/ken-levines-long-awaited-judas-looking-like-a-lock-for-the-game-awards",
+          "titre": "Ken Levine's Long-Awaited Judas Looking Like a Lock for The Game Awards"
+        }
+      ]
+    },
+    {
+      "id": "nightdive-studios-wanted-to-integrate-thief-s-best-mod-into",
+      "titre": "Nightdive Studios wanted to integrate Thief's best mod into its superb remaster, but was stopped by Silent Hill sound effects: 'It was immediately not very feasible for us'",
+      "url": "https://www.pcgamer.com/games/sim/nightdive-studios-wanted-to-integrate-thiefs-best-mod-into-its-superb-remaster-but-was-stopped-by-silent-hill-sound-effects-it-was-immediately-not-very-feasible-for-us/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 6.5,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/sim/nightdive-studios-wanted-to-integrate-thiefs-best-mod-into-its-superb-remaster-but-was-stopped-by-silent-hill-sound-effects-it-was-immediately-not-very-feasible-for-us/",
+          "titre": "Nightdive Studios wanted to integrate Thief's best mod into its superb remaster, but was stopped by Silent Hill sound effects: 'It was immediately not very feasible for us'"
+        }
+      ]
+    },
+    {
+      "id": "thousand-hells-is-this-year-s-most-charming-storyteller-with",
+      "titre": "Thousand Hells is this year's most charming storyteller, with a bottomless bag of twists",
+      "url": "https://www.rockpapershotgun.com/thousand-hells-is-this-years-most-charming-storyteller-with-a-bottomless-bag-of-twists",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 8.3,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/thousand-hells-is-this-years-most-charming-storyteller-with-a-bottomless-bag-of-twists",
+          "titre": "Thousand Hells is this year's most charming storyteller, with a bottomless bag of twists"
+        }
+      ]
+    },
+    {
+      "id": "guide-these-20-ps5-games-are-coming-out-next-week-7-13th-dec",
+      "titre": "Guide: These 20+ PS5 Games Are Coming Out Next Week (7-13th December)",
+      "url": "https://www.pushsquare.com/guides/these-20plus-ps5-games-are-coming-out-next-week-7-13th-december",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 8.3,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/guides/these-20plus-ps5-games-are-coming-out-next-week-7-13th-december",
+          "titre": "Guide: These 20+ PS5 Games Are Coming Out Next Week (7-13th December)"
+        }
+      ]
+    },
+    {
+      "id": "from-umurangi-generation-to-penguin-colony-the-small-indigen",
+      "titre": "From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues",
+      "url": "https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 8.7,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview",
+          "titre": "From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues"
+        }
+      ]
+    },
+    {
+      "id": "what-we-ve-been-playing-it-was-deliriously-ridiculous-in-a-w",
+      "titre": "What we've been playing - \"it was deliriously ridiculous in a way that reminded me sharply of TV series 24\"",
+      "url": "https://www.eurogamer.net/what-weve-been-playing-reminded-me-of-24",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 12.3,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/what-weve-been-playing-reminded-me-of-24",
+          "titre": "What we've been playing - \"it was deliriously ridiculous in a way that reminded me sharply of TV series 24\""
         }
       ]
     },
@@ -539,8 +773,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 9.3,
-      "chaleur": 4,
+      "heures": 19.1,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -557,8 +791,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 9.8,
-      "chaleur": 4,
+      "heures": 19.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -575,8 +809,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 9.9,
-      "chaleur": 4,
+      "heures": 19.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -593,8 +827,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 10.0,
-      "chaleur": 4,
+      "heures": 19.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -611,31 +845,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 10.9,
-      "chaleur": 4,
+      "heures": 20.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
           "titre": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years"
-        }
-      ]
-    },
-    {
-      "id": "crusader-kings-3-game-director-admits-he-used-ai-to-help-wri",
-      "titre": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
-      "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 14.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
-          "titre": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\""
         }
       ]
     },
@@ -647,7 +863,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 15.5,
+      "heures": 25.3,
       "chaleur": 3,
       "liens": [
         {
@@ -665,7 +881,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 15.5,
+      "heures": 25.3,
       "chaleur": 3,
       "liens": [
         {
@@ -683,7 +899,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 16.0,
+      "heures": 25.8,
       "chaleur": 3,
       "liens": [
         {
@@ -701,7 +917,7 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 16.4,
+      "heures": 26.2,
       "chaleur": 3,
       "liens": [
         {
@@ -719,13 +935,31 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 16.5,
+      "heures": 26.3,
       "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/dawn-of-war-4-has-me-hankering-for-a-warhammer-40k-game-as-lop-sided-as-terrific-boardgame-root",
           "titre": "Dawn of War 4 has me hankering for a Warhammer 40K game as lop-sided as terrific boardgame Root"
+        }
+      ]
+    },
+    {
+      "id": "a-marvel-s-wolverine-update-expands-the-game-s-combat-adds-p",
+      "titre": "A Marvel's Wolverine update expands the game's combat, adds permadeath, introduces a beefy boss rush trial, and much more",
+      "url": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 26.4,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush",
+          "titre": "A Marvel's Wolverine update expands the game's combat, adds permadeath, introduces a beefy boss rush trial, and much more"
         }
       ]
     },
@@ -737,31 +971,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 17.0,
+      "heures": 26.8,
       "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/hardware/gaming-keyboards/triggerkey-is-an-odd-yet-original-way-to-make-your-mechanical-keyboard-faster/",
           "titre": "TriggerKey is an odd yet original way to make your mechanical keyboard faster"
-        }
-      ]
-    },
-    {
-      "id": "this-game-about-terraforming-mars-in-windows-98-pleases-my-l",
-      "titre": "This game about terraforming Mars in Windows 98 pleases my lizard brain like nothing else",
-      "url": "https://www.pcgamer.com/games/sim/this-game-about-terraforming-mars-in-windows-98-pleases-my-lizard-brain-like-nothing-else/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 17.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/sim/this-game-about-terraforming-mars-in-windows-98-pleases-my-lizard-brain-like-nothing-else/",
-          "titre": "This game about terraforming Mars in Windows 98 pleases my lizard brain like nothing else"
         }
       ]
     },
@@ -773,7 +989,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 17.5,
+      "heures": 27.3,
       "chaleur": 3,
       "liens": [
         {
@@ -791,31 +1007,13 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 17.5,
+      "heures": 27.3,
       "chaleur": 3,
       "liens": [
         {
           "source": "Game Developer",
           "url": "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy",
           "titre": "PlayerUnknown Productions, from PUBG: Battlegrounds creator Brendan Greene, files for bankruptcy"
-        }
-      ]
-    },
-    {
-      "id": "grand-theft-auto-6-complete-walkthrough-hub",
-      "titre": "Grand Theft Auto 6 complete walkthrough hub",
-      "url": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 17.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-          "titre": "Grand Theft Auto 6 complete walkthrough hub"
         }
       ]
     },
@@ -827,7 +1025,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 17.5,
+      "heures": 27.3,
       "chaleur": 3,
       "liens": [
         {
@@ -838,20 +1036,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "amd-says-neural-rendering-is-in-the-works-to-match-nvidia-an",
-      "titre": "AMD says neural rendering is in the works to match Nvidia—and of backporting FSR, 'we did it for love'",
-      "url": "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/",
+      "id": "alien-trilogy-the-90s-shooter-which-handed-you-a-gun-pointed",
+      "titre": "Alien Trilogy, the 90s shooter which handed you a gun, pointed at the Xenomorph and said good luck, is getting the Nightdive remaster treatment",
+      "url": "https://www.rockpapershotgun.com/alien-trilogy-the-90s-shooter-which-handed-you-a-gun-pointed-at-the-xenomorph-and-said-good-luck-is-getting-the-nightdive-remaster-treatment",
       "sources": [
-        "PC Gamer"
+        "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 18.4,
+      "heures": 27.4,
       "chaleur": 3,
       "liens": [
         {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/",
-          "titre": "AMD says neural rendering is in the works to match Nvidia—and of backporting FSR, 'we did it for love'"
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/alien-trilogy-the-90s-shooter-which-handed-you-a-gun-pointed-at-the-xenomorph-and-said-good-luck-is-getting-the-nightdive-remaster-treatment",
+          "titre": "Alien Trilogy, the 90s shooter which handed you a gun, pointed at the Xenomorph and said good luck, is getting the Nightdive remaster treatment"
         }
       ]
     },
@@ -863,49 +1061,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 18.5,
+      "heures": 28.3,
       "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/gallery-okami-fans-will-go-nuts-over-fangamers-latest-merch-drop",
           "titre": "Gallery: Okami Fans Will Go Nuts Over Fangamer's Latest Merch Drop"
-        }
-      ]
-    },
-    {
-      "id": "ps5-s-gran-turismo-7-is-now-best-selling-game-in-series-beli",
-      "titre": "PS5's Gran Turismo 7 Is Now Best Selling Game in Series, Believes Creator",
-      "url": "https://www.pushsquare.com/news/2026/12/ps5s-gran-turismo-7-is-now-best-selling-game-in-series-believes-creator",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 19.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/ps5s-gran-turismo-7-is-now-best-selling-game-in-series-believes-creator",
-          "titre": "PS5's Gran Turismo 7 Is Now Best Selling Game in Series, Believes Creator"
-        }
-      ]
-    },
-    {
-      "id": "wow-forever-s-sweeping-changes-to-health-values-are-a-massiv",
-      "titre": "WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 19.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
-          "titre": "WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday"
         }
       ]
     },
@@ -917,7 +1079,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 19.8,
+      "heures": 29.5,
       "chaleur": 3,
       "liens": [
         {
@@ -935,7 +1097,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 20.2,
+      "heures": 30.0,
       "chaleur": 3,
       "liens": [
         {
@@ -953,7 +1115,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 20.3,
+      "heures": 30.1,
       "chaleur": 3,
       "liens": [
         {
@@ -971,175 +1133,13 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 20.3,
+      "heures": 30.1,
       "chaleur": 3,
       "liens": [
         {
           "source": "VGC",
           "url": "https://www.videogameschronicle.com/blog/podcast/podcast-the-game-informer-vault-belongs-in-a-museum/",
           "titre": "Podcast: The Game Informer vault belongs in a museum"
-        }
-      ]
-    },
-    {
-      "id": "amazon-prime-s-six-free-games-for-december-include-warhammer",
-      "titre": "Amazon Prime’s six ‘free’ games for December include Warhammer 40,000 Space Marine",
-      "url": "https://www.videogameschronicle.com/news/amazon-primes-six-free-games-for-december-include-warhammer-40000-space-marine/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 20.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/amazon-primes-six-free-games-for-december-include-warhammer-40000-space-marine/",
-          "titre": "Amazon Prime’s six ‘free’ games for December include Warhammer 40,000 Space Marine"
-        }
-      ]
-    },
-    {
-      "id": "you-ll-be-able-to-buy-iron-man-ps5-on-disc-before-sony-deadl",
-      "titre": "You'll Be Able to Buy Iron Man PS5 on Disc Before Sony Deadline",
-      "url": "https://www.pushsquare.com/news/2026/12/youll-be-able-to-buy-iron-man-ps5-on-disc-before-sony-deadline",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 21.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/youll-be-able-to-buy-iron-man-ps5-on-disc-before-sony-deadline",
-          "titre": "You'll Be Able to Buy Iron Man PS5 on Disc Before Sony Deadline"
-        }
-      ]
-    },
-    {
-      "id": "guilty-gear-strive-takes-a-leaf-out-of-street-fighter-6-s-bo",
-      "titre": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
-      "url": "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 21.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified",
-          "titre": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'"
-        }
-      ]
-    },
-    {
-      "id": "no-man-s-sky-boss-assures-eager-fans-planet-sim-light-no-fir",
-      "titre": "No Man's Sky boss assures eager fans planet sim Light No Fire is still on the way, but the studio isn't showing \"anything new just yet\"",
-      "url": "https://www.eurogamer.net/no-mans-sky-light-no-fire-hello-games-sean-murray-its-coming",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 21.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/no-mans-sky-light-no-fire-hello-games-sean-murray-its-coming",
-          "titre": "No Man's Sky boss assures eager fans planet sim Light No Fire is still on the way, but the studio isn't showing \"anything new just yet\""
-        }
-      ]
-    },
-    {
-      "id": "microsoft-confirms-some-pcs-aren-t-starting-after-the-latest",
-      "titre": "Microsoft confirms some PCs aren't starting after the latest Windows update and gives a whole string of commands to get them working",
-      "url": "https://www.pcgamer.com/software/windows/microsoft-confirms-some-pcs-arent-starting-after-the-latest-windows-update-and-gives-a-whole-string-of-commands-to-get-them-working/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 21.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/windows/microsoft-confirms-some-pcs-arent-starting-after-the-latest-windows-update-and-gives-a-whole-string-of-commands-to-get-them-working/",
-          "titre": "Microsoft confirms some PCs aren't starting after the latest Windows update and gives a whole string of commands to get them working"
-        }
-      ]
-    },
-    {
-      "id": "one-of-thief-s-most-beloved-fan-expansions-is-all-spruced-up",
-      "titre": "One of Thief's most beloved fan-expansions is all spruced up and ready to go for Nightdive's remaster",
-      "url": "https://www.pcgamer.com/games/sim/one-of-thiefs-most-beloved-fan-expansions-is-all-spruced-up-and-ready-to-go-for-nightdives-remaster/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 22.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/sim/one-of-thiefs-most-beloved-fan-expansions-is-all-spruced-up-and-ready-to-go-for-nightdives-remaster/",
-          "titre": "One of Thief's most beloved fan-expansions is all spruced up and ready to go for Nightdive's remaster"
-        }
-      ]
-    },
-    {
-      "id": "playtika-reduces-headcount-by-15-for-second-time-this-year-a",
-      "titre": "Playtika reduces headcount by 15% for second time this year, around 375 jobs at risk",
-      "url": "https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 22.3,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk",
-          "titre": "Playtika reduces headcount by 15% for second time this year, around 375 jobs at risk"
-        }
-      ]
-    },
-    {
-      "id": "all-genshin-impact-7-3-livestream-codes",
-      "titre": "All Genshin Impact 7.3 livestream codes",
-      "url": "https://www.pcgamer.com/games/rpg/genshin-impact-codes-7-3-livestream/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 22.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/genshin-impact-codes-7-3-livestream/",
-          "titre": "All Genshin Impact 7.3 livestream codes"
-        }
-      ]
-    },
-    {
-      "id": "deltarune-chapter-5-delivers-a-final-goofy-misadventure-befo",
-      "titre": "Deltarune: Chapter 5 delivers a final goofy misadventure before its endgame, and it's well worth the jaunt",
-      "url": "https://www.rockpapershotgun.com/deltarune-chapter-5-delivers-a-final-goofy-misadventure-before-its-endgame-and-its-well-worth-the-jaunt",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 22.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/deltarune-chapter-5-delivers-a-final-goofy-misadventure-before-its-endgame-and-its-well-worth-the-jaunt",
-          "titre": "Deltarune: Chapter 5 delivers a final goofy misadventure before its endgame, and it's well worth the jaunt"
         }
       ]
     }
