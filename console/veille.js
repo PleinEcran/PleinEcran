@@ -1,56 +1,8 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "04/12/2026 à 16h53",
+  "collecte": "05/12/2026 à 00h51",
   "seuil": 14,
   "sujets": [
-    {
-      "id": "dispatch-season-2-is-on-the-way-adhoc-confirm-and-you-will-f",
-      "titre": "Dispatch Season 2 is on the way, AdHoc confirm, and you will face the consequences of your actions in Season 1",
-      "url": "https://www.rockpapershotgun.com/dispatch-season-2-is-on-the-way-adhoc-confirm-and-you-will-face-the-consequences-of-your-actions-in-season-1",
-      "sources": [
-        "Eurogamer",
-        "Nintendo Life",
-        "PC Gamer",
-        "Push Square",
-        "Rock Paper Shotgun",
-        "VGC"
-      ],
-      "reprises": 6,
-      "heures": 2.0,
-      "chaleur": 21,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/dispatch-season-2-is-on-the-way-adhoc-confirm-and-you-will-face-the-consequences-of-your-actions-in-season-1",
-          "titre": "Dispatch Season 2 is on the way, AdHoc confirm, and you will face the consequences of your actions in Season 1"
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/dispatch-will-serve-up-more-superhero-drama-in-upcoming-season-2",
-          "titre": "Dispatch Will Serve Up More Superhero Drama In Upcoming 'Season 2'"
-        },
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/adventure/dispatch-season-2-is-in-development-and-your-choices-from-season-1-will-matter/",
-          "titre": "Dispatch season 2 is in development, and 'your choices from Season 1' will matter"
-        },
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/dispatch-season-2-now-official-in-the-early-stages-of-development",
-          "titre": "Dispatch Season 2 Now Official, in the Early Stages of Development"
-        },
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/dispatch-season-2-is-in-development-adhoc-studio-has-confirmed/",
-          "titre": "Dispatch season 2 is in development, AdHoc Studio has confirmed"
-        },
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/dispatch-season-2-announced-aaron-paul-adhoc",
-          "titre": "Dispatch Season 2 officially confirmed, and yes, your choices from the first game will affect what happens in the new story"
-        }
-      ]
-    },
     {
       "id": "activision-acquires-methodical-games-to-lead-development-on",
       "titre": "Activision acquires Methodical Games to lead development on next Halo title",
@@ -63,8 +15,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 5,
-      "heures": 2.6,
-      "chaleur": 20,
+      "heures": 10.6,
+      "chaleur": 18,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -100,22 +52,16 @@ const VEILLE = {
       "sources": [
         "Nintendo Life",
         "Push Square",
-        "Rock Paper Shotgun",
-        "VGC"
+        "Rock Paper Shotgun"
       ],
-      "reprises": 4,
-      "heures": 0.0,
-      "chaleur": 15,
+      "reprises": 3,
+      "heures": 8.0,
+      "chaleur": 10,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/alien-trilogy-the-90s-shooter-which-handed-you-a-gun-pointed-at-the-xenomorph-and-said-good-luck-is-getting-the-nightdive-remaster-treatment",
           "titre": "Alien Trilogy, the 90s shooter which handed you a gun, pointed at the Xenomorph and said good luck, is getting the Nightdive remaster treatment"
-        },
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/classic-ps1-shooter-alien-trilogy-is-getting-a-remaster-by-nightdive-studios/",
-          "titre": "Classic PS1 shooter Alien Trilogy is getting a remaster by Nightdive Studios"
         },
         {
           "source": "Push Square",
@@ -130,26 +76,26 @@ const VEILLE = {
       ]
     },
     {
-      "id": "gta-6-frampton-islands-bunker-code-how-to-open-the-bunker-an",
-      "titre": "GTA 6 Frampton Islands Bunker Code: How to open the bunker and Easter egg explained",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-frampton-islands-bunker-code/",
+      "id": "pubg-creator-s-studio-quietly-filed-for-bankruptcy-and-cease",
+      "titre": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August",
+      "url": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
       "sources": [
-        "PC Gamer",
-        "VGC"
+        "Eurogamer",
+        "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 0.7,
-      "chaleur": 12,
+      "heures": 2.6,
+      "chaleur": 9,
       "liens": [
         {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/guide/gta-6-frampton-islands-bunker-code/",
-          "titre": "GTA 6 Frampton Islands Bunker Code: How to open the bunker and Easter egg explained"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
+          "titre": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August"
         },
         {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/",
-          "titre": "How to get the Gallivanter Baller ST-D in GTA 6"
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy",
+          "titre": "PUBG creator Brendan Greene's studio PlayerUnknown Productions has filed for bankruptcy"
         }
       ]
     },
@@ -161,13 +107,73 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 2.1,
-      "chaleur": 10,
+      "heures": 10.1,
+      "chaleur": 8,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/report-indicates-that-physical-switch-2-games-are-very-expensive-to-produce",
           "titre": "Report Indicates That Physical Switch 2 Games Are Very Expensive To Produce"
+        }
+      ]
+    },
+    {
+      "id": "gta-6-players-manage-to-boundary-break-into-the-zombie-minig",
+      "titre": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City",
+      "url": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 5.7,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
+          "titre": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City"
+        }
+      ]
+    },
+    {
+      "id": "a-marvel-s-wolverine-update-expands-the-game-s-combat-adds-p",
+      "titre": "A Marvel's Wolverine update expands the game's combat, adds permadeath, introduces a beefy boss rush trial, and much more",
+      "url": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush",
+      "sources": [
+        "Eurogamer",
+        "Push Square"
+      ],
+      "reprises": 2,
+      "heures": 6.9,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush",
+          "titre": "A Marvel's Wolverine update expands the game's combat, adds permadeath, introduces a beefy boss rush trial, and much more"
+        },
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/new-wolverine-ps5-patch-adds-suit-more-combat-trials-and-permadeath-mode-for-free",
+          "titre": "New Wolverine PS5 Patch Adds Suit, More Combat Trials, and Permadeath Mode for Free"
+        }
+      ]
+    },
+    {
+      "id": "gta-6-full-sahara-driver-secret-mission-walkthrough",
+      "titre": "GTA 6 Full Sahara Driver secret mission walkthrough",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-sahara-driver-secret-mission-walkthrough/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 7.4,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-sahara-driver-secret-mission-walkthrough/",
+          "titre": "GTA 6 Full Sahara Driver secret mission walkthrough"
         }
       ]
     },
@@ -179,13 +185,31 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 0.1,
-      "chaleur": 9,
+      "heures": 8.1,
+      "chaleur": 7,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/nintendo-introduces-flexible-payment-options-for-switch-2-purchases-us-and-canada",
           "titre": "Nintendo Introduces Flexible Payment Options For Switch 2 Purchases (US & Canada)"
+        }
+      ]
+    },
+    {
+      "id": "gta-6-frampton-islands-bunker-code-how-to-open-the-bunker-an",
+      "titre": "GTA 6 Frampton Islands Bunker Code: How to open the bunker and Easter egg explained",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-frampton-islands-bunker-code/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 8.7,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-frampton-islands-bunker-code/",
+          "titre": "GTA 6 Frampton Islands Bunker Code: How to open the bunker and Easter egg explained"
         }
       ]
     },
@@ -197,8 +221,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 0.9,
-      "chaleur": 9,
+      "heures": 8.9,
+      "chaleur": 7,
       "liens": [
         {
           "source": "VGC",
@@ -216,8 +240,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 0.9,
-      "chaleur": 9,
+      "heures": 8.9,
+      "chaleur": 7,
       "liens": [
         {
           "source": "Push Square",
@@ -239,8 +263,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 1.4,
-      "chaleur": 9,
+      "heures": 9.4,
+      "chaleur": 7,
       "liens": [
         {
           "source": "VGC",
@@ -258,8 +282,8 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 2,
-      "heures": 1.7,
-      "chaleur": 9,
+      "heures": 9.7,
+      "chaleur": 7,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -274,6 +298,120 @@ const VEILLE = {
       ]
     },
     {
+      "id": "dispatch-season-2-is-on-the-way-adhoc-confirm-and-you-will-f",
+      "titre": "Dispatch Season 2 is on the way, AdHoc confirm, and you will face the consequences of your actions in Season 1",
+      "url": "https://www.rockpapershotgun.com/dispatch-season-2-is-on-the-way-adhoc-confirm-and-you-will-face-the-consequences-of-your-actions-in-season-1",
+      "sources": [
+        "Nintendo Life",
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 2,
+      "heures": 9.9,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/dispatch-season-2-is-on-the-way-adhoc-confirm-and-you-will-face-the-consequences-of-your-actions-in-season-1",
+          "titre": "Dispatch Season 2 is on the way, AdHoc confirm, and you will face the consequences of your actions in Season 1"
+        },
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/dispatch-will-serve-up-more-superhero-drama-in-upcoming-season-2",
+          "titre": "Dispatch Will Serve Up More Superhero Drama In Upcoming 'Season 2'"
+        }
+      ]
+    },
+    {
+      "id": "a-new-technology-that-will-literally-change-your-future-will",
+      "titre": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley",
+      "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 0.2,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
+          "titre": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley"
+        }
+      ]
+    },
+    {
+      "id": "jak-daxter-s-25th-anniversary-celebrated-with-ps5-theme-free",
+      "titre": "Jak & Daxter's 25th Anniversary Celebrated with PS5 Theme, Free Avatars, More",
+      "url": "https://www.pushsquare.com/news/2026/12/jak-and-daxters-25th-anniversary-celebrated-with-ps5-theme-free-avatars-more",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 0.4,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/jak-and-daxters-25th-anniversary-celebrated-with-ps5-theme-free-avatars-more",
+          "titre": "Jak & Daxter's 25th Anniversary Celebrated with PS5 Theme, Free Avatars, More"
+        }
+      ]
+    },
+    {
+      "id": "twitch-s-new-ceo-donated-more-than-160-000-to-maga-aligned-p",
+      "titre": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
+      "url": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 1.2,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
+          "titre": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years"
+        }
+      ]
+    },
+    {
+      "id": "hardware-review-playstation-pulse-wireless-headset-essential",
+      "titre": "Hardware Review: PlayStation Pulse Wireless Headset - Essential PS5 Accessory Punches Above Its Weight",
+      "url": "https://www.pushsquare.com/features/hardware-review-playstation-pulse-wireless-headset-essential-ps5-accessory-punches-above-its-weight",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 5.9,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/hardware-review-playstation-pulse-wireless-headset-essential-ps5-accessory-punches-above-its-weight",
+          "titre": "Hardware Review: PlayStation Pulse Wireless Headset - Essential PS5 Accessory Punches Above Its Weight"
+        }
+      ]
+    },
+    {
+      "id": "invention-that-makes-lego-playstation-sets-play-actual-plays",
+      "titre": "Invention that makes Lego PlayStation sets play actual PlayStation games reaches goal on Kickstarter",
+      "url": "https://www.eurogamer.net/play-games-on-lego-playstation-brickstation-kickstarter",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 7.9,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/play-games-on-lego-playstation-brickstation-kickstarter",
+          "titre": "Invention that makes Lego PlayStation sets play actual PlayStation games reaches goal on Kickstarter"
+        }
+      ]
+    },
+    {
       "id": "two-years-after-losing-its-developer-and-being-indefinitely",
       "titre": "Two years after losing its developer and being indefinitely delayed, Prison Architect 2 resurfaces with a new release window - and yet another developer",
       "url": "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date",
@@ -281,8 +419,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 0.5,
-      "chaleur": 8,
+      "heures": 8.4,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Eurogamer",
@@ -299,8 +437,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 2.9,
-      "chaleur": 8,
+      "heures": 10.9,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -317,8 +455,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 3.4,
-      "chaleur": 8,
+      "heures": 11.4,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -336,8 +474,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 5.1,
-      "chaleur": 7,
+      "heures": 13.1,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -352,294 +490,6 @@ const VEILLE = {
       ]
     },
     {
-      "id": "why-is-nintendo-reportedly-pushing-for-digital-versions-of-g",
-      "titre": "Why is Nintendo reportedly pushing for digital versions of games? Because boxed releases are far \"less profitable\", apparently",
-      "url": "https://www.eurogamer.net/nintendo-game-key-cards-profit-digital-kirby",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 26.1,
-      "chaleur": 7,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/nintendo-game-key-cards-profit-digital-kirby",
-          "titre": "Why is Nintendo reportedly pushing for digital versions of games? Because boxed releases are far \"less profitable\", apparently"
-        }
-      ]
-    },
-    {
-      "id": "new-wolverine-ps5-patch-adds-suit-more-combat-trials-and-per",
-      "titre": "New Wolverine PS5 Patch Adds Suit, More Combat Trials, and Permadeath Mode for Free",
-      "url": "https://www.pushsquare.com/news/2026/12/new-wolverine-ps5-patch-adds-suit-more-combat-trials-and-permadeath-mode-for-free",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 0.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/new-wolverine-ps5-patch-adds-suit-more-combat-trials-and-permadeath-mode-for-free",
-          "titre": "New Wolverine PS5 Patch Adds Suit, More Combat Trials, and Permadeath Mode for Free"
-        }
-      ]
-    },
-    {
-      "id": "amd-says-neural-rendering-is-in-the-works-to-match-nvidia-an",
-      "titre": "AMD says neural rendering is in the works to match Nvidia – and of backporting FSR, 'we did it for love'",
-      "url": "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 0.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/",
-          "titre": "AMD says neural rendering is in the works to match Nvidia – and of backporting FSR, 'we did it for love'"
-        }
-      ]
-    },
-    {
-      "id": "gallery-okami-fans-will-go-nuts-over-fangamer-s-latest-merch",
-      "titre": "Gallery: Okami Fans Will Go Nuts Over Fangamer's Latest Merch Drop",
-      "url": "https://www.nintendolife.com/news/2026/12/gallery-okami-fans-will-go-nuts-over-fangamers-latest-merch-drop",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 0.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/gallery-okami-fans-will-go-nuts-over-fangamers-latest-merch-drop",
-          "titre": "Gallery: Okami Fans Will Go Nuts Over Fangamer's Latest Merch Drop"
-        }
-      ]
-    },
-    {
-      "id": "pubg-creator-brendan-greene-s-studio-playerunknown-productio",
-      "titre": "PUBG creator Brendan Greene's studio PlayerUnknown Productions has filed for bankruptcy",
-      "url": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 1.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy",
-          "titre": "PUBG creator Brendan Greene's studio PlayerUnknown Productions has filed for bankruptcy"
-        }
-      ]
-    },
-    {
-      "id": "ps5-s-gran-turismo-7-is-now-best-selling-game-in-series-beli",
-      "titre": "PS5's Gran Turismo 7 Is Now Best Selling Game in Series, Believes Creator",
-      "url": "https://www.pushsquare.com/news/2026/12/ps5s-gran-turismo-7-is-now-best-selling-game-in-series-believes-creator",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 1.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/ps5s-gran-turismo-7-is-now-best-selling-game-in-series-believes-creator",
-          "titre": "PS5's Gran Turismo 7 Is Now Best Selling Game in Series, Believes Creator"
-        }
-      ]
-    },
-    {
-      "id": "wow-forever-s-sweeping-changes-to-health-values-are-a-massiv",
-      "titre": "WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 1.5,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
-          "titre": "WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday"
-        }
-      ]
-    },
-    {
-      "id": "fanatical-s-build-your-own-mega-bento-bundle-lets-you-pick-u",
-      "titre": "Fanatical’s Build Your Own Mega Bento Bundle lets you pick up to 30 anime-inspired games for as low as $0.95 each",
-      "url": "https://www.videogameschronicle.com/news/fanaticals-build-your-own-mega-bento-bundle-lets-you-pick-up-to-30-anime-inspired-games-for-as-low-as-0-95-each/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 2.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/fanaticals-build-your-own-mega-bento-bundle-lets-you-pick-up-to-30-anime-inspired-games-for-as-low-as-0-95-each/",
-          "titre": "Fanatical’s Build Your Own Mega Bento Bundle lets you pick up to 30 anime-inspired games for as low as $0.95 each"
-        }
-      ]
-    },
-    {
-      "id": "how-a-keen-ear-helped-save-thief-the-dark-project-remastered",
-      "titre": "How a \"keen ear\" helped save Thief: The Dark Project Remastered from a potential copyright showdown with Silent Hill",
-      "url": "https://www.rockpapershotgun.com/how-a-keen-ear-helped-save-thief-the-dark-project-remastered-from-a-potential-copyright-showdown-with-silent-hill",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 2.5,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/how-a-keen-ear-helped-save-thief-the-dark-project-remastered-from-a-potential-copyright-showdown-with-silent-hill",
-          "titre": "How a \"keen ear\" helped save Thief: The Dark Project Remastered from a potential copyright showdown with Silent Hill"
-        }
-      ]
-    },
-    {
-      "id": "dressmaker-review",
-      "titre": "Dressmaker review",
-      "url": "https://www.eurogamer.net/dressmaker-review",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 2.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/dressmaker-review",
-          "titre": "Dressmaker review"
-        }
-      ]
-    },
-    {
-      "id": "podcast-the-game-informer-vault-belongs-in-a-museum",
-      "titre": "Podcast: The Game Informer vault belongs in a museum",
-      "url": "https://www.videogameschronicle.com/blog/podcast/podcast-the-game-informer-vault-belongs-in-a-museum/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 2.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/blog/podcast/podcast-the-game-informer-vault-belongs-in-a-museum/",
-          "titre": "Podcast: The Game Informer vault belongs in a museum"
-        }
-      ]
-    },
-    {
-      "id": "amazon-prime-s-six-free-games-for-december-include-warhammer",
-      "titre": "Amazon Prime’s six ‘free’ games for December include Warhammer 40,000 Space Marine",
-      "url": "https://www.videogameschronicle.com/news/amazon-primes-six-free-games-for-december-include-warhammer-40000-space-marine/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 2.8,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/amazon-primes-six-free-games-for-december-include-warhammer-40000-space-marine/",
-          "titre": "Amazon Prime’s six ‘free’ games for December include Warhammer 40,000 Space Marine"
-        }
-      ]
-    },
-    {
-      "id": "you-ll-be-able-to-buy-iron-man-ps5-on-disc-before-sony-deadl",
-      "titre": "You'll Be Able to Buy Iron Man PS5 on Disc Before Sony Deadline",
-      "url": "https://www.pushsquare.com/news/2026/12/youll-be-able-to-buy-iron-man-ps5-on-disc-before-sony-deadline",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 3.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/youll-be-able-to-buy-iron-man-ps5-on-disc-before-sony-deadline",
-          "titre": "You'll Be Able to Buy Iron Man PS5 on Disc Before Sony Deadline"
-        }
-      ]
-    },
-    {
-      "id": "guilty-gear-strive-takes-a-leaf-out-of-street-fighter-6-s-bo",
-      "titre": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
-      "url": "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 3.8,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified",
-          "titre": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'"
-        }
-      ]
-    },
-    {
-      "id": "no-man-s-sky-boss-assures-eager-fans-planet-sim-light-no-fir",
-      "titre": "No Man's Sky boss assures eager fans planet sim Light No Fire is still on the way, but the studio isn't showing \"anything new just yet\"",
-      "url": "https://www.eurogamer.net/no-mans-sky-light-no-fire-hello-games-sean-murray-its-coming",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 3.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/no-mans-sky-light-no-fire-hello-games-sean-murray-its-coming",
-          "titre": "No Man's Sky boss assures eager fans planet sim Light No Fire is still on the way, but the studio isn't showing \"anything new just yet\""
-        }
-      ]
-    },
-    {
-      "id": "steam-s-slop-problem-won-t-be-solved-by-an-algorithm-opinion",
-      "titre": "Steam's slop problem won't be solved by an algorithm | Opinion",
-      "url": "https://www.gamesindustry.biz/steams-slop-problem-wont-be-solved-by-an-algorithm-opinion",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 5.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/steams-slop-problem-wont-be-solved-by-an-algorithm-opinion",
-          "titre": "Steam's slop problem won't be solved by an algorithm | Opinion"
-        }
-      ]
-    },
-    {
       "id": "nintendo-store-adds-new-zelda-ocarina-of-time-switch-2-rewar",
       "titre": "Nintendo Store Adds New Zelda: Ocarina Of Time Switch 2 Reward (North America)",
       "url": "https://www.nintendolife.com/news/2026/12/nintendo-store-adds-new-zelda-ocarina-of-time-switch-2-reward-north-america",
@@ -647,97 +497,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 14.0,
+      "heures": 21.9,
       "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/nintendo-store-adds-new-zelda-ocarina-of-time-switch-2-reward-north-america",
           "titre": "Nintendo Store Adds New Zelda: Ocarina Of Time Switch 2 Reward (North America)"
-        }
-      ]
-    },
-    {
-      "id": "while-issuing-takedowns-against-thousands-of-unofficial-gta",
-      "titre": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 17.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
-          "titre": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC"
-        }
-      ]
-    },
-    {
-      "id": "activision-qa-testers-win-a-victory-with-a-ratified-union-co",
-      "titre": "Activision QA testers win a victory with a ratified union contract",
-      "url": "https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract",
-      "sources": [
-        "Game Developer",
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 2,
-      "heures": 21.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract",
-          "titre": "Activision QA testers win a victory with a ratified union contract"
-        },
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/activision-qa-worker-union-secure-guaranteed-pay-rises-limits-on-mandatory-crunch-and-guardrails-on-unilateral-ai-implementations-in-first-contract",
-          "titre": "Activision QA worker union secure guaranteed pay rises, limits on mandatory crunch and \"guardrails on unilateral AI implementations\" in first contract"
-        }
-      ]
-    },
-    {
-      "id": "motive-studio-s-iron-man-flies-towards-a-2027-release-date-w",
-      "titre": "Motive Studio's Iron Man flies towards a 2027 release date with a reveal trailer full of neat flying and groan-worthy quips",
-      "url": "https://www.rockpapershotgun.com/motive-studios-iron-man-flies-towards-a-2027-release-date-with-a-reveal-trailer-full-of-neat-flying-and-groan-worthy-quips",
-      "sources": [
-        "Push Square",
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 2,
-      "heures": 23.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/motive-studios-iron-man-flies-towards-a-2027-release-date-with-a-reveal-trailer-full-of-neat-flying-and-groan-worthy-quips",
-          "titre": "Motive Studio's Iron Man flies towards a 2027 release date with a reveal trailer full of neat flying and groan-worthy quips"
-        },
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/debut-marvels-iron-man-trailer-sets-a-2027-release-window",
-          "titre": "Debut Marvel's Iron Man Trailer Sets a 2027 Release Window"
-        }
-      ]
-    },
-    {
-      "id": "one-of-gta-6-s-best-missions-has-two-dramatically-different",
-      "titre": "One of GTA 6's best missions has two dramatically different outcomes, and nobody seems to know what causes them",
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 25.8,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
-          "titre": "One of GTA 6's best missions has two dramatically different outcomes, and nobody seems to know what causes them"
         }
       ]
     },
@@ -749,13 +515,31 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 27.8,
+      "heures": 35.8,
       "chaleur": 6,
       "liens": [
         {
           "source": "GamesIndustry.biz",
           "url": "https://www.gamesindustry.biz/sensor-tower-people-playing-games-other-than-gta-6-dropped-38-on-playstation-and-25-on-xbox-11-days-following-launch",
           "titre": "Sensor Tower: People playing games other than GTA 6 dropped 38% on PlayStation and 25% on Xbox 11 days following launch"
+        }
+      ]
+    },
+    {
+      "id": "steam-s-slop-problem-won-t-be-solved-by-an-algorithm-opinion",
+      "titre": "Steam's slop problem won't be solved by an algorithm | Opinion",
+      "url": "https://www.gamesindustry.biz/steams-slop-problem-wont-be-solved-by-an-algorithm-opinion",
+      "sources": [
+        "GamesIndustry.biz"
+      ],
+      "reprises": 1,
+      "heures": 13.7,
+      "chaleur": 5,
+      "liens": [
+        {
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/steams-slop-problem-wont-be-solved-by-an-algorithm-opinion",
+          "titre": "Steam's slop problem won't be solved by an algorithm | Opinion"
         }
       ]
     },
@@ -767,7 +551,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 16.0,
+      "heures": 23.9,
       "chaleur": 5,
       "liens": [
         {
@@ -785,7 +569,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 16.9,
+      "heures": 24.9,
       "chaleur": 5,
       "liens": [
         {
@@ -803,13 +587,445 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 24.3,
+      "heures": 32.3,
       "chaleur": 5,
       "liens": [
         {
           "source": "Game Developer",
           "url": "https://www.gamedeveloper.com/console/xbox-outlines-new-developer-initiatives-including-an-overhauled-review-process",
           "titre": "Xbox outlines new developer initiatives, including an overhauled review process"
+        }
+      ]
+    },
+    {
+      "id": "crusader-kings-3-game-director-admits-he-used-ai-to-help-wri",
+      "titre": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
+      "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 4.7,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
+          "titre": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\""
+        }
+      ]
+    },
+    {
+      "id": "darktide-s-design-director-was-really-scared-about-adding-a",
+      "titre": "Darktide's design director was 'really scared' about adding a Meltagun, but it's now his 'favorite weapon we've ever made'",
+      "url": "https://www.pcgamer.com/games/fps/darktides-design-director-was-really-scared-about-adding-a-meltagun-but-its-now-his-favorite-weapon-weve-ever-made/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 5.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/darktides-design-director-was-really-scared-about-adding-a-meltagun-but-its-now-his-favorite-weapon-weve-ever-made/",
+          "titre": "Darktide's design director was 'really scared' about adding a Meltagun, but it's now his 'favorite weapon we've ever made'"
+        }
+      ]
+    },
+    {
+      "id": "darktide-s-new-sisters-of-battle-class-can-whip-teammates-to",
+      "titre": "Darktide's new Sisters of Battle class can whip teammates to make them fight harder: 'This is lifted straight from the tabletop game'",
+      "url": "https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 5.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/",
+          "titre": "Darktide's new Sisters of Battle class can whip teammates to make them fight harder: 'This is lifted straight from the tabletop game'"
+        }
+      ]
+    },
+    {
+      "id": "north-shore-is-a-skating-exploration-game-that-blends-the-wo",
+      "titre": "North Shore is a 'skating exploration game' that blends the wonder of childhood with the gothic horror of 19th century Canadian winters",
+      "url": "https://www.pcgamer.com/games/action/north-shore-is-a-skating-exploration-game-that-blends-the-wonder-of-childhood-with-the-gothic-horror-of-19th-century-canadian-winters/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 6.3,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/north-shore-is-a-skating-exploration-game-that-blends-the-wonder-of-childhood-with-the-gothic-horror-of-19th-century-canadian-winters/",
+          "titre": "North Shore is a 'skating exploration game' that blends the wonder of childhood with the gothic horror of 19th century Canadian winters"
+        }
+      ]
+    },
+    {
+      "id": "developers-using-godot-engine-can-now-port-to-console-withou",
+      "titre": "Developers using Godot Engine can now port to console without going through W4 Games",
+      "url": "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4",
+      "sources": [
+        "Game Developer"
+      ],
+      "reprises": 1,
+      "heures": 6.7,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4",
+          "titre": "Developers using Godot Engine can now port to console without going through W4 Games"
+        }
+      ]
+    },
+    {
+      "id": "dawn-of-war-4-has-me-hankering-for-a-warhammer-40k-game-as-l",
+      "titre": "Dawn of War 4 has me hankering for a Warhammer 40K game as lop-sided as terrific boardgame Root",
+      "url": "https://www.rockpapershotgun.com/dawn-of-war-4-has-me-hankering-for-a-warhammer-40k-game-as-lop-sided-as-terrific-boardgame-root",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 6.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/dawn-of-war-4-has-me-hankering-for-a-warhammer-40k-game-as-lop-sided-as-terrific-boardgame-root",
+          "titre": "Dawn of War 4 has me hankering for a Warhammer 40K game as lop-sided as terrific boardgame Root"
+        }
+      ]
+    },
+    {
+      "id": "triggerkey-is-an-odd-yet-original-way-to-make-your-mechanica",
+      "titre": "TriggerKey is an odd yet original way to make your mechanical keyboard faster",
+      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/triggerkey-is-an-odd-yet-original-way-to-make-your-mechanical-keyboard-faster/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 7.4,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/gaming-keyboards/triggerkey-is-an-odd-yet-original-way-to-make-your-mechanical-keyboard-faster/",
+          "titre": "TriggerKey is an odd yet original way to make your mechanical keyboard faster"
+        }
+      ]
+    },
+    {
+      "id": "this-game-about-terraforming-mars-in-windows-98-pleases-my-l",
+      "titre": "This game about terraforming Mars in Windows 98 pleases my lizard brain like nothing else",
+      "url": "https://www.pcgamer.com/games/sim/this-game-about-terraforming-mars-in-windows-98-pleases-my-lizard-brain-like-nothing-else/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 7.5,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/sim/this-game-about-terraforming-mars-in-windows-98-pleases-my-lizard-brain-like-nothing-else/",
+          "titre": "This game about terraforming Mars in Windows 98 pleases my lizard brain like nothing else"
+        }
+      ]
+    },
+    {
+      "id": "they-re-making-entertainment-in-a-factory-not-a-studio-vete",
+      "titre": "\"They're making entertainment in a factory, not a studio\" – veteran execs Bing Gordon and Danny Bilson on AI tools, education, and the benefits of the Hollywood model",
+      "url": "https://www.gamesindustry.biz/theyre-making-entertainment-in-a-factory-not-a-studio-veteran-execs-bing-gordon-and-danny-bilson-on-ai-tools-education-and-the-benefits-of-the-hollywood-model",
+      "sources": [
+        "GamesIndustry.biz"
+      ],
+      "reprises": 1,
+      "heures": 7.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/theyre-making-entertainment-in-a-factory-not-a-studio-veteran-execs-bing-gordon-and-danny-bilson-on-ai-tools-education-and-the-benefits-of-the-hollywood-model",
+          "titre": "\"They're making entertainment in a factory, not a studio\" – veteran execs Bing Gordon and Danny Bilson on AI tools, education, and the benefits of the Hollywood model"
+        }
+      ]
+    },
+    {
+      "id": "playerunknown-productions-from-pubg-battlegrounds-creator-br",
+      "titre": "PlayerUnknown Productions, from PUBG: Battlegrounds creator Brendan Greene, files for bankruptcy",
+      "url": "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy",
+      "sources": [
+        "Game Developer"
+      ],
+      "reprises": 1,
+      "heures": 7.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy",
+          "titre": "PlayerUnknown Productions, from PUBG: Battlegrounds creator Brendan Greene, files for bankruptcy"
+        }
+      ]
+    },
+    {
+      "id": "grand-theft-auto-6-complete-walkthrough-hub",
+      "titre": "Grand Theft Auto 6 complete walkthrough hub",
+      "url": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 7.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
+          "titre": "Grand Theft Auto 6 complete walkthrough hub"
+        }
+      ]
+    },
+    {
+      "id": "poll-vote-for-your-ps5-game-of-the-year-2026",
+      "titre": "Poll: Vote for Your PS5 Game of the Year 2026",
+      "url": "https://www.pushsquare.com/features/poll-vote-for-your-ps5-game-of-the-year-2026",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 7.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/poll-vote-for-your-ps5-game-of-the-year-2026",
+          "titre": "Poll: Vote for Your PS5 Game of the Year 2026"
+        }
+      ]
+    },
+    {
+      "id": "amd-says-neural-rendering-is-in-the-works-to-match-nvidia-an",
+      "titre": "AMD says neural rendering is in the works to match Nvidia—and of backporting FSR, 'we did it for love'",
+      "url": "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 8.7,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/",
+          "titre": "AMD says neural rendering is in the works to match Nvidia—and of backporting FSR, 'we did it for love'"
+        }
+      ]
+    },
+    {
+      "id": "gallery-okami-fans-will-go-nuts-over-fangamer-s-latest-merch",
+      "titre": "Gallery: Okami Fans Will Go Nuts Over Fangamer's Latest Merch Drop",
+      "url": "https://www.nintendolife.com/news/2026/12/gallery-okami-fans-will-go-nuts-over-fangamers-latest-merch-drop",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 8.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/gallery-okami-fans-will-go-nuts-over-fangamers-latest-merch-drop",
+          "titre": "Gallery: Okami Fans Will Go Nuts Over Fangamer's Latest Merch Drop"
+        }
+      ]
+    },
+    {
+      "id": "ps5-s-gran-turismo-7-is-now-best-selling-game-in-series-beli",
+      "titre": "PS5's Gran Turismo 7 Is Now Best Selling Game in Series, Believes Creator",
+      "url": "https://www.pushsquare.com/news/2026/12/ps5s-gran-turismo-7-is-now-best-selling-game-in-series-believes-creator",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 9.4,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/ps5s-gran-turismo-7-is-now-best-selling-game-in-series-believes-creator",
+          "titre": "PS5's Gran Turismo 7 Is Now Best Selling Game in Series, Believes Creator"
+        }
+      ]
+    },
+    {
+      "id": "wow-forever-s-sweeping-changes-to-health-values-are-a-massiv",
+      "titre": "WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 9.5,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
+          "titre": "WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday"
+        }
+      ]
+    },
+    {
+      "id": "fanatical-s-build-your-own-mega-bento-bundle-lets-you-pick-u",
+      "titre": "Fanatical’s Build Your Own Mega Bento Bundle lets you pick up to 30 anime-inspired games for as low as $0.95 each",
+      "url": "https://www.videogameschronicle.com/news/fanaticals-build-your-own-mega-bento-bundle-lets-you-pick-up-to-30-anime-inspired-games-for-as-low-as-0-95-each/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 10.1,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/fanaticals-build-your-own-mega-bento-bundle-lets-you-pick-up-to-30-anime-inspired-games-for-as-low-as-0-95-each/",
+          "titre": "Fanatical’s Build Your Own Mega Bento Bundle lets you pick up to 30 anime-inspired games for as low as $0.95 each"
+        }
+      ]
+    },
+    {
+      "id": "how-a-keen-ear-helped-save-thief-the-dark-project-remastered",
+      "titre": "How a \"keen ear\" helped save Thief: The Dark Project Remastered from a potential copyright showdown with Silent Hill",
+      "url": "https://www.rockpapershotgun.com/how-a-keen-ear-helped-save-thief-the-dark-project-remastered-from-a-potential-copyright-showdown-with-silent-hill",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 10.5,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/how-a-keen-ear-helped-save-thief-the-dark-project-remastered-from-a-potential-copyright-showdown-with-silent-hill",
+          "titre": "How a \"keen ear\" helped save Thief: The Dark Project Remastered from a potential copyright showdown with Silent Hill"
+        }
+      ]
+    },
+    {
+      "id": "dressmaker-review",
+      "titre": "Dressmaker review",
+      "url": "https://www.eurogamer.net/dressmaker-review",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 10.7,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/dressmaker-review",
+          "titre": "Dressmaker review"
+        }
+      ]
+    },
+    {
+      "id": "podcast-the-game-informer-vault-belongs-in-a-museum",
+      "titre": "Podcast: The Game Informer vault belongs in a museum",
+      "url": "https://www.videogameschronicle.com/blog/podcast/podcast-the-game-informer-vault-belongs-in-a-museum/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 10.7,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/blog/podcast/podcast-the-game-informer-vault-belongs-in-a-museum/",
+          "titre": "Podcast: The Game Informer vault belongs in a museum"
+        }
+      ]
+    },
+    {
+      "id": "amazon-prime-s-six-free-games-for-december-include-warhammer",
+      "titre": "Amazon Prime’s six ‘free’ games for December include Warhammer 40,000 Space Marine",
+      "url": "https://www.videogameschronicle.com/news/amazon-primes-six-free-games-for-december-include-warhammer-40000-space-marine/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 10.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/amazon-primes-six-free-games-for-december-include-warhammer-40000-space-marine/",
+          "titre": "Amazon Prime’s six ‘free’ games for December include Warhammer 40,000 Space Marine"
+        }
+      ]
+    },
+    {
+      "id": "you-ll-be-able-to-buy-iron-man-ps5-on-disc-before-sony-deadl",
+      "titre": "You'll Be Able to Buy Iron Man PS5 on Disc Before Sony Deadline",
+      "url": "https://www.pushsquare.com/news/2026/12/youll-be-able-to-buy-iron-man-ps5-on-disc-before-sony-deadline",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 11.4,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/youll-be-able-to-buy-iron-man-ps5-on-disc-before-sony-deadline",
+          "titre": "You'll Be Able to Buy Iron Man PS5 on Disc Before Sony Deadline"
+        }
+      ]
+    },
+    {
+      "id": "guilty-gear-strive-takes-a-leaf-out-of-street-fighter-6-s-bo",
+      "titre": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
+      "url": "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 11.7,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified",
+          "titre": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'"
+        }
+      ]
+    },
+    {
+      "id": "no-man-s-sky-boss-assures-eager-fans-planet-sim-light-no-fir",
+      "titre": "No Man's Sky boss assures eager fans planet sim Light No Fire is still on the way, but the studio isn't showing \"anything new just yet\"",
+      "url": "https://www.eurogamer.net/no-mans-sky-light-no-fire-hello-games-sean-murray-its-coming",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 11.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/no-mans-sky-light-no-fire-hello-games-sean-murray-its-coming",
+          "titre": "No Man's Sky boss assures eager fans planet sim Light No Fire is still on the way, but the studio isn't showing \"anything new just yet\""
         }
       ]
     },
@@ -821,7 +1037,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.0,
+      "heures": 12.0,
       "chaleur": 4,
       "liens": [
         {
@@ -839,8 +1055,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.6,
-      "chaleur": 4,
+      "heures": 12.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -857,8 +1073,8 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 4.6,
-      "chaleur": 4,
+      "heures": 12.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -875,8 +1091,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.8,
-      "chaleur": 4,
+      "heures": 12.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -893,8 +1109,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 4.9,
-      "chaleur": 4,
+      "heures": 12.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -911,8 +1127,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.5,
-      "chaleur": 4,
+      "heures": 13.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -929,8 +1145,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 5.6,
-      "chaleur": 4,
+      "heures": 13.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -938,263 +1154,7 @@ const VEILLE = {
           "titre": "The Highly Acclaimed MOUSE: P.I. For Hire Is Getting Story DLC Early Next Year"
         }
       ]
-    },
-    {
-      "id": "godot-partner-firm-w4-games-donates-commercial-console-porti",
-      "titre": "Godot partner firm W4 Games donates commercial console porting technology to Godot Foundation",
-      "url": "https://www.gamesindustry.biz/godot-partner-firm-w4-games-donates-commercial-console-porting-technology-to-godot-foundation",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 5.7,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/godot-partner-firm-w4-games-donates-commercial-console-porting-technology-to-godot-foundation",
-          "titre": "Godot partner firm W4 Games donates commercial console porting technology to Godot Foundation"
-        }
-      ]
-    },
-    {
-      "id": "gaggles-of-geralts-can-grapple-in-a-pvp-arena-thanks-to-the",
-      "titre": "Gaggles of Geralts can grapple in a PvP arena thanks to The Witcher 3 multiplayer mod's latest update, which also syncs quests for co-op parties",
-      "url": "https://www.rockpapershotgun.com/gaggles-of-geralts-can-grapple-in-a-pvp-arena-thanks-to-the-witcher-3-multiplayer-mods-latest-update-which-also-syncs-quests-for-co-op-parties",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 6.3,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/gaggles-of-geralts-can-grapple-in-a-pvp-arena-thanks-to-the-witcher-3-multiplayer-mods-latest-update-which-also-syncs-quests-for-co-op-parties",
-          "titre": "Gaggles of Geralts can grapple in a PvP arena thanks to The Witcher 3 multiplayer mod's latest update, which also syncs quests for co-op parties"
-        }
-      ]
-    },
-    {
-      "id": "baldur-s-gate-3-dev-says-there-are-so-many-choices-in-its-ne",
-      "titre": "Baldur's Gate 3 dev says there are so many choices in its new game, Divinity, it makes the 2023 RPG seem \"linear\" by comparison",
-      "url": "https://www.eurogamer.net/divinity-baldurs-gate-3-choices-linear",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 6.6,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/divinity-baldurs-gate-3-choices-linear",
-          "titre": "Baldur's Gate 3 dev says there are so many choices in its new game, Divinity, it makes the 2023 RPG seem \"linear\" by comparison"
-        }
-      ]
-    },
-    {
-      "id": "new-octopath-traveler-0-update-adds-new-residents-more-here",
-      "titre": "New Octopath Traveler 0 Update Adds New Residents & More, Here Are The Full Patch Notes",
-      "url": "https://www.nintendolife.com/news/2026/12/new-octopath-traveler-0-update-adds-new-residents-and-more-here-are-the-full-patch-notes",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 6.6,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/new-octopath-traveler-0-update-adds-new-residents-and-more-here-are-the-full-patch-notes",
-          "titre": "New Octopath Traveler 0 Update Adds New Residents & More, Here Are The Full Patch Notes"
-        }
-      ]
-    },
-    {
-      "id": "the-talos-principle-3-asks-the-big-questions-when-it-launche",
-      "titre": "The Talos Principle 3 Asks the Big Questions When It Launches on PS5 in March",
-      "url": "https://www.pushsquare.com/news/2026/12/the-talos-principle-3-asks-the-big-questions-when-it-launches-on-ps5-in-march",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 6.9,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/the-talos-principle-3-asks-the-big-questions-when-it-launches-on-ps5-in-march",
-          "titre": "The Talos Principle 3 Asks the Big Questions When It Launches on PS5 in March"
-        }
-      ]
-    },
-    {
-      "id": "jobs-roundup-december-2026-twin-harbour-interactive-appoints",
-      "titre": "Jobs roundup: December 2026 | Twin Harbour Interactive appoints Philip Brook as CEO",
-      "url": "https://www.gamesindustry.biz/jobs-roundup-december-2026-twin-harbour-interactive-appoints-philip-brook-as-ceo",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 8.0,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/jobs-roundup-december-2026-twin-harbour-interactive-appoints-philip-brook-as-ceo",
-          "titre": "Jobs roundup: December 2026 | Twin Harbour Interactive appoints Philip Brook as CEO"
-        }
-      ]
-    },
-    {
-      "id": "metroid-ravenous-special-edition-gets-restocked-in-the-us-an",
-      "titre": "Metroid Ravenous Special Edition Gets Restocked In The US, And It's Already Sold Out",
-      "url": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-special-edition-gets-restocked-in-the-us-and-its-already-sold-out",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 10.5,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-special-edition-gets-restocked-in-the-us-and-its-already-sold-out",
-          "titre": "Metroid Ravenous Special Edition Gets Restocked In The US, And It's Already Sold Out"
-        }
-      ]
-    },
-    {
-      "id": "ocarina-of-time-pokopia-fire-emblem-nominated-for-the-game-a",
-      "titre": "Ocarina Of Time, Pokopia & Fire Emblem Nominated For The Game Awards: Players' Voice",
-      "url": "https://www.nintendolife.com/news/2026/12/ocarina-of-time-pokopia-and-fire-emblem-nominated-for-the-game-awards-players-voice",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 13.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/ocarina-of-time-pokopia-and-fire-emblem-nominated-for-the-game-awards-players-voice",
-          "titre": "Ocarina Of Time, Pokopia & Fire Emblem Nominated For The Game Awards: Players' Voice"
-        }
-      ]
-    },
-    {
-      "id": "fourteen-years-of-flames-captures-the-horrors-of-war-through",
-      "titre": "Fourteen Years of Flames Captures the Horrors of War Through the Eyes of the Chinese",
-      "url": "https://www.pushsquare.com/news/2026/12/fourteen-years-of-flames-captures-the-horrors-of-war-through-the-eyes-of-the-chinese",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 14.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/fourteen-years-of-flames-captures-the-horrors-of-war-through-the-eyes-of-the-chinese",
-          "titre": "Fourteen Years of Flames Captures the Horrors of War Through the Eyes of the Chinese"
-        }
-      ]
-    },
-    {
-      "id": "sen-kennedy-slams-jensen-huang-over-affair-do-you-think-elvi",
-      "titre": "Sen. Kennedy slams Jensen Huang over affair: 'Do you think Elvis is still alive?'",
-      "url": "https://www.pcgamer.com/software/ai/sen-kennedy-slams-jensen-huang-over-affair-do-you-think-elvis-is-still-alive/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 15.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/ai/sen-kennedy-slams-jensen-huang-over-affair-do-you-think-elvis-is-still-alive/",
-          "titre": "Sen. Kennedy slams Jensen Huang over affair: 'Do you think Elvis is still alive?'"
-        }
-      ]
-    },
-    {
-      "id": "ps5-stock-is-so-scarce-sony-s-now-taking-pre-orders-for-refu",
-      "titre": "PS5 Stock Is So Scarce, Sony's Now Taking Pre-Orders for Refurbished Units",
-      "url": "https://www.pushsquare.com/news/2026/12/ps5-stock-is-so-scarce-sonys-now-taking-pre-orders-for-refurbished-units",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 15.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/ps5-stock-is-so-scarce-sonys-now-taking-pre-orders-for-refurbished-units",
-          "titre": "PS5 Stock Is So Scarce, Sony's Now Taking Pre-Orders for Refurbished Units"
-        }
-      ]
-    },
-    {
-      "id": "honking-geese-aren-t-the-only-danger-in-north-shore-an-atmos",
-      "titre": "Honking geese aren’t the only danger in North Shore, an \"atmospheric coming-of-age adventure\" about ice skating through rural Canada",
-      "url": "https://www.rockpapershotgun.com/honking-geese-arent-the-only-danger-in-north-shore-an-atmospheric-coming-of-age-adventure-about-ice-skating-through-rural-canada",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 17.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/honking-geese-arent-the-only-danger-in-north-shore-an-atmospheric-coming-of-age-adventure-about-ice-skating-through-rural-canada",
-          "titre": "Honking geese aren’t the only danger in North Shore, an \"atmospheric coming-of-age adventure\" about ice skating through rural Canada"
-        }
-      ]
-    },
-    {
-      "id": "that-s-going-to-hit-you-any-minute-now-larian-tease-the-big",
-      "titre": "\"That's going to hit you any minute now\": Larian tease the big multiplayer Divinity world changes you can make that muck up whatever your friends are doing",
-      "url": "https://www.rockpapershotgun.com/thats-going-to-hit-you-any-minute-now-larian-tease-the-big-multiplayer-divinity-world-changes-you-can-make-that-muck-up-whatever-your-friends-are-doing",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 18.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/thats-going-to-hit-you-any-minute-now-larian-tease-the-big-multiplayer-divinity-world-changes-you-can-make-that-muck-up-whatever-your-friends-are-doing",
-          "titre": "\"That's going to hit you any minute now\": Larian tease the big multiplayer Divinity world changes you can make that muck up whatever your friends are doing"
-        }
-      ]
-    },
-    {
-      "id": "twitch-s-new-ceo-is-chairman-of-the-board-at-discord-and-a-f",
-      "titre": "Twitch's new CEO is chairman of the board at Discord and a former Google executive",
-      "url": "https://www.pcgamer.com/software/platforms/twitchs-new-ceo-is-chairman-of-the-board-at-discord-and-a-former-google-executive/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 18.3,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/platforms/twitchs-new-ceo-is-chairman-of-the-board-at-discord-and-a-former-google-executive/",
-          "titre": "Twitch's new CEO is chairman of the board at Discord and a former Google executive"
-        }
-      ]
     }
   ],
-  "alertes": [
-    "Dispatch Season 2 is on the way, AdHoc confirm, and you will face the consequences of your actions in Season 1",
-    "Activision acquires Methodical Games to lead development on next Halo title",
-    "Alien Trilogy, the 90s shooter which handed you a gun, pointed at the Xenomorph and said good luck, is getting the Nightdive remaster treatment"
-  ]
+  "alertes": []
 };
