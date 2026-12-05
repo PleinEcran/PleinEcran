@@ -1,22 +1,49 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "05/12/2026 à 00h51",
+  "collecte": "05/12/2026 à 10h32",
   "seuil": 14,
   "sujets": [
+    {
+      "id": "talking-point-what-are-you-playing-this-weekend-5th-december",
+      "titre": "Talking Point: What Are You Playing This Weekend? (5th December)",
+      "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-5th-december",
+      "sources": [
+        "Nintendo Life",
+        "Push Square",
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 3,
+      "heures": 0.5,
+      "chaleur": 12,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-5th-december",
+          "titre": "Talking Point: What Are You Playing This Weekend? (5th December)"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-411",
+          "titre": "What are we all playing this weekend?"
+        },
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/talking-point-what-are-you-playing-this-weekend-issue-661",
+          "titre": "Talking Point: What Are You Playing This Weekend? - Issue 661"
+        }
+      ]
+    },
     {
       "id": "activision-acquires-methodical-games-to-lead-development-on",
       "titre": "Activision acquires Methodical Games to lead development on next Halo title",
       "url": "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title",
       "sources": [
-        "Eurogamer",
-        "Game Developer",
         "GamesIndustry.biz",
-        "Push Square",
         "Rock Paper Shotgun"
       ],
-      "reprises": 5,
-      "heures": 10.6,
-      "chaleur": 18,
+      "reprises": 2,
+      "heures": 20.3,
+      "chaleur": 8,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -27,51 +54,60 @@ const VEILLE = {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/after-being-handed-halo-amid-xboxs-mass-cuts-activision-acquire-a-relatively-new-studio-to-work-on-the-shooter-series-next-entry",
           "titre": "After being handed Halo amid Xbox's mass cuts, Activision acquire a relatively new studio to work on the shooter series' next entry"
-        },
-        {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title",
-          "titre": "Activision acquires Methodical Games to develop next Halo title"
-        },
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/new-halo-developer-announced-as-methodical-games-under-activision",
-          "titre": "New Halo Developer Announced as Methodical Games, Under Activision"
-        },
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games",
-          "titre": "After handing Halo over to Activision as part of devastating \"reset\", Microsoft acquires team of \"industry veterans\" to develop next Halo game"
         }
       ]
     },
     {
-      "id": "alien-trilogy-the-90s-shooter-which-handed-you-a-gun-pointed",
-      "titre": "Alien Trilogy, the 90s shooter which handed you a gun, pointed at the Xenomorph and said good luck, is getting the Nightdive remaster treatment",
-      "url": "https://www.rockpapershotgun.com/alien-trilogy-the-90s-shooter-which-handed-you-a-gun-pointed-at-the-xenomorph-and-said-good-luck-is-getting-the-nightdive-remaster-treatment",
+      "id": "report-indicates-that-physical-switch-2-games-are-very-expen",
+      "titre": "Report Indicates That Physical Switch 2 Games Are Very Expensive To Produce",
+      "url": "https://www.nintendolife.com/news/2026/12/report-indicates-that-physical-switch-2-games-are-very-expensive-to-produce",
       "sources": [
-        "Nintendo Life",
-        "Push Square",
-        "Rock Paper Shotgun"
+        "Nintendo Life"
       ],
-      "reprises": 3,
-      "heures": 8.0,
-      "chaleur": 10,
+      "reprises": 1,
+      "heures": 19.8,
+      "chaleur": 7,
       "liens": [
         {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/alien-trilogy-the-90s-shooter-which-handed-you-a-gun-pointed-at-the-xenomorph-and-said-good-luck-is-getting-the-nightdive-remaster-treatment",
-          "titre": "Alien Trilogy, the 90s shooter which handed you a gun, pointed at the Xenomorph and said good luck, is getting the Nightdive remaster treatment"
-        },
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/report-indicates-that-physical-switch-2-games-are-very-expensive-to-produce",
+          "titre": "Report Indicates That Physical Switch 2 Games Are Very Expensive To Produce"
+        }
+      ]
+    },
+    {
+      "id": "what-we-ve-been-playing-it-was-deliriously-ridiculous-in-a-w",
+      "titre": "What we've been playing - \"it was deliriously ridiculous in a way that reminded me sharply of TV series 24\"",
+      "url": "https://www.eurogamer.net/what-weve-been-playing-reminded-me-of-24",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 2.5,
+      "chaleur": 6,
+      "liens": [
         {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/ps1-fps-alien-trilogy-revived-by-nightdive-for-ps5",
-          "titre": "PS1 FPS Alien Trilogy Revived by Nightdive for PS5"
-        },
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/what-weve-been-playing-reminded-me-of-24",
+          "titre": "What we've been playing - \"it was deliriously ridiculous in a way that reminded me sharply of TV series 24\""
+        }
+      ]
+    },
+    {
+      "id": "round-up-the-first-impressions-of-xenoblade-chronicles-3-swi",
+      "titre": "Round Up: The First Impressions Of Xenoblade Chronicles 3 - Switch 2 Edition Are In",
+      "url": "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 8.0,
+      "chaleur": 6,
+      "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/nightdives-next-remaster-is-the-iconic-xenomorph-fps-alien-trilogy",
-          "titre": "Nightdive's Next Remaster Is The Iconic Xenomorph FPS 'Alien Trilogy'"
+          "url": "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in",
+          "titre": "Round Up: The First Impressions Of Xenoblade Chronicles 3 - Switch 2 Edition Are In"
         }
       ]
     },
@@ -84,8 +120,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 2.6,
-      "chaleur": 9,
+      "heures": 12.3,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
@@ -100,24 +136,6 @@ const VEILLE = {
       ]
     },
     {
-      "id": "report-indicates-that-physical-switch-2-games-are-very-expen",
-      "titre": "Report Indicates That Physical Switch 2 Games Are Very Expensive To Produce",
-      "url": "https://www.nintendolife.com/news/2026/12/report-indicates-that-physical-switch-2-games-are-very-expensive-to-produce",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 10.1,
-      "chaleur": 8,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/report-indicates-that-physical-switch-2-games-are-very-expensive-to-produce",
-          "titre": "Report Indicates That Physical Switch 2 Games Are Very Expensive To Produce"
-        }
-      ]
-    },
-    {
       "id": "gta-6-players-manage-to-boundary-break-into-the-zombie-minig",
       "titre": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City",
       "url": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
@@ -125,8 +143,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 5.7,
-      "chaleur": 7,
+      "heures": 15.3,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Eurogamer",
@@ -144,8 +162,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 6.9,
-      "chaleur": 7,
+      "heures": 16.6,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Eurogamer",
@@ -167,13 +185,37 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 7.4,
-      "chaleur": 7,
+      "heures": 17.1,
+      "chaleur": 6,
       "liens": [
         {
           "source": "VGC",
           "url": "https://www.videogameschronicle.com/guide/gta-6-sahara-driver-secret-mission-walkthrough/",
           "titre": "GTA 6 Full Sahara Driver secret mission walkthrough"
+        }
+      ]
+    },
+    {
+      "id": "alien-trilogy-the-90s-shooter-which-handed-you-a-gun-pointed",
+      "titre": "Alien Trilogy, the 90s shooter which handed you a gun, pointed at the Xenomorph and said good luck, is getting the Nightdive remaster treatment",
+      "url": "https://www.rockpapershotgun.com/alien-trilogy-the-90s-shooter-which-handed-you-a-gun-pointed-at-the-xenomorph-and-said-good-luck-is-getting-the-nightdive-remaster-treatment",
+      "sources": [
+        "Push Square",
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 2,
+      "heures": 17.7,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/alien-trilogy-the-90s-shooter-which-handed-you-a-gun-pointed-at-the-xenomorph-and-said-good-luck-is-getting-the-nightdive-remaster-treatment",
+          "titre": "Alien Trilogy, the 90s shooter which handed you a gun, pointed at the Xenomorph and said good luck, is getting the Nightdive remaster treatment"
+        },
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/ps1-fps-alien-trilogy-revived-by-nightdive-for-ps5",
+          "titre": "PS1 FPS Alien Trilogy Revived by Nightdive for PS5"
         }
       ]
     },
@@ -185,8 +227,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 8.1,
-      "chaleur": 7,
+      "heures": 17.8,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -203,8 +245,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 8.7,
-      "chaleur": 7,
+      "heures": 18.4,
+      "chaleur": 6,
       "liens": [
         {
           "source": "VGC",
@@ -221,8 +263,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 8.9,
-      "chaleur": 7,
+      "heures": 18.5,
+      "chaleur": 6,
       "liens": [
         {
           "source": "VGC",
@@ -240,8 +282,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 8.9,
-      "chaleur": 7,
+      "heures": 18.5,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Push Square",
@@ -263,8 +305,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 9.4,
-      "chaleur": 7,
+      "heures": 19.0,
+      "chaleur": 6,
       "liens": [
         {
           "source": "VGC",
@@ -282,8 +324,8 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 2,
-      "heures": 9.7,
-      "chaleur": 7,
+      "heures": 19.3,
+      "chaleur": 6,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -306,8 +348,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 2,
-      "heures": 9.9,
-      "chaleur": 7,
+      "heures": 19.6,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -322,56 +364,26 @@ const VEILLE = {
       ]
     },
     {
-      "id": "a-new-technology-that-will-literally-change-your-future-will",
-      "titre": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley",
-      "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
+      "id": "resident-evil-requiem-s-dlc-expansion-is-progressing-smoothl",
+      "titre": "Resident Evil Requiem's DLC Expansion Is \"Progressing Smoothly\"",
+      "url": "https://www.nintendolife.com/news/2026/12/resident-evil-requiems-dlc-expansion-is-progressing-smoothly",
       "sources": [
+        "Nintendo Life",
         "PC Gamer"
       ],
-      "reprises": 1,
-      "heures": 0.2,
+      "reprises": 2,
+      "heures": 22.8,
       "chaleur": 6,
       "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/resident-evil-requiems-dlc-expansion-is-progressing-smoothly",
+          "titre": "Resident Evil Requiem's DLC Expansion Is \"Progressing Smoothly\""
+        },
         {
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
-          "titre": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley"
-        }
-      ]
-    },
-    {
-      "id": "jak-daxter-s-25th-anniversary-celebrated-with-ps5-theme-free",
-      "titre": "Jak & Daxter's 25th Anniversary Celebrated with PS5 Theme, Free Avatars, More",
-      "url": "https://www.pushsquare.com/news/2026/12/jak-and-daxters-25th-anniversary-celebrated-with-ps5-theme-free-avatars-more",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 0.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/jak-and-daxters-25th-anniversary-celebrated-with-ps5-theme-free-avatars-more",
-          "titre": "Jak & Daxter's 25th Anniversary Celebrated with PS5 Theme, Free Avatars, More"
-        }
-      ]
-    },
-    {
-      "id": "twitch-s-new-ceo-donated-more-than-160-000-to-maga-aligned-p",
-      "titre": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
-      "url": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 1.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
-          "titre": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years"
+          "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-requiem-producer-confirms-that-development-is-proceeding-smoothly-for-its-upcoming-mystery-dlc/",
+          "titre": "Resident Evil Requiem producer confirms that 'development is proceeding smoothly' for its upcoming mystery DLC"
         }
       ]
     },
@@ -383,8 +395,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 5.9,
-      "chaleur": 6,
+      "heures": 15.5,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Push Square",
@@ -401,8 +413,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 7.9,
-      "chaleur": 6,
+      "heures": 17.6,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Eurogamer",
@@ -419,8 +431,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 8.4,
-      "chaleur": 6,
+      "heures": 18.1,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Eurogamer",
@@ -437,8 +449,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 10.9,
-      "chaleur": 6,
+      "heures": 20.5,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -455,73 +467,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 11.4,
-      "chaleur": 6,
+      "heures": 21.0,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/guides/last-chance-to-check-out-these-24-great-games-in-nintendos-cyber-deals-eshop-sale-europe",
           "titre": "Guide: Last Chance To Check Out These 24 Great Games In Nintendo's 'Cyber Deals' eShop Sale (Europe)"
-        }
-      ]
-    },
-    {
-      "id": "resident-evil-requiem-s-dlc-expansion-is-progressing-smoothl",
-      "titre": "Resident Evil Requiem's DLC Expansion Is \"Progressing Smoothly\"",
-      "url": "https://www.nintendolife.com/news/2026/12/resident-evil-requiems-dlc-expansion-is-progressing-smoothly",
-      "sources": [
-        "Nintendo Life",
-        "PC Gamer"
-      ],
-      "reprises": 2,
-      "heures": 13.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/resident-evil-requiems-dlc-expansion-is-progressing-smoothly",
-          "titre": "Resident Evil Requiem's DLC Expansion Is \"Progressing Smoothly\""
-        },
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-requiem-producer-confirms-that-development-is-proceeding-smoothly-for-its-upcoming-mystery-dlc/",
-          "titre": "Resident Evil Requiem producer confirms that 'development is proceeding smoothly' for its upcoming mystery DLC"
-        }
-      ]
-    },
-    {
-      "id": "nintendo-store-adds-new-zelda-ocarina-of-time-switch-2-rewar",
-      "titre": "Nintendo Store Adds New Zelda: Ocarina Of Time Switch 2 Reward (North America)",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendo-store-adds-new-zelda-ocarina-of-time-switch-2-reward-north-america",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 21.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/nintendo-store-adds-new-zelda-ocarina-of-time-switch-2-reward-north-america",
-          "titre": "Nintendo Store Adds New Zelda: Ocarina Of Time Switch 2 Reward (North America)"
-        }
-      ]
-    },
-    {
-      "id": "sensor-tower-people-playing-games-other-than-gta-6-dropped-3",
-      "titre": "Sensor Tower: People playing games other than GTA 6 dropped 38% on PlayStation and 25% on Xbox 11 days following launch",
-      "url": "https://www.gamesindustry.biz/sensor-tower-people-playing-games-other-than-gta-6-dropped-38-on-playstation-and-25-on-xbox-11-days-following-launch",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 35.8,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/sensor-tower-people-playing-games-other-than-gta-6-dropped-38-on-playstation-and-25-on-xbox-11-days-following-launch",
-          "titre": "Sensor Tower: People playing games other than GTA 6 dropped 38% on PlayStation and 25% on Xbox 11 days following launch"
         }
       ]
     },
@@ -533,31 +485,13 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 13.7,
+      "heures": 23.4,
       "chaleur": 5,
       "liens": [
         {
           "source": "GamesIndustry.biz",
           "url": "https://www.gamesindustry.biz/steams-slop-problem-wont-be-solved-by-an-algorithm-opinion",
           "titre": "Steam's slop problem won't be solved by an algorithm | Opinion"
-        }
-      ]
-    },
-    {
-      "id": "four-zelda-books-inspired-by-the-live-action-film-have-surfa",
-      "titre": "Four Zelda Books \"Inspired By The Live-Action Film\" Have Surfaced Online",
-      "url": "https://www.nintendolife.com/news/2026/12/four-zelda-books-inspired-by-the-live-action-film-have-surfaced-online",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 23.9,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/four-zelda-books-inspired-by-the-live-action-film-have-surfaced-online",
-          "titre": "Four Zelda Books \"Inspired By The Live-Action Film\" Have Surfaced Online"
         }
       ]
     },
@@ -569,7 +503,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 24.9,
+      "heures": 34.5,
       "chaleur": 5,
       "liens": [
         {
@@ -580,20 +514,110 @@ const VEILLE = {
       ]
     },
     {
-      "id": "xbox-outlines-new-developer-initiatives-including-an-overhau",
-      "titre": "Xbox outlines new developer initiatives, including an overhauled review process",
-      "url": "https://www.gamedeveloper.com/console/xbox-outlines-new-developer-initiatives-including-an-overhauled-review-process",
+      "id": "psa-power-rangers-battle-for-the-grid-is-getting-delisted-fr",
+      "titre": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop Today",
+      "url": "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today",
       "sources": [
-        "Game Developer"
+        "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 32.3,
-      "chaleur": 5,
+      "heures": 4.5,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/console/xbox-outlines-new-developer-initiatives-including-an-overhauled-review-process",
-          "titre": "Xbox outlines new developer initiatives, including an overhauled review process"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today",
+          "titre": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop Today"
+        }
+      ]
+    },
+    {
+      "id": "pok-mon-winds-waves-starter-pok-mon-plush-revealed-worldwide",
+      "titre": "Pokémon Winds & Waves Starter Pokémon Plush Revealed, Worldwide Release Confirmed",
+      "url": "https://www.nintendolife.com/news/2026/12/pokemon-winds-and-waves-starter-pokemon-plush-revealed-worldwide-release-confirmed",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 9.3,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/pokemon-winds-and-waves-starter-pokemon-plush-revealed-worldwide-release-confirmed",
+          "titre": "Pokémon Winds & Waves Starter Pokémon Plush Revealed, Worldwide Release Confirmed"
+        }
+      ]
+    },
+    {
+      "id": "ubisoft-won-t-offer-rayman-origins-enhanced-edition-separate",
+      "titre": "Ubisoft Won't Offer Rayman Origins: Enhanced Edition Separately",
+      "url": "https://www.nintendolife.com/news/2026/12/ubisoft-wont-offer-rayman-origins-enhanced-edition-separately",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 9.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/ubisoft-wont-offer-rayman-origins-enhanced-edition-separately",
+          "titre": "Ubisoft Won't Offer Rayman Origins: Enhanced Edition Separately"
+        }
+      ]
+    },
+    {
+      "id": "a-new-technology-that-will-literally-change-your-future-will",
+      "titre": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley",
+      "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 9.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
+          "titre": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley"
+        }
+      ]
+    },
+    {
+      "id": "jak-daxter-s-25th-anniversary-celebrated-with-ps5-theme-free",
+      "titre": "Jak & Daxter's 25th Anniversary Celebrated with PS5 Theme, Free Avatars, More",
+      "url": "https://www.pushsquare.com/news/2026/12/jak-and-daxters-25th-anniversary-celebrated-with-ps5-theme-free-avatars-more",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 10.0,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/jak-and-daxters-25th-anniversary-celebrated-with-ps5-theme-free-avatars-more",
+          "titre": "Jak & Daxter's 25th Anniversary Celebrated with PS5 Theme, Free Avatars, More"
+        }
+      ]
+    },
+    {
+      "id": "twitch-s-new-ceo-donated-more-than-160-000-to-maga-aligned-p",
+      "titre": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
+      "url": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 10.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
+          "titre": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years"
         }
       ]
     },
@@ -605,8 +629,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 4.7,
-      "chaleur": 4,
+      "heures": 14.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -623,8 +647,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.9,
-      "chaleur": 4,
+      "heures": 15.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -641,8 +665,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.9,
-      "chaleur": 4,
+      "heures": 15.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -659,8 +683,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.3,
-      "chaleur": 4,
+      "heures": 16.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -677,8 +701,8 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 6.7,
-      "chaleur": 4,
+      "heures": 16.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Game Developer",
@@ -695,8 +719,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 6.9,
-      "chaleur": 4,
+      "heures": 16.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -713,8 +737,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.4,
-      "chaleur": 4,
+      "heures": 17.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -731,8 +755,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.5,
-      "chaleur": 4,
+      "heures": 17.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -749,8 +773,8 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 7.8,
-      "chaleur": 4,
+      "heures": 17.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -767,8 +791,8 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 7.9,
-      "chaleur": 4,
+      "heures": 17.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Game Developer",
@@ -785,8 +809,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 7.9,
-      "chaleur": 4,
+      "heures": 17.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "VGC",
@@ -803,8 +827,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 7.9,
-      "chaleur": 4,
+      "heures": 17.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -821,8 +845,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 8.7,
-      "chaleur": 4,
+      "heures": 18.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -839,8 +863,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 8.9,
-      "chaleur": 4,
+      "heures": 18.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -857,8 +881,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 9.4,
-      "chaleur": 4,
+      "heures": 19.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -875,8 +899,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 9.5,
-      "chaleur": 4,
+      "heures": 19.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -893,8 +917,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 10.1,
-      "chaleur": 4,
+      "heures": 19.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "VGC",
@@ -911,8 +935,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 10.5,
-      "chaleur": 4,
+      "heures": 20.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -929,8 +953,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 10.7,
-      "chaleur": 4,
+      "heures": 20.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -947,8 +971,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 10.7,
-      "chaleur": 4,
+      "heures": 20.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "VGC",
@@ -965,8 +989,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 10.8,
-      "chaleur": 4,
+      "heures": 20.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "VGC",
@@ -983,8 +1007,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 11.4,
-      "chaleur": 4,
+      "heures": 21.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -1001,8 +1025,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 11.7,
-      "chaleur": 4,
+      "heures": 21.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -1019,8 +1043,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 11.9,
-      "chaleur": 4,
+      "heures": 21.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -1037,8 +1061,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 12.0,
-      "chaleur": 4,
+      "heures": 21.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -1055,7 +1079,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 12.5,
+      "heures": 22.2,
       "chaleur": 3,
       "liens": [
         {
@@ -1073,7 +1097,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 12.6,
+      "heures": 22.3,
       "chaleur": 3,
       "liens": [
         {
@@ -1091,7 +1115,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 12.7,
+      "heures": 22.4,
       "chaleur": 3,
       "liens": [
         {
@@ -1109,49 +1133,13 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 12.9,
+      "heures": 22.5,
       "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/deltarune-chapter-5-delivers-a-final-goofy-misadventure-before-its-endgame-and-its-well-worth-the-jaunt",
           "titre": "Deltarune: Chapter 5 delivers a final goofy misadventure before its endgame, and it's well worth the jaunt"
-        }
-      ]
-    },
-    {
-      "id": "google-microsoft-anthropic-and-openai-join-the-nsa-in-push-f",
-      "titre": "Google, Microsoft, Anthropic and OpenAI join the NSA in push for even more advanced encryption 'as soon as possible'",
-      "url": "https://www.pcgamer.com/software/security/google-microsoft-anthropic-and-openai-join-the-nsa-in-push-for-even-more-advanced-encryption-as-soon-as-possible/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 13.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/security/google-microsoft-anthropic-and-openai-join-the-nsa-in-push-for-even-more-advanced-encryption-as-soon-as-possible/",
-          "titre": "Google, Microsoft, Anthropic and OpenAI join the NSA in push for even more advanced encryption 'as soon as possible'"
-        }
-      ]
-    },
-    {
-      "id": "the-highly-acclaimed-mouse-p-i-for-hire-is-getting-story-dlc",
-      "titre": "The Highly Acclaimed MOUSE: P.I. For Hire Is Getting Story DLC Early Next Year",
-      "url": "https://www.pushsquare.com/news/2026/12/the-highly-acclaimed-mouse-p-i-for-hire-is-getting-story-dlc-early-next-year",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 13.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/the-highly-acclaimed-mouse-p-i-for-hire-is-getting-story-dlc-early-next-year",
-          "titre": "The Highly Acclaimed MOUSE: P.I. For Hire Is Getting Story DLC Early Next Year"
         }
       ]
     }
