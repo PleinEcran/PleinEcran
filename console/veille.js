@@ -1,8 +1,80 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "06/12/2026 à 13h16",
+  "collecte": "06/12/2026 à 21h46",
   "seuil": 14,
   "sujets": [
+    {
+      "id": "gta-6-gave-steam-a-weaker-november-than-the-previous-year-fo",
+      "titre": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 2.1,
+      "chaleur": 11,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
+          "titre": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026"
+        }
+      ]
+    },
+    {
+      "id": "gta-6-child-s-play-mission-walkthrough-how-to-rescue-rafa-an",
+      "titre": "GTA 6 Child’s Play mission walkthrough: How to rescue Rafa and deal with Gustavo",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-childs-play-walkthrough/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 1.7,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-childs-play-walkthrough/",
+          "titre": "GTA 6 Child’s Play mission walkthrough: How to rescue Rafa and deal with Gustavo"
+        }
+      ]
+    },
+    {
+      "id": "should-you-shoot-gustavo-in-gta-6-kill-or-spare-choice-expla",
+      "titre": "Should You Shoot Gustavo in GTA 6? Kill or Spare Choice Explained",
+      "url": "https://www.videogameschronicle.com/guide/should-you-shoot-gustavo-in-gta-6/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 1.7,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/guide/should-you-shoot-gustavo-in-gta-6/",
+          "titre": "Should You Shoot Gustavo in GTA 6? Kill or Spare Choice Explained"
+        }
+      ]
+    },
+    {
+      "id": "modder-breaks-into-gta-6-s-zombie-minigame-as-jason-lucia-to",
+      "titre": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 3.3,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
+          "titre": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city"
+        }
+      ]
+    },
     {
       "id": "widow-s-bay-actor-stephen-root-says-he-recorded-15-000-lines",
       "titre": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
@@ -12,8 +84,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 1.6,
-      "chaleur": 11,
+      "heures": 10.1,
+      "chaleur": 9,
       "liens": [
         {
           "source": "PC Gamer",
@@ -28,51 +100,9 @@ const VEILLE = {
       ]
     },
     {
-      "id": "rockstar-s-past-is-key-to-understanding-gta-6-s-present-its",
-      "titre": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
-      "url": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 1.0,
-      "chaleur": 9,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
-          "titre": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever"
-        }
-      ]
-    },
-    {
-      "id": "power-rangers-fighting-game-battle-for-the-grid-is-being-pul",
-      "titre": "Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month",
-      "url": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/",
-      "sources": [
-        "Nintendo Life",
-        "PC Gamer"
-      ],
-      "reprises": 2,
-      "heures": 21.7,
-      "chaleur": 8,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/",
-          "titre": "Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month"
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today",
-          "titre": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop Today"
-        }
-      ]
-    },
-    {
-      "id": "resident-evil-veronica-teased-for-the-game-awards",
-      "titre": "Resident Evil Veronica Teased For The Game Awards",
-      "url": "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-teased-for-the-game-awards",
+      "id": "silver-palace-s-resident-evil-inspired-gothic-multiplayer-mo",
+      "titre": "Silver Palace's Resident Evil-Inspired Gothic Multiplayer Mode Fully Revealed for PS5",
+      "url": "https://www.pushsquare.com/news/2026/12/silver-palaces-resident-evil-inspired-gothic-multiplayer-mode-fully-revealed-for-ps5",
       "sources": [
         "Nintendo Life",
         "Push Square"
@@ -82,128 +112,104 @@ const VEILLE = {
       "chaleur": 7,
       "liens": [
         {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/silver-palaces-resident-evil-inspired-gothic-multiplayer-mode-fully-revealed-for-ps5",
+          "titre": "Silver Palace's Resident Evil-Inspired Gothic Multiplayer Mode Fully Revealed for PS5"
+        },
+        {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-teased-for-the-game-awards",
           "titre": "Resident Evil Veronica Teased For The Game Awards"
-        },
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/capcoms-bringing-resident-evil-veronica-to-the-game-awards",
-          "titre": "Capcom's Bringing Resident Evil Veronica to The Game Awards"
         }
       ]
     },
     {
-      "id": "tabletop-simulator-creator-declares-the-game-uses-zero-ai-as",
-      "titre": "Tabletop Simulator creator declares the game uses 'zero AI assets', after its massive 2.0 update arouses suspicion from the community",
-      "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/",
+      "id": "rockstar-s-past-is-key-to-understanding-gta-6-s-present-its",
+      "titre": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
+      "url": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 9.5,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
+          "titre": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever"
+        }
+      ]
+    },
+    {
+      "id": "who-s-aller-is-a-y2k-furry-take-on-the-creature-collector-th",
+      "titre": "Who's Aller is a Y2K, furry take on the creature collector that takes an Into the Breach shaped hammer to Pokemon's turn-based combat",
+      "url": "https://www.rockpapershotgun.com/whos-aller-is-a-y2k-furry-take-on-the-creature-collector-that-takes-an-into-the-breach-shaped-hammer-to-pokemons-turn-based-combat",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 0.3,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/whos-aller-is-a-y2k-furry-take-on-the-creature-collector-that-takes-an-into-the-breach-shaped-hammer-to-pokemons-turn-based-combat",
+          "titre": "Who's Aller is a Y2K, furry take on the creature collector that takes an Into the Breach shaped hammer to Pokemon's turn-based combat"
+        }
+      ]
+    },
+    {
+      "id": "playerunknown-productions-are-seemingly-no-more-having-filed",
+      "titre": "PlayerUnknown Productions are seemingly no more, having filed for bankruptcy mere months after ending development on Prologue: Go Wayback",
+      "url": "https://www.rockpapershotgun.com/playerunknown-productions-are-seemingly-no-more-having-filed-for-bankruptcy-mere-months-after-ending-development-on-prologue-go-wayback",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 2.9,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/playerunknown-productions-are-seemingly-no-more-having-filed-for-bankruptcy-mere-months-after-ending-development-on-prologue-go-wayback",
+          "titre": "PlayerUnknown Productions are seemingly no more, having filed for bankruptcy mere months after ending development on Prologue: Go Wayback"
+        }
+      ]
+    },
+    {
+      "id": "forager-kingdoms-is-an-incremental-city-building-take-on-the",
+      "titre": "Forager: Kingdoms is an incremental city-building take on the survival idle original that has echoes of Farmville, of all games",
+      "url": "https://www.rockpapershotgun.com/forager-kingdoms-is-an-incremental-city-building-take-on-the-survival-idle-original-that-has-echoes-of-farmville-of-all-games",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 3.6,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/forager-kingdoms-is-an-incremental-city-building-take-on-the-survival-idle-original-that-has-echoes-of-farmville-of-all-games",
+          "titre": "Forager: Kingdoms is an incremental city-building take on the survival idle original that has echoes of Farmville, of all games"
+        }
+      ]
+    },
+    {
+      "id": "what-s-your-go-to-cosy-gaming-soundtrack-for-the-winter-mont",
+      "titre": "What's your go-to cosy gaming soundtrack for the winter months?",
+      "url": "https://www.pcgamer.com/games/whats-your-go-to-cosy-gaming-soundtrack-for-the-winter-months/",
       "sources": [
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 0.2,
+      "heures": 3.8,
       "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/",
-          "titre": "Tabletop Simulator creator declares the game uses 'zero AI assets', after its massive 2.0 update arouses suspicion from the community"
-        }
-      ]
-    },
-    {
-      "id": "delving-through-databases-has-never-been-as-fascinating-as-i",
-      "titre": "Delving through databases has never been as fascinating as in TR-49, Inkle's evocative codebreaking puzzler",
-      "url": "https://www.rockpapershotgun.com/delving-through-databases-has-never-been-as-fascinating-as-in-tr-49-inkles-evocative-codebreaking-puzzler",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 1.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/delving-through-databases-has-never-been-as-fascinating-as-in-tr-49-inkles-evocative-codebreaking-puzzler",
-          "titre": "Delving through databases has never been as fascinating as in TR-49, Inkle's evocative codebreaking puzzler"
-        }
-      ]
-    },
-    {
-      "id": "the-sunday-papers",
-      "titre": "The Sunday Papers",
-      "url": "https://www.rockpapershotgun.com/the-sunday-papers-839",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 3.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-sunday-papers-839",
-          "titre": "The Sunday Papers"
-        }
-      ]
-    },
-    {
-      "id": "poll-which-999-nine-hours-nine-persons-nine-doors-box-art-is",
-      "titre": "Poll: Which 999: Nine Hours, Nine Persons, Nine Doors Box Art Is The Best?",
-      "url": "https://www.nintendolife.com/features/poll-which-999-nine-hours-nine-persons-nine-doors-box-art-is-the-best",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 3.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/poll-which-999-nine-hours-nine-persons-nine-doors-box-art-is-the-best",
-          "titre": "Poll: Which 999: Nine Hours, Nine Persons, Nine Doors Box Art Is The Best?"
-        }
-      ]
-    },
-    {
-      "id": "how-would-dan-houser-have-tackled-gta-6-american-caper-offer",
-      "titre": "How would Dan Houser have tackled GTA 6? American Caper offers one possible answer",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/how-would-dan-houser-have-tackled-gta-6-american-caper-offers-one-possible-answer/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 20.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/how-would-dan-houser-have-tackled-gta-6-american-caper-offers-one-possible-answer/",
-          "titre": "How would Dan Houser have tackled GTA 6? American Caper offers one possible answer"
-        }
-      ]
-    },
-    {
-      "id": "talking-point-what-are-you-playing-this-weekend-5th-december",
-      "titre": "Talking Point: What Are You Playing This Weekend? (5th December)",
-      "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-5th-december",
-      "sources": [
-        "Nintendo Life",
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 2,
-      "heures": 27.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-5th-december",
-          "titre": "Talking Point: What Are You Playing This Weekend? (5th December)"
-        },
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-411",
-          "titre": "What are we all playing this weekend?"
+          "url": "https://www.pcgamer.com/games/whats-your-go-to-cosy-gaming-soundtrack-for-the-winter-months/",
+          "titre": "What's your go-to cosy gaming soundtrack for the winter months?"
         }
       ]
     },
@@ -215,7 +221,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 12.8,
+      "heures": 21.3,
       "chaleur": 5,
       "liens": [
         {
@@ -233,7 +239,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 21.3,
+      "heures": 29.8,
       "chaleur": 5,
       "liens": [
         {
@@ -244,20 +250,200 @@ const VEILLE = {
       ]
     },
     {
-      "id": "round-up-the-first-impressions-of-xenoblade-chronicles-3-swi",
-      "titre": "Round Up: The First Impressions Of Xenoblade Chronicles 3 - Switch 2 Edition Are In",
-      "url": "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in",
+      "id": "crusader-kings-3-s-director-admits-to-using-ai-to-help-write",
+      "titre": "Crusader Kings 3's director admits to using AI to help write its latest DLC and concludes that the main problem is the writing was bad, not how it was written",
+      "url": "https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 4.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written",
+          "titre": "Crusader Kings 3's director admits to using AI to help write its latest DLC and concludes that the main problem is the writing was bad, not how it was written"
+        }
+      ]
+    },
+    {
+      "id": "andrew-hulshult-composer-for-amid-evil-dusk-and-doom-has-alm",
+      "titre": "Andrew Hulshult, composer for Amid Evil, Dusk, and Doom, has almost 5,000 hours in Hunt: Showdown: 'I feel like I've corrupted most of the New Blood developers'",
+      "url": "https://www.pcgamer.com/gaming-industry/andrew-hulshult-composer-for-amid-evil-dusk-and-doom-has-almost-5-000-hours-in-hunt-showdown-i-feel-like-ive-corrupted-most-of-the-new-blood-developers/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 4.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/andrew-hulshult-composer-for-amid-evil-dusk-and-doom-has-almost-5-000-hours-in-hunt-showdown-i-feel-like-ive-corrupted-most-of-the-new-blood-developers/",
+          "titre": "Andrew Hulshult, composer for Amid Evil, Dusk, and Doom, has almost 5,000 hours in Hunt: Showdown: 'I feel like I've corrupted most of the New Blood developers'"
+        }
+      ]
+    },
+    {
+      "id": "tar-trek-is-subnautica-2-s-scariest-chapter-so-far-but-also",
+      "titre": "Tar Trek is Subnautica 2's scariest chapter so far, but also its smartest",
+      "url": "https://www.pcgamer.com/games/rpg/tar-trek-is-subnautica-2s-scariest-chapter-so-far-but-also-its-smartest/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 5.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/tar-trek-is-subnautica-2s-scariest-chapter-so-far-but-also-its-smartest/",
+          "titre": "Tar Trek is Subnautica 2's scariest chapter so far, but also its smartest"
+        }
+      ]
+    },
+    {
+      "id": "thief-the-dark-project-remastered-benefited-hugely-from-nigh",
+      "titre": "Thief: The Dark Project Remastered benefited hugely from Nightdive's previous work on System Shock 2: 'Using the same team definitely made things quicker this time around'",
+      "url": "https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 6.7,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around/",
+          "titre": "Thief: The Dark Project Remastered benefited hugely from Nightdive's previous work on System Shock 2: 'Using the same team definitely made things quicker this time around'"
+        }
+      ]
+    },
+    {
+      "id": "not-all-puzzle-games-have-to-be-mind-bending-migraines-some",
+      "titre": "Not all puzzle games have to be mind-bending migraines, some can just be straightforward fun like Woodo",
+      "url": "https://www.pcgamer.com/games/puzzle/not-all-puzzle-games-have-to-be-mind-bending-migraines-some-can-just-be-straightforward-fun-like-woodo/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 6.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/puzzle/not-all-puzzle-games-have-to-be-mind-bending-migraines-some-can-just-be-straightforward-fun-like-woodo/",
+          "titre": "Not all puzzle games have to be mind-bending migraines, some can just be straightforward fun like Woodo"
+        }
+      ]
+    },
+    {
+      "id": "feature-the-proustian-pleasures-of-video-game-remakes",
+      "titre": "Feature: The Proustian Pleasures Of Video Game Remakes",
+      "url": "https://www.nintendolife.com/features/the-proustian-pleasures-of-video-game-remakes",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 34.8,
-      "chaleur": 5,
+      "heures": 7.8,
+      "chaleur": 4,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in",
-          "titre": "Round Up: The First Impressions Of Xenoblade Chronicles 3 - Switch 2 Edition Are In"
+          "url": "https://www.nintendolife.com/features/the-proustian-pleasures-of-video-game-remakes",
+          "titre": "Feature: The Proustian Pleasures Of Video Game Remakes"
+        }
+      ]
+    },
+    {
+      "id": "this-is-your-next-free-ps5-rpg-obsession",
+      "titre": "This Is Your Next Free PS5 RPG Obsession",
+      "url": "https://www.pushsquare.com/news/2026/12/this-is-your-next-free-ps5-rpg-obsession",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 7.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/this-is-your-next-free-ps5-rpg-obsession",
+          "titre": "This Is Your Next Free PS5 RPG Obsession"
+        }
+      ]
+    },
+    {
+      "id": "tabletop-simulator-creator-declares-the-game-uses-zero-ai-as",
+      "titre": "Tabletop Simulator creator declares the game uses 'zero AI assets', after its massive 2.0 update arouses suspicion from the community",
+      "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 8.7,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/",
+          "titre": "Tabletop Simulator creator declares the game uses 'zero AI assets', after its massive 2.0 update arouses suspicion from the community"
+        }
+      ]
+    },
+    {
+      "id": "delving-through-databases-has-never-been-as-fascinating-as-i",
+      "titre": "Delving through databases has never been as fascinating as in TR-49, Inkle's evocative codebreaking puzzler",
+      "url": "https://www.rockpapershotgun.com/delving-through-databases-has-never-been-as-fascinating-as-in-tr-49-inkles-evocative-codebreaking-puzzler",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 9.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/delving-through-databases-has-never-been-as-fascinating-as-in-tr-49-inkles-evocative-codebreaking-puzzler",
+          "titre": "Delving through databases has never been as fascinating as in TR-49, Inkle's evocative codebreaking puzzler"
+        }
+      ]
+    },
+    {
+      "id": "the-sunday-papers",
+      "titre": "The Sunday Papers",
+      "url": "https://www.rockpapershotgun.com/the-sunday-papers-839",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 11.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-sunday-papers-839",
+          "titre": "The Sunday Papers"
+        }
+      ]
+    },
+    {
+      "id": "poll-which-999-nine-hours-nine-persons-nine-doors-box-art-is",
+      "titre": "Poll: Which 999: Nine Hours, Nine Persons, Nine Doors Box Art Is The Best?",
+      "url": "https://www.nintendolife.com/features/poll-which-999-nine-hours-nine-persons-nine-doors-box-art-is-the-best",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 11.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/poll-which-999-nine-hours-nine-persons-nine-doors-box-art-is-the-best",
+          "titre": "Poll: Which 999: Nine Hours, Nine Persons, Nine Doors Box Art Is The Best?"
         }
       ]
     },
@@ -269,8 +455,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 7.8,
-      "chaleur": 4,
+      "heures": 16.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -287,8 +473,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 10.6,
-      "chaleur": 4,
+      "heures": 19.1,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -305,8 +491,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 11.8,
-      "chaleur": 4,
+      "heures": 20.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -323,7 +509,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 12.3,
+      "heures": 20.8,
       "chaleur": 3,
       "liens": [
         {
@@ -341,7 +527,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 13.0,
+      "heures": 21.5,
       "chaleur": 3,
       "liens": [
         {
@@ -359,7 +545,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 16.2,
+      "heures": 24.7,
       "chaleur": 3,
       "liens": [
         {
@@ -377,7 +563,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 16.5,
+      "heures": 25.0,
       "chaleur": 3,
       "liens": [
         {
@@ -395,7 +581,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 17.5,
+      "heures": 26.0,
       "chaleur": 3,
       "liens": [
         {
@@ -413,7 +599,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 19.3,
+      "heures": 27.8,
       "chaleur": 3,
       "liens": [
         {
@@ -431,31 +617,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 19.3,
+      "heures": 27.8,
       "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/sim/deus-ex-invisible-war-devs-had-to-sacrifice-huge-gigantic-levels-just-like-the-first-games-when-they-realised-how-limited-console-tech-was/",
           "titre": "Deus Ex: Invisible War devs had to sacrifice 'huge, gigantic levels' just like the first game's when they realised how limited console tech was"
-        }
-      ]
-    },
-    {
-      "id": "tiny-glade-inspired-cozy-building-games-are-on-the-rise-judg",
-      "titre": "Tiny Glade-inspired cozy building games are on the rise, judging by this year's Wholesome Snack",
-      "url": "https://www.pcgamer.com/games/life-sim/tiny-glade-inspired-cozy-building-games-are-on-the-rise-judging-by-this-years-wholesome-snack/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 19.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/life-sim/tiny-glade-inspired-cozy-building-games-are-on-the-rise-judging-by-this-years-wholesome-snack/",
-          "titre": "Tiny Glade-inspired cozy building games are on the rise, judging by this year's Wholesome Snack"
         }
       ]
     },
@@ -467,31 +635,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 20.3,
+      "heures": 28.8,
       "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/beloved-power-rangers-ps4-fighter-suddenly-delisted-going-offline",
           "titre": "Beloved Power Rangers PS4 Fighter Suddenly Delisted, Going Offline"
-        }
-      ]
-    },
-    {
-      "id": "the-great-rpg-debate-should-we-give-crafting-in-rpgs-the-boo",
-      "titre": "The great RPG debate: Should we give crafting in RPGs the boot?",
-      "url": "https://www.pcgamer.com/games/rpg/the-great-rpg-debate-should-we-give-crafting-in-rpgs-the-boot/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 21.3,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/the-great-rpg-debate-should-we-give-crafting-in-rpgs-the-boot/",
-          "titre": "The great RPG debate: Should we give crafting in RPGs the boot?"
         }
       ]
     },
@@ -503,49 +653,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 21.8,
+      "heures": 30.3,
       "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/ken-levines-long-awaited-judas-looking-like-a-lock-for-the-game-awards",
           "titre": "Ken Levine's Long-Awaited Judas Looking Like a Lock for The Game Awards"
-        }
-      ]
-    },
-    {
-      "id": "nightdive-studios-wanted-to-integrate-thief-s-best-mod-into",
-      "titre": "Nightdive Studios wanted to integrate Thief's best mod into its superb remaster, but was stopped by Silent Hill sound effects: 'It was immediately not very feasible for us'",
-      "url": "https://www.pcgamer.com/games/sim/nightdive-studios-wanted-to-integrate-thiefs-best-mod-into-its-superb-remaster-but-was-stopped-by-silent-hill-sound-effects-it-was-immediately-not-very-feasible-for-us/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 23.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/sim/nightdive-studios-wanted-to-integrate-thiefs-best-mod-into-its-superb-remaster-but-was-stopped-by-silent-hill-sound-effects-it-was-immediately-not-very-feasible-for-us/",
-          "titre": "Nightdive Studios wanted to integrate Thief's best mod into its superb remaster, but was stopped by Silent Hill sound effects: 'It was immediately not very feasible for us'"
-        }
-      ]
-    },
-    {
-      "id": "crusader-kings-3-game-director-admits-to-using-ai-in-writing",
-      "titre": "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'",
-      "url": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 24.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
-          "titre": "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'"
         }
       ]
     },
@@ -557,7 +671,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 25.3,
+      "heures": 33.8,
       "chaleur": 3,
       "liens": [
         {
@@ -575,7 +689,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 25.6,
+      "heures": 34.1,
       "chaleur": 3,
       "liens": [
         {
@@ -586,20 +700,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "what-we-ve-been-playing-it-was-deliriously-ridiculous-in-a-w",
-      "titre": "What we've been playing - \"it was deliriously ridiculous in a way that reminded me sharply of TV series 24\"",
-      "url": "https://www.eurogamer.net/what-weve-been-playing-reminded-me-of-24",
+      "id": "talking-point-what-are-you-playing-this-weekend-5th-december",
+      "titre": "Talking Point: What Are You Playing This Weekend? (5th December)",
+      "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-5th-december",
       "sources": [
-        "Eurogamer"
+        "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 29.3,
+      "heures": 35.8,
       "chaleur": 3,
       "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/what-weve-been-playing-reminded-me-of-24",
-          "titre": "What we've been playing - \"it was deliriously ridiculous in a way that reminded me sharply of TV series 24\""
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-5th-december",
+          "titre": "Talking Point: What Are You Playing This Weekend? (5th December)"
         }
       ]
     }
