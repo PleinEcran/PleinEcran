@@ -1,8 +1,32 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "05/12/2026 à 20h20",
+  "collecte": "06/12/2026 à 03h09",
   "seuil": 14,
   "sujets": [
+    {
+      "id": "power-rangers-fighting-game-battle-for-the-grid-is-being-pul",
+      "titre": "Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month",
+      "url": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/",
+      "sources": [
+        "Nintendo Life",
+        "PC Gamer"
+      ],
+      "reprises": 2,
+      "heures": 11.5,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/",
+          "titre": "Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month"
+        },
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today",
+          "titre": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop Today"
+        }
+      ]
+    },
     {
       "id": "talking-point-what-are-you-playing-this-weekend-5th-december",
       "titre": "Talking Point: What Are You Playing This Weekend? (5th December)",
@@ -13,8 +37,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 3,
-      "heures": 10.3,
-      "chaleur": 10,
+      "heures": 17.2,
+      "chaleur": 9,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -34,6 +58,24 @@ const VEILLE = {
       ]
     },
     {
+      "id": "fortnite-live-event-breaks-concurrent-player-record-adds-fps",
+      "titre": "Fortnite Live Event Breaks Concurrent Player Record, Adds FPS Mode in New Infinite Season",
+      "url": "https://www.pushsquare.com/news/2026/12/fortnite-live-event-breaks-concurrent-player-record-adds-fps-mode-in-new-infinite-season",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 2.7,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/fortnite-live-event-breaks-concurrent-player-record-adds-fps-mode-in-new-infinite-season",
+          "titre": "Fortnite Live Event Breaks Concurrent Player Record, Adds FPS Mode in New Infinite Season"
+        }
+      ]
+    },
+    {
       "id": "how-would-dan-houser-have-tackled-gta-6-american-caper-offer",
       "titre": "How would Dan Houser have tackled GTA 6? American Caper offers one possible answer",
       "url": "https://www.pcgamer.com/games/grand-theft-auto/how-would-dan-houser-have-tackled-gta-6-american-caper-offers-one-possible-answer/",
@@ -41,8 +83,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 3.3,
-      "chaleur": 9,
+      "heures": 10.2,
+      "chaleur": 7,
       "liens": [
         {
           "source": "PC Gamer",
@@ -52,50 +94,92 @@ const VEILLE = {
       ]
     },
     {
-      "id": "power-rangers-fighting-game-battle-for-the-grid-is-being-pul",
-      "titre": "Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month",
-      "url": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/",
+      "id": "stardew-valley-players-are-theorizing-next-year-s-1-7-update",
+      "titre": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
+      "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/",
       "sources": [
-        "Nintendo Life",
         "PC Gamer"
       ],
-      "reprises": 2,
-      "heures": 4.7,
-      "chaleur": 9,
+      "reprises": 1,
+      "heures": 0.5,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/",
-          "titre": "Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month"
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today",
-          "titre": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop Today"
+          "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/",
+          "titre": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route"
         }
       ]
     },
     {
-      "id": "activision-acquires-methodical-games-to-lead-development-on",
-      "titre": "Activision acquires Methodical Games to lead development on next Halo title",
-      "url": "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title",
+      "id": "round-up-the-reviews-for-dragon-quest-monsters-the-withered",
+      "titre": "Round Up: The Reviews For Dragon Quest Monsters: The Withered World Are In",
+      "url": "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-for-dragon-quest-monsters-the-withered-world-are-in",
       "sources": [
-        "GamesIndustry.biz",
-        "Rock Paper Shotgun"
+        "Nintendo Life"
       ],
-      "reprises": 2,
-      "heures": 30.1,
-      "chaleur": 8,
+      "reprises": 1,
+      "heures": 1.7,
+      "chaleur": 6,
       "liens": [
         {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title",
-          "titre": "Activision acquires Methodical Games to lead development on next Halo title"
-        },
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-for-dragon-quest-monsters-the-withered-world-are-in",
+          "titre": "Round Up: The Reviews For Dragon Quest Monsters: The Withered World Are In"
+        }
+      ]
+    },
+    {
+      "id": "these-15-ps5-games-will-be-delisted-in-december-2026",
+      "titre": "These 15+ PS5 Games Will Be Delisted in December 2026",
+      "url": "https://www.pushsquare.com/news/2026/12/these-15plus-ps5-games-will-be-delisted-in-december-2026",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 2.2,
+      "chaleur": 6,
+      "liens": [
         {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/after-being-handed-halo-amid-xboxs-mass-cuts-activision-acquire-a-relatively-new-studio-to-work-on-the-shooter-series-next-entry",
-          "titre": "After being handed Halo amid Xbox's mass cuts, Activision acquire a relatively new studio to work on the shooter series' next entry"
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/these-15plus-ps5-games-will-be-delisted-in-december-2026",
+          "titre": "These 15+ PS5 Games Will Be Delisted in December 2026"
+        }
+      ]
+    },
+    {
+      "id": "jensen-huang-said-i-don-t-know-and-i-do-not-recall-a-total-o",
+      "titre": "Jensen Huang said 'I don't know' and 'I do not recall' a total of 260 times during closed-door testimony",
+      "url": "https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 2.9,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony/",
+          "titre": "Jensen Huang said 'I don't know' and 'I do not recall' a total of 260 times during closed-door testimony"
+        }
+      ]
+    },
+    {
+      "id": "poll-a-question-for-zelda-ocarina-of-time-newbies-who-have-n",
+      "titre": "Poll: A Question For Zelda: Ocarina Of Time Newbies Who Have Now Finished The Game",
+      "url": "https://www.nintendolife.com/features/poll-a-question-for-zelda-ocarina-of-time-newbies-who-have-now-finished-the-game",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 11.2,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/poll-a-question-for-zelda-ocarina-of-time-newbies-who-have-now-finished-the-game",
+          "titre": "Poll: A Question For Zelda: Ocarina Of Time Newbies Who Have Now Finished The Game"
         }
       ]
     },
@@ -108,8 +192,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 2,
-      "heures": 5.3,
-      "chaleur": 7,
+      "heures": 12.2,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Push Square",
@@ -132,8 +216,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 7.7,
-      "chaleur": 7,
+      "heures": 14.5,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
@@ -148,168 +232,6 @@ const VEILLE = {
       ]
     },
     {
-      "id": "report-indicates-that-physical-switch-2-games-are-very-expen",
-      "titre": "Report Indicates That Physical Switch 2 Games Are Very Expensive To Produce",
-      "url": "https://www.nintendolife.com/news/2026/12/report-indicates-that-physical-switch-2-games-are-very-expensive-to-produce",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 29.6,
-      "chaleur": 7,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/report-indicates-that-physical-switch-2-games-are-very-expensive-to-produce",
-          "titre": "Report Indicates That Physical Switch 2 Games Are Very Expensive To Produce"
-        }
-      ]
-    },
-    {
-      "id": "fortnite-goes-first-person-in-new-infinite-season-on-ps5",
-      "titre": "Fortnite Goes First-Person in New Infinite Season on PS5",
-      "url": "https://www.pushsquare.com/news/2026/12/fortnite-goes-first-person-in-new-infinite-season-on-ps5",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 0.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/fortnite-goes-first-person-in-new-infinite-season-on-ps5",
-          "titre": "Fortnite Goes First-Person in New Infinite Season on PS5"
-        }
-      ]
-    },
-    {
-      "id": "gran-turismo-7-s-free-ps5-update-adds-family-mode-for-parent",
-      "titre": "Gran Turismo 7's Free PS5 Update Adds Family Mode for Parents",
-      "url": "https://www.pushsquare.com/news/2026/12/gran-turismo-7s-free-ps5-update-adds-family-mode-for-parents",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 0.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/gran-turismo-7s-free-ps5-update-adds-family-mode-for-parents",
-          "titre": "Gran Turismo 7's Free PS5 Update Adds Family Mode for Parents"
-        }
-      ]
-    },
-    {
-      "id": "capcom-s-bringing-resident-evil-veronica-to-the-game-awards",
-      "titre": "Capcom's Bringing Resident Evil Veronica to The Game Awards",
-      "url": "https://www.pushsquare.com/news/2026/12/capcoms-bringing-resident-evil-veronica-to-the-game-awards",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 1.8,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/capcoms-bringing-resident-evil-veronica-to-the-game-awards",
-          "titre": "Capcom's Bringing Resident Evil Veronica to The Game Awards"
-        }
-      ]
-    },
-    {
-      "id": "wow-forever-s-profession-overhaul-needs-a-lot-more-care-befo",
-      "titre": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 2.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/",
-          "titre": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised"
-        }
-      ]
-    },
-    {
-      "id": "deus-ex-invisible-war-devs-had-to-sacrifice-huge-gigantic-le",
-      "titre": "Deus Ex: Invisible War devs had to sacrifice 'huge, gigantic levels' just like the first game's when they realised how limited console tech was",
-      "url": "https://www.pcgamer.com/games/sim/deus-ex-invisible-war-devs-had-to-sacrifice-huge-gigantic-levels-just-like-the-first-games-when-they-realised-how-limited-console-tech-was/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 2.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/sim/deus-ex-invisible-war-devs-had-to-sacrifice-huge-gigantic-levels-just-like-the-first-games-when-they-realised-how-limited-console-tech-was/",
-          "titre": "Deus Ex: Invisible War devs had to sacrifice 'huge, gigantic levels' just like the first game's when they realised how limited console tech was"
-        }
-      ]
-    },
-    {
-      "id": "tiny-glade-inspired-cozy-building-games-are-on-the-rise-judg",
-      "titre": "Tiny Glade-inspired cozy building games are on the rise, judging by this year's Wholesome Snack",
-      "url": "https://www.pcgamer.com/games/life-sim/tiny-glade-inspired-cozy-building-games-are-on-the-rise-judging-by-this-years-wholesome-snack/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 2.8,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/life-sim/tiny-glade-inspired-cozy-building-games-are-on-the-rise-judging-by-this-years-wholesome-snack/",
-          "titre": "Tiny Glade-inspired cozy building games are on the rise, judging by this year's Wholesome Snack"
-        }
-      ]
-    },
-    {
-      "id": "beloved-power-rangers-ps4-fighter-suddenly-delisted-going-of",
-      "titre": "Beloved Power Rangers PS4 Fighter Suddenly Delisted, Going Offline",
-      "url": "https://www.pushsquare.com/news/2026/12/beloved-power-rangers-ps4-fighter-suddenly-delisted-going-offline",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 3.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/beloved-power-rangers-ps4-fighter-suddenly-delisted-going-offline",
-          "titre": "Beloved Power Rangers PS4 Fighter Suddenly Delisted, Going Offline"
-        }
-      ]
-    },
-    {
-      "id": "poll-a-question-for-zelda-ocarina-of-time-newbies-who-have-n",
-      "titre": "Poll: A Question For Zelda: Ocarina Of Time Newbies Who Have Now Finished The Game",
-      "url": "https://www.nintendolife.com/features/poll-a-question-for-zelda-ocarina-of-time-newbies-who-have-now-finished-the-game",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 4.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/poll-a-question-for-zelda-ocarina-of-time-newbies-who-have-now-finished-the-game",
-          "titre": "Poll: A Question For Zelda: Ocarina Of Time Newbies Who Have Now Finished The Game"
-        }
-      ]
-    },
-    {
       "id": "pubg-creator-s-studio-quietly-filed-for-bankruptcy-and-cease",
       "titre": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August",
       "url": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
@@ -318,7 +240,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 22.1,
+      "heures": 28.9,
       "chaleur": 6,
       "liens": [
         {
@@ -341,7 +263,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 25.1,
+      "heures": 32.0,
       "chaleur": 6,
       "liens": [
         {
@@ -359,7 +281,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 26.9,
+      "heures": 33.7,
       "chaleur": 6,
       "liens": [
         {
@@ -377,7 +299,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 27.6,
+      "heures": 34.4,
       "chaleur": 6,
       "liens": [
         {
@@ -395,7 +317,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 28.2,
+      "heures": 35.0,
       "chaleur": 6,
       "liens": [
         {
@@ -413,7 +335,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 28.3,
+      "heures": 35.2,
       "chaleur": 6,
       "liens": [
         {
@@ -432,7 +354,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 28.3,
+      "heures": 35.2,
       "chaleur": 6,
       "liens": [
         {
@@ -455,61 +377,13 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 28.8,
+      "heures": 35.7,
       "chaleur": 6,
       "liens": [
         {
           "source": "VGC",
           "url": "https://www.videogameschronicle.com/guide/gta-6-ocelot-jugular-vehicle-location/",
           "titre": "GTA 6: Ocelot Jugular vehicle location"
-        }
-      ]
-    },
-    {
-      "id": "45-of-uk-children-spend-money-on-loot-boxes-according-to-gov",
-      "titre": "45% of UK children spend money on loot boxes according to government research; four-point plan implemented to strengthen safeguards",
-      "url": "https://www.gamesindustry.biz/45-of-uk-children-spend-money-on-loot-boxes-according-to-government-research-four-point-plan-implemented-to-strengthen-safeguards",
-      "sources": [
-        "Eurogamer",
-        "GamesIndustry.biz"
-      ],
-      "reprises": 2,
-      "heures": 29.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/45-of-uk-children-spend-money-on-loot-boxes-according-to-government-research-four-point-plan-implemented-to-strengthen-safeguards",
-          "titre": "45% of UK children spend money on loot boxes according to government research; four-point plan implemented to strengthen safeguards"
-        },
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/uk-government-loot-boxes-report",
-          "titre": "UK government: games industry \"must strengthen protections around loot boxes\" because it's not been protecting children"
-        }
-      ]
-    },
-    {
-      "id": "dispatch-season-2-is-on-the-way-adhoc-confirm-and-you-will-f",
-      "titre": "Dispatch Season 2 is on the way, AdHoc confirm, and you will face the consequences of your actions in Season 1",
-      "url": "https://www.rockpapershotgun.com/dispatch-season-2-is-on-the-way-adhoc-confirm-and-you-will-face-the-consequences-of-your-actions-in-season-1",
-      "sources": [
-        "Nintendo Life",
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 2,
-      "heures": 29.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/dispatch-season-2-is-on-the-way-adhoc-confirm-and-you-will-face-the-consequences-of-your-actions-in-season-1",
-          "titre": "Dispatch Season 2 is on the way, AdHoc confirm, and you will face the consequences of your actions in Season 1"
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/dispatch-will-serve-up-more-superhero-drama-in-upcoming-season-2",
-          "titre": "Dispatch Will Serve Up More Superhero Drama In Upcoming 'Season 2'"
         }
       ]
     },
@@ -521,7 +395,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 17.8,
+      "heures": 24.7,
       "chaleur": 5,
       "liens": [
         {
@@ -539,7 +413,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 25.3,
+      "heures": 32.2,
       "chaleur": 5,
       "liens": [
         {
@@ -557,7 +431,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 27.4,
+      "heures": 34.2,
       "chaleur": 5,
       "liens": [
         {
@@ -575,7 +449,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 27.9,
+      "heures": 34.7,
       "chaleur": 5,
       "liens": [
         {
@@ -586,56 +460,146 @@ const VEILLE = {
       ]
     },
     {
-      "id": "community-it-s-time-to-rate-your-favourite-switch-1-2-games",
-      "titre": "Community: It's Time To Rate Your Favourite Switch 1 & 2 Games This Year",
-      "url": "https://www.nintendolife.com/news/2026/12/community-its-time-to-rate-your-favourite-switch-1-and-2-games-this-year",
+      "id": "thief-the-tarnished-mirror-co-director-says-continuing-the-s",
+      "titre": "Thief: The Tarnished Mirror co-director says continuing the series is 'a privilege words can't describe'",
+      "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-co-director-says-continuing-the-series-is-a-privilege-words-cant-describe/",
       "sources": [
-        "Nintendo Life"
+        "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 30.3,
-      "chaleur": 5,
+      "heures": 6.1,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/community-its-time-to-rate-your-favourite-switch-1-and-2-games-this-year",
-          "titre": "Community: It's Time To Rate Your Favourite Switch 1 & 2 Games This Year"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-co-director-says-continuing-the-series-is-a-privilege-words-cant-describe/",
+          "titre": "Thief: The Tarnished Mirror co-director says continuing the series is 'a privilege words can't describe'"
         }
       ]
     },
     {
-      "id": "guide-last-chance-to-check-out-these-24-great-games-in-ninte",
-      "titre": "Guide: Last Chance To Check Out These 24 Great Games In Nintendo's 'Cyber Deals' eShop Sale (Europe)",
-      "url": "https://www.nintendolife.com/guides/last-chance-to-check-out-these-24-great-games-in-nintendos-cyber-deals-eshop-sale-europe",
+      "id": "thief-remastered-made-surgical-qol-changes-to-its-most-contr",
+      "titre": "Thief Remastered made surgical QoL changes to its most controversial levels, but the devs thought 'layout changes would have crossed the line'",
+      "url": "https://www.pcgamer.com/games/sim/thief-remastered-made-surgical-qol-changes-to-its-most-controversial-levels-but-the-devs-thought-layout-changes-would-have-crossed-the-line/",
       "sources": [
-        "Nintendo Life"
+        "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 30.8,
-      "chaleur": 5,
+      "heures": 6.4,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/guides/last-chance-to-check-out-these-24-great-games-in-nintendos-cyber-deals-eshop-sale-europe",
-          "titre": "Guide: Last Chance To Check Out These 24 Great Games In Nintendo's 'Cyber Deals' eShop Sale (Europe)"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/sim/thief-remastered-made-surgical-qol-changes-to-its-most-controversial-levels-but-the-devs-thought-layout-changes-would-have-crossed-the-line/",
+          "titre": "Thief Remastered made surgical QoL changes to its most controversial levels, but the devs thought 'layout changes would have crossed the line'"
         }
       ]
     },
     {
-      "id": "steam-s-slop-problem-won-t-be-solved-by-an-algorithm-opinion",
-      "titre": "Steam's slop problem won't be solved by an algorithm | Opinion",
-      "url": "https://www.gamesindustry.biz/steams-slop-problem-wont-be-solved-by-an-algorithm-opinion",
+      "id": "gran-turismo-7-s-free-ps5-update-adds-family-mode-for-parent",
+      "titre": "Gran Turismo 7's Free PS5 Update Adds Family Mode for Parents",
+      "url": "https://www.pushsquare.com/news/2026/12/gran-turismo-7s-free-ps5-update-adds-family-mode-for-parents",
       "sources": [
-        "GamesIndustry.biz"
+        "Push Square"
       ],
       "reprises": 1,
-      "heures": 33.2,
-      "chaleur": 5,
+      "heures": 7.4,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/steams-slop-problem-wont-be-solved-by-an-algorithm-opinion",
-          "titre": "Steam's slop problem won't be solved by an algorithm | Opinion"
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/gran-turismo-7s-free-ps5-update-adds-family-mode-for-parents",
+          "titre": "Gran Turismo 7's Free PS5 Update Adds Family Mode for Parents"
+        }
+      ]
+    },
+    {
+      "id": "capcom-s-bringing-resident-evil-veronica-to-the-game-awards",
+      "titre": "Capcom's Bringing Resident Evil Veronica to The Game Awards",
+      "url": "https://www.pushsquare.com/news/2026/12/capcoms-bringing-resident-evil-veronica-to-the-game-awards",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 8.7,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/capcoms-bringing-resident-evil-veronica-to-the-game-awards",
+          "titre": "Capcom's Bringing Resident Evil Veronica to The Game Awards"
+        }
+      ]
+    },
+    {
+      "id": "wow-forever-s-profession-overhaul-needs-a-lot-more-care-befo",
+      "titre": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 9.2,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/",
+          "titre": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised"
+        }
+      ]
+    },
+    {
+      "id": "deus-ex-invisible-war-devs-had-to-sacrifice-huge-gigantic-le",
+      "titre": "Deus Ex: Invisible War devs had to sacrifice 'huge, gigantic levels' just like the first game's when they realised how limited console tech was",
+      "url": "https://www.pcgamer.com/games/sim/deus-ex-invisible-war-devs-had-to-sacrifice-huge-gigantic-levels-just-like-the-first-games-when-they-realised-how-limited-console-tech-was/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 9.2,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/sim/deus-ex-invisible-war-devs-had-to-sacrifice-huge-gigantic-levels-just-like-the-first-games-when-they-realised-how-limited-console-tech-was/",
+          "titre": "Deus Ex: Invisible War devs had to sacrifice 'huge, gigantic levels' just like the first game's when they realised how limited console tech was"
+        }
+      ]
+    },
+    {
+      "id": "tiny-glade-inspired-cozy-building-games-are-on-the-rise-judg",
+      "titre": "Tiny Glade-inspired cozy building games are on the rise, judging by this year's Wholesome Snack",
+      "url": "https://www.pcgamer.com/games/life-sim/tiny-glade-inspired-cozy-building-games-are-on-the-rise-judging-by-this-years-wholesome-snack/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 9.6,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/life-sim/tiny-glade-inspired-cozy-building-games-are-on-the-rise-judging-by-this-years-wholesome-snack/",
+          "titre": "Tiny Glade-inspired cozy building games are on the rise, judging by this year's Wholesome Snack"
+        }
+      ]
+    },
+    {
+      "id": "beloved-power-rangers-ps4-fighter-suddenly-delisted-going-of",
+      "titre": "Beloved Power Rangers PS4 Fighter Suddenly Delisted, Going Offline",
+      "url": "https://www.pushsquare.com/news/2026/12/beloved-power-rangers-ps4-fighter-suddenly-delisted-going-offline",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 10.2,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/beloved-power-rangers-ps4-fighter-suddenly-delisted-going-offline",
+          "titre": "Beloved Power Rangers PS4 Fighter Suddenly Delisted, Going Offline"
         }
       ]
     },
@@ -647,7 +611,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.3,
+      "heures": 11.2,
       "chaleur": 4,
       "liens": [
         {
@@ -665,7 +629,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 4.8,
+      "heures": 11.7,
       "chaleur": 4,
       "liens": [
         {
@@ -683,8 +647,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.5,
-      "chaleur": 4,
+      "heures": 13.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -701,31 +665,13 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 8.3,
-      "chaleur": 4,
+      "heures": 15.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/thousand-hells-is-this-years-most-charming-storyteller-with-a-bottomless-bag-of-twists",
           "titre": "Thousand Hells is this year's most charming storyteller, with a bottomless bag of twists"
-        }
-      ]
-    },
-    {
-      "id": "guide-these-20-ps5-games-are-coming-out-next-week-7-13th-dec",
-      "titre": "Guide: These 20+ PS5 Games Are Coming Out Next Week (7-13th December)",
-      "url": "https://www.pushsquare.com/guides/these-20plus-ps5-games-are-coming-out-next-week-7-13th-december",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 8.3,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/guides/these-20plus-ps5-games-are-coming-out-next-week-7-13th-december",
-          "titre": "Guide: These 20+ PS5 Games Are Coming Out Next Week (7-13th December)"
         }
       ]
     },
@@ -737,8 +683,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 8.7,
-      "chaleur": 4,
+      "heures": 15.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -755,7 +701,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 12.3,
+      "heures": 19.2,
       "chaleur": 3,
       "liens": [
         {
@@ -773,7 +719,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 19.1,
+      "heures": 25.9,
       "chaleur": 3,
       "liens": [
         {
@@ -791,7 +737,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 19.6,
+      "heures": 26.4,
       "chaleur": 3,
       "liens": [
         {
@@ -809,7 +755,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 19.7,
+      "heures": 26.5,
       "chaleur": 3,
       "liens": [
         {
@@ -827,7 +773,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 19.8,
+      "heures": 26.7,
       "chaleur": 3,
       "liens": [
         {
@@ -845,67 +791,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 20.7,
+      "heures": 27.5,
       "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
           "titre": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years"
-        }
-      ]
-    },
-    {
-      "id": "darktide-s-design-director-was-really-scared-about-adding-a",
-      "titre": "Darktide's design director was 'really scared' about adding a Meltagun, but it's now his 'favorite weapon we've ever made'",
-      "url": "https://www.pcgamer.com/games/fps/darktides-design-director-was-really-scared-about-adding-a-meltagun-but-its-now-his-favorite-weapon-weve-ever-made/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 25.3,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/darktides-design-director-was-really-scared-about-adding-a-meltagun-but-its-now-his-favorite-weapon-weve-ever-made/",
-          "titre": "Darktide's design director was 'really scared' about adding a Meltagun, but it's now his 'favorite weapon we've ever made'"
-        }
-      ]
-    },
-    {
-      "id": "darktide-s-new-sisters-of-battle-class-can-whip-teammates-to",
-      "titre": "Darktide's new Sisters of Battle class can whip teammates to make them fight harder: 'This is lifted straight from the tabletop game'",
-      "url": "https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 25.3,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/",
-          "titre": "Darktide's new Sisters of Battle class can whip teammates to make them fight harder: 'This is lifted straight from the tabletop game'"
-        }
-      ]
-    },
-    {
-      "id": "north-shore-is-a-skating-exploration-game-that-blends-the-wo",
-      "titre": "North Shore is a 'skating exploration game' that blends the wonder of childhood with the gothic horror of 19th century Canadian winters",
-      "url": "https://www.pcgamer.com/games/action/north-shore-is-a-skating-exploration-game-that-blends-the-wonder-of-childhood-with-the-gothic-horror-of-19th-century-canadian-winters/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 25.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/north-shore-is-a-skating-exploration-game-that-blends-the-wonder-of-childhood-with-the-gothic-horror-of-19th-century-canadian-winters/",
-          "titre": "North Shore is a 'skating exploration game' that blends the wonder of childhood with the gothic horror of 19th century Canadian winters"
         }
       ]
     },
@@ -917,7 +809,7 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 26.2,
+      "heures": 33.0,
       "chaleur": 3,
       "liens": [
         {
@@ -935,7 +827,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 26.3,
+      "heures": 33.2,
       "chaleur": 3,
       "liens": [
         {
@@ -953,31 +845,13 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 26.4,
+      "heures": 33.2,
       "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush",
           "titre": "A Marvel's Wolverine update expands the game's combat, adds permadeath, introduces a beefy boss rush trial, and much more"
-        }
-      ]
-    },
-    {
-      "id": "triggerkey-is-an-odd-yet-original-way-to-make-your-mechanica",
-      "titre": "TriggerKey is an odd yet original way to make your mechanical keyboard faster",
-      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/triggerkey-is-an-odd-yet-original-way-to-make-your-mechanical-keyboard-faster/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 26.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/gaming-keyboards/triggerkey-is-an-odd-yet-original-way-to-make-your-mechanical-keyboard-faster/",
-          "titre": "TriggerKey is an odd yet original way to make your mechanical keyboard faster"
         }
       ]
     },
@@ -989,7 +863,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 27.3,
+      "heures": 34.1,
       "chaleur": 3,
       "liens": [
         {
@@ -1007,7 +881,7 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 27.3,
+      "heures": 34.2,
       "chaleur": 3,
       "liens": [
         {
@@ -1025,7 +899,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 27.3,
+      "heures": 34.2,
       "chaleur": 3,
       "liens": [
         {
@@ -1043,7 +917,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 27.4,
+      "heures": 34.3,
       "chaleur": 3,
       "liens": [
         {
@@ -1061,7 +935,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 28.3,
+      "heures": 35.2,
       "chaleur": 3,
       "liens": [
         {
@@ -1072,74 +946,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "fanatical-s-build-your-own-mega-bento-bundle-lets-you-pick-u",
-      "titre": "Fanatical’s Build Your Own Mega Bento Bundle lets you pick up to 30 anime-inspired games for as low as $0.95 each",
-      "url": "https://www.videogameschronicle.com/news/fanaticals-build-your-own-mega-bento-bundle-lets-you-pick-up-to-30-anime-inspired-games-for-as-low-as-0-95-each/",
+      "id": "45-of-uk-children-spend-money-on-loot-boxes-according-to-gov",
+      "titre": "45% of UK children spend money on loot boxes according to government research; four-point plan implemented to strengthen safeguards",
+      "url": "https://www.gamesindustry.biz/45-of-uk-children-spend-money-on-loot-boxes-according-to-government-research-four-point-plan-implemented-to-strengthen-safeguards",
       "sources": [
-        "VGC"
+        "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 29.5,
+      "heures": 36.0,
       "chaleur": 3,
       "liens": [
         {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/fanaticals-build-your-own-mega-bento-bundle-lets-you-pick-up-to-30-anime-inspired-games-for-as-low-as-0-95-each/",
-          "titre": "Fanatical’s Build Your Own Mega Bento Bundle lets you pick up to 30 anime-inspired games for as low as $0.95 each"
-        }
-      ]
-    },
-    {
-      "id": "how-a-keen-ear-helped-save-thief-the-dark-project-remastered",
-      "titre": "How a \"keen ear\" helped save Thief: The Dark Project Remastered from a potential copyright showdown with Silent Hill",
-      "url": "https://www.rockpapershotgun.com/how-a-keen-ear-helped-save-thief-the-dark-project-remastered-from-a-potential-copyright-showdown-with-silent-hill",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 30.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/how-a-keen-ear-helped-save-thief-the-dark-project-remastered-from-a-potential-copyright-showdown-with-silent-hill",
-          "titre": "How a \"keen ear\" helped save Thief: The Dark Project Remastered from a potential copyright showdown with Silent Hill"
-        }
-      ]
-    },
-    {
-      "id": "dressmaker-review",
-      "titre": "Dressmaker review",
-      "url": "https://www.eurogamer.net/dressmaker-review",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 30.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/dressmaker-review",
-          "titre": "Dressmaker review"
-        }
-      ]
-    },
-    {
-      "id": "podcast-the-game-informer-vault-belongs-in-a-museum",
-      "titre": "Podcast: The Game Informer vault belongs in a museum",
-      "url": "https://www.videogameschronicle.com/blog/podcast/podcast-the-game-informer-vault-belongs-in-a-museum/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 30.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/blog/podcast/podcast-the-game-informer-vault-belongs-in-a-museum/",
-          "titre": "Podcast: The Game Informer vault belongs in a museum"
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/45-of-uk-children-spend-money-on-loot-boxes-according-to-government-research-four-point-plan-implemented-to-strengthen-safeguards",
+          "titre": "45% of UK children spend money on loot boxes according to government research; four-point plan implemented to strengthen safeguards"
         }
       ]
     }
