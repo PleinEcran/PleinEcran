@@ -1,8 +1,44 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "06/12/2026 à 21h46",
+  "collecte": "07/12/2026 à 03h20",
   "seuil": 14,
   "sujets": [
+    {
+      "id": "gta-6-close-surveillance-walkthrough",
+      "titre": "GTA 6 Close Surveillance walkthrough",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-close-surveillance-walkthrough/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 1.9,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-close-surveillance-walkthrough/",
+          "titre": "GTA 6 Close Surveillance walkthrough"
+        }
+      ]
+    },
+    {
+      "id": "gta-6-headliners-walkthrough-pick-the-best-vip-table-guests",
+      "titre": "GTA 6 Headliners walkthrough: Pick the best VIP table guests",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-headliners-walkthrough-pick-the-best-vip-table-guests/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 3.2,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-headliners-walkthrough-pick-the-best-vip-table-guests/",
+          "titre": "GTA 6 Headliners walkthrough: Pick the best VIP table guests"
+        }
+      ]
+    },
     {
       "id": "gta-6-gave-steam-a-weaker-november-than-the-previous-year-fo",
       "titre": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
@@ -11,31 +47,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 2.1,
-      "chaleur": 11,
+      "heures": 7.7,
+      "chaleur": 9,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
           "titre": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026"
-        }
-      ]
-    },
-    {
-      "id": "gta-6-child-s-play-mission-walkthrough-how-to-rescue-rafa-an",
-      "titre": "GTA 6 Child’s Play mission walkthrough: How to rescue Rafa and deal with Gustavo",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-childs-play-walkthrough/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 1.7,
-      "chaleur": 9,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/guide/gta-6-childs-play-walkthrough/",
-          "titre": "GTA 6 Child’s Play mission walkthrough: How to rescue Rafa and deal with Gustavo"
         }
       ]
     },
@@ -47,8 +65,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 1.7,
-      "chaleur": 9,
+      "heures": 7.3,
+      "chaleur": 7,
       "liens": [
         {
           "source": "VGC",
@@ -65,8 +83,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 3.3,
-      "chaleur": 9,
+      "heures": 8.9,
+      "chaleur": 7,
       "liens": [
         {
           "source": "PC Gamer",
@@ -76,26 +94,38 @@ const VEILLE = {
       ]
     },
     {
-      "id": "widow-s-bay-actor-stephen-root-says-he-recorded-15-000-lines",
-      "titre": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/",
+      "id": "co-op-card-game-arkham-horror-is-getting-a-digital-edition-t",
+      "titre": "Co-op card game Arkham Horror is getting a digital edition that 'fully implements the award-winning tabletop game, card for card and ruling for ruling'",
+      "url": "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/",
       "sources": [
-        "PC Gamer",
-        "Push Square"
+        "PC Gamer"
       ],
-      "reprises": 2,
-      "heures": 10.1,
-      "chaleur": 9,
+      "reprises": 1,
+      "heures": 1.6,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/",
-          "titre": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'"
-        },
+          "url": "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/",
+          "titre": "Co-op card game Arkham Horror is getting a digital edition that 'fully implements the award-winning tabletop game, card for card and ruling for ruling'"
+        }
+      ]
+    },
+    {
+      "id": "geoff-keighley-focuses-on-family-and-love-with-his-annual-th",
+      "titre": "Geoff Keighley Focuses on 'Family and Love' with His Annual The Game Awards Hype Trailer",
+      "url": "https://www.pushsquare.com/news/2026/12/geoff-keighley-focuses-on-family-and-love-with-his-annual-the-game-awards-hype-trailer",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 2.8,
+      "chaleur": 6,
+      "liens": [
         {
           "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-month-grand-theft-auto-6-november-2026",
-          "titre": "Game of the Month: Grand Theft Auto 6 (November 2026)"
+          "url": "https://www.pushsquare.com/news/2026/12/geoff-keighley-focuses-on-family-and-love-with-his-annual-the-game-awards-hype-trailer",
+          "titre": "Geoff Keighley Focuses on 'Family and Love' with His Annual The Game Awards Hype Trailer"
         }
       ]
     },
@@ -108,8 +138,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 7.3,
-      "chaleur": 7,
+      "heures": 12.8,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Push Square",
@@ -131,8 +161,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 9.5,
-      "chaleur": 7,
+      "heures": 15.1,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Eurogamer",
@@ -142,74 +172,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "who-s-aller-is-a-y2k-furry-take-on-the-creature-collector-th",
-      "titre": "Who's Aller is a Y2K, furry take on the creature collector that takes an Into the Breach shaped hammer to Pokemon's turn-based combat",
-      "url": "https://www.rockpapershotgun.com/whos-aller-is-a-y2k-furry-take-on-the-creature-collector-that-takes-an-into-the-breach-shaped-hammer-to-pokemons-turn-based-combat",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 0.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/whos-aller-is-a-y2k-furry-take-on-the-creature-collector-that-takes-an-into-the-breach-shaped-hammer-to-pokemons-turn-based-combat",
-          "titre": "Who's Aller is a Y2K, furry take on the creature collector that takes an Into the Breach shaped hammer to Pokemon's turn-based combat"
-        }
-      ]
-    },
-    {
-      "id": "playerunknown-productions-are-seemingly-no-more-having-filed",
-      "titre": "PlayerUnknown Productions are seemingly no more, having filed for bankruptcy mere months after ending development on Prologue: Go Wayback",
-      "url": "https://www.rockpapershotgun.com/playerunknown-productions-are-seemingly-no-more-having-filed-for-bankruptcy-mere-months-after-ending-development-on-prologue-go-wayback",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 2.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/playerunknown-productions-are-seemingly-no-more-having-filed-for-bankruptcy-mere-months-after-ending-development-on-prologue-go-wayback",
-          "titre": "PlayerUnknown Productions are seemingly no more, having filed for bankruptcy mere months after ending development on Prologue: Go Wayback"
-        }
-      ]
-    },
-    {
-      "id": "forager-kingdoms-is-an-incremental-city-building-take-on-the",
-      "titre": "Forager: Kingdoms is an incremental city-building take on the survival idle original that has echoes of Farmville, of all games",
-      "url": "https://www.rockpapershotgun.com/forager-kingdoms-is-an-incremental-city-building-take-on-the-survival-idle-original-that-has-echoes-of-farmville-of-all-games",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 3.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/forager-kingdoms-is-an-incremental-city-building-take-on-the-survival-idle-original-that-has-echoes-of-farmville-of-all-games",
-          "titre": "Forager: Kingdoms is an incremental city-building take on the survival idle original that has echoes of Farmville, of all games"
-        }
-      ]
-    },
-    {
-      "id": "what-s-your-go-to-cosy-gaming-soundtrack-for-the-winter-mont",
-      "titre": "What's your go-to cosy gaming soundtrack for the winter months?",
-      "url": "https://www.pcgamer.com/games/whats-your-go-to-cosy-gaming-soundtrack-for-the-winter-months/",
+      "id": "widow-s-bay-actor-stephen-root-says-he-recorded-15-000-lines",
+      "titre": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/",
       "sources": [
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 3.8,
-      "chaleur": 6,
+      "heures": 15.7,
+      "chaleur": 5,
       "liens": [
         {
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/whats-your-go-to-cosy-gaming-soundtrack-for-the-winter-months/",
-          "titre": "What's your go-to cosy gaming soundtrack for the winter months?"
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/",
+          "titre": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'"
         }
       ]
     },
@@ -221,7 +197,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 21.3,
+      "heures": 26.8,
       "chaleur": 5,
       "liens": [
         {
@@ -239,13 +215,121 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 29.8,
+      "heures": 35.3,
       "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/features/poll-a-question-for-zelda-ocarina-of-time-newbies-who-have-now-finished-the-game",
           "titre": "Poll: A Question For Zelda: Ocarina Of Time Newbies Who Have Now Finished The Game"
+        }
+      ]
+    },
+    {
+      "id": "bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-a",
+      "titre": "Bethesda flew an Elder Scrolls fan with cancer out to play an early Sentinel build: 'Every question I asked about what I wanted, was already planned to be in it or in it'",
+      "url": "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 4.0,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/",
+          "titre": "Bethesda flew an Elder Scrolls fan with cancer out to play an early Sentinel build: 'Every question I asked about what I wanted, was already planned to be in it or in it'"
+        }
+      ]
+    },
+    {
+      "id": "skarven-is-a-danish-folkloric-take-on-the-turn-of-the-millen",
+      "titre": "Skarven is a Danish folkloric take on the turn of the millenium and Half-Life filled with nightmarish plant and giant, key-wielding horse men",
+      "url": "https://www.rockpapershotgun.com/skarven-is-a-danish-folkloric-take-on-the-turn-of-the-millenium-and-half-life-filled-with-nightmarish-plant-and-giant-key-wielding-horse-men",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 4.4,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/skarven-is-a-danish-folkloric-take-on-the-turn-of-the-millenium-and-half-life-filled-with-nightmarish-plant-and-giant-key-wielding-horse-men",
+          "titre": "Skarven is a Danish folkloric take on the turn of the millenium and Half-Life filled with nightmarish plant and giant, key-wielding horse men"
+        }
+      ]
+    },
+    {
+      "id": "who-s-aller-is-a-y2k-furry-take-on-the-creature-collector-th",
+      "titre": "Who's Aller is a Y2K, furry take on the creature collector that takes an Into the Breach shaped hammer to Pokemon's turn-based combat",
+      "url": "https://www.rockpapershotgun.com/whos-aller-is-a-y2k-furry-take-on-the-creature-collector-that-takes-an-into-the-breach-shaped-hammer-to-pokemons-turn-based-combat",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 5.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/whos-aller-is-a-y2k-furry-take-on-the-creature-collector-that-takes-an-into-the-breach-shaped-hammer-to-pokemons-turn-based-combat",
+          "titre": "Who's Aller is a Y2K, furry take on the creature collector that takes an Into the Breach shaped hammer to Pokemon's turn-based combat"
+        }
+      ]
+    },
+    {
+      "id": "playerunknown-productions-are-seemingly-no-more-having-filed",
+      "titre": "PlayerUnknown Productions are seemingly no more, having filed for bankruptcy mere months after ending development on Prologue: Go Wayback",
+      "url": "https://www.rockpapershotgun.com/playerunknown-productions-are-seemingly-no-more-having-filed-for-bankruptcy-mere-months-after-ending-development-on-prologue-go-wayback",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 8.5,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/playerunknown-productions-are-seemingly-no-more-having-filed-for-bankruptcy-mere-months-after-ending-development-on-prologue-go-wayback",
+          "titre": "PlayerUnknown Productions are seemingly no more, having filed for bankruptcy mere months after ending development on Prologue: Go Wayback"
+        }
+      ]
+    },
+    {
+      "id": "forager-kingdoms-is-an-incremental-city-building-take-on-the",
+      "titre": "Forager: Kingdoms is an incremental city-building take on the survival idle original that has echoes of Farmville, of all games",
+      "url": "https://www.rockpapershotgun.com/forager-kingdoms-is-an-incremental-city-building-take-on-the-survival-idle-original-that-has-echoes-of-farmville-of-all-games",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 9.2,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/forager-kingdoms-is-an-incremental-city-building-take-on-the-survival-idle-original-that-has-echoes-of-farmville-of-all-games",
+          "titre": "Forager: Kingdoms is an incremental city-building take on the survival idle original that has echoes of Farmville, of all games"
+        }
+      ]
+    },
+    {
+      "id": "what-s-your-go-to-cosy-gaming-soundtrack-for-the-winter-mont",
+      "titre": "What's your go-to cosy gaming soundtrack for the winter months?",
+      "url": "https://www.pcgamer.com/games/whats-your-go-to-cosy-gaming-soundtrack-for-the-winter-months/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 9.3,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/whats-your-go-to-cosy-gaming-soundtrack-for-the-winter-months/",
+          "titre": "What's your go-to cosy gaming soundtrack for the winter months?"
         }
       ]
     },
@@ -257,7 +341,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 4.8,
+      "heures": 10.3,
       "chaleur": 4,
       "liens": [
         {
@@ -275,7 +359,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.8,
+      "heures": 10.3,
       "chaleur": 4,
       "liens": [
         {
@@ -293,7 +377,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.8,
+      "heures": 11.3,
       "chaleur": 4,
       "liens": [
         {
@@ -311,8 +395,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.7,
-      "chaleur": 4,
+      "heures": 12.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -329,8 +413,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.8,
-      "chaleur": 4,
+      "heures": 12.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -347,8 +431,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 7.8,
-      "chaleur": 4,
+      "heures": 13.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -365,8 +449,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 7.8,
-      "chaleur": 4,
+      "heures": 13.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -383,8 +467,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 8.7,
-      "chaleur": 4,
+      "heures": 14.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -401,8 +485,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 9.8,
-      "chaleur": 4,
+      "heures": 15.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -419,8 +503,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 11.8,
-      "chaleur": 4,
+      "heures": 17.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -437,8 +521,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 11.8,
-      "chaleur": 4,
+      "heures": 17.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -455,7 +539,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 16.3,
+      "heures": 21.8,
       "chaleur": 3,
       "liens": [
         {
@@ -473,7 +557,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 19.1,
+      "heures": 24.7,
       "chaleur": 3,
       "liens": [
         {
@@ -491,7 +575,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 20.3,
+      "heures": 25.8,
       "chaleur": 3,
       "liens": [
         {
@@ -509,7 +593,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 20.8,
+      "heures": 26.3,
       "chaleur": 3,
       "liens": [
         {
@@ -527,7 +611,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 21.5,
+      "heures": 27.1,
       "chaleur": 3,
       "liens": [
         {
@@ -545,7 +629,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 24.7,
+      "heures": 30.3,
       "chaleur": 3,
       "liens": [
         {
@@ -563,7 +647,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 25.0,
+      "heures": 30.6,
       "chaleur": 3,
       "liens": [
         {
@@ -581,49 +665,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 26.0,
+      "heures": 31.6,
       "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/gran-turismo-7s-free-ps5-update-adds-family-mode-for-parents",
           "titre": "Gran Turismo 7's Free PS5 Update Adds Family Mode for Parents"
-        }
-      ]
-    },
-    {
-      "id": "wow-forever-s-profession-overhaul-needs-a-lot-more-care-befo",
-      "titre": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 27.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/",
-          "titre": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised"
-        }
-      ]
-    },
-    {
-      "id": "deus-ex-invisible-war-devs-had-to-sacrifice-huge-gigantic-le",
-      "titre": "Deus Ex: Invisible War devs had to sacrifice 'huge, gigantic levels' just like the first game's when they realised how limited console tech was",
-      "url": "https://www.pcgamer.com/games/sim/deus-ex-invisible-war-devs-had-to-sacrifice-huge-gigantic-levels-just-like-the-first-games-when-they-realised-how-limited-console-tech-was/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 27.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/sim/deus-ex-invisible-war-devs-had-to-sacrifice-huge-gigantic-levels-just-like-the-first-games-when-they-realised-how-limited-console-tech-was/",
-          "titre": "Deus Ex: Invisible War devs had to sacrifice 'huge, gigantic levels' just like the first game's when they realised how limited console tech was"
         }
       ]
     },
@@ -635,7 +683,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 28.8,
+      "heures": 34.3,
       "chaleur": 3,
       "liens": [
         {
@@ -653,67 +701,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 30.3,
+      "heures": 35.8,
       "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/ken-levines-long-awaited-judas-looking-like-a-lock-for-the-game-awards",
           "titre": "Ken Levine's Long-Awaited Judas Looking Like a Lock for The Game Awards"
-        }
-      ]
-    },
-    {
-      "id": "thousand-hells-is-this-year-s-most-charming-storyteller-with",
-      "titre": "Thousand Hells is this year's most charming storyteller, with a bottomless bag of twists",
-      "url": "https://www.rockpapershotgun.com/thousand-hells-is-this-years-most-charming-storyteller-with-a-bottomless-bag-of-twists",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 33.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/thousand-hells-is-this-years-most-charming-storyteller-with-a-bottomless-bag-of-twists",
-          "titre": "Thousand Hells is this year's most charming storyteller, with a bottomless bag of twists"
-        }
-      ]
-    },
-    {
-      "id": "from-umurangi-generation-to-penguin-colony-the-small-indigen",
-      "titre": "From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues",
-      "url": "https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 34.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview",
-          "titre": "From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues"
-        }
-      ]
-    },
-    {
-      "id": "talking-point-what-are-you-playing-this-weekend-5th-december",
-      "titre": "Talking Point: What Are You Playing This Weekend? (5th December)",
-      "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-5th-december",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 35.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-5th-december",
-          "titre": "Talking Point: What Are You Playing This Weekend? (5th December)"
         }
       ]
     }
