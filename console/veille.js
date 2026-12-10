@@ -1,59 +1,107 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "09/12/2026 à 20h38",
+  "collecte": "10/12/2026 à 10h19",
   "seuil": 14,
   "sujets": [
     {
-      "id": "how-to-get-the-pegassi-toros-in-gta-6",
-      "titre": "How to get the Pegassi Toros in GTA 6",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-toros-location/",
+      "id": "guide-what-time-is-the-game-awards-2026",
+      "titre": "Guide: What Time Is The Game Awards 2026?",
+      "url": "https://www.pushsquare.com/guides/what-time-is-the-game-awards-2026",
       "sources": [
-        "Eurogamer",
-        "PC Gamer"
-      ],
-      "reprises": 2,
-      "heures": 1.0,
-      "chaleur": 12,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-toros-location/",
-          "titre": "How to get the Pegassi Toros in GTA 6"
-        },
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/big-gta-6-interview-rockstar-games-rob-nelson",
-          "titre": "The big GTA 6 interview: how Rockstar Games made a modern classic"
-        }
-      ]
-    },
-    {
-      "id": "here-s-everything-announced-in-december-s-big-day-of-the-dev",
-      "titre": "Here's everything announced in December's big Day of the Devs showcase",
-      "url": "https://www.eurogamer.net/everything-announced-day-of-the-devs-showcase-december-2026",
-      "sources": [
-        "Eurogamer",
+        "PC Gamer",
         "Push Square",
         "VGC"
       ],
       "reprises": 3,
-      "heures": 1.9,
+      "heures": 0.1,
       "chaleur": 12,
       "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/everything-announced-day-of-the-devs-showcase-december-2026",
-          "titre": "Here's everything announced in December's big Day of the Devs showcase"
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/guides/what-time-is-the-game-awards-2026",
+          "titre": "Guide: What Time Is The Game Awards 2026?"
+        },
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026/",
+          "titre": "The Game Awards premieres live on Thursday, here's exactly when and where to watch and what to expect"
         },
         {
           "source": "VGC",
           "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-day-of-the-devs-the-game-awards-2026-edition/",
           "titre": "Here’s everything announced at Day of the Devs: The Game Awards 2026 Edition"
+        }
+      ]
+    },
+    {
+      "id": "digital-foundry-delivers-its-tech-review-for-xenoblade-chron",
+      "titre": "Digital Foundry Delivers Its Tech Review For Xenoblade Chronicles 3 On Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/12/digital-foundry-delivers-its-tech-review-for-xenoblade-chronicles-3-on-switch-2",
+      "sources": [
+        "Nintendo Life",
+        "VGC"
+      ],
+      "reprises": 2,
+      "heures": 0.6,
+      "chaleur": 12,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/digital-foundry-delivers-its-tech-review-for-xenoblade-chronicles-3-on-switch-2",
+          "titre": "Digital Foundry Delivers Its Tech Review For Xenoblade Chronicles 3 On Switch 2"
         },
         {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/9-ps-plus-extra-premium-games-for-december-2026-announced",
-          "titre": "9 PS Plus Extra, Premium Games for December 2026 Announced"
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/guide/xenoblade-chronicles-3-nintendo-switch-2-edition-new-content/",
+          "titre": "All new content in Xenoblade Chronicles 3 Nintendo Switch 2 Edition"
+        }
+      ]
+    },
+    {
+      "id": "playstation-s-game-of-the-year-winner-is-coming-to-playstati",
+      "titre": "PlayStation’s Game of the Year winner is coming to PlayStation Plus",
+      "url": "https://www.videogameschronicle.com/news/playstations-game-of-the-year-winner-is-coming-to-playstation-plus/",
+      "sources": [
+        "Eurogamer",
+        "VGC"
+      ],
+      "reprises": 2,
+      "heures": 17.8,
+      "chaleur": 10,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/playstations-game-of-the-year-winner-is-coming-to-playstation-plus/",
+          "titre": "PlayStation’s Game of the Year winner is coming to PlayStation Plus"
+        },
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away",
+          "titre": "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away"
+        }
+      ]
+    },
+    {
+      "id": "the-duskbloods-switch-2-release-has-been-rated-in-brazil",
+      "titre": "The Duskbloods Switch 2 Release Has Been Rated In Brazil",
+      "url": "https://www.nintendolife.com/news/2026/12/the-duskbloods-switch-2-release-has-been-rated-in-brazil",
+      "sources": [
+        "Nintendo Life",
+        "VGC"
+      ],
+      "reprises": 2,
+      "heures": 8.8,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/the-duskbloods-switch-2-release-has-been-rated-in-brazil",
+          "titre": "The Duskbloods Switch 2 Release Has Been Rated In Brazil"
+        },
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/an-official-twin-peaks-video-game-is-in-development-for-pc-and-consoles/",
+          "titre": "An official Twin Peaks video game is in development for PC and consoles"
         }
       ]
     },
@@ -67,8 +115,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 3,
-      "heures": 2.4,
-      "chaleur": 12,
+      "heures": 16.1,
+      "chaleur": 9,
       "liens": [
         {
           "source": "Push Square",
@@ -88,56 +136,56 @@ const VEILLE = {
       ]
     },
     {
-      "id": "south-of-midnight-is-being-adapted-into-a-tv-show-by-barack",
-      "titre": "South of Midnight is being adapted into a TV show by Barack and Michelle Obama’s production company",
-      "url": "https://www.videogameschronicle.com/news/south-of-midnight-is-being-adapted-into-a-tv-show-by-barack-and-michelle-obamas-production-company/",
+      "id": "star-wars-kotor-remake-trailer-leaks-ahead-of-the-game-award",
+      "titre": "Star Wars KOTOR remake trailer leaks ahead of The Game Awards, appears to be coming to Xbox Game Pass",
+      "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-trailer-leaks-ahead-of-the-game-awards-appears-to-be-coming-to-xbox-game-pass/",
       "sources": [
-        "Eurogamer",
-        "GamesIndustry.biz",
         "VGC"
       ],
-      "reprises": 3,
-      "heures": 8.5,
-      "chaleur": 12,
+      "reprises": 1,
+      "heures": 0.1,
+      "chaleur": 8,
       "liens": [
         {
           "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/south-of-midnight-is-being-adapted-into-a-tv-show-by-barack-and-michelle-obamas-production-company/",
-          "titre": "South of Midnight is being adapted into a TV show by Barack and Michelle Obama’s production company"
-        },
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/south-of-midnight-tv-show-obama-compulsion",
-          "titre": "Months after separating from Xbox, Compulsion announces a South of Midnight TV show, made by the Obama's production company"
-        },
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/south-of-midnight-to-be-adapted-for-tv-by-the-obamas-media-company-higher-ground-productions",
-          "titre": "South of Midnight to be adapted for TV by the Obama's media company Higher Ground Productions"
+          "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-trailer-leaks-ahead-of-the-game-awards-appears-to-be-coming-to-xbox-game-pass/",
+          "titre": "Star Wars KOTOR remake trailer leaks ahead of The Game Awards, appears to be coming to Xbox Game Pass"
         }
       ]
     },
     {
-      "id": "new-report-seemingly-reveals-nintendo-has-been-using-ndsr-on",
-      "titre": "New report seemingly reveals Nintendo has been using \"NDSR\" on the Switch 2, revealing the secret behind why its games look so good",
-      "url": "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
+      "id": "review-attack-on-titan-3-switch-2-uniquely-engaging-but-this",
+      "titre": "Review: Attack On Titan 3 (Switch 2) - Uniquely Engaging, But This Version Needs Some Serious Work",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/attack-on-titan-3",
       "sources": [
-        "Eurogamer",
         "Nintendo Life"
       ],
-      "reprises": 2,
-      "heures": 9.7,
-      "chaleur": 12,
+      "reprises": 1,
+      "heures": 1.0,
+      "chaleur": 8,
       "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
-          "titre": "New report seemingly reveals Nintendo has been using \"NDSR\" on the Switch 2, revealing the secret behind why its games look so good"
-        },
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/attack-on-titan-3",
+          "titre": "Review: Attack On Titan 3 (Switch 2) - Uniquely Engaging, But This Version Needs Some Serious Work"
+        }
+      ]
+    },
+    {
+      "id": "star-fox-switch-2-studio-reportedly-working-on-at-least-thre",
+      "titre": "Star Fox Switch 2 Studio Reportedly Working On \"At Least Three Unannounced Games\"",
+      "url": "https://www.nintendolife.com/news/2026/12/star-fox-switch-2-studio-reportedly-working-on-at-least-three-unannounced-games",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 5.4,
+      "chaleur": 8,
+      "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2",
-          "titre": "Report Sheds Light On Nintendo's 'NDSR' Upscaler For Switch 2"
+          "url": "https://www.nintendolife.com/news/2026/12/star-fox-switch-2-studio-reportedly-working-on-at-least-three-unannounced-games",
+          "titre": "Star Fox Switch 2 Studio Reportedly Working On \"At Least Three Unannounced Games\""
         }
       ]
     },
@@ -149,8 +197,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 0.3,
-      "chaleur": 11,
+      "heures": 14.0,
+      "chaleur": 8,
       "liens": [
         {
           "source": "Eurogamer",
@@ -168,8 +216,8 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 2,
-      "heures": 2.0,
-      "chaleur": 11,
+      "heures": 15.6,
+      "chaleur": 8,
       "liens": [
         {
           "source": "Game Developer",
@@ -184,98 +232,284 @@ const VEILLE = {
       ]
     },
     {
-      "id": "an-official-twin-peaks-game-has-been-announced-for-switch-2",
-      "titre": "An Official Twin Peaks Game Has Been Announced For Switch 2",
-      "url": "https://www.nintendolife.com/news/2026/12/an-official-twin-peaks-game-has-been-announced-for-switch-2",
+      "id": "new-report-seemingly-reveals-nintendo-has-been-using-ndsr-on",
+      "titre": "New report seemingly reveals Nintendo has been using \"NDSR\" on the Switch 2, revealing the secret behind why its games look so good",
+      "url": "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 23.4,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
+          "titre": "New report seemingly reveals Nintendo has been using \"NDSR\" on the Switch 2, revealing the secret behind why its games look so good"
+        }
+      ]
+    },
+    {
+      "id": "months-after-separating-from-xbox-compulsion-announces-a-sou",
+      "titre": "Months after separating from Xbox, Compulsion announces a South of Midnight TV show, made by the Obama's production company",
+      "url": "https://www.eurogamer.net/south-of-midnight-tv-show-obama-compulsion",
+      "sources": [
+        "Eurogamer",
+        "GamesIndustry.biz"
+      ],
+      "reprises": 2,
+      "heures": 23.5,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/south-of-midnight-tv-show-obama-compulsion",
+          "titre": "Months after separating from Xbox, Compulsion announces a South of Midnight TV show, made by the Obama's production company"
+        },
+        {
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/south-of-midnight-to-be-adapted-for-tv-by-the-obamas-media-company-higher-ground-productions",
+          "titre": "South of Midnight to be adapted for TV by the Obama's media company Higher Ground Productions"
+        }
+      ]
+    },
+    {
+      "id": "looks-like-injustice-3-has-leaked-right-before-the-game-awar",
+      "titre": "Looks like Injustice 3 has leaked right before The Game Awards",
+      "url": "https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards/",
+      "sources": [
+        "PC Gamer",
+        "VGC"
+      ],
+      "reprises": 2,
+      "heures": 5.3,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards/",
+          "titre": "Looks like Injustice 3 has leaked right before The Game Awards"
+        },
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/injustice-3-art-and-screenshots-appear-to-have-leaked-before-a-potential-reveal-at-the-game-awards/",
+          "titre": "Injustice 3 art and screenshots appear to have leaked before a potential reveal at The Game Awards"
+        }
+      ]
+    },
+    {
+      "id": "nintendo-switch-2-system-update-23-6-0-is-now-live-here-are",
+      "titre": "Nintendo Switch 2 System Update 23.6.0 Is Now Live, Here Are The Full Patch Notes",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-switch-2-system-update-23-6-0-is-now-live-here-are-the-full-patch-notes",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 8.2,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/nintendo-switch-2-system-update-23-6-0-is-now-live-here-are-the-full-patch-notes",
+          "titre": "Nintendo Switch 2 System Update 23.6.0 Is Now Live, Here Are The Full Patch Notes"
+        }
+      ]
+    },
+    {
+      "id": "how-to-pull-off-the-perfect-cartel-heist-in-gta-6",
+      "titre": "How to pull off the perfect Cartel Heist in GTA 6",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 9.6,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/",
+          "titre": "How to pull off the perfect Cartel Heist in GTA 6"
+        }
+      ]
+    },
+    {
+      "id": "mortal-kombat-dev-s-next-fighting-game-seemingly-revealed",
+      "titre": "Mortal Kombat Dev's Next Fighting Game Seemingly Revealed",
+      "url": "https://www.nintendolife.com/news/2026/12/mortal-kombat-devs-next-fighting-game-seemingly-revealed",
       "sources": [
         "Nintendo Life",
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 2.6,
-      "chaleur": 11,
+      "heures": 9.8,
+      "chaleur": 7,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/an-official-twin-peaks-game-has-been-announced-for-switch-2",
-          "titre": "An Official Twin Peaks Game Has Been Announced For Switch 2"
+          "url": "https://www.nintendolife.com/news/2026/12/mortal-kombat-devs-next-fighting-game-seemingly-revealed",
+          "titre": "Mortal Kombat Dev's Next Fighting Game Seemingly Revealed"
+        },
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/mortal-kombat-dev-netherrealms-next-game-leaked-ahead-of-the-game-awards",
+          "titre": "Mortal Kombat Dev NetherRealm's Next Game Leaked Ahead of The Game Awards"
+        }
+      ]
+    },
+    {
+      "id": "gta-6-s-online-multiplayer-mode-may-not-be-ready-for-a-while",
+      "titre": "GTA 6's Online Multiplayer Mode May Not Be Ready for a While",
+      "url": "https://www.pushsquare.com/news/2026/12/gta-6s-online-multiplayer-mode-may-not-be-ready-for-a-while",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 9.8,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/gta-6s-online-multiplayer-mode-may-not-be-ready-for-a-while",
+          "titre": "GTA 6's Online Multiplayer Mode May Not Be Ready for a While"
+        }
+      ]
+    },
+    {
+      "id": "after-half-a-decade-in-the-making-the-antitrust-lawsuit-agai",
+      "titre": "After half a decade in the making, the antitrust lawsuit against Valve over their alleged Steam monopoly is getting put to trial next year",
+      "url": "https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 21.8,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year",
+          "titre": "After half a decade in the making, the antitrust lawsuit against Valve over their alleged Steam monopoly is getting put to trial next year"
+        }
+      ]
+    },
+    {
+      "id": "star-wars-knights-of-the-old-republic-remake-trailer-and-scr",
+      "titre": "Star Wars: Knights of the Old Republic remake trailer and screenshots escape Geoff Keighley's tractor beam, showing off new Ebon Hawk and redesigned cast",
+      "url": "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-escape-geoff-keighleys-tractor-beam-showing-off-new-ebon-hawk-and-redesigned-cast",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 0.0,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-escape-geoff-keighleys-tractor-beam-showing-off-new-ebon-hawk-and-redesigned-cast",
+          "titre": "Star Wars: Knights of the Old Republic remake trailer and screenshots escape Geoff Keighley's tractor beam, showing off new Ebon Hawk and redesigned cast"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to",
+      "titre": "Nvidia finally launches Reflex 2 in The Finals – claims up to 74% latency reduction and hopefully more games to join soon",
+      "url": "https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 0.3,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon/",
+          "titre": "Nvidia finally launches Reflex 2 in The Finals – claims up to 74% latency reduction and hopefully more games to join soon"
+        }
+      ]
+    },
+    {
+      "id": "ubisoft-to-receive-nearly-500m-more-from-tencent-as-it-incre",
+      "titre": "Ubisoft to receive nearly $500m more from Tencent as it increases stake in subsidiary that controls Assassin's Creed, Rainbow Six and Far Cry",
+      "url": "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 0.8,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios",
+          "titre": "Ubisoft to receive nearly $500m more from Tencent as it increases stake in subsidiary that controls Assassin's Creed, Rainbow Six and Far Cry"
+        }
+      ]
+    },
+    {
+      "id": "psa-switch-game-vouchers-expire-at-the-end-of-january-2027",
+      "titre": "PSA: Switch Game Vouchers Expire At The End Of January 2027",
+      "url": "https://www.nintendolife.com/news/2026/12/psa-switch-game-vouchers-expire-at-the-end-of-january-2027",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 7.2,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/psa-switch-game-vouchers-expire-at-the-end-of-january-2027",
+          "titre": "PSA: Switch Game Vouchers Expire At The End Of January 2027"
+        }
+      ]
+    },
+    {
+      "id": "lucasfilm-games-veteran-hal-barwood-has-died",
+      "titre": "Lucasfilm Games veteran Hal Barwood has died",
+      "url": "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/",
+      "sources": [
+        "Game Developer",
+        "PC Gamer"
+      ],
+      "reprises": 2,
+      "heures": 12.4,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/",
+          "titre": "Lucasfilm Games veteran Hal Barwood has died"
+        },
+        {
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/design/obituary-lucasarts-veteran-hal-barwood-has-passed-away-at-86",
+          "titre": "Obituary: LucasArts veteran Hal Barwood has passed away at 86"
+        }
+      ]
+    },
+    {
+      "id": "the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s",
+      "titre": "The Twin Peaks videogame is set in the '90s and it looks '90s as heck",
+      "url": "https://www.pcgamer.com/games/adventure/the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s-as-heck/",
+      "sources": [
+        "PC Gamer",
+        "Push Square"
+      ],
+      "reprises": 2,
+      "heures": 16.4,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/adventure/the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s-as-heck/",
+          "titre": "The Twin Peaks videogame is set in the '90s and it looks '90s as heck"
         },
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/twin-peaks-is-getting-an-official-game-and-it-looks-like-a-long-lost-ps1-tie-in",
           "titre": "Twin Peaks Is Getting an Official Game, and It Looks Like a Long Lost PS1 Tie-In"
-        }
-      ]
-    },
-    {
-      "id": "rumour-yet-more-evidence-of-persona-6-s-imminent-reveal-appe",
-      "titre": "Rumour: Yet More Evidence of Persona 6's Imminent Reveal Appears",
-      "url": "https://www.pushsquare.com/news/2026/12/rumour-yet-more-evidence-of-persona-6s-imminent-reveal-appears",
-      "sources": [
-        "Eurogamer",
-        "Push Square"
-      ],
-      "reprises": 2,
-      "heures": 3.1,
-      "chaleur": 11,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/rumour-yet-more-evidence-of-persona-6s-imminent-reveal-appears",
-          "titre": "Rumour: Yet More Evidence of Persona 6's Imminent Reveal Appears"
-        },
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak",
-          "titre": "Back 4 Blood 2 appears to be real as evidence of a presumably imminent Steam closed beta appears"
-        }
-      ]
-    },
-    {
-      "id": "playstation-s-game-of-the-year-winner-is-coming-to-playstati",
-      "titre": "PlayStation’s Game of the Year winner is coming to PlayStation Plus",
-      "url": "https://www.videogameschronicle.com/news/playstations-game-of-the-year-winner-is-coming-to-playstation-plus/",
-      "sources": [
-        "Eurogamer",
-        "VGC"
-      ],
-      "reprises": 2,
-      "heures": 4.1,
-      "chaleur": 11,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/playstations-game-of-the-year-winner-is-coming-to-playstation-plus/",
-          "titre": "PlayStation’s Game of the Year winner is coming to PlayStation Plus"
-        },
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away",
-          "titre": "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away"
-        }
-      ]
-    },
-    {
-      "id": "twin-peaks-is-getting-a-video-game-adaptation-inspired-by-di",
-      "titre": "Twin Peaks is getting a video game adaptation inspired by Dino Crisis and Resident Evil",
-      "url": "https://www.eurogamer.net/twin-peaks-the-game-announced",
-      "sources": [
-        "Eurogamer",
-        "VGC"
-      ],
-      "reprises": 2,
-      "heures": 1.4,
-      "chaleur": 9,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/twin-peaks-the-game-announced",
-          "titre": "Twin Peaks is getting a video game adaptation inspired by Dino Crisis and Resident Evil"
-        },
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/an-official-twin-peaks-video-game-is-in-development-for-pc-and-consoles/",
-          "titre": "An official Twin Peaks video game is in development for PC and consoles"
         }
       ]
     },
@@ -287,8 +521,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 3.1,
-      "chaleur": 9,
+      "heures": 16.8,
+      "chaleur": 6,
       "liens": [
         {
           "source": "VGC",
@@ -305,8 +539,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 3.4,
-      "chaleur": 9,
+      "heures": 17.1,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
@@ -317,55 +551,19 @@ const VEILLE = {
     },
     {
       "id": "gta-6-catch-me-if-you-can-trophy-and-achievement-guide",
-      "titre": "GTA 6 Catch Me If You Can trophy and achievement guide",
+      "titre": "GTA 6: Catch Me If You Can trophy and achievement guide",
       "url": "https://www.videogameschronicle.com/guide/gta-6-catch-me-if-you-can-trophy-achievement-guide/",
       "sources": [
         "VGC"
       ],
       "reprises": 1,
-      "heures": 4.0,
-      "chaleur": 9,
+      "heures": 17.7,
+      "chaleur": 6,
       "liens": [
         {
           "source": "VGC",
           "url": "https://www.videogameschronicle.com/guide/gta-6-catch-me-if-you-can-trophy-achievement-guide/",
-          "titre": "GTA 6 Catch Me If You Can trophy and achievement guide"
-        }
-      ]
-    },
-    {
-      "id": "bethesda-sanctioned-fallout-game-about-finding-cats-launches",
-      "titre": "Bethesda-sanctioned Fallout game about finding cats launches on Steam, unforgivably isn't called Fallout: Mew Vegas",
-      "url": "https://www.rockpapershotgun.com/bethesda-sanctioned-fallout-game-about-finding-cats-launches-on-steam-unforgivably-isnt-called-fallout-mew-vegas-1",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 3.1,
-      "chaleur": 8,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/bethesda-sanctioned-fallout-game-about-finding-cats-launches-on-steam-unforgivably-isnt-called-fallout-mew-vegas-1",
-          "titre": "Bethesda-sanctioned Fallout game about finding cats launches on Steam, unforgivably isn't called Fallout: Mew Vegas"
-        }
-      ]
-    },
-    {
-      "id": "after-half-a-decade-in-the-making-the-antitrust-lawsuit-agai",
-      "titre": "After half a decade in the making, the antitrust lawsuit against Valve over their alleged Steam monopoly is getting put to trial next year",
-      "url": "https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 8.1,
-      "chaleur": 8,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year",
-          "titre": "After half a decade in the making, the antitrust lawsuit against Valve over their alleged Steam monopoly is getting put to trial next year"
+          "titre": "GTA 6: Catch Me If You Can trophy and achievement guide"
         }
       ]
     },
@@ -378,8 +576,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 5.1,
-      "chaleur": 7,
+      "heures": 18.8,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Push Square",
@@ -394,68 +592,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "injustice-3-art-and-screenshots-appear-to-have-leaked-before",
-      "titre": "Injustice 3 art and screenshots appear to have leaked before a potential reveal at The Game Awards",
-      "url": "https://www.videogameschronicle.com/news/injustice-3-art-and-screenshots-appear-to-have-leaked-before-a-potential-reveal-at-the-game-awards/",
+      "id": "the-big-gta-6-interview-how-rockstar-games-made-a-modern-cla",
+      "titre": "The big GTA 6 interview: how Rockstar Games made a modern classic",
+      "url": "https://www.eurogamer.net/big-gta-6-interview-rockstar-games-rob-nelson",
       "sources": [
-        "Eurogamer",
-        "VGC"
-      ],
-      "reprises": 2,
-      "heures": 7.7,
-      "chaleur": 7,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/injustice-3-art-and-screenshots-appear-to-have-leaked-before-a-potential-reveal-at-the-game-awards/",
-          "titre": "Injustice 3 art and screenshots appear to have leaked before a potential reveal at The Game Awards"
-        },
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr",
-          "titre": "Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal"
-        }
-      ]
-    },
-    {
-      "id": "all-new-content-in-xenoblade-chronicles-3-nintendo-switch-2",
-      "titre": "All new content in Xenoblade Chronicles 3 Nintendo Switch 2 Edition",
-      "url": "https://www.videogameschronicle.com/guide/xenoblade-chronicles-3-nintendo-switch-2-edition-new-content/",
-      "sources": [
-        "VGC"
+        "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 8.4,
-      "chaleur": 7,
+      "heures": 22.3,
+      "chaleur": 6,
       "liens": [
         {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/guide/xenoblade-chronicles-3-nintendo-switch-2-edition-new-content/",
-          "titre": "All new content in Xenoblade Chronicles 3 Nintendo Switch 2 Edition"
-        }
-      ]
-    },
-    {
-      "id": "paradox-explains-how-ai-is-used-in-development-workflows-fol",
-      "titre": "Paradox explains how AI is used in development workflows following Crusader Kings 3 DLC backlash",
-      "url": "https://www.gamesindustry.biz/paradox-explains-how-ai-is-used-in-development-workflows-following-crusader-kings-3-dlc-backlash",
-      "sources": [
-        "GamesIndustry.biz",
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 2,
-      "heures": 8.5,
-      "chaleur": 7,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/paradox-explains-how-ai-is-used-in-development-workflows-following-crusader-kings-3-dlc-backlash",
-          "titre": "Paradox explains how AI is used in development workflows following Crusader Kings 3 DLC backlash"
-        },
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/following-crusader-king-3s-ai-controversy-devs-of-several-other-paradox-games-like-stellaris-victoria-3-and-afterworld-detail-how-and-why-theyre-using-it",
-          "titre": "Following Crusader Kings 3's AI controversy, devs of several other Paradox games like Stellaris, Victoria 3 and Afterworld detail how and why they're using it"
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/big-gta-6-interview-rockstar-games-rob-nelson",
+          "titre": "The big GTA 6 interview: how Rockstar Games made a modern classic"
         }
       ]
     },
@@ -467,8 +617,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 9.1,
-      "chaleur": 7,
+      "heures": 22.8,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Eurogamer",
@@ -478,218 +628,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "heck-yeah-another-word-nerd-game-about-deduction-and-transla",
-      "titre": "Heck yeah, another word nerd game about deduction and translation has me hooked",
-      "url": "https://www.pcgamer.com/games/puzzle/heck-yeah-another-word-nerd-game-about-deduction-and-translation-has-me-hooked/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 0.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/puzzle/heck-yeah-another-word-nerd-game-about-deduction-and-translation-has-me-hooked/",
-          "titre": "Heck yeah, another word nerd game about deduction and translation has me hooked"
-        }
-      ]
-    },
-    {
-      "id": "ea-co-founder-thinks-shigeru-miyamoto-was-initially-underapp",
-      "titre": "EA Co-Founder Thinks Shigeru Miyamoto Was Initially \"Underappreciated\"",
-      "url": "https://www.nintendolife.com/news/2026/12/ea-co-founder-thinks-shigeru-miyamoto-was-initially-underappreciated",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 0.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/ea-co-founder-thinks-shigeru-miyamoto-was-initially-underappreciated",
-          "titre": "EA Co-Founder Thinks Shigeru Miyamoto Was Initially \"Underappreciated\""
-        }
-      ]
-    },
-    {
-      "id": "marvel-rivals-fans-are-convinced-the-game-s-next-hero-dracul",
-      "titre": "Marvel Rivals fans are convinced the game's next hero Dracula is an elaborate ruse to hide Doctor Doom's arrival at The Game Awards",
-      "url": "https://www.eurogamer.net/marvel-rivals-dracula-doom-game-awards",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 1.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/marvel-rivals-dracula-doom-game-awards",
-          "titre": "Marvel Rivals fans are convinced the game's next hero Dracula is an elaborate ruse to hide Doctor Doom's arrival at The Game Awards"
-        }
-      ]
-    },
-    {
-      "id": "the-makers-of-monument-valley-announce-hoot-an-owl-taxi-serv",
-      "titre": "The makers of Monument Valley announce Hoot, an \"owl taxi service\" game set in magnificent French countryside, also feat. rat-burning",
-      "url": "https://www.rockpapershotgun.com/the-makers-of-monument-valley-announce-hoot-an-owl-taxi-service-game-set-in-magnificent-french-countryside-also-feat-rat-burning",
+      "id": "bethesda-sanctioned-fallout-game-about-finding-cats-launches",
+      "titre": "Bethesda-sanctioned Fallout game about finding cats launches on Steam, unforgivably isn't called Fallout: Mew Vegas",
+      "url": "https://www.rockpapershotgun.com/bethesda-sanctioned-fallout-game-about-finding-cats-launches-on-steam-unforgivably-isnt-called-fallout-mew-vegas-1",
       "sources": [
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 1.6,
-      "chaleur": 6,
+      "heures": 16.8,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-makers-of-monument-valley-announce-hoot-an-owl-taxi-service-game-set-in-magnificent-french-countryside-also-feat-rat-burning",
-          "titre": "The makers of Monument Valley announce Hoot, an \"owl taxi service\" game set in magnificent French countryside, also feat. rat-burning"
-        }
-      ]
-    },
-    {
-      "id": "crimson-desert-dev-s-pok-mon-rival-dokev-to-get-new-gameplay",
-      "titre": "Crimson Desert Dev's Pokémon Rival DokeV to Get New Gameplay Next Week",
-      "url": "https://www.pushsquare.com/news/2026/12/crimson-desert-devs-pokemon-rival-dokev-to-get-new-gameplay-next-week",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 1.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/crimson-desert-devs-pokemon-rival-dokev-to-get-new-gameplay-next-week",
-          "titre": "Crimson Desert Dev's Pokémon Rival DokeV to Get New Gameplay Next Week"
-        }
-      ]
-    },
-    {
-      "id": "sharing-any-new-layton-puzzle-solution-is-strictly-prohibite",
-      "titre": "Sharing Any New Layton Puzzle Solution Is Strictly \"Prohibited\", Says Level-5",
-      "url": "https://www.nintendolife.com/news/2026/12/sharing-any-new-layton-puzzle-solution-is-strictly-prohibited-says-level-5",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 1.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/sharing-any-new-layton-puzzle-solution-is-strictly-prohibited-says-level-5",
-          "titre": "Sharing Any New Layton Puzzle Solution Is Strictly \"Prohibited\", Says Level-5"
-        }
-      ]
-    },
-    {
-      "id": "charles-o-rear-photographer-who-captured-windows-xp-s-iconic",
-      "titre": "Charles O'Rear, photographer who captured Windows XP's iconic 'Bliss' wallpaper, has died",
-      "url": "https://www.pcgamer.com/software/windows/charles-orear-photographer-who-captured-windows-xps-iconic-bliss-wallpaper-has-died/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 1.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/windows/charles-orear-photographer-who-captured-windows-xps-iconic-bliss-wallpaper-has-died/",
-          "titre": "Charles O'Rear, photographer who captured Windows XP's iconic 'Bliss' wallpaper, has died"
-        }
-      ]
-    },
-    {
-      "id": "hideo-kojima-s-od-locked-for-the-game-awards-but-will-it-com",
-      "titre": "Hideo Kojima's OD Locked for The Game Awards, But Will It Come to PS5?",
-      "url": "https://www.pushsquare.com/news/2026/12/hideo-kojimas-od-locked-for-the-game-awards-but-will-it-come-to-ps5",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 2.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/hideo-kojimas-od-locked-for-the-game-awards-but-will-it-come-to-ps5",
-          "titre": "Hideo Kojima's OD Locked for The Game Awards, But Will It Come to PS5?"
-        }
-      ]
-    },
-    {
-      "id": "the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s",
-      "titre": "The Twin Peaks videogame is set in the '90s and it looks '90s as heck",
-      "url": "https://www.pcgamer.com/games/adventure/the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s-as-heck/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 2.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/adventure/the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s-as-heck/",
-          "titre": "The Twin Peaks videogame is set in the '90s and it looks '90s as heck"
-        }
-      ]
-    },
-    {
-      "id": "dave-the-diver-s-godzilla-dlc-free-before-ps5-delisting",
-      "titre": "Dave the Diver's Godzilla DLC Free Before PS5 Delisting",
-      "url": "https://www.pushsquare.com/news/2026/12/dave-the-divers-godzilla-dlc-free-before-ps5-delisting",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 3.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/dave-the-divers-godzilla-dlc-free-before-ps5-delisting",
-          "titre": "Dave the Diver's Godzilla DLC Free Before PS5 Delisting"
-        }
-      ]
-    },
-    {
-      "id": "battle-net-has-collected-the-last-30-years-of-your-stats-whi",
-      "titre": "Battle Net has collected the last 30 years of your stats, which is how I found out I've pushed the payload in Overwatch 181,923 meters, the equivalent of 20.6 Mount Everests",
-      "url": "https://www.pcgamer.com/games/fps/battle-net-has-collected-the-last-30-years-of-your-stats-which-is-how-i-found-out-ive-pushed-the-payload-in-overwatch-181-923-meters-the-equivalent-of-20-6-mount-everests/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 3.5,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/battle-net-has-collected-the-last-30-years-of-your-stats-which-is-how-i-found-out-ive-pushed-the-payload-in-overwatch-181-923-meters-the-equivalent-of-20-6-mount-everests/",
-          "titre": "Battle Net has collected the last 30 years of your stats, which is how I found out I've pushed the payload in Overwatch 181,923 meters, the equivalent of 20.6 Mount Everests"
-        }
-      ]
-    },
-    {
-      "id": "a-new-free-wartales-update-brings-horse-breeding-to-the-merc",
-      "titre": "A new free Wartales update brings horse breeding to the mercenary tactics game, alongside a fresh bit of DLC filled with knights and rebellion",
-      "url": "https://www.rockpapershotgun.com/a-new-free-wartales-update-brings-horse-breeding-to-the-mercenary-tactics-game-alongside-a-fresh-bit-of-dlc-filled-with-knights-and-rebellion",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 3.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/a-new-free-wartales-update-brings-horse-breeding-to-the-mercenary-tactics-game-alongside-a-fresh-bit-of-dlc-filled-with-knights-and-rebellion",
-          "titre": "A new free Wartales update brings horse breeding to the mercenary tactics game, alongside a fresh bit of DLC filled with knights and rebellion"
+          "url": "https://www.rockpapershotgun.com/bethesda-sanctioned-fallout-game-about-finding-cats-launches-on-steam-unforgivably-isnt-called-fallout-mew-vegas-1",
+          "titre": "Bethesda-sanctioned Fallout game about finding cats launches on Steam, unforgivably isn't called Fallout: Mew Vegas"
         }
       ]
     },
@@ -701,8 +653,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.0,
-      "chaleur": 6,
+      "heures": 17.7,
+      "chaleur": 5,
       "liens": [
         {
           "source": "PC Gamer",
@@ -719,8 +671,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 4.5,
-      "chaleur": 6,
+      "heures": 18.2,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -737,8 +689,8 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 6.3,
-      "chaleur": 6,
+      "heures": 20.0,
+      "chaleur": 5,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -755,8 +707,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 9.7,
-      "chaleur": 6,
+      "heures": 23.4,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -766,128 +718,344 @@ const VEILLE = {
       ]
     },
     {
-      "id": "gta-6-missions-app-lets-you-make-quests-for-your-real-life-p",
-      "titre": "GTA 6 Missions App Lets You Make Quests for Your Real-Life Partner",
-      "url": "https://www.pushsquare.com/news/2026/12/gta-6-missions-app-lets-you-make-quests-for-your-real-life-partner",
+      "id": "guide-stage-tour-all-songs-list-full-tracklist-every-confirm",
+      "titre": "Guide: Stage Tour All Songs List - Full Tracklist, Every Confirmed Artist",
+      "url": "https://www.nintendolife.com/guides/stage-tour-all-songs-list-full-tracklist-every-confirmed-artist",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 4.3,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/guides/stage-tour-all-songs-list-full-tracklist-every-confirmed-artist",
+          "titre": "Guide: Stage Tour All Songs List - Full Tracklist, Every Confirmed Artist"
+        }
+      ]
+    },
+    {
+      "id": "when-does-silksong-sea-of-sorrow-release",
+      "titre": "When does Silksong: Sea of Sorrow release?",
+      "url": "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-release-date-launch-time/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 7.3,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-release-date-launch-time/",
+          "titre": "When does Silksong: Sea of Sorrow release?"
+        }
+      ]
+    },
+    {
+      "id": "ps5-stock-shortages-kneecap-its-sales-on-black-friday",
+      "titre": "PS5 Stock Shortages Kneecap Its Sales on Black Friday",
+      "url": "https://www.pushsquare.com/news/2026/12/ps5-stock-shortages-kneecap-its-sales-on-black-friday",
       "sources": [
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 19.6,
-      "chaleur": 6,
+      "heures": 9.3,
+      "chaleur": 4,
       "liens": [
         {
           "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/gta-6-missions-app-lets-you-make-quests-for-your-real-life-partner",
-          "titre": "GTA 6 Missions App Lets You Make Quests for Your Real-Life Partner"
+          "url": "https://www.pushsquare.com/news/2026/12/ps5-stock-shortages-kneecap-its-sales-on-black-friday",
+          "titre": "PS5 Stock Shortages Kneecap Its Sales on Black Friday"
         }
       ]
     },
     {
-      "id": "bafta-game-awards-longlist-includes-horses-mixtape-big-walk",
-      "titre": "BAFTA Game Awards longlist includes Horses, Mixtape, Big Walk and Galactic Racer alongside GTA 6 and Ocarina of Time",
-      "url": "https://www.gamesindustry.biz/bafta-game-awards-longlist-includes-horses-mixtape-big-walk-and-galactic-racer-alongside-gta-6-and-ocarina-of-time",
+      "id": "chinese-mega-company-tencent-invests-another-massive-chunk-o",
+      "titre": "Chinese Mega Company Tencent Invests Another Massive Chunk of Money in Ubisoft",
+      "url": "https://www.pushsquare.com/news/2026/12/chinese-mega-company-tencent-invests-another-massive-chunk-of-money-in-ubisoft",
       "sources": [
-        "GamesIndustry.biz"
+        "Push Square"
       ],
       "reprises": 1,
-      "heures": 27.3,
-      "chaleur": 6,
+      "heures": 10.3,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/bafta-game-awards-longlist-includes-horses-mixtape-big-walk-and-galactic-racer-alongside-gta-6-and-ocarina-of-time",
-          "titre": "BAFTA Game Awards longlist includes Horses, Mixtape, Big Walk and Galactic Racer alongside GTA 6 and Ocarina of Time"
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/chinese-mega-company-tencent-invests-another-massive-chunk-of-money-in-ubisoft",
+          "titre": "Chinese Mega Company Tencent Invests Another Massive Chunk of Money in Ubisoft"
         }
       ]
     },
     {
-      "id": "gta-6-s-third-big-patch-brings-more-autosave-updates-and-cri",
-      "titre": "GTA 6's third big patch brings more autosave updates and critical mission fixes",
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes",
+      "id": "substrata-is-a-multiplayer-shooter-set-in-an-asphyxiating-bl",
+      "titre": "Substrata is a multiplayer shooter set in an asphyxiating blend of concrete and metal one nonillion years in the future",
+      "url": "https://www.rockpapershotgun.com/substrata-is-a-multiplayer-shooter-set-in-an-asphyxiating-blend-of-concrete-and-metal-one-nonillion-years-in-the-future",
       "sources": [
-        "Eurogamer"
+        "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 32.3,
-      "chaleur": 6,
+      "heures": 13.3,
+      "chaleur": 3,
       "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes",
-          "titre": "GTA 6's third big patch brings more autosave updates and critical mission fixes"
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/substrata-is-a-multiplayer-shooter-set-in-an-asphyxiating-blend-of-concrete-and-metal-one-nonillion-years-in-the-future",
+          "titre": "Substrata is a multiplayer shooter set in an asphyxiating blend of concrete and metal one nonillion years in the future"
         }
       ]
     },
     {
-      "id": "former-blizzard-cco-announces-closure-of-bonfire-studios-as",
-      "titre": "Former Blizzard CCO announces closure of Bonfire Studios as developer runs out of money",
-      "url": "https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bonfire-studios-as-developer-runs-out-of-money",
+      "id": "heck-yeah-another-word-nerd-game-about-deduction-and-transla",
+      "titre": "Heck yeah, another word nerd game about deduction and translation has me hooked",
+      "url": "https://www.pcgamer.com/games/puzzle/heck-yeah-another-word-nerd-game-about-deduction-and-translation-has-me-hooked/",
       "sources": [
-        "GamesIndustry.biz"
+        "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 35.5,
-      "chaleur": 6,
+      "heures": 13.9,
+      "chaleur": 3,
       "liens": [
         {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bonfire-studios-as-developer-runs-out-of-money",
-          "titre": "Former Blizzard CCO announces closure of Bonfire Studios as developer runs out of money"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/puzzle/heck-yeah-another-word-nerd-game-about-deduction-and-translation-has-me-hooked/",
+          "titre": "Heck yeah, another word nerd game about deduction and translation has me hooked"
         }
       ]
     },
     {
-      "id": "minecraft-s-deep-freeze-content-drop-adds-two-welcome-update",
-      "titre": "Minecraft's 'Deep Freeze' Content Drop Adds Two Welcome Updates On Switch 2",
-      "url": "https://www.nintendolife.com/news/2026/12/minecrafts-deep-freeze-content-drop-adds-two-welcome-updates-on-switch-2",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 13.7,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/minecrafts-deep-freeze-content-drop-adds-two-welcome-updates-on-switch-2",
-          "titre": "Minecraft's 'Deep Freeze' Content Drop Adds Two Welcome Updates On Switch 2"
-        }
-      ]
-    },
-    {
-      "id": "nintendo-misses-out-on-bafta-2027-best-game-longlist",
-      "titre": "Nintendo Misses Out On BAFTA 2027 Best Game Longlist",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendo-misses-out-on-bafta-2027-best-game-longlist",
+      "id": "ea-co-founder-thinks-shigeru-miyamoto-was-initially-underapp",
+      "titre": "EA Co-Founder Thinks Shigeru Miyamoto Was Initially \"Underappreciated\"",
+      "url": "https://www.nintendolife.com/news/2026/12/ea-co-founder-thinks-shigeru-miyamoto-was-initially-underappreciated",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 22.6,
-      "chaleur": 5,
+      "heures": 14.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/nintendo-misses-out-on-bafta-2027-best-game-longlist",
-          "titre": "Nintendo Misses Out On BAFTA 2027 Best Game Longlist"
+          "url": "https://www.nintendolife.com/news/2026/12/ea-co-founder-thinks-shigeru-miyamoto-was-initially-underappreciated",
+          "titre": "EA Co-Founder Thinks Shigeru Miyamoto Was Initially \"Underappreciated\""
         }
       ]
     },
     {
-      "id": "why-is-persona-4-revival-s-nearly-impossible-switch-2-versio",
-      "titre": "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late? Because of \"a lot of Unreal Engine features\", apparently",
-      "url": "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
+      "id": "marvel-rivals-fans-are-convinced-the-game-s-next-hero-dracul",
+      "titre": "Marvel Rivals fans are convinced the game's next hero Dracula is an elaborate ruse to hide Doctor Doom's arrival at The Game Awards",
+      "url": "https://www.eurogamer.net/marvel-rivals-dracula-doom-game-awards",
       "sources": [
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 31.6,
-      "chaleur": 5,
+      "heures": 15.1,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
-          "titre": "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late? Because of \"a lot of Unreal Engine features\", apparently"
+          "url": "https://www.eurogamer.net/marvel-rivals-dracula-doom-game-awards",
+          "titre": "Marvel Rivals fans are convinced the game's next hero Dracula is an elaborate ruse to hide Doctor Doom's arrival at The Game Awards"
+        }
+      ]
+    },
+    {
+      "id": "twin-peaks-is-getting-a-video-game-adaptation-inspired-by-di",
+      "titre": "Twin Peaks is getting a video game adaptation inspired by Dino Crisis and Resident Evil",
+      "url": "https://www.eurogamer.net/twin-peaks-the-game-announced",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 15.1,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/twin-peaks-the-game-announced",
+          "titre": "Twin Peaks is getting a video game adaptation inspired by Dino Crisis and Resident Evil"
+        }
+      ]
+    },
+    {
+      "id": "the-makers-of-monument-valley-announce-hoot-an-owl-taxi-serv",
+      "titre": "The makers of Monument Valley announce Hoot, an \"owl taxi service\" game set in magnificent French countryside, also feat. rat-burning",
+      "url": "https://www.rockpapershotgun.com/the-makers-of-monument-valley-announce-hoot-an-owl-taxi-service-game-set-in-magnificent-french-countryside-also-feat-rat-burning",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 15.3,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-makers-of-monument-valley-announce-hoot-an-owl-taxi-service-game-set-in-magnificent-french-countryside-also-feat-rat-burning",
+          "titre": "The makers of Monument Valley announce Hoot, an \"owl taxi service\" game set in magnificent French countryside, also feat. rat-burning"
+        }
+      ]
+    },
+    {
+      "id": "crimson-desert-dev-s-pok-mon-rival-dokev-to-get-new-gameplay",
+      "titre": "Crimson Desert Dev's Pokémon Rival DokeV to Get New Gameplay Next Week",
+      "url": "https://www.pushsquare.com/news/2026/12/crimson-desert-devs-pokemon-rival-dokev-to-get-new-gameplay-next-week",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 15.3,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/crimson-desert-devs-pokemon-rival-dokev-to-get-new-gameplay-next-week",
+          "titre": "Crimson Desert Dev's Pokémon Rival DokeV to Get New Gameplay Next Week"
+        }
+      ]
+    },
+    {
+      "id": "here-s-everything-announced-in-december-s-big-day-of-the-dev",
+      "titre": "Here's everything announced in December's big Day of the Devs showcase",
+      "url": "https://www.eurogamer.net/everything-announced-day-of-the-devs-showcase-december-2026",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 15.6,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/everything-announced-day-of-the-devs-showcase-december-2026",
+          "titre": "Here's everything announced in December's big Day of the Devs showcase"
+        }
+      ]
+    },
+    {
+      "id": "sharing-any-new-layton-puzzle-solution-is-strictly-prohibite",
+      "titre": "Sharing Any New Layton Puzzle Solution Is Strictly \"Prohibited\", Says Level-5",
+      "url": "https://www.nintendolife.com/news/2026/12/sharing-any-new-layton-puzzle-solution-is-strictly-prohibited-says-level-5",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 15.6,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/sharing-any-new-layton-puzzle-solution-is-strictly-prohibited-says-level-5",
+          "titre": "Sharing Any New Layton Puzzle Solution Is Strictly \"Prohibited\", Says Level-5"
+        }
+      ]
+    },
+    {
+      "id": "charles-o-rear-photographer-who-captured-windows-xp-s-iconic",
+      "titre": "Charles O'Rear, photographer who captured Windows XP's iconic 'Bliss' wallpaper, has died",
+      "url": "https://www.pcgamer.com/software/windows/charles-orear-photographer-who-captured-windows-xps-iconic-bliss-wallpaper-has-died/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 15.6,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/windows/charles-orear-photographer-who-captured-windows-xps-iconic-bliss-wallpaper-has-died/",
+          "titre": "Charles O'Rear, photographer who captured Windows XP's iconic 'Bliss' wallpaper, has died"
+        }
+      ]
+    },
+    {
+      "id": "hideo-kojima-s-od-locked-for-the-game-awards-but-will-it-com",
+      "titre": "Hideo Kojima's OD Locked for The Game Awards, But Will It Come to PS5?",
+      "url": "https://www.pushsquare.com/news/2026/12/hideo-kojimas-od-locked-for-the-game-awards-but-will-it-come-to-ps5",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 16.3,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/hideo-kojimas-od-locked-for-the-game-awards-but-will-it-come-to-ps5",
+          "titre": "Hideo Kojima's OD Locked for The Game Awards, But Will It Come to PS5?"
+        }
+      ]
+    },
+    {
+      "id": "rumour-yet-more-evidence-of-persona-6-s-imminent-reveal-appe",
+      "titre": "Rumour: Yet More Evidence of Persona 6's Imminent Reveal Appears",
+      "url": "https://www.pushsquare.com/news/2026/12/rumour-yet-more-evidence-of-persona-6s-imminent-reveal-appears",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 16.8,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/rumour-yet-more-evidence-of-persona-6s-imminent-reveal-appears",
+          "titre": "Rumour: Yet More Evidence of Persona 6's Imminent Reveal Appears"
+        }
+      ]
+    },
+    {
+      "id": "dave-the-diver-s-godzilla-dlc-free-before-ps5-delisting",
+      "titre": "Dave the Diver's Godzilla DLC Free Before PS5 Delisting",
+      "url": "https://www.pushsquare.com/news/2026/12/dave-the-divers-godzilla-dlc-free-before-ps5-delisting",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 17.1,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/dave-the-divers-godzilla-dlc-free-before-ps5-delisting",
+          "titre": "Dave the Diver's Godzilla DLC Free Before PS5 Delisting"
+        }
+      ]
+    },
+    {
+      "id": "battle-net-has-collected-the-last-30-years-of-your-stats-whi",
+      "titre": "Battle Net has collected the last 30 years of your stats, which is how I found out I've pushed the payload in Overwatch 181,923 meters, the equivalent of 20.6 Mount Everests",
+      "url": "https://www.pcgamer.com/games/fps/battle-net-has-collected-the-last-30-years-of-your-stats-which-is-how-i-found-out-ive-pushed-the-payload-in-overwatch-181-923-meters-the-equivalent-of-20-6-mount-everests/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 17.2,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/battle-net-has-collected-the-last-30-years-of-your-stats-which-is-how-i-found-out-ive-pushed-the-payload-in-overwatch-181-923-meters-the-equivalent-of-20-6-mount-everests/",
+          "titre": "Battle Net has collected the last 30 years of your stats, which is how I found out I've pushed the payload in Overwatch 181,923 meters, the equivalent of 20.6 Mount Everests"
+        }
+      ]
+    },
+    {
+      "id": "a-new-free-wartales-update-brings-horse-breeding-to-the-merc",
+      "titre": "A new free Wartales update brings horse breeding to the mercenary tactics game, alongside a fresh bit of DLC filled with knights and rebellion",
+      "url": "https://www.rockpapershotgun.com/a-new-free-wartales-update-brings-horse-breeding-to-the-mercenary-tactics-game-alongside-a-fresh-bit-of-dlc-filled-with-knights-and-rebellion",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 17.3,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/a-new-free-wartales-update-brings-horse-breeding-to-the-mercenary-tactics-game-alongside-a-fresh-bit-of-dlc-filled-with-knights-and-rebellion",
+          "titre": "A new free Wartales update brings horse breeding to the mercenary tactics game, alongside a fresh bit of DLC filled with knights and rebellion"
         }
       ]
     },
@@ -899,8 +1067,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.0,
-      "chaleur": 4,
+      "heures": 17.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -917,8 +1085,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 4.6,
-      "chaleur": 4,
+      "heures": 18.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -935,8 +1103,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.6,
-      "chaleur": 4,
+      "heures": 18.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -953,49 +1121,13 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 4.7,
-      "chaleur": 4,
+      "heures": 18.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/the-house-before-review-a-cyborg-mansion-of-rotten-videogame-designs-desperate-to-transcend-itself",
           "titre": "The House Before review: a cyborg mansion of rotten videogame designs, desperate to transcend itself"
-        }
-      ]
-    },
-    {
-      "id": "obituary-lucasarts-veteran-hal-barwood-has-passed-away-at-86",
-      "titre": "Obituary: LucasArts veteran Hal Barwood has passed away at 86",
-      "url": "https://www.gamedeveloper.com/design/obituary-lucasarts-veteran-hal-barwood-has-passed-away-at-86",
-      "sources": [
-        "Game Developer"
-      ],
-      "reprises": 1,
-      "heures": 5.2,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/design/obituary-lucasarts-veteran-hal-barwood-has-passed-away-at-86",
-          "titre": "Obituary: LucasArts veteran Hal Barwood has passed away at 86"
-        }
-      ]
-    },
-    {
-      "id": "it-s-almost-more-art-than-science-at-this-point-after-10-ye",
-      "titre": "'It's almost more art than science at this point': After 10 years Overwatch is still bringing us new hero abilities thanks to Team 4's huge backlog of ideas",
-      "url": "https://www.pcgamer.com/games/fps/its-almost-more-art-than-science-at-this-point-after-10-years-overwatch-is-still-bringing-us-new-hero-abilities-thanks-to-team-4s-huge-backlog-of-ideas/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 5.5,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/its-almost-more-art-than-science-at-this-point-after-10-years-overwatch-is-still-bringing-us-new-hero-abilities-thanks-to-team-4s-huge-backlog-of-ideas/",
-          "titre": "'It's almost more art than science at this point': After 10 years Overwatch is still bringing us new hero abilities thanks to Team 4's huge backlog of ideas"
         }
       ]
     },
@@ -1007,8 +1139,8 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 6.9,
-      "chaleur": 4,
+      "heures": 20.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -1025,157 +1157,13 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 7.1,
-      "chaleur": 4,
+      "heures": 20.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/injustice-3-seemingly-leaked-by-screens-of-batman-batwoman-and-superman-having-a-dust-up",
           "titre": "Injustice 3 seemingly leaked by screens of Batman, Batwoman and Superman having a dust-up"
-        }
-      ]
-    },
-    {
-      "id": "mortal-kombat-dev-netherrealm-s-next-game-leaked-ahead-of-th",
-      "titre": "Mortal Kombat Dev NetherRealm's Next Game Leaked Ahead of The Game Awards",
-      "url": "https://www.pushsquare.com/news/2026/12/mortal-kombat-dev-netherrealms-next-game-leaked-ahead-of-the-game-awards",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 7.1,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/mortal-kombat-dev-netherrealms-next-game-leaked-ahead-of-the-game-awards",
-          "titre": "Mortal Kombat Dev NetherRealm's Next Game Leaked Ahead of The Game Awards"
-        }
-      ]
-    },
-    {
-      "id": "anthropic-shuts-ai-cybersecurity-barn-door-horses-still-miss",
-      "titre": "Anthropic shuts AI cybersecurity barn door, horses still missing",
-      "url": "https://www.pcgamer.com/software/ai/anthropic-shuts-ai-cybersecurity-barn-door-horses-still-missing/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 7.5,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/ai/anthropic-shuts-ai-cybersecurity-barn-door-horses-still-missing/",
-          "titre": "Anthropic shuts AI cybersecurity barn door, horses still missing"
-        }
-      ]
-    },
-    {
-      "id": "forza-horizon-6-gets-some-competition-as-assetto-corsa-evo-f",
-      "titre": "Forza Horizon 6 gets some competition, as Assetto Corsa Evo finally debuts its free roam mode that'll let you blast through sleepy German villages",
-      "url": "https://www.rockpapershotgun.com/forza-horizon-6-gets-some-competition-as-assetto-corsa-evo-finally-debuts-its-free-roam-mode-thatll-let-you-blast-through-sleepy-german-villages",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 7.6,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/forza-horizon-6-gets-some-competition-as-assetto-corsa-evo-finally-debuts-its-free-roam-mode-thatll-let-you-blast-through-sleepy-german-villages",
-          "titre": "Forza Horizon 6 gets some competition, as Assetto Corsa Evo finally debuts its free roam mode that'll let you blast through sleepy German villages"
-        }
-      ]
-    },
-    {
-      "id": "sony-puts-128gb-of-storage-into-new-japanese-ps-portal",
-      "titre": "Sony Puts 128GB of Storage into New Japanese PS Portal",
-      "url": "https://www.pushsquare.com/news/2026/12/sony-puts-128gb-of-storage-into-new-japanese-ps-portal",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 8.4,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/sony-puts-128gb-of-storage-into-new-japanese-ps-portal",
-          "titre": "Sony Puts 128GB of Storage into New Japanese PS Portal"
-        }
-      ]
-    },
-    {
-      "id": "the-horrible-tension-at-the-heart-of-whiskerwood-makes-it-on",
-      "titre": "The horrible tension at the heart of Whiskerwood makes it one of the best city builders of 2026",
-      "url": "https://www.rockpapershotgun.com/the-horrible-tension-at-the-heart-of-whiskerwood-makes-it-one-of-the-best-city-builders-of-2026",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 8.6,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-horrible-tension-at-the-heart-of-whiskerwood-makes-it-one-of-the-best-city-builders-of-2026",
-          "titre": "The horrible tension at the heart of Whiskerwood makes it one of the best city builders of 2026"
-        }
-      ]
-    },
-    {
-      "id": "wow-forever-makes-one-of-its-new-systems-actually-worthwhile",
-      "titre": "WoW: Forever makes one of its new systems actually worthwhile in its latest hotfix",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-makes-one-of-its-new-systems-actually-worthwhile-in-its-latest-hotfix/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 9.2,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-makes-one-of-its-new-systems-actually-worthwhile-in-its-latest-hotfix/",
-          "titre": "WoW: Forever makes one of its new systems actually worthwhile in its latest hotfix"
-        }
-      ]
-    },
-    {
-      "id": "you-thought-you-were-just-playing-solitaire-ex-microsoft-en",
-      "titre": "'You thought you were just playing Solitaire': Ex-Microsoft engineer Dave Plummer explains how Windows games weren't just for fun but had real purpose",
-      "url": "https://www.pcgamer.com/software/windows/you-thought-you-were-just-playing-solitaire-ex-microsoft-engineer-dave-plummer-explains-how-windows-games-werent-just-for-fun-but-had-real-purpose/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 9.4,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/windows/you-thought-you-were-just-playing-solitaire-ex-microsoft-engineer-dave-plummer-explains-how-windows-games-werent-just-for-fun-but-had-real-purpose/",
-          "titre": "'You thought you were just playing Solitaire': Ex-Microsoft engineer Dave Plummer explains how Windows games weren't just for fun but had real purpose"
-        }
-      ]
-    },
-    {
-      "id": "the-market-hasn-t-disappeared-it-s-become-more-selective-th",
-      "titre": "\"The market hasn't disappeared; it's become more selective\" – the signs of hope in games recruitment",
-      "url": "https://www.gamesindustry.biz/the-market-hasnt-disappeared-its-become-more-selective-the-signs-of-hope-in-games-recruitment-1",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 9.7,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/the-market-hasnt-disappeared-its-become-more-selective-the-signs-of-hope-in-games-recruitment-1",
-          "titre": "\"The market hasn't disappeared; it's become more selective\" – the signs of hope in games recruitment"
         }
       ]
     }
