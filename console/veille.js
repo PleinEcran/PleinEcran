@@ -1,6 +1,6 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "11/12/2026 à 23h16",
+  "collecte": "12/12/2026 à 14h40",
   "seuil": 14,
   "sujets": [
     {
@@ -13,8 +13,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 3,
-      "heures": 3.0,
-      "chaleur": 15,
+      "heures": 18.4,
+      "chaleur": 12,
       "liens": [
         {
           "source": "PC Gamer",
@@ -34,6 +34,102 @@ const VEILLE = {
       ]
     },
     {
+      "id": "talking-point-what-are-you-playing-this-weekend-12th-decembe",
+      "titre": "Talking Point: What Are You Playing This Weekend? (12th December)",
+      "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-12th-december",
+      "sources": [
+        "Nintendo Life",
+        "Push Square",
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 3,
+      "heures": 4.7,
+      "chaleur": 10,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-12th-december",
+          "titre": "Talking Point: What Are You Playing This Weekend? (12th December)"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-412",
+          "titre": "What are we all playing this weekend?"
+        },
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-662",
+          "titre": "Talking Point: What Are You Playing This Weekend? - Issue 662"
+        }
+      ]
+    },
+    {
+      "id": "star-wars-knights-of-the-old-republic-remake-is-still-a-lege",
+      "titre": "Star Wars: Knights Of The Old Republic Remake Is Still A Legends Story",
+      "url": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-is-still-a-legends-story",
+      "sources": [
+        "Nintendo Life",
+        "VGC"
+      ],
+      "reprises": 2,
+      "heures": 9.2,
+      "chaleur": 10,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-is-still-a-legends-story",
+          "titre": "Star Wars: Knights Of The Old Republic Remake Is Still A Legends Story"
+        },
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/star-wars-knights-of-the-old-republic-remake-trailer-confirms-2027-release-xbox-game-pass-on-day-one/",
+          "titre": "Star Wars Knights of the Old Republic Remake trailer confirms Xbox and Switch 2 versions as well as PS5"
+        }
+      ]
+    },
+    {
+      "id": "the-developers-of-exodus-are-sad-about-bioware-s-closure-but",
+      "titre": "The developers of Exodus are 'sad' about BioWare's closure, but want to think of it as more of an 'opportunity': 'We would love someday to be a titan in the industry'",
+      "url": "https://www.pcgamer.com/games/rpg/the-developers-of-exodus-are-sad-about-biowares-closure-but-want-to-think-of-it-as-more-of-an-opportunity-we-would-love-someday-to-be-a-titan-in-the-industry/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 2.3,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/the-developers-of-exodus-are-sad-about-biowares-closure-but-want-to-think-of-it-as-more-of-an-opportunity-we-would-love-someday-to-be-a-titan-in-the-industry/",
+          "titre": "The developers of Exodus are 'sad' about BioWare's closure, but want to think of it as more of an 'opportunity': 'We would love someday to be a titan in the industry'"
+        }
+      ]
+    },
+    {
+      "id": "007-first-light-tops-5-million-sales",
+      "titre": "007 First Light tops 5 million sales",
+      "url": "https://www.eurogamer.net/007-first-light-5-million-copies-sold",
+      "sources": [
+        "Eurogamer",
+        "Nintendo Life"
+      ],
+      "reprises": 2,
+      "heures": 3.6,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/007-first-light-5-million-copies-sold",
+          "titre": "007 First Light tops 5 million sales"
+        },
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales",
+          "titre": "007 First Light Unveils Free DLC, First '00 Mission' And Surpasses Five Million Sales"
+        }
+      ]
+    },
+    {
       "id": "poll-what-was-the-best-ps5-announcement-at-the-game-awards-2",
       "titre": "Poll: What Was the Best PS5 Announcement at The Game Awards 2026?",
       "url": "https://www.pushsquare.com/features/poll-what-was-the-best-ps5-announcement-at-the-game-awards-2026",
@@ -43,8 +139,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 3,
-      "heures": 4.8,
-      "chaleur": 10,
+      "heures": 20.2,
+      "chaleur": 9,
       "liens": [
         {
           "source": "Push Square",
@@ -72,8 +168,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 4.9,
-      "chaleur": 10,
+      "heures": 20.3,
+      "chaleur": 9,
       "liens": [
         {
           "source": "PC Gamer",
@@ -97,8 +193,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 3,
-      "heures": 6.3,
-      "chaleur": 10,
+      "heures": 21.7,
+      "chaleur": 9,
       "liens": [
         {
           "source": "Push Square",
@@ -126,8 +222,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 2,
-      "heures": 11.4,
-      "chaleur": 10,
+      "heures": 26.8,
+      "chaleur": 9,
       "liens": [
         {
           "source": "VGC",
@@ -142,6 +238,162 @@ const VEILLE = {
       ]
     },
     {
+      "id": "xbox-employees-confidence-in-leadership-is-falling-according",
+      "titre": "Xbox employees' confidence in leadership is falling, according to leaked internal survey",
+      "url": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 2.9,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
+          "titre": "Xbox employees' confidence in leadership is falling, according to leaked internal survey"
+        }
+      ]
+    },
+    {
+      "id": "what-we-ve-been-playing-if-there-s-not-a-big-update-coming-t",
+      "titre": "What we've been playing - \"If there's not a big update coming to them after launch, that'll be a real bummer\"",
+      "url": "https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch",
+      "sources": [
+        "Eurogamer",
+        "VGC"
+      ],
+      "reprises": 2,
+      "heures": 6.7,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/what-weve-been-playing-big-update-after-launch",
+          "titre": "What we've been playing - \"If there's not a big update coming to them after launch, that'll be a real bummer\""
+        },
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/injustice-3-has-been-officially-confirmed-with-an-april-2027-release-date/",
+          "titre": "Injustice 3 has been officially confirmed, with an April 2027 release date"
+        }
+      ]
+    },
+    {
+      "id": "injustice-3-character-roster-revealed",
+      "titre": "Injustice 3 Character Roster Revealed",
+      "url": "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed",
+      "sources": [
+        "Nintendo Life",
+        "Push Square"
+      ],
+      "reprises": 2,
+      "heures": 8.2,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed",
+          "titre": "Injustice 3 Character Roster Revealed"
+        },
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/injustice-3-roster-all-confirmed-characters-and-rumours",
+          "titre": "Guide: Injustice 3 Roster: All Confirmed Characters & Rumours"
+        }
+      ]
+    },
+    {
+      "id": "one-of-the-bioshock-remake-s-starting-points-was-to-ask-ken",
+      "titre": "One of the BioShock remake's 'starting points' was to ask Ken Levine 'What do you wish you could have done better in the original game?'",
+      "url": "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 1.0,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game/",
+          "titre": "One of the BioShock remake's 'starting points' was to ask Ken Levine 'What do you wish you could have done better in the original game?'"
+        }
+      ]
+    },
+    {
+      "id": "digimon-story-time-stranger-a-hero-s-eternal-legacy-story-tr",
+      "titre": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released",
+      "url": "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 1.7,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released",
+          "titre": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released"
+        }
+      ]
+    },
+    {
+      "id": "ali-a-video-claiming-his-creator-code-would-unlock-fortnite",
+      "titre": "Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it \"misleading\"",
+      "url": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 2.1,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
+          "titre": "Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it \"misleading\""
+        }
+      ]
+    },
+    {
+      "id": "subnautica-2-is-a-tour-of-familiar-waters-but-it-s-got-depth",
+      "titre": "Subnautica 2 is a tour of familiar waters, but it's got depth and mystery to spare",
+      "url": "https://www.rockpapershotgun.com/subnautica-2-is-a-tour-of-familiar-waters-but-its-got-depth-and-mystery-to-spare",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 2.7,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/subnautica-2-is-a-tour-of-familiar-waters-but-its-got-depth-and-mystery-to-spare",
+          "titre": "Subnautica 2 is a tour of familiar waters, but it's got depth and mystery to spare"
+        }
+      ]
+    },
+    {
+      "id": "guide-these-25-ps5-ps-plus-games-are-coming-out-next-week-14",
+      "titre": "Guide: These 25+ PS5 & PS Plus Games Are Coming Out Next Week (14th-20th December)",
+      "url": "https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-next-week-14th-20th-december",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 2.7,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-next-week-14th-20th-december",
+          "titre": "Guide: These 25+ PS5 & PS Plus Games Are Coming Out Next Week (14th-20th December)"
+        }
+      ]
+    },
+    {
       "id": "gog-s-winter-sale-has-more-than-600-games-on-sale-for-less-t",
       "titre": "GOG's Winter Sale has more than 600 games on sale for less than $2",
       "url": "https://www.pcgamer.com/games/gogs-winter-sale-has-more-than-600-games-on-sale-for-less-than-usd2/",
@@ -150,8 +402,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 2,
-      "heures": 3.2,
-      "chaleur": 9,
+      "heures": 18.6,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
@@ -174,8 +426,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 3.8,
-      "chaleur": 9,
+      "heures": 19.2,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Push Square",
@@ -190,6 +442,24 @@ const VEILLE = {
       ]
     },
     {
+      "id": "gta-6-wins-eight-of-nine-nominations-at-the-game-awards-2026",
+      "titre": "GTA 6 wins eight of nine nominations at The Game Awards 2026, including GOTY",
+      "url": "https://www.gamesindustry.biz/gta-6-wins-eight-of-nine-nominations-at-the-game-awards-2026-including-goty",
+      "sources": [
+        "GamesIndustry.biz"
+      ],
+      "reprises": 1,
+      "heures": 29.9,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/gta-6-wins-eight-of-nine-nominations-at-the-game-awards-2026-including-goty",
+          "titre": "GTA 6 wins eight of nine nominations at The Game Awards 2026, including GOTY"
+        }
+      ]
+    },
+    {
       "id": "sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-o",
       "titre": "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players",
       "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
@@ -197,8 +467,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 2.3,
-      "chaleur": 8,
+      "heures": 17.7,
+      "chaleur": 5,
       "liens": [
         {
           "source": "PC Gamer",
@@ -208,74 +478,56 @@ const VEILLE = {
       ]
     },
     {
-      "id": "crossfire-looks-like-a-stupidly-good-single-player-shooter-c",
-      "titre": "Crossfire Looks Like a Stupidly Good Single Player Shooter, Coming to PS5 in 2027",
-      "url": "https://www.pushsquare.com/news/2026/12/crossfire-looks-like-a-stupidly-good-single-player-shooter-coming-to-ps5-in-2027",
+      "id": "review-barbie-rewind-switch-2-nostalgia-can-t-fix-our-pinkwa",
+      "titre": "Review: Barbie Rewind (Switch 2) - Nostalgia Can't Fix Our Pinkwashed Past",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/barbie-rewind",
       "sources": [
-        "Eurogamer",
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 22.7,
+      "chaleur": 5,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/barbie-rewind",
+          "titre": "Review: Barbie Rewind (Switch 2) - Nostalgia Can't Fix Our Pinkwashed Past"
+        }
+      ]
+    },
+    {
+      "id": "untitled-goose-game-and-big-walk-developer-calls-for-an-xbox",
+      "titre": "Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: \"Free Palestine\"",
+      "url": "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 28.2,
+      "chaleur": 5,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine",
+          "titre": "Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: \"Free Palestine\""
+        }
+      ]
+    },
+    {
+      "id": "ps-plus-version-of-ratchet-clank-adding-suprise-gameplay-twe",
+      "titre": "PS Plus Version of Ratchet & Clank Adding Suprise Gameplay Tweak on PS5, PS4",
+      "url": "https://www.pushsquare.com/news/2026/12/ps-plus-version-of-ratchet-and-clank-adding-suprise-gameplay-tweak-on-ps5-ps4",
+      "sources": [
         "Push Square"
       ],
-      "reprises": 2,
-      "heures": 5.8,
-      "chaleur": 7,
+      "reprises": 1,
+      "heures": 13.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/crossfire-looks-like-a-stupidly-good-single-player-shooter-coming-to-ps5-in-2027",
-          "titre": "Crossfire Looks Like a Stupidly Good Single Player Shooter, Coming to PS5 in 2027"
-        },
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026",
-          "titre": "Injustice 3 is real and it's coming April 2027"
-        }
-      ]
-    },
-    {
-      "id": "grand-theft-auto-vi-dominates-the-2026-game-awards",
-      "titre": "Grand Theft Auto VI dominates the 2026 Game Awards",
-      "url": "https://www.gamedeveloper.com/console/untitled",
-      "sources": [
-        "Game Developer",
-        "Nintendo Life"
-      ],
-      "reprises": 2,
-      "heures": 6.4,
-      "chaleur": 7,
-      "liens": [
-        {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/console/untitled",
-          "titre": "Grand Theft Auto VI dominates the 2026 Game Awards"
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6",
-          "titre": "The Game Awards GOTY For 2026 Is Grand Theft Auto 6"
-        }
-      ]
-    },
-    {
-      "id": "tomb-raider-legacy-of-atlantis-is-shaping-up-to-be-much-more",
-      "titre": "Tomb Raider: Legacy Of Atlantis Is Shaping Up To Be Much More Than A Simple Remake",
-      "url": "https://www.nintendolife.com/news/2026/12/tomb-raider-legacy-of-atlantis-is-shaping-up-to-be-much-more-than-a-simple-remake",
-      "sources": [
-        "Eurogamer",
-        "Nintendo Life"
-      ],
-      "reprises": 2,
-      "heures": 9.8,
-      "chaleur": 7,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/tomb-raider-legacy-of-atlantis-is-shaping-up-to-be-much-more-than-a-simple-remake",
-          "titre": "Tomb Raider: Legacy Of Atlantis Is Shaping Up To Be Much More Than A Simple Remake"
-        },
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/tomb-raider-legacy-of-atlantis-tga-trailer",
-          "titre": "Tomb Raider: Legacy of Atlantis gets a new trailer, shows off Lara Croft's newest look"
+          "url": "https://www.pushsquare.com/news/2026/12/ps-plus-version-of-ratchet-and-clank-adding-suprise-gameplay-tweak-on-ps5-ps4",
+          "titre": "PS Plus Version of Ratchet & Clank Adding Suprise Gameplay Tweak on PS5, PS4"
         }
       ]
     },
@@ -287,8 +539,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 0.5,
-      "chaleur": 6,
+      "heures": 15.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -305,8 +557,8 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 3.2,
-      "chaleur": 6,
+      "heures": 18.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Game Developer",
@@ -323,235 +575,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 3.4,
-      "chaleur": 6,
+      "heures": 18.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/action/silksong-gamorga-bugs-adrift/",
           "titre": "How to reach Gamorga in Silksong"
-        }
-      ]
-    },
-    {
-      "id": "review-barbie-rewind-switch-2-nostalgia-can-t-fix-our-pinkwa",
-      "titre": "Review: Barbie Rewind (Switch 2) - Nostalgia Can't Fix Our Pinkwashed Past",
-      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/barbie-rewind",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 7.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/barbie-rewind",
-          "titre": "Review: Barbie Rewind (Switch 2) - Nostalgia Can't Fix Our Pinkwashed Past"
-        }
-      ]
-    },
-    {
-      "id": "esa-calls-on-us-government-to-extend-proposed-tax-incentive",
-      "titre": "ESA calls on US government to extend proposed tax incentive bill for film and TV production to games industry",
-      "url": "https://www.gamesindustry.biz/esa-calls-on-us-government-to-extend-proposed-tax-incentive-bill-for-film-and-tv-production-to-games-industry",
-      "sources": [
-        "Game Developer",
-        "GamesIndustry.biz"
-      ],
-      "reprises": 2,
-      "heures": 12.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/esa-calls-on-us-government-to-extend-proposed-tax-incentive-bill-for-film-and-tv-production-to-games-industry",
-          "titre": "ESA calls on US government to extend proposed tax incentive bill for film and TV production to games industry"
-        },
-        {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/the-esa-seeks-a-u-s-video-game-tax-credit",
-          "titre": "The ESA calls for a US video game tax credit"
-        }
-      ]
-    },
-    {
-      "id": "gta-6-wins-eight-of-nine-nominations-at-the-game-awards-2026",
-      "titre": "GTA 6 wins eight of nine nominations at The Game Awards 2026, including GOTY",
-      "url": "https://www.gamesindustry.biz/gta-6-wins-eight-of-nine-nominations-at-the-game-awards-2026-including-goty",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 14.5,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/gta-6-wins-eight-of-nine-nominations-at-the-game-awards-2026-including-goty",
-          "titre": "GTA 6 wins eight of nine nominations at The Game Awards 2026, including GOTY"
-        }
-      ]
-    },
-    {
-      "id": "star-wars-knights-of-the-old-republic-remake-trailer-confirm",
-      "titre": "Star Wars Knights of the Old Republic Remake trailer confirms Xbox and Switch 2 versions as well as PS5",
-      "url": "https://www.videogameschronicle.com/news/star-wars-knights-of-the-old-republic-remake-trailer-confirms-2027-release-xbox-game-pass-on-day-one/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 19.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/star-wars-knights-of-the-old-republic-remake-trailer-confirms-2027-release-xbox-game-pass-on-day-one/",
-          "titre": "Star Wars Knights of the Old Republic Remake trailer confirms Xbox and Switch 2 versions as well as PS5"
-        }
-      ]
-    },
-    {
-      "id": "ampere-analysis-over-350-000-ps4-owners-upgraded-to-ps5-in-t",
-      "titre": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch",
-      "url": "https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 33.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch",
-          "titre": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch"
-        }
-      ]
-    },
-    {
-      "id": "untitled-goose-game-and-big-walk-developer-calls-for-an-xbox",
-      "titre": "Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: \"Free Palestine\"",
-      "url": "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 12.8,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine",
-          "titre": "Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: \"Free Palestine\""
-        }
-      ]
-    },
-    {
-      "id": "it-takes-two-sequel-is-bringing-more-co-op-chaos-to-switch-2",
-      "titre": "It Takes Two Sequel Is Bringing More Co-Op Chaos To Switch 2 In 2028",
-      "url": "https://www.nintendolife.com/news/2026/12/it-takes-two-sequel-is-bringing-more-co-op-chaos-to-switch-2-in-2028",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 13.0,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/it-takes-two-sequel-is-bringing-more-co-op-chaos-to-switch-2-in-2028",
-          "titre": "It Takes Two Sequel Is Bringing More Co-Op Chaos To Switch 2 In 2028"
-        }
-      ]
-    },
-    {
-      "id": "round-up-everything-announced-at-the-game-awards-2026-all-sw",
-      "titre": "Round Up: Everything Announced At The Game Awards 2026 - All Switch 2 Reveals",
-      "url": "https://www.nintendolife.com/features/round-up-everything-announced-at-the-game-awards-2026-all-switch-2-reveals",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 14.0,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/round-up-everything-announced-at-the-game-awards-2026-all-switch-2-reveals",
-          "titre": "Round Up: Everything Announced At The Game Awards 2026 - All Switch 2 Reveals"
-        }
-      ]
-    },
-    {
-      "id": "warhammer-40-000-dawn-of-war-4-s-first-major-patch-makes-get",
-      "titre": "Warhammer 40,000: Dawn of War 4's first major patch makes getting back into multiplayer matches a lot quicker and does away with that pesky input delay problem",
-      "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-first-major-patch-makes-getting-back-into-multiplayer-matches-a-lot-quicker-and-does-away-with-that-pesky-input-delay-problem",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 30.2,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-first-major-patch-makes-getting-back-into-multiplayer-matches-a-lot-quicker-and-does-away-with-that-pesky-input-delay-problem",
-          "titre": "Warhammer 40,000: Dawn of War 4's first major patch makes getting back into multiplayer matches a lot quicker and does away with that pesky input delay problem"
-        }
-      ]
-    },
-    {
-      "id": "for-just-1-a-year-you-could-reportedly-pay-the-salary-of-a-r",
-      "titre": "For just $1 a year, you could reportedly pay the salary of a reinstated Nvidia boss, the very much not endangered Jensen Huang",
-      "url": "https://www.rockpapershotgun.com/for-just-1-a-year-you-could-reportedly-pay-the-salary-of-a-reinstated-nvidia-boss-the-very-much-not-endangered-jensen-huang",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 30.9,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/for-just-1-a-year-you-could-reportedly-pay-the-salary-of-a-reinstated-nvidia-boss-the-very-much-not-endangered-jensen-huang",
-          "titre": "For just $1 a year, you could reportedly pay the salary of a reinstated Nvidia boss, the very much not endangered Jensen Huang"
-        }
-      ]
-    },
-    {
-      "id": "playstation-using-ai-tools-in-development-workflow-to-improv",
-      "titre": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"",
-      "url": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 32.3,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
-          "titre": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\""
-        }
-      ]
-    },
-    {
-      "id": "report-saudi-arabia-s-pif-nearing-deal-to-merge-ea-and-savvy",
-      "titre": "Report: Saudi Arabia's PIF nearing deal to merge EA and Savvy Games",
-      "url": "https://www.gamesindustry.biz/report-saudi-arabias-pif-nearing-deal-to-merge-electronic-arts-and-savvy-games-group",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 35.1,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/report-saudi-arabias-pif-nearing-deal-to-merge-electronic-arts-and-savvy-games-group",
-          "titre": "Report: Saudi Arabia's PIF nearing deal to merge EA and Savvy Games"
         }
       ]
     },
@@ -563,8 +593,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.1,
-      "chaleur": 4,
+      "heures": 19.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -581,8 +611,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 4.8,
-      "chaleur": 4,
+      "heures": 20.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -599,8 +629,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 5.3,
-      "chaleur": 4,
+      "heures": 20.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -617,13 +647,31 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 5.3,
-      "chaleur": 4,
+      "heures": 20.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/the-fan-reaction-to-tales-of-the-abyss-reprise-has-been-absolutely-brutal",
           "titre": "The Fan Reaction to Tales of the Abyss Reprise Has Been Absolutely Brutal"
+        }
+      ]
+    },
+    {
+      "id": "crossfire-looks-like-a-stupidly-good-single-player-shooter-c",
+      "titre": "Crossfire Looks Like a Stupidly Good Single Player Shooter, Coming to PS5 in 2027",
+      "url": "https://www.pushsquare.com/news/2026/12/crossfire-looks-like-a-stupidly-good-single-player-shooter-coming-to-ps5-in-2027",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 21.2,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/crossfire-looks-like-a-stupidly-good-single-player-shooter-coming-to-ps5-in-2027",
+          "titre": "Crossfire Looks Like a Stupidly Good Single Player Shooter, Coming to PS5 in 2027"
         }
       ]
     },
@@ -635,8 +683,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.8,
-      "chaleur": 4,
+      "heures": 21.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -653,8 +701,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 5.8,
-      "chaleur": 4,
+      "heures": 21.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -671,13 +719,31 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 6.1,
-      "chaleur": 4,
+      "heures": 21.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-is-a-bigger-gloomier-mech-game-set-in-a-cocooned-world-with-new-co-op-and-manual-aiming-features",
           "titre": "Armored Core Prisoner's Vigil is a bigger, gloomier mech game set in a cocooned world, with new co-op and manual aiming features"
+        }
+      ]
+    },
+    {
+      "id": "grand-theft-auto-vi-dominates-the-2026-game-awards",
+      "titre": "Grand Theft Auto VI dominates the 2026 Game Awards",
+      "url": "https://www.gamedeveloper.com/console/untitled",
+      "sources": [
+        "Game Developer"
+      ],
+      "reprises": 1,
+      "heures": 21.8,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/console/untitled",
+          "titre": "Grand Theft Auto VI dominates the 2026 Game Awards"
         }
       ]
     },
@@ -689,8 +755,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.8,
-      "chaleur": 4,
+      "heures": 22.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -707,8 +773,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 6.8,
-      "chaleur": 4,
+      "heures": 22.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -725,8 +791,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.9,
-      "chaleur": 4,
+      "heures": 22.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -743,8 +809,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 7.3,
-      "chaleur": 4,
+      "heures": 22.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -761,8 +827,8 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 7.8,
-      "chaleur": 4,
+      "heures": 23.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Game Developer",
@@ -779,8 +845,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 7.8,
-      "chaleur": 4,
+      "heures": 23.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -797,8 +863,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 7.9,
-      "chaleur": 4,
+      "heures": 23.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -815,8 +881,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 8.3,
-      "chaleur": 4,
+      "heures": 23.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -833,8 +899,8 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 8.3,
-      "chaleur": 4,
+      "heures": 23.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -851,8 +917,8 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 8.5,
-      "chaleur": 4,
+      "heures": 23.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -869,31 +935,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 8.8,
-      "chaleur": 4,
+      "heures": 24.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/destiny-meets-arc-raiders-in-atomic-heart-the-cube-a-ps5-online-rpg",
           "titre": "Destiny Meets ARC Raiders in Atomic Heart: The Cube, a PS5 Online RPG"
-        }
-      ]
-    },
-    {
-      "id": "that-s-five-weeks-of-ddr5-spot-price-drops-people-is-the-mem",
-      "titre": "That's five weeks of DDR5 spot price drops, people, is the memory crisis coming to an end? I wish it were so…",
-      "url": "https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 8.9,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so/",
-          "titre": "That's five weeks of DDR5 spot price drops, people, is the memory crisis coming to an end? I wish it were so…"
         }
       ]
     },
@@ -905,8 +953,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 9.0,
-      "chaleur": 4,
+      "heures": 24.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -923,8 +971,8 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 9.0,
-      "chaleur": 4,
+      "heures": 24.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -941,8 +989,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 9.3,
-      "chaleur": 4,
+      "heures": 24.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -959,8 +1007,8 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 9.4,
-      "chaleur": 4,
+      "heures": 24.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -970,38 +1018,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "back-4-blood-2-is-official-with-a-ps5-release-in-may-2027",
-      "titre": "Back 4 Blood 2 Is Official, with a PS5 Release in May 2027",
-      "url": "https://www.pushsquare.com/news/2026/12/back-4-blood-2-is-official-with-a-ps5-release-in-may-2027",
+      "id": "tomb-raider-legacy-of-atlantis-is-shaping-up-to-be-much-more",
+      "titre": "Tomb Raider: Legacy Of Atlantis Is Shaping Up To Be Much More Than A Simple Remake",
+      "url": "https://www.nintendolife.com/news/2026/12/tomb-raider-legacy-of-atlantis-is-shaping-up-to-be-much-more-than-a-simple-remake",
       "sources": [
-        "Push Square"
+        "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 9.8,
-      "chaleur": 4,
+      "heures": 25.2,
+      "chaleur": 3,
       "liens": [
         {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/back-4-blood-2-is-official-with-a-ps5-release-in-may-2027",
-          "titre": "Back 4 Blood 2 Is Official, with a PS5 Release in May 2027"
-        }
-      ]
-    },
-    {
-      "id": "unreal-engine-5-9-is-here-and-surprise-surprise-it-s-stuffed",
-      "titre": "Unreal Engine 5.9 is here, and surprise surprise, it's stuffed with generative AI tools—although games can run in web browsers now, so that's pretty cool",
-      "url": "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 10.1,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool/",
-          "titre": "Unreal Engine 5.9 is here, and surprise surprise, it's stuffed with generative AI tools—although games can run in web browsers now, so that's pretty cool"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/tomb-raider-legacy-of-atlantis-is-shaping-up-to-be-much-more-than-a-simple-remake",
+          "titre": "Tomb Raider: Legacy Of Atlantis Is Shaping Up To Be Much More Than A Simple Remake"
         }
       ]
     },
@@ -1013,8 +1043,8 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 10.1,
-      "chaleur": 4,
+      "heures": 25.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -1031,8 +1061,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 10.3,
-      "chaleur": 4,
+      "heures": 25.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -1049,31 +1079,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 10.3,
-      "chaleur": 4,
+      "heures": 25.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/temu-leon-resident-evil-fans-are-up-in-arms-over-requiems-new-protagonist",
           "titre": "\"Temu Leon\" - Resident Evil Fans Are Up In Arms Over Requiem's New Protagonist"
-        }
-      ]
-    },
-    {
-      "id": "feature-20-ps5-games-to-buy-in-ps-store-s-game-awards-sale",
-      "titre": "Feature: 20+ PS5 Games to Buy in PS Store's Game Awards Sale",
-      "url": "https://www.pushsquare.com/features/20plus-ps5-games-to-buy-in-ps-stores-game-awards-sale",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 10.3,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/20plus-ps5-games-to-buy-in-ps-stores-game-awards-sale",
-          "titre": "Feature: 20+ PS5 Games to Buy in PS Store's Game Awards Sale"
         }
       ]
     },
@@ -1085,8 +1097,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 10.8,
-      "chaleur": 4,
+      "heures": 26.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -1103,8 +1115,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 10.8,
-      "chaleur": 4,
+      "heures": 26.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -1121,8 +1133,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 11.3,
-      "chaleur": 4,
+      "heures": 26.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -1139,8 +1151,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 11.5,
-      "chaleur": 4,
+      "heures": 26.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -1157,8 +1169,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 11.8,
-      "chaleur": 4,
+      "heures": 27.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -1168,7 +1180,5 @@ const VEILLE = {
       ]
     }
   ],
-  "alertes": [
-    "The 6 biggest no-shows of The Game Awards"
-  ]
+  "alertes": []
 };
