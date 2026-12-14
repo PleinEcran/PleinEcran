@@ -1,8 +1,158 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "13/12/2026 à 23h42",
+  "collecte": "14/12/2026 à 13h52",
   "seuil": 14,
   "sujets": [
+    {
+      "id": "sega-is-asking-fans-to-vote-for-its-10-selected-titles-for-2",
+      "titre": "Sega is asking fans to vote for its 10 ‘Selected Titles’ for 2027, to decide which classic IPs get new merch and events",
+      "url": "https://www.videogameschronicle.com/news/sega-is-asking-fans-to-vote-for-its-10-selected-titles-for-2027-to-decide-which-classic-ips-get-new-merch-and-events/",
+      "sources": [
+        "Eurogamer",
+        "VGC"
+      ],
+      "reprises": 2,
+      "heures": 1.6,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/sega-is-asking-fans-to-vote-for-its-10-selected-titles-for-2027-to-decide-which-classic-ips-get-new-merch-and-events/",
+          "titre": "Sega is asking fans to vote for its 10 ‘Selected Titles’ for 2027, to decide which classic IPs get new merch and events"
+        },
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/sega-universe-2027-vote-classic-series",
+          "titre": "Sega wants you to vote on which classic series it brings \"back into the spotlight\" in 2027"
+        }
+      ]
+    },
+    {
+      "id": "halo-campaign-evolved-is-getting-a-free-co-op-pve-firefight",
+      "titre": "Halo Campaign Evolved is getting a free co-op PvE Firefight update this week",
+      "url": "https://www.videogameschronicle.com/news/halo-campaign-evolved-is-getting-a-free-co-op-pve-firefight-update-this-week/",
+      "sources": [
+        "Eurogamer",
+        "VGC"
+      ],
+      "reprises": 2,
+      "heures": 2.6,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/halo-campaign-evolved-is-getting-a-free-co-op-pve-firefight-update-this-week/",
+          "titre": "Halo Campaign Evolved is getting a free co-op PvE Firefight update this week"
+        },
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/halo-campaign-firefight-update-release-date",
+          "titre": "Halo: Campaign Evolved gets Firefight mode tomorrow, but it feels a bit overshadowed by Halo Studios' grim recent history"
+        }
+      ]
+    },
+    {
+      "id": "escape-from-tarkov-servers-down-indefinitely-as-unscheduled",
+      "titre": "Escape from Tarkov servers down 'indefinitely' as unscheduled maintenance lasts over 12 hours",
+      "url": "https://www.pcgamer.com/games/fps/escape-from-tarkov-servers-down-indefinitely-as-unscheduled-maintenance-lasts-over-12-hours/",
+      "sources": [
+        "Eurogamer",
+        "PC Gamer"
+      ],
+      "reprises": 2,
+      "heures": 2.6,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/escape-from-tarkov-servers-down-indefinitely-as-unscheduled-maintenance-lasts-over-12-hours/",
+          "titre": "Escape from Tarkov servers down 'indefinitely' as unscheduled maintenance lasts over 12 hours"
+        },
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/escape-from-tarkov-servers-down-indefinitely",
+          "titre": "Escape from Tarkov still unplayable as sudden maintenance \"extended indefinitely\""
+        }
+      ]
+    },
+    {
+      "id": "eve-online-data-breach-exposes-account-info-devs-fenris-crea",
+      "titre": "EVE Online data breach exposes account info, devs Fenris Creations urge players to turn on two-factor authentication and watch out for phishing",
+      "url": "https://www.rockpapershotgun.com/eve-online-data-breach-exposes-account-info-devs-fenris-creations-urge-players-to-turn-on-two-factor-authentication-and-watch-out-for-phishing",
+      "sources": [
+        "Eurogamer",
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 2,
+      "heures": 3.3,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/eve-online-data-breach-exposes-account-info-devs-fenris-creations-urge-players-to-turn-on-two-factor-authentication-and-watch-out-for-phishing",
+          "titre": "EVE Online data breach exposes account info, devs Fenris Creations urge players to turn on two-factor authentication and watch out for phishing"
+        },
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names",
+          "titre": "Eve Online data breach exposes players' character names and, for some, \"the name of the person behind them\""
+        }
+      ]
+    },
+    {
+      "id": "xbox-says-players-are-being-incorrectly-suspended-after-earn",
+      "titre": "Xbox says players are being ‘incorrectly suspended’ after earning GTA 6 achievement with swearing in its title",
+      "url": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 3.8,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/",
+          "titre": "Xbox says players are being ‘incorrectly suspended’ after earning GTA 6 achievement with swearing in its title"
+        }
+      ]
+    },
+    {
+      "id": "capcom-dev-reveals-early-pragmata-player-feedback-was-so-bru",
+      "titre": "Capcom dev reveals early Pragmata player feedback was so brutal it probably caused all those delays, but the end result was clearly worth it",
+      "url": "https://www.eurogamer.net/pragmata-capcom-negative-early-tester-feedback",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 2.2,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/pragmata-capcom-negative-early-tester-feedback",
+          "titre": "Capcom dev reveals early Pragmata player feedback was so brutal it probably caused all those delays, but the end result was clearly worth it"
+        }
+      ]
+    },
+    {
+      "id": "path-of-exile-2-breaks-player-records-as-full-1-0-launch-arr",
+      "titre": "Path of Exile 2 breaks player records as full 1.0 launch arrives, reaching nearly 1 million concurrent players across all platforms",
+      "url": "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 3.6,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam",
+          "titre": "Path of Exile 2 breaks player records as full 1.0 launch arrives, reaching nearly 1 million concurrent players across all platforms"
+        }
+      ]
+    },
     {
       "id": "roger-craig-smith-will-play-batman-in-injustice-3-and-report",
       "titre": "Roger Craig Smith will play Batman in Injustice 3 and reportedly in Rocksteady's next Arkham game, too",
@@ -12,8 +162,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 0.7,
-      "chaleur": 11,
+      "heures": 14.9,
+      "chaleur": 8,
       "liens": [
         {
           "source": "PC Gamer",
@@ -28,20 +178,272 @@ const VEILLE = {
       ]
     },
     {
-      "id": "the-simpsons-hit-run-is-getting-a-switch-2-remaster-in-summe",
-      "titre": "The Simpsons Hit & Run Is Getting A Switch 2 Remaster In Summer 2027",
-      "url": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
+      "id": "i-installed-wheels-on-my-gaming-desk-and-this-tiny-upgrade-h",
+      "titre": "I installed wheels on my gaming desk and this tiny upgrade has made a huge difference",
+      "url": "https://www.pcgamer.com/hardware/gaming-desks/i-installed-wheels-on-my-gaming-desk-and-this-tiny-upgrade-has-made-a-huge-difference/",
       "sources": [
-        "Nintendo Life"
+        "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 0.7,
-      "chaleur": 8,
+      "heures": 0.3,
+      "chaleur": 6,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
-          "titre": "The Simpsons Hit & Run Is Getting A Switch 2 Remaster In Summer 2027"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/gaming-desks/i-installed-wheels-on-my-gaming-desk-and-this-tiny-upgrade-has-made-a-huge-difference/",
+          "titre": "I installed wheels on my gaming desk and this tiny upgrade has made a huge difference"
+        }
+      ]
+    },
+    {
+      "id": "this-week-in-pc-games-fight-an-alien-horde-in-a-mech-carryin",
+      "titre": "This week in PC Games: fight an alien horde in a mech carrying a bullet factory on its back, find your twin in a monochromatic crowd, and travel Japan's low poly lowlands in the cabin of a retro train",
+      "url": "https://www.rockpapershotgun.com/this-week-in-pc-games-fight-an-alien-horde-in-a-mech-carrying-a-bullet-factory-on-its-back-find-your-twin-in-a-monochromatic-crowd-and-travel-japans-low-poly-lowlands-in-the-cabin-of-a-retro-train",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 0.6,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/this-week-in-pc-games-fight-an-alien-horde-in-a-mech-carrying-a-bullet-factory-on-its-back-find-your-twin-in-a-monochromatic-crowd-and-travel-japans-low-poly-lowlands-in-the-cabin-of-a-retro-train",
+          "titre": "This week in PC Games: fight an alien horde in a mech carrying a bullet factory on its back, find your twin in a monochromatic crowd, and travel Japan's low poly lowlands in the cabin of a retro train"
+        }
+      ]
+    },
+    {
+      "id": "are-we-going-to-get-nioh-4-nothing-has-been-decided-yet-says",
+      "titre": "Are we going to get Nioh 4? \"Nothing has been decided yet\", says Team Ninja, but the studio would \"like to create a Nioh with a fresh perspective\"",
+      "url": "https://www.eurogamer.net/nioh-4-interview-fresh-perspective-team-ninja",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 0.8,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/nioh-4-interview-fresh-perspective-team-ninja",
+          "titre": "Are we going to get Nioh 4? \"Nothing has been decided yet\", says Team Ninja, but the studio would \"like to create a Nioh with a fresh perspective\""
+        }
+      ]
+    },
+    {
+      "id": "sapphire-seems-to-be-warning-pc-gamers-of-another-incoming-a",
+      "titre": "Sapphire seems to be warning PC gamers of another incoming AMD GPU price hike",
+      "url": "https://www.pcgamer.com/hardware/graphics-cards/sapphire-seems-to-be-warning-pc-gamers-of-another-incoming-amd-gpu-price-hike/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 1.2,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/graphics-cards/sapphire-seems-to-be-warning-pc-gamers-of-another-incoming-amd-gpu-price-hike/",
+          "titre": "Sapphire seems to be warning PC gamers of another incoming AMD GPU price hike"
+        }
+      ]
+    },
+    {
+      "id": "overly-loud-abyssal-screams-and-an-issue-when-getting-hit-by",
+      "titre": "Overly loud abyssal screams and \"an issue when getting hit by Groll poop\" have been fixed in Hollow Knight: Silksong's first post-Sea of Sorrow update",
+      "url": "https://www.rockpapershotgun.com/overly-loud-abyssal-screams-and-an-issue-when-getting-hit-by-groll-poop-have-been-fixed-in-hollow-knight-silksongs-first-post-sea-of-sorrow-update",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 1.4,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/overly-loud-abyssal-screams-and-an-issue-when-getting-hit-by-groll-poop-have-been-fixed-in-hollow-knight-silksongs-first-post-sea-of-sorrow-update",
+          "titre": "Overly loud abyssal screams and \"an issue when getting hit by Groll poop\" have been fixed in Hollow Knight: Silksong's first post-Sea of Sorrow update"
+        }
+      ]
+    },
+    {
+      "id": "bungie-puts-cryo-archive-hostilities-on-ice-this-week-as-pve",
+      "titre": "Bungie puts Cryo Archive hostilities on ice this week, as PvE comes to the brutal endgame map amidst community resurgence",
+      "url": "https://www.eurogamer.net/marathon-cryo-archive-pve-expedition",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 1.7,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/marathon-cryo-archive-pve-expedition",
+          "titre": "Bungie puts Cryo Archive hostilities on ice this week, as PvE comes to the brutal endgame map amidst community resurgence"
+        }
+      ]
+    },
+    {
+      "id": "by-drawing-blood-from-all-its-best-predecessors-castlevania",
+      "titre": "By drawing blood from all its best predecessors, Castlevania: Belmont’s Curse became the PC entry point the series deserved",
+      "url": "https://www.rockpapershotgun.com/by-drawing-blood-from-all-its-best-predecessors-castlevania-belmonts-curse-became-the-pc-entry-point-the-series-deserved",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 1.9,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/by-drawing-blood-from-all-its-best-predecessors-castlevania-belmonts-curse-became-the-pc-entry-point-the-series-deserved",
+          "titre": "By drawing blood from all its best predecessors, Castlevania: Belmont’s Curse became the PC entry point the series deserved"
+        }
+      ]
+    },
+    {
+      "id": "ciri-s-new-actor-in-the-witcher-4-says-geralt-s-va-doug-cock",
+      "titre": "Ciri's new actor in The Witcher 4 says Geralt's VA Doug Cockle, was 'really down to earth' and is 'so committed to the games and the fan base'",
+      "url": "https://www.pcgamer.com/games/the-witcher/ciris-new-actor-in-the-witcher-4-says-geralts-va-doug-cockle-was-really-down-to-earth-and-is-so-committed-to-the-games-and-the-fan-base/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 1.9,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/ciris-new-actor-in-the-witcher-4-says-geralts-va-doug-cockle-was-really-down-to-earth-and-is-so-committed-to-the-games-and-the-fan-base/",
+          "titre": "Ciri's new actor in The Witcher 4 says Geralt's VA Doug Cockle, was 'really down to earth' and is 'so committed to the games and the fan base'"
+        }
+      ]
+    },
+    {
+      "id": "final-fantasy-7-revelation-demands-250-gb-of-ssd-space-as-a",
+      "titre": "Final Fantasy 7 Revelation demands 250 GB of SSD space as a minimum requirement, causing me to exclaim: 'In this economy?!?'",
+      "url": "https://www.pcgamer.com/hardware/storage/final-fantasy-7-revelation-demands-250-gb-of-ssd-space-as-a-minimum-requirement-causing-me-to-exclaim-in-this-economy/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 2.1,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/storage/final-fantasy-7-revelation-demands-250-gb-of-ssd-space-as-a-minimum-requirement-causing-me-to-exclaim-in-this-economy/",
+          "titre": "Final Fantasy 7 Revelation demands 250 GB of SSD space as a minimum requirement, causing me to exclaim: 'In this economy?!?'"
+        }
+      ]
+    },
+    {
+      "id": "esports-organisation-fnatic-bought-out-of-administration-in",
+      "titre": "Esports organisation Fnatic bought out of administration in pre-pack deal backed by previous investors",
+      "url": "https://www.gamesindustry.biz/esports-team-fnatic-faces-administration-following-declining-revenue-and-increased-borrowing",
+      "sources": [
+        "GamesIndustry.biz"
+      ],
+      "reprises": 1,
+      "heures": 2.2,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/esports-team-fnatic-faces-administration-following-declining-revenue-and-increased-borrowing",
+          "titre": "Esports organisation Fnatic bought out of administration in pre-pack deal backed by previous investors"
+        }
+      ]
+    },
+    {
+      "id": "star-wars-knights-of-the-old-republic-remake-has-no-day-one",
+      "titre": "Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says",
+      "url": "https://www.eurogamer.net/knights-of-the-old-republic-remake-game-pay-day-one-deal-not-signed-yet",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 3.7,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/knights-of-the-old-republic-remake-game-pay-day-one-deal-not-signed-yet",
+          "titre": "Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says"
+        }
+      ]
+    },
+    {
+      "id": "feature-last-chance-to-buy-these-20-ps5-games-in-ps-store-s",
+      "titre": "Feature: Last Chance to Buy These 20+ PS5 Games in PS Store's Game Awards Sale",
+      "url": "https://www.pushsquare.com/features/last-chance-to-buy-these-20plus-ps5-games-in-ps-stores-game-awards-sale",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 3.9,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/last-chance-to-buy-these-20plus-ps5-games-in-ps-stores-game-awards-sale",
+          "titre": "Feature: Last Chance to Buy These 20+ PS5 Games in PS Store's Game Awards Sale"
+        }
+      ]
+    },
+    {
+      "id": "gta-6-spin-on-this-walkthrough-tyrone-s-final-kitty-litter-m",
+      "titre": "GTA 6 Spin On This walkthrough: Tyrone’s final Kitty Litter mission",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-spin-on-this-walkthrough-tyrones-final-kitty-litter-mission/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 12.8,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-spin-on-this-walkthrough-tyrones-final-kitty-litter-mission/",
+          "titre": "GTA 6 Spin On This walkthrough: Tyrone’s final Kitty Litter mission"
+        }
+      ]
+    },
+    {
+      "id": "should-you-kill-or-spare-halifax-in-gta-6",
+      "titre": "Should you kill or spare Halifax in GTA 6?",
+      "url": "https://www.videogameschronicle.com/guide/should-you-shoot-halifax-in-gta-6-kill-or-spare-him-in-dubious-provenance/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 14.9,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/guide/should-you-shoot-halifax-in-gta-6-kill-or-spare-him-in-dubious-provenance/",
+          "titre": "Should you kill or spare Halifax in GTA 6?"
+        }
+      ]
+    },
+    {
+      "id": "all-paranormal-hidden-and-secret-missions-in-gta-6",
+      "titre": "All Paranormal, Hidden and Secret missions in GTA 6",
+      "url": "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 17.9,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/",
+          "titre": "All Paranormal, Hidden and Secret missions in GTA 6"
         }
       ]
     },
@@ -53,8 +455,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 4.7,
-      "chaleur": 7,
+      "heures": 18.8,
+      "chaleur": 6,
       "liens": [
         {
           "source": "VGC",
@@ -71,8 +473,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.7,
-      "chaleur": 7,
+      "heures": 19.9,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
@@ -82,26 +484,110 @@ const VEILLE = {
       ]
     },
     {
-      "id": "sega-wants-you-to-vote-on-which-classic-series-it-brings-bac",
-      "titre": "Sega wants you to vote on which classic series it brings \"back into the spotlight\" in 2027",
-      "url": "https://www.eurogamer.net/sega-universe-2027-vote-classic-series",
+      "id": "thief-s-light-touch-steampunk-works-because-it-makes-industr",
+      "titre": "Thief's light-touch steampunk works because it makes industrialization and technology seem threatening: 'It's an invasion from the future'",
+      "url": "https://www.pcgamer.com/games/sim/thiefs-light-touch-steampunk-works-because-it-makes-industrialization-and-technology-seem-threatening-its-an-invasion-from-the-future/",
       "sources": [
-        "Eurogamer",
         "PC Gamer"
       ],
-      "reprises": 2,
-      "heures": 10.6,
-      "chaleur": 7,
+      "reprises": 1,
+      "heures": 12.9,
+      "chaleur": 5,
       "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/sega-universe-2027-vote-classic-series",
-          "titre": "Sega wants you to vote on which classic series it brings \"back into the spotlight\" in 2027"
-        },
-        {
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
-          "titre": "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'"
+          "url": "https://www.pcgamer.com/games/sim/thiefs-light-touch-steampunk-works-because-it-makes-industrialization-and-technology-seem-threatening-its-an-invasion-from-the-future/",
+          "titre": "Thief's light-touch steampunk works because it makes industrialization and technology seem threatening: 'It's an invasion from the future'"
+        }
+      ]
+    },
+    {
+      "id": "the-simpsons-hit-run-is-getting-a-switch-2-remaster-in-summe",
+      "titre": "The Simpsons Hit & Run Is Getting A Switch 2 Remaster In Summer 2027",
+      "url": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 14.9,
+      "chaleur": 5,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
+          "titre": "The Simpsons Hit & Run Is Getting A Switch 2 Remaster In Summer 2027"
+        }
+      ]
+    },
+    {
+      "id": "uk-charts-stage-tour-brings-the-rhythm-genre-back-into-the-t",
+      "titre": "UK Charts: Stage Tour Brings The Rhythm Genre Back Into The Top Ten",
+      "url": "https://www.nintendolife.com/news/2026/12/uk-charts-stage-tour-brings-the-rhythm-genre-back-into-the-top-ten",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 4.1,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/uk-charts-stage-tour-brings-the-rhythm-genre-back-into-the-top-ten",
+          "titre": "UK Charts: Stage Tour Brings The Rhythm Genre Back Into The Top Ten"
+        }
+      ]
+    },
+    {
+      "id": "eve-online-hit-with-data-breach-users-email-addresses-userna",
+      "titre": "EVE Online hit with data breach, users' email addresses, usernames, and character names exposed",
+      "url": "https://www.gamesindustry.biz/eve-online-hit-with-data-breach-users-email-addresses-usernames-and-character-names-exposed",
+      "sources": [
+        "GamesIndustry.biz"
+      ],
+      "reprises": 1,
+      "heures": 4.6,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/eve-online-hit-with-data-breach-users-email-addresses-usernames-and-character-names-exposed",
+          "titre": "EVE Online hit with data breach, users' email addresses, usernames, and character names exposed"
+        }
+      ]
+    },
+    {
+      "id": "guide-these-25-ps5-ps-plus-games-are-coming-out-this-week-14",
+      "titre": "Guide: These 25+ PS5 & PS Plus Games Are Coming Out This Week (14th-20th December)",
+      "url": "https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-this-week-14th-20th-december",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 12.9,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-this-week-14th-20th-december",
+          "titre": "Guide: These 25+ PS5 & PS Plus Games Are Coming Out This Week (14th-20th December)"
+        }
+      ]
+    },
+    {
+      "id": "honkai-star-rail-fills-time-before-major-ps5-update-with-zen",
+      "titre": "Honkai: Star Rail Fills Time Before Major PS5 Update with Zenless Zone Zero Crossover",
+      "url": "https://www.pushsquare.com/news/2026/12/honkai-star-rail-fills-time-before-major-ps5-update-with-zenless-zone-zero-crossover",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 13.9,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/honkai-star-rail-fills-time-before-major-ps5-update-with-zenless-zone-zero-crossover",
+          "titre": "Honkai: Star Rail Fills Time Before Major PS5 Update with Zenless Zone Zero Crossover"
         }
       ]
     },
@@ -113,85 +599,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 0.7,
-      "chaleur": 6,
+      "heures": 14.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/the-witcher/even-in-the-studio-for-many-of-us-it-was-kept-as-a-big-secret-cdpr-is-still-a-little-giddy-about-about-lady-gagas-inclusion-in-the-witcher-4/",
           "titre": "'Even in the studio, for many of us, it was kept as a big secret': CDPR is still a little giddy about about Lady Gaga's inclusion in The Witcher 4"
-        }
-      ]
-    },
-    {
-      "id": "spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2",
-      "titre": "Spyro: A Realm Beyond Is A Game-Key Card Release For Switch 2, According To Activision",
-      "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 22.6,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision",
-          "titre": "Spyro: A Realm Beyond Is A Game-Key Card Release For Switch 2, According To Activision"
-        }
-      ]
-    },
-    {
-      "id": "before-queen-s-domain-its-devs-released-a-free-cursed-scatol",
-      "titre": "Before Queen's Domain, its devs released a free, cursed, scatological Legend of Zelda parody⁠—and there's weirdly a lot here for QD fans",
-      "url": "https://www.pcgamer.com/games/rpg/before-queens-domain-its-devs-released-a-free-cursed-scatological-legend-of-zelda-parody-and-theres-weirdly-a-lot-here-for-qd-fans/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 26.7,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/before-queens-domain-its-devs-released-a-free-cursed-scatological-legend-of-zelda-parody-and-theres-weirdly-a-lot-here-for-qd-fans/",
-          "titre": "Before Queen's Domain, its devs released a free, cursed, scatological Legend of Zelda parody⁠—and there's weirdly a lot here for QD fans"
-        }
-      ]
-    },
-    {
-      "id": "review-8bitdo-arcade-controller-pro-for-switch-1-2-a-near-pe",
-      "titre": "Review: 8BitDo Arcade Controller Pro For Switch 1 & 2 - A Near-Perfect Option For Most People",
-      "url": "https://www.nintendolife.com/reviews/8bitdo-arcade-controller-pro-for-switch-1-and-2-a-near-perfect-option-for-most-people",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 31.7,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/reviews/8bitdo-arcade-controller-pro-for-switch-1-and-2-a-near-perfect-option-for-most-people",
-          "titre": "Review: 8BitDo Arcade Controller Pro For Switch 1 & 2 - A Near-Perfect Option For Most People"
-        }
-      ]
-    },
-    {
-      "id": "xbox-employees-confidence-in-leadership-is-falling-according",
-      "titre": "Xbox employees' confidence in leadership is falling, according to leaked internal survey",
-      "url": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 36.0,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
-          "titre": "Xbox employees' confidence in leadership is falling, according to leaked internal survey"
         }
       ]
     },
@@ -203,8 +617,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.2,
-      "chaleur": 4,
+      "heures": 18.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -221,8 +635,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.0,
-      "chaleur": 4,
+      "heures": 19.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -239,8 +653,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.7,
-      "chaleur": 4,
+      "heures": 20.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -257,8 +671,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.7,
-      "chaleur": 4,
+      "heures": 21.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -275,8 +689,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.9,
-      "chaleur": 4,
+      "heures": 22.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -293,8 +707,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 8.7,
-      "chaleur": 4,
+      "heures": 22.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -311,31 +725,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 9.2,
-      "chaleur": 4,
+      "heures": 23.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/stellar-blade-fans-will-want-to-keep-a-close-eye-on-vindictus-defying-fate",
           "titre": "Stellar Blade Fans Will Want to Keep a Close Eye on Vindictus: Defying Fate"
-        }
-      ]
-    },
-    {
-      "id": "gzdoom-is-officially-dead-github-page-for-the-popular-doom",
-      "titre": "'GZDoom is officially dead': GitHub page for the popular Doom sourceport gets archived one year after dramatic community split",
-      "url": "https://www.pcgamer.com/games/fps/gzdoom-is-officially-dead-github-page-for-the-popular-doom-sourceport-gets-archived-one-year-after-dramatic-community-split/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 9.4,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/gzdoom-is-officially-dead-github-page-for-the-popular-doom-sourceport-gets-archived-one-year-after-dramatic-community-split/",
-          "titre": "'GZDoom is officially dead': GitHub page for the popular Doom sourceport gets archived one year after dramatic community split"
         }
       ]
     },
@@ -347,8 +743,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 9.7,
-      "chaleur": 4,
+      "heures": 23.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -365,49 +761,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 9.7,
-      "chaleur": 4,
+      "heures": 23.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/007-first-light-is-officially-a-huge-hit-doja-cat-stars-in-ps5-dlc-mission",
           "titre": "007 First Light Is Officially a Huge Hit, Doja Cat Stars in PS5 DLC Mission"
-        }
-      ]
-    },
-    {
-      "id": "eve-online-data-breach-exposes-players-character-names-and-f",
-      "titre": "Eve Online data breach exposes players' character names and, for some, \"the name of the person behind them\"",
-      "url": "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 10.2,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names",
-          "titre": "Eve Online data breach exposes players' character names and, for some, \"the name of the person behind them\""
-        }
-      ]
-    },
-    {
-      "id": "eve-online-suffers-data-breach-with-player-identities-compro",
-      "titre": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours'",
-      "url": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 11.3,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
-          "titre": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours'"
         }
       ]
     },
@@ -419,8 +779,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 11.7,
-      "chaleur": 4,
+      "heures": 25.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -437,8 +797,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 11.7,
-      "chaleur": 4,
+      "heures": 25.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -455,7 +815,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 12.2,
+      "heures": 26.4,
       "chaleur": 3,
       "liens": [
         {
@@ -473,7 +833,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 13.7,
+      "heures": 27.9,
       "chaleur": 3,
       "liens": [
         {
@@ -491,7 +851,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 13.7,
+      "heures": 27.9,
       "chaleur": 3,
       "liens": [
         {
@@ -509,337 +869,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 15.7,
+      "heures": 29.9,
       "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/koei-tecmo-announces-romance-of-the-three-kingdoms-xv",
           "titre": "Koei Tecmo Announces Romance Of The Three Kingdoms XV"
-        }
-      ]
-    },
-    {
-      "id": "the-witcher-4-s-narrative-director-says-the-books-are-our-bi",
-      "titre": "The Witcher 4's narrative director says, 'The books are our Bible'",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 22.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/",
-          "titre": "The Witcher 4's narrative director says, 'The books are our Bible'"
-        }
-      ]
-    },
-    {
-      "id": "ps5-s-nte-adds-spider-man-traversal-before-ananta-teases-big",
-      "titre": "PS5's NTE Adds Spider-Man Traversal Before Ananta, Teases 'Biggest Expansion Since Launch'",
-      "url": "https://www.pushsquare.com/news/2026/12/ps5s-nte-adds-spider-man-traversal-before-ananta-teases-biggest-expansion-since-launch",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 22.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/ps5s-nte-adds-spider-man-traversal-before-ananta-teases-biggest-expansion-since-launch",
-          "titre": "PS5's NTE Adds Spider-Man Traversal Before Ananta, Teases 'Biggest Expansion Since Launch'"
-        }
-      ]
-    },
-    {
-      "id": "halo-ps5-gets-one-last-hurrah-with-massive-free-firefight-up",
-      "titre": "Halo PS5 Gets One Last Hurrah with Massive Free Firefight Update",
-      "url": "https://www.pushsquare.com/news/2026/12/halo-ps5-gets-one-last-hurrah-with-massive-free-firefight-update",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 23.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/halo-ps5-gets-one-last-hurrah-with-massive-free-firefight-update",
-          "titre": "Halo PS5 Gets One Last Hurrah with Massive Free Firefight Update"
-        }
-      ]
-    },
-    {
-      "id": "the-witcher-4-is-taking-cues-from-cyberpunk-2077-s-character",
-      "titre": "The Witcher 4 is taking cues from Cyberpunk 2077's character building and interactive cutscenes: 'Players can play Ciri in some quite different ways'",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 24.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/",
-          "titre": "The Witcher 4 is taking cues from Cyberpunk 2077's character building and interactive cutscenes: 'Players can play Ciri in some quite different ways'"
-        }
-      ]
-    },
-    {
-      "id": "probably-stolen-gets-its-first-big-update-letting-you-live-y",
-      "titre": "Probably Stolen gets its first big update, letting you live your junk life dreams, recycle, and get the need for a random midnight snack",
-      "url": "https://www.rockpapershotgun.com/probably-stolen-gets-its-first-big-update-letting-you-live-your-junk-life-dreams-recycle-and-get-the-need-for-a-random-midnight-snack",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 24.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/probably-stolen-gets-its-first-big-update-letting-you-live-your-junk-life-dreams-recycle-and-get-the-need-for-a-random-midnight-snack",
-          "titre": "Probably Stolen gets its first big update, letting you live your junk life dreams, recycle, and get the need for a random midnight snack"
-        }
-      ]
-    },
-    {
-      "id": "final-fantasy-tactics-writer-s-next-game-lost-order-is-rife",
-      "titre": "Final Fantasy Tactics writer's next game Lost Order is rife with themes of class struggle because so many people \"are kind of facing these problems right now\"",
-      "url": "https://www.rockpapershotgun.com/final-fantasy-tactics-writers-next-game-lost-order-is-rife-with-themes-of-class-struggle-because-so-many-people-are-kind-of-facing-these-problems-right-now",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 25.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/final-fantasy-tactics-writers-next-game-lost-order-is-rife-with-themes-of-class-struggle-because-so-many-people-are-kind-of-facing-these-problems-right-now",
-          "titre": "Final Fantasy Tactics writer's next game Lost Order is rife with themes of class struggle because so many people \"are kind of facing these problems right now\""
-        }
-      ]
-    },
-    {
-      "id": "all-hope-is-not-lost-for-wild-arms-successor-armed-fantasia",
-      "titre": "All hope is not lost for Wild Arms successor Armed Fantasia despite its apparent cancellation, as its devs share their intent to get it made",
-      "url": "https://www.rockpapershotgun.com/all-hope-is-not-lost-for-wild-arms-successor-armed-fantasia-despite-its-apparent-cancellation-as-its-devs-share-their-intent-to-get-it-made",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 28.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/all-hope-is-not-lost-for-wild-arms-successor-armed-fantasia-despite-its-apparent-cancellation-as-its-devs-share-their-intent-to-get-it-made",
-          "titre": "All hope is not lost for Wild Arms successor Armed Fantasia despite its apparent cancellation, as its devs share their intent to get it made"
-        }
-      ]
-    },
-    {
-      "id": "sony-pictures-animation-creates-original-short-for-fortnite",
-      "titre": "Sony Pictures Animation Creates Original Short for Fortnite Winterfest",
-      "url": "https://www.pushsquare.com/news/2026/12/sony-pictures-animation-creates-original-short-for-fortnite-winterfest",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 28.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/sony-pictures-animation-creates-original-short-for-fortnite-winterfest",
-          "titre": "Sony Pictures Animation Creates Original Short for Fortnite Winterfest"
-        }
-      ]
-    },
-    {
-      "id": "cyberpunk-2077-patch-2-51-writes-18-modders-into-the-game-s",
-      "titre": "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits",
-      "url": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 28.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
-          "titre": "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits"
-        }
-      ]
-    },
-    {
-      "id": "crimson-desert-s-latest-update-lets-you-hire-100-greymanes-a",
-      "titre": "Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests",
-      "url": "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 29.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle",
-          "titre": "Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests"
-        }
-      ]
-    },
-    {
-      "id": "it-s-an-opportunity-exodus-devs-archetype-are-sad-about-the",
-      "titre": "\"It's an opportunity\": Exodus devs Archetype are sad about the death of BioWare, but they are hoping they can hold a candle to the Mass Effect studio",
-      "url": "https://www.rockpapershotgun.com/its-an-opportunity-exodus-devs-archetype-are-sad-about-the-death-of-bioware-but-they-are-hoping-they-can-hold-a-candle-to-the-mass-effect-studio",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 29.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/its-an-opportunity-exodus-devs-archetype-are-sad-about-the-death-of-bioware-but-they-are-hoping-they-can-hold-a-candle-to-the-mass-effect-studio",
-          "titre": "\"It's an opportunity\": Exodus devs Archetype are sad about the death of BioWare, but they are hoping they can hold a candle to the Mass Effect studio"
-        }
-      ]
-    },
-    {
-      "id": "poll-are-you-hyped-for-december-s-9-new-ps-plus-games",
-      "titre": "Poll: Are You Hyped for December's 9 New PS Plus Games?",
-      "url": "https://www.pushsquare.com/features/poll-are-you-hyped-for-decembers-9-new-ps-plus-games",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 30.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/poll-are-you-hyped-for-decembers-9-new-ps-plus-games",
-          "titre": "Poll: Are You Hyped for December's 9 New PS Plus Games?"
-        }
-      ]
-    },
-    {
-      "id": "as-symbiosis-breathes-a-bit-more-life-back-into-marathon-bun",
-      "titre": "As Symbiosis breathes a bit more life back into Marathon, Bungie detail new PvP modes and how that big March update will let you individualise your shell more",
-      "url": "https://www.rockpapershotgun.com/as-symbiosis-breathes-a-bit-more-life-back-into-marathon-bungie-detail-new-pvp-modes-and-how-that-big-march-update-will-let-you-individualise-your-shell-more",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 30.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/as-symbiosis-breathes-a-bit-more-life-back-into-marathon-bungie-detail-new-pvp-modes-and-how-that-big-march-update-will-let-you-individualise-your-shell-more",
-          "titre": "As Symbiosis breathes a bit more life back into Marathon, Bungie detail new PvP modes and how that big March update will let you individualise your shell more"
-        }
-      ]
-    },
-    {
-      "id": "until-dawn-2-looks-like-an-absolutely-essential-ps5-exclusiv",
-      "titre": "Until Dawn 2 Looks Like an Absolutely Essential PS5 Exclusive in New Gameplay",
-      "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2-looks-like-an-absolutely-essential-ps5-exclusive-in-new-gameplay",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 30.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2-looks-like-an-absolutely-essential-ps5-exclusive-in-new-gameplay",
-          "titre": "Until Dawn 2 Looks Like an Absolutely Essential PS5 Exclusive in New Gameplay"
-        }
-      ]
-    },
-    {
-      "id": "digimon-story-time-stranger-a-hero-s-eternal-legacy-story-tr",
-      "titre": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released",
-      "url": "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 34.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released",
-          "titre": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released"
-        }
-      ]
-    },
-    {
-      "id": "ali-a-video-claiming-his-creator-code-would-unlock-fortnite",
-      "titre": "Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it \"misleading\"",
-      "url": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 35.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
-          "titre": "Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it \"misleading\""
-        }
-      ]
-    },
-    {
-      "id": "subnautica-2-is-a-tour-of-familiar-waters-but-it-s-got-depth",
-      "titre": "Subnautica 2 is a tour of familiar waters, but it's got depth and mystery to spare",
-      "url": "https://www.rockpapershotgun.com/subnautica-2-is-a-tour-of-familiar-waters-but-its-got-depth-and-mystery-to-spare",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 35.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/subnautica-2-is-a-tour-of-familiar-waters-but-its-got-depth-and-mystery-to-spare",
-          "titre": "Subnautica 2 is a tour of familiar waters, but it's got depth and mystery to spare"
-        }
-      ]
-    },
-    {
-      "id": "guide-these-25-ps5-ps-plus-games-are-coming-out-next-week-14",
-      "titre": "Guide: These 25+ PS5 & PS Plus Games Are Coming Out Next Week (14th-20th December)",
-      "url": "https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-next-week-14th-20th-december",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 35.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-next-week-14th-20th-december",
-          "titre": "Guide: These 25+ PS5 & PS Plus Games Are Coming Out Next Week (14th-20th December)"
         }
       ]
     }
