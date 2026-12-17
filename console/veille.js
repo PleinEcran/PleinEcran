@@ -1,8 +1,38 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "17/12/2026 à 12h50",
+  "collecte": "17/12/2026 à 18h57",
   "seuil": 14,
   "sujets": [
+    {
+      "id": "gamemaker-restructures-lays-off-undisclosed-number-of-staff",
+      "titre": "GameMaker restructures, lays off undisclosed number of staff",
+      "url": "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff",
+      "sources": [
+        "Game Developer",
+        "PC Gamer",
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 3,
+      "heures": 1.4,
+      "chaleur": 15,
+      "liens": [
+        {
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff",
+          "titre": "GameMaker restructures, lays off undisclosed number of staff"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/undertale-and-spelunky-engine-builders-gamemaker-lay-off-staff-citing-need-to-change-our-business-model",
+          "titre": "Undertale and Spelunky engine builders GameMaker lay off staff, citing need to \"change our business model\""
+        },
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/",
+          "titre": "GameMaker announces layoffs as it says it needs 'to change our business model and restructure the company'"
+        }
+      ]
+    },
     {
       "id": "report-the-game-awards-asked-for-cash-to-keep-leaked-star-wa",
       "titre": "Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast",
@@ -10,14 +40,12 @@ const VEILLE = {
       "sources": [
         "Eurogamer",
         "Game Developer",
-        "GamesIndustry.biz",
-        "Nintendo Life",
         "Push Square",
         "Rock Paper Shotgun"
       ],
-      "reprises": 6,
-      "heures": 17.8,
-      "chaleur": 20,
+      "reprises": 4,
+      "heures": 23.9,
+      "chaleur": 14,
       "liens": [
         {
           "source": "Game Developer",
@@ -35,19 +63,111 @@ const VEILLE = {
           "titre": "The Game Awards reportedly asked Star Wars: Knights of the Old Republic's publisher to pay for a trailer slot after the RPG remake leaked early"
         },
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/report-claims-geoff-keighley-almost-pulled-star-wars-kotor-remake-from-the-game-awards",
-          "titre": "Report Claims Geoff Keighley Almost Pulled Star Wars: KOTOR Remake From The Game Awards"
-        },
-        {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-expands-story-romance-and-doesnt-cut-content",
           "titre": "Star Wars: Knights of the Old Republic Remake Expands Story, Romance, and Doesn't Cut Content"
+        }
+      ]
+    },
+    {
+      "id": "blackbird-interactive-unionizes-with-cwa-canada",
+      "titre": "Blackbird Interactive unionizes with CWA Canada",
+      "url": "https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada",
+      "sources": [
+        "Game Developer",
+        "GamesIndustry.biz",
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 3,
+      "heures": 2.8,
+      "chaleur": 12,
+      "liens": [
+        {
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada",
+          "titre": "Blackbird Interactive unionizes with CWA Canada"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/over-160-devs-at-hardspace-shipbreaker-makers-blackbird-interactive-unionise-to-solidify-and-protect-the-studios-employee-first-ideals",
+          "titre": "Over 160 devs at Hardspace: Shipbreaker makers Blackbird Interactive unionise to \"solidify and protect\" the studio's \"employee first ideals\""
         },
         {
           "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/gamediscoverco-witcher-4-star-wars-kotor-and-other-existing-brands-experienced-most-impact-from-the-game-awards",
-          "titre": "GameDiscoverCo: Witcher 4, Star Wars: KOTOR, and other existing brands experienced most impact from The Game Awards"
+          "url": "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada",
+          "titre": "More than 160 Blackbird Interactive workers unionize with CWA Canada"
+        }
+      ]
+    },
+    {
+      "id": "professor-layton-and-the-new-world-of-steam-update-incoming",
+      "titre": "Professor Layton And The New World Of Steam Update Incoming, Here Are The Patch Notes",
+      "url": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-incoming-here-are-the-patch-notes",
+      "sources": [
+        "Nintendo Life",
+        "Push Square"
+      ],
+      "reprises": 2,
+      "heures": 0.5,
+      "chaleur": 11,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-incoming-here-are-the-patch-notes",
+          "titre": "Professor Layton And The New World Of Steam Update Incoming, Here Are The Patch Notes"
+        },
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/reviews/ps5/professor-layton-and-the-new-world-of-steam",
+          "titre": "Review: Professor Layton and the New World of Steam (PS5) - An Uneven But Enjoyable Puzzler"
+        }
+      ]
+    },
+    {
+      "id": "gta-6-smashes-us-sales-records-fuelling-the-games-industry-s",
+      "titre": "GTA 6 smashes US sales records, fuelling the games industry’s biggest November on record",
+      "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 3.8,
+      "chaleur": 11,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
+          "titre": "GTA 6 smashes US sales records, fuelling the games industry’s biggest November on record"
+        }
+      ]
+    },
+    {
+      "id": "mega-man-has-a-new-voice-actor-as-capcom-confirms-dual-overr",
+      "titre": "Mega Man has a new voice actor as Capcom confirms Dual Override cast",
+      "url": "https://www.videogameschronicle.com/news/mega-man-has-a-new-voice-actor-as-capcom-confirms-dual-override-cast/",
+      "sources": [
+        "Nintendo Life",
+        "Push Square",
+        "VGC"
+      ],
+      "reprises": 3,
+      "heures": 5.3,
+      "chaleur": 10,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/mega-man-has-a-new-voice-actor-as-capcom-confirms-dual-override-cast/",
+          "titre": "Mega Man has a new voice actor as Capcom confirms Dual Override cast"
+        },
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-sees-the-return-of-eight-robot-masters",
+          "titre": "Mega Man: Dual Override Sees The Return Of Eight Robot Masters"
+        },
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/mega-man-dual-overrides-ps5-ps4-release-date-has-been-set",
+          "titre": "Mega Man: Dual Override's PS5, PS4 Release Date Has Been Set"
         }
       ]
     },
@@ -57,23 +177,17 @@ const VEILLE = {
       "url": "https://www.rockpapershotgun.com/marathons-getting-a-free-starter-edition-next-year-as-bungie-continue-trying-to-make-it-easier-to-get-your-mates-into-running",
       "sources": [
         "Eurogamer",
-        "PC Gamer",
         "Push Square",
         "Rock Paper Shotgun"
       ],
-      "reprises": 4,
-      "heures": 0.0,
-      "chaleur": 15,
+      "reprises": 3,
+      "heures": 6.1,
+      "chaleur": 10,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/marathons-getting-a-free-starter-edition-next-year-as-bungie-continue-trying-to-make-it-easier-to-get-your-mates-into-running",
           "titre": "Marathon's getting a free starter edition next year, as Bungie continue trying to make it easier to get your mates into running"
-        },
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
-          "titre": "Marathon is getting a free 'Starter Edition' in early 2027"
         },
         {
           "source": "Eurogamer",
@@ -88,38 +202,74 @@ const VEILLE = {
       ]
     },
     {
-      "id": "savvy-games-group-and-electronic-arts-officially-merge-with",
-      "titre": "Savvy Games Group and Electronic Arts officially merge, with Andrew Wilson as CEO",
-      "url": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts",
+      "id": "gta-6-stole-the-most-players-from-minecraft",
+      "titre": "GTA 6 stole the most players from Minecraft",
+      "url": "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
       "sources": [
-        "Game Developer",
-        "GamesIndustry.biz",
-        "Nintendo Life",
-        "Push Square"
+        "GamesIndustry.biz"
       ],
-      "reprises": 4,
-      "heures": 19.7,
-      "chaleur": 12,
+      "reprises": 1,
+      "heures": 1.1,
+      "chaleur": 9,
       "liens": [
         {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts",
-          "titre": "Savvy Games Group and Electronic Arts officially merge, with Andrew Wilson as CEO"
-        },
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
+          "titre": "GTA 6 stole the most players from Minecraft"
+        }
+      ]
+    },
+    {
+      "id": "gta-6-secret-fishing-lure-candy-fish-location",
+      "titre": "GTA 6: Secret fishing lure, Candy Fish location",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-secret-fishing-lure-candy-fish-location/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 2.7,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-secret-fishing-lure-candy-fish-location/",
+          "titre": "GTA 6: Secret fishing lure, Candy Fish location"
+        }
+      ]
+    },
+    {
+      "id": "gta-6-tops-newzoo-s-november-console-revenue-and-mau-charts",
+      "titre": "GTA 6 tops Newzoo's November console revenue and MAU charts after 12 days on sale",
+      "url": "https://www.gamesindustry.biz/gta-6-tops-newzoos-november-console-revenue-and-mau-charts-after-12-days-on-sale",
+      "sources": [
+        "GamesIndustry.biz"
+      ],
+      "reprises": 1,
+      "heures": 3.9,
+      "chaleur": 9,
+      "liens": [
         {
           "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/electronic-arts-to-become-part-of-savvy-entertainment",
-          "titre": "Electronic Arts to become part of Savvy Entertainment"
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/ea-is-set-to-merge-with-saudi-arabias-savvy-games-group",
-          "titre": "EA Is Set To Merge With Saudi Arabia's Savvy Games Group"
-        },
+          "url": "https://www.gamesindustry.biz/gta-6-tops-newzoos-november-console-revenue-and-mau-charts-after-12-days-on-sale",
+          "titre": "GTA 6 tops Newzoo's November console revenue and MAU charts after 12 days on sale"
+        }
+      ]
+    },
+    {
+      "id": "gta-6-is-already-the-ps5-s-best-selling-game-in-usa",
+      "titre": "GTA 6 Is Already the PS5's Best-Selling Game in USA",
+      "url": "https://www.pushsquare.com/news/2026/12/gta-6-is-already-the-ps5s-best-selling-game-in-usa",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 4.0,
+      "chaleur": 9,
+      "liens": [
         {
           "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/ea-to-merge-with-saudi-arabias-savvy-games-group",
-          "titre": "EA to Merge with Saudi Arabia's Savvy Games Group"
+          "url": "https://www.pushsquare.com/news/2026/12/gta-6-is-already-the-ps5s-best-selling-game-in-usa",
+          "titre": "GTA 6 Is Already the PS5's Best-Selling Game in USA"
         }
       ]
     },
@@ -132,8 +282,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 2,
-      "heures": 0.9,
-      "chaleur": 11,
+      "heures": 7.1,
+      "chaleur": 9,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -148,164 +298,74 @@ const VEILLE = {
       ]
     },
     {
-      "id": "trails-beyond-the-horizon-2-plus-sky-3rd-zero-and-azure-rema",
-      "titre": "Trails beyond the Horizon 2 Plus Sky 3rd, Zero, and Azure Remakes Announced in Massive Moment for JRPG Series",
-      "url": "https://www.pushsquare.com/news/2026/12/trails-beyond-the-horizon-2-plus-sky-3rd-zero-and-azure-remakes-announced-in-massive-moment-for-jrpg-series",
-      "sources": [
-        "Nintendo Life",
-        "Push Square"
-      ],
-      "reprises": 2,
-      "heures": 0.8,
-      "chaleur": 9,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/trails-beyond-the-horizon-2-plus-sky-3rd-zero-and-azure-remakes-announced-in-massive-moment-for-jrpg-series",
-          "titre": "Trails beyond the Horizon 2 Plus Sky 3rd, Zero, and Azure Remakes Announced in Massive Moment for JRPG Series"
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/the-next-two-trails-remakes-have-been-announced",
-          "titre": "The Next Two 'Trails' Remakes Have Been Announced"
-        }
-      ]
-    },
-    {
-      "id": "original-halo-veteran-joins-activision-s-new-halo-studio-for",
-      "titre": "Original Halo veteran joins Activision’s new Halo studio for franchise revival",
-      "url": "https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/",
-      "sources": [
-        "PC Gamer",
-        "VGC"
-      ],
-      "reprises": 2,
-      "heures": 1.0,
-      "chaleur": 9,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/",
-          "titre": "Original Halo veteran joins Activision’s new Halo studio for franchise revival"
-        },
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
-          "titre": "Activision's new Halo studio brings back an old Halo veteran to help 'shape the next Halo game'"
-        }
-      ]
-    },
-    {
-      "id": "over-160-devs-at-hardspace-shipbreaker-makers-blackbird-inte",
-      "titre": "Over 160 devs at Hardspace: Shipbreaker makers Blackbird Interactive unionise to \"solidify and protect\" the studio's \"employee first ideals\"",
-      "url": "https://www.rockpapershotgun.com/over-160-devs-at-hardspace-shipbreaker-makers-blackbird-interactive-unionise-to-solidify-and-protect-the-studios-employee-first-ideals",
-      "sources": [
-        "GamesIndustry.biz",
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 2,
-      "heures": 1.3,
-      "chaleur": 9,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/over-160-devs-at-hardspace-shipbreaker-makers-blackbird-interactive-unionise-to-solidify-and-protect-the-studios-employee-first-ideals",
-          "titre": "Over 160 devs at Hardspace: Shipbreaker makers Blackbird Interactive unionise to \"solidify and protect\" the studio's \"employee first ideals\""
-        },
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada",
-          "titre": "More than 160 Blackbird Interactive workers unionize with CWA Canada"
-        }
-      ]
-    },
-    {
-      "id": "gamemaker-announces-layoffs-to-provide-a-more-sustainable-fu",
-      "titre": "GameMaker announces layoffs to provide a \"more sustainable future\" for its cross-platform engine",
-      "url": "https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 1.5,
-      "chaleur": 9,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine",
-          "titre": "GameMaker announces layoffs to provide a \"more sustainable future\" for its cross-platform engine"
-        }
-      ]
-    },
-    {
-      "id": "gamemaker-announces-layoffs-as-it-says-it-needs-to-change-ou",
-      "titre": "GameMaker announces layoffs as it says it needs 'to change our business model and restructure the company'",
-      "url": "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/",
+      "id": "the-steam-winter-sale-returns-for-2026",
+      "titre": "The Steam Winter Sale returns for 2026",
+      "url": "https://www.pcgamer.com/games/steam-winter-sale-2026-live/",
       "sources": [
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 1.8,
-      "chaleur": 9,
+      "heures": 0.9,
+      "chaleur": 8,
       "liens": [
         {
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/",
-          "titre": "GameMaker announces layoffs as it says it needs 'to change our business model and restructure the company'"
+          "url": "https://www.pcgamer.com/games/steam-winter-sale-2026-live/",
+          "titre": "The Steam Winter Sale returns for 2026"
         }
       ]
     },
     {
-      "id": "avoid-sloppy-unofficial-gta-6-ports-nexus-mods-advise-those",
-      "titre": "Avoid sloppy unofficial GTA 6 ports, Nexus Mods advise those keen to add their own twists to Rockstar's crimsim as foundations for modding the real deal are laid",
-      "url": "https://www.rockpapershotgun.com/avoid-sloppy-unofficial-gta-6-ports-nexus-mods-advise-those-keen-to-add-their-own-twists-to-rockstars-crimsim-as-foundations-for-modding-the-real-deal-are-laid",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 2.4,
-      "chaleur": 9,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/avoid-sloppy-unofficial-gta-6-ports-nexus-mods-advise-those-keen-to-add-their-own-twists-to-rockstars-crimsim-as-foundations-for-modding-the-real-deal-are-laid",
-          "titre": "Avoid sloppy unofficial GTA 6 ports, Nexus Mods advise those keen to add their own twists to Rockstar's crimsim as foundations for modding the real deal are laid"
-        }
-      ]
-    },
-    {
-      "id": "the-next-new-entry-in-the-trails-series-launches-on-switch-2",
-      "titre": "The Next New Entry In The Trails Series Launches On Switch 2 In 2027",
-      "url": "https://www.nintendolife.com/news/2026/12/the-next-new-entry-in-the-trails-series-launches-on-switch-2-in-2027",
+      "id": "caves-of-qud-gets-a-surprise-free-upgrade-for-switch-2",
+      "titre": "Caves Of Qud Gets A Surprise Free Upgrade For Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/12/caves-of-qud-gets-a-surprise-free-upgrade-for-switch-2",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 0.8,
+      "heures": 2.0,
       "chaleur": 8,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/the-next-new-entry-in-the-trails-series-launches-on-switch-2-in-2027",
-          "titre": "The Next New Entry In The Trails Series Launches On Switch 2 In 2027"
+          "url": "https://www.nintendolife.com/news/2026/12/caves-of-qud-gets-a-surprise-free-upgrade-for-switch-2",
+          "titre": "Caves Of Qud Gets A Surprise Free Upgrade For Switch 2"
         }
       ]
     },
     {
-      "id": "revamp-lets-you-rule-as-dracula-on-switch-2-full-physical-re",
-      "titre": "ReVamp Lets You Rule As Dracula On Switch 2, Full Physical Release Confirmed",
-      "url": "https://www.nintendolife.com/news/2026/12/revamp-lets-you-rule-as-dracula-on-switch-2-full-physical-release-confirmed",
+      "id": "these-20-games-arrive-on-the-nintendo-eshop-this-week-17th-d",
+      "titre": "These 20+ Games Arrive On The Nintendo eShop This Week (17th December)",
+      "url": "https://www.nintendolife.com/news/2026/12/these-20plus-games-arrive-on-the-nintendo-eshop-this-week-17th-december",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 1.6,
+      "heures": 2.5,
       "chaleur": 8,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/revamp-lets-you-rule-as-dracula-on-switch-2-full-physical-release-confirmed",
-          "titre": "ReVamp Lets You Rule As Dracula On Switch 2, Full Physical Release Confirmed"
+          "url": "https://www.nintendolife.com/news/2026/12/these-20plus-games-arrive-on-the-nintendo-eshop-this-week-17th-december",
+          "titre": "These 20+ Games Arrive On The Nintendo eShop This Week (17th December)"
+        }
+      ]
+    },
+    {
+      "id": "reminder-there-s-still-time-to-rate-your-favourite-switch-1",
+      "titre": "Reminder: There's Still Time To Rate Your Favourite Switch 1 & 2 Games This Year",
+      "url": "https://www.nintendolife.com/news/2026/12/reminder-theres-still-time-to-rate-your-favourite-switch-1-and-2-games-this-year",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 3.0,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/reminder-theres-still-time-to-rate-your-favourite-switch-1-and-2-games-this-year",
+          "titre": "Reminder: There's Still Time To Rate Your Favourite Switch 1 & 2 Games This Year"
         }
       ]
     },
@@ -317,7 +377,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 23.5,
+      "heures": 29.6,
       "chaleur": 8,
       "liens": [
         {
@@ -335,7 +395,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 25.2,
+      "heures": 31.3,
       "chaleur": 8,
       "liens": [
         {
@@ -346,26 +406,116 @@ const VEILLE = {
       ]
     },
     {
-      "id": "mega-man-dual-override-sees-the-return-of-eight-robot-master",
-      "titre": "Mega Man: Dual Override Sees The Return Of Eight Robot Masters",
-      "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-sees-the-return-of-eight-robot-masters",
+      "id": "surprising-no-one-gta-6-had-the-biggest-video-game-launch-in",
+      "titre": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 5.0,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
+          "titre": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too"
+        }
+      ]
+    },
+    {
+      "id": "gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to",
+      "titre": "GTA 6 and Ocarina of Time boost US video game spending 31% to $7.14bn in November 2026",
+      "url": "https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026",
+      "sources": [
+        "GamesIndustry.biz"
+      ],
+      "reprises": 1,
+      "heures": 5.0,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026",
+          "titre": "GTA 6 and Ocarina of Time boost US video game spending 31% to $7.14bn in November 2026"
+        }
+      ]
+    },
+    {
+      "id": "gta-6-s-lucia-caminos-shows-us-there-is-no-one-way-to-be-lat",
+      "titre": "GTA 6's Lucia Caminos shows us there is no one way to be Latina",
+      "url": "https://www.eurogamer.net/gta-6-lucia-caminos-no-one-way-to-be-latina",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 5.5,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/gta-6-lucia-caminos-no-one-way-to-be-latina",
+          "titre": "GTA 6's Lucia Caminos shows us there is no one way to be Latina"
+        }
+      ]
+    },
+    {
+      "id": "trails-beyond-the-horizon-2-plus-sky-3rd-zero-and-azure-rema",
+      "titre": "Trails beyond the Horizon 2 Plus Sky 3rd, Zero, and Azure Remakes Announced in Massive Moment for JRPG Series",
+      "url": "https://www.pushsquare.com/news/2026/12/trails-beyond-the-horizon-2-plus-sky-3rd-zero-and-azure-remakes-announced-in-massive-moment-for-jrpg-series",
       "sources": [
         "Nintendo Life",
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 11.9,
+      "heures": 7.0,
       "chaleur": 7,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-sees-the-return-of-eight-robot-masters",
-          "titre": "Mega Man: Dual Override Sees The Return Of Eight Robot Masters"
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/trails-beyond-the-horizon-2-plus-sky-3rd-zero-and-azure-remakes-announced-in-massive-moment-for-jrpg-series",
+          "titre": "Trails beyond the Horizon 2 Plus Sky 3rd, Zero, and Azure Remakes Announced in Massive Moment for JRPG Series"
         },
         {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/mega-man-dual-overrides-ps5-ps4-release-date-has-been-set",
-          "titre": "Mega Man: Dual Override's PS5, PS4 Release Date Has Been Set"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/the-next-two-trails-remakes-have-been-announced",
+          "titre": "The Next Two 'Trails' Remakes Have Been Announced"
+        }
+      ]
+    },
+    {
+      "id": "gamemaker-announces-layoffs-to-provide-a-more-sustainable-fu",
+      "titre": "GameMaker announces layoffs to provide a \"more sustainable future\" for its cross-platform engine",
+      "url": "https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine",
+      "sources": [
+        "GamesIndustry.biz"
+      ],
+      "reprises": 1,
+      "heures": 7.6,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine",
+          "titre": "GameMaker announces layoffs to provide a \"more sustainable future\" for its cross-platform engine"
+        }
+      ]
+    },
+    {
+      "id": "avoid-sloppy-unofficial-gta-6-ports-nexus-mods-advise-those",
+      "titre": "Avoid sloppy unofficial GTA 6 ports, Nexus Mods advise those keen to add their own twists to Rockstar's crimsim as foundations for modding the real deal are laid",
+      "url": "https://www.rockpapershotgun.com/avoid-sloppy-unofficial-gta-6-ports-nexus-mods-advise-those-keen-to-add-their-own-twists-to-rockstars-crimsim-as-foundations-for-modding-the-real-deal-are-laid",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 8.5,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/avoid-sloppy-unofficial-gta-6-ports-nexus-mods-advise-those-keen-to-add-their-own-twists-to-rockstars-crimsim-as-foundations-for-modding-the-real-deal-are-laid",
+          "titre": "Avoid sloppy unofficial GTA 6 ports, Nexus Mods advise those keen to add their own twists to Rockstar's crimsim as foundations for modding the real deal are laid"
         }
       ]
     },
@@ -377,7 +527,7 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 16.7,
+      "heures": 22.8,
       "chaleur": 7,
       "liens": [
         {
@@ -388,153 +538,135 @@ const VEILLE = {
       ]
     },
     {
-      "id": "it-s-not-just-you-some-windows-updates-are-getting-to-99-and",
-      "titre": "It’s not just you, some Windows updates are getting to 99% and failing this month",
-      "url": "https://www.pcgamer.com/software/windows/its-not-just-you-some-windows-updates-are-getting-to-99-percent-and-failing-this-month/",
+      "id": "there-has-to-be-something-special-sony-ceo-seems-open-minde",
+      "titre": "'There Has to Be Something Special': Sony CEO Seems Open-Minded But Sceptical of AI",
+      "url": "https://www.pushsquare.com/news/2026/12/there-has-to-be-something-special-sony-ceo-seems-open-minded-but-sceptical-of-ai",
       "sources": [
-        "PC Gamer"
+        "Push Square"
       ],
       "reprises": 1,
-      "heures": 0.1,
+      "heures": 0.5,
       "chaleur": 6,
       "liens": [
         {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/windows/its-not-just-you-some-windows-updates-are-getting-to-99-percent-and-failing-this-month/",
-          "titre": "It’s not just you, some Windows updates are getting to 99% and failing this month"
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/there-has-to-be-something-special-sony-ceo-seems-open-minded-but-sceptical-of-ai",
+          "titre": "'There Has to Be Something Special': Sony CEO Seems Open-Minded But Sceptical of AI"
         }
       ]
     },
     {
-      "id": "hinterland-just-released-the-first-gameplay-footage-of-the-l",
-      "titre": "Hinterland just released the first gameplay footage of The Long Dark 2, and building a fire looks so complicated that I'm definitely going to freeze to death",
-      "url": "https://www.pcgamer.com/games/survival-crafting/hinterland-just-released-the-first-gameplay-footage-of-the-long-dark-2-and-building-a-fire-looks-so-complicated-that-im-definitely-going-to-freeze-to-death/",
+      "id": "a-notorious-puzzle-stumped-this-roguelike-s-community-for-se",
+      "titre": "A notorious puzzle stumped this roguelike's community for seven years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
+      "url": "https://www.pcgamer.com/games/roguelike/a-notorious-puzzle-stumped-this-roguelikes-community-for-seven-years-then-it-was-solved-using-ai-its-like-running-a-marathon-90-percent-of-the-way-and-then-i-pick-you-up-with-a-golf-cart/",
       "sources": [
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 0.2,
+      "heures": 0.7,
       "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/survival-crafting/hinterland-just-released-the-first-gameplay-footage-of-the-long-dark-2-and-building-a-fire-looks-so-complicated-that-im-definitely-going-to-freeze-to-death/",
-          "titre": "Hinterland just released the first gameplay footage of The Long Dark 2, and building a fire looks so complicated that I'm definitely going to freeze to death"
+          "url": "https://www.pcgamer.com/games/roguelike/a-notorious-puzzle-stumped-this-roguelikes-community-for-seven-years-then-it-was-solved-using-ai-its-like-running-a-marathon-90-percent-of-the-way-and-then-i-pick-you-up-with-a-golf-cart/",
+          "titre": "A notorious puzzle stumped this roguelike's community for seven years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'"
         }
       ]
     },
     {
-      "id": "after-being-snubbed-in-the-witcher-3-cd-projekt-red-is-doing",
-      "titre": "After being snubbed in The Witcher 3, CD Projekt Red is doing Iorveth justice and making him a key character in The Witcher 4",
-      "url": "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red",
+      "id": "we-don-t-need-to-push-a-generational-transition-ps6-in-2027",
+      "titre": "'We Don't Need to Push a Generational Transition': PS6 in 2027 Looking Unlikely, as Sony CEO Speaks",
+      "url": "https://www.pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 1.0,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks",
+          "titre": "'We Don't Need to Push a Generational Transition': PS6 in 2027 Looking Unlikely, as Sony CEO Speaks"
+        }
+      ]
+    },
+    {
+      "id": "phantom-blade-zero-made-me-feel-like-a-martial-arts-badass-i",
+      "titre": "Phantom Blade Zero made me feel like a martial arts badass in a way few other games have—a panacea for any boss-battered soul",
+      "url": "https://www.pcgamer.com/games/action/phantom-blade-zero-made-me-feel-like-a-martial-arts-badass-in-a-way-few-other-games-have-a-panacea-for-any-boss-battered-soul/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 1.0,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/phantom-blade-zero-made-me-feel-like-a-martial-arts-badass-in-a-way-few-other-games-have-a-panacea-for-any-boss-battered-soul/",
+          "titre": "Phantom Blade Zero made me feel like a martial arts badass in a way few other games have—a panacea for any boss-battered soul"
+        }
+      ]
+    },
+    {
+      "id": "sword-hero-is-a-grim-open-world-rpg-inspired-by-gothic-that",
+      "titre": "Sword Hero is a grim open world RPG inspired by Gothic that's much more intriguing than its tepid title suggests",
+      "url": "https://www.rockpapershotgun.com/sword-hero-is-a-grim-open-world-rpg-inspired-by-gothic-thats-much-more-intriguing-than-its-tepid-title-suggests",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 1.2,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/sword-hero-is-a-grim-open-world-rpg-inspired-by-gothic-thats-much-more-intriguing-than-its-tepid-title-suggests",
+          "titre": "Sword Hero is a grim open world RPG inspired by Gothic that's much more intriguing than its tepid title suggests"
+        }
+      ]
+    },
+    {
+      "id": "2026-s-best-farm-sim-will-get-new-scares-characters-in-dlc-n",
+      "titre": "2026's Best Farm Sim Will Get New Scares & Characters In DLC Next Spring",
+      "url": "https://www.nintendolife.com/news/2026/12/2026s-best-farm-sim-will-get-new-scares-and-characters-in-dlc-next-spring",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 1.2,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/2026s-best-farm-sim-will-get-new-scares-and-characters-in-dlc-next-spring",
+          "titre": "2026's Best Farm Sim Will Get New Scares & Characters In DLC Next Spring"
+        }
+      ]
+    },
+    {
+      "id": "following-the-reveal-of-injustice-3-fighting-game-players-ar",
+      "titre": "Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments",
+      "url": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series",
       "sources": [
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 0.2,
+      "heures": 1.5,
       "chaleur": 6,
       "liens": [
         {
           "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red",
-          "titre": "After being snubbed in The Witcher 3, CD Projekt Red is doing Iorveth justice and making him a key character in The Witcher 4"
+          "url": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series",
+          "titre": "Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments"
         }
       ]
     },
     {
-      "id": "microsoft-says-edge-saved-17-5-trillion-mb-of-memory-in-2026",
-      "titre": "Microsoft says Edge saved 17.5 trillion MB of memory in 2026 thanks to its sleeping tabs feature, which I guess makes it some kind of RAM crisis hero",
-      "url": "https://www.pcgamer.com/software/browsers/microsoft-says-edge-saved-17-5-trillion-mb-of-memory-in-2026-thanks-to-its-sleeping-tabs-feature-which-i-guess-makes-it-some-kind-of-ram-crisis-hero/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 0.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/browsers/microsoft-says-edge-saved-17-5-trillion-mb-of-memory-in-2026-thanks-to-its-sleeping-tabs-feature-which-i-guess-makes-it-some-kind-of-ram-crisis-hero/",
-          "titre": "Microsoft says Edge saved 17.5 trillion MB of memory in 2026 thanks to its sleeping tabs feature, which I guess makes it some kind of RAM crisis hero"
-        }
-      ]
-    },
-    {
-      "id": "the-long-dark-2-s-new-fire-system-is-a-cut-above-most-surviv",
-      "titre": "The Long Dark 2's new fire system is a cut above most survival games, and I already adore it even though it's going to get me killed",
-      "url": "https://www.rockpapershotgun.com/the-long-dark-2s-new-fire-system-is-a-cut-above-most-survival-games-and-i-already-adore-it-even-though-its-going-to-get-me-killed",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 0.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-long-dark-2s-new-fire-system-is-a-cut-above-most-survival-games-and-i-already-adore-it-even-though-its-going-to-get-me-killed",
-          "titre": "The Long Dark 2's new fire system is a cut above most survival games, and I already adore it even though it's going to get me killed"
-        }
-      ]
-    },
-    {
-      "id": "matthew-mercer-created-julian-as-his-d-d-character-for-criti",
-      "titre": "Matthew Mercer created Julian as his D&D character for Critical Role because he 'quickly realized we needed a sh*t-stirrer'",
-      "url": "https://www.pcgamer.com/movies-tv/matthew-mercer-created-julian-as-his-d-and-d-character-for-critical-role-because-he-quickly-realized-we-needed-a-sh-t-stirrer/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 0.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/movies-tv/matthew-mercer-created-julian-as-his-d-and-d-character-for-critical-role-because-he-quickly-realized-we-needed-a-sh-t-stirrer/",
-          "titre": "Matthew Mercer created Julian as his D&D character for Critical Role because he 'quickly realized we needed a sh*t-stirrer'"
-        }
-      ]
-    },
-    {
-      "id": "nothing-in-2026-reignited-my-appreciation-for-play-like-the",
-      "titre": "Nothing in 2026 reignited my appreciation for play like the train acrobatics of Denshattack",
-      "url": "https://www.rockpapershotgun.com/nothing-in-2026-reignited-my-appreciation-for-play-like-the-train-acrobatics-of-denshattack",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 0.8,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/nothing-in-2026-reignited-my-appreciation-for-play-like-the-train-acrobatics-of-denshattack",
-          "titre": "Nothing in 2026 reignited my appreciation for play like the train acrobatics of Denshattack"
-        }
-      ]
-    },
-    {
-      "id": "gigabyte-is-teasing-a-new-ultra-thin-nova-lake-gaming-laptop",
-      "titre": "Gigabyte is teasing a new 'ultra-thin' Nova Lake gaming laptop, but the AI marketing is putting me off",
-      "url": "https://www.pcgamer.com/hardware/gaming-laptops/gigabyte-is-teasing-a-new-ultra-thin-nova-lake-gaming-laptop-but-the-ai-marketing-is-putting-me-off/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 1.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/gaming-laptops/gigabyte-is-teasing-a-new-ultra-thin-nova-lake-gaming-laptop-but-the-ai-marketing-is-putting-me-off/",
-          "titre": "Gigabyte is teasing a new 'ultra-thin' Nova Lake gaming laptop, but the AI marketing is putting me off"
-        }
-      ]
-    },
-    {
-      "id": "new-indie-fps-standard-procedures-combines-the-grit-of-rainb",
-      "titre": "New indie FPS Standard Procedures combines the grit of Rainbow Six with the physics-driven silliness of Big Walk",
-      "url": "https://www.rockpapershotgun.com/new-indie-fps-standard-procedures-combines-the-grit-of-rainbow-six-with-the-physics-driven-silliness-of-big-walk",
+      "id": "stranger-than-heaven-unusually-leaves-would-be-pc-players-in",
+      "titre": "Stranger Than Heaven unusually leaves would-be PC players in purgatory for a little bit longer, as its demo won't hit our game boxes until launch",
+      "url": "https://www.rockpapershotgun.com/stranger-than-heaven-unusually-leaves-would-be-pc-players-in-purgatory-for-a-little-bit-longer-as-its-demo-wont-hit-our-game-boxes-until-launch",
       "sources": [
         "Rock Paper Shotgun"
       ],
@@ -544,116 +676,242 @@ const VEILLE = {
       "liens": [
         {
           "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/new-indie-fps-standard-procedures-combines-the-grit-of-rainbow-six-with-the-physics-driven-silliness-of-big-walk",
-          "titre": "New indie FPS Standard Procedures combines the grit of Rainbow Six with the physics-driven silliness of Big Walk"
+          "url": "https://www.rockpapershotgun.com/stranger-than-heaven-unusually-leaves-would-be-pc-players-in-purgatory-for-a-little-bit-longer-as-its-demo-wont-hit-our-game-boxes-until-launch",
+          "titre": "Stranger Than Heaven unusually leaves would-be PC players in purgatory for a little bit longer, as its demo won't hit our game boxes until launch"
         }
       ]
     },
     {
-      "id": "world-of-warcraft-forever-s-raids-have-been-made-significant",
-      "titre": "World of Warcraft: Forever's raids have been made significantly easier after the vast majority of players couldn't handle them",
-      "url": "https://www.eurogamer.net/world-of-warcraft-forever-raids-nerfed",
+      "id": "matthew-mercer-s-very-proud-of-how-brennan-lee-mulligan-has",
+      "titre": "Matthew Mercer's 'very proud' of how Brennan Lee Mulligan has taken to Critical Role's dungeon master seat: 'He's killing it'",
+      "url": "https://www.pcgamer.com/movies-tv/matthew-mercers-very-proud-of-how-brennan-lee-mulligan-has-taken-to-critical-roles-dungeon-master-seat-hes-killing-it/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 1.8,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/movies-tv/matthew-mercers-very-proud-of-how-brennan-lee-mulligan-has-taken-to-critical-roles-dungeon-master-seat-hes-killing-it/",
+          "titre": "Matthew Mercer's 'very proud' of how Brennan Lee Mulligan has taken to Critical Role's dungeon master seat: 'He's killing it'"
+        }
+      ]
+    },
+    {
+      "id": "clutch-is-a-triple-threat-three-racing-games-in-one-eccentri",
+      "titre": "Clutch is a triple-threat: three racing games in one eccentric, story-led, open-world racing game - but is that enough to stand out from the pack?",
+      "url": "https://www.eurogamer.net/clutch-forza-horizon-devs-preview",
       "sources": [
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 2.2,
+      "heures": 2.0,
       "chaleur": 6,
       "liens": [
         {
           "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/world-of-warcraft-forever-raids-nerfed",
-          "titre": "World of Warcraft: Forever's raids have been made significantly easier after the vast majority of players couldn't handle them"
+          "url": "https://www.eurogamer.net/clutch-forza-horizon-devs-preview",
+          "titre": "Clutch is a triple-threat: three racing games in one eccentric, story-led, open-world racing game - but is that enough to stand out from the pack?"
         }
       ]
     },
     {
-      "id": "tekken-s-king-gets-a-nike-sneaker-collab-with-low-poly-air-m",
-      "titre": "Tekken’s King gets a Nike sneaker collab with low-poly Air Max 1 trainers",
-      "url": "https://www.videogameschronicle.com/news/tekkens-king-gets-a-nike-sneaker-collab-with-low-poly-air-max-1-trainers/",
+      "id": "preview-7-ways-open-world-racer-clutch-is-driving-in-its-own",
+      "titre": "Preview: 7 Ways Open World Racer Clutch Is Driving in Its Own Lane on PS5",
+      "url": "https://www.pushsquare.com/previews/7-ways-open-world-racer-clutch-is-driving-in-its-own-lane-on-ps5",
       "sources": [
-        "VGC"
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 2.0,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/previews/7-ways-open-world-racer-clutch-is-driving-in-its-own-lane-on-ps5",
+          "titre": "Preview: 7 Ways Open World Racer Clutch Is Driving in Its Own Lane on PS5"
+        }
+      ]
+    },
+    {
+      "id": "the-witcher-4-won-t-ignore-the-the-witcher-3-s-multiple-endi",
+      "titre": "The Witcher 4 won't ignore the The Witcher 3's multiple endings: 'we have a solution to that'",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-wont-ignore-the-the-witcher-3s-multiple-endings-we-have-a-solution-to-that/",
+      "sources": [
+        "PC Gamer"
       ],
       "reprises": 1,
       "heures": 2.3,
       "chaleur": 6,
       "liens": [
         {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/tekkens-king-gets-a-nike-sneaker-collab-with-low-poly-air-max-1-trainers/",
-          "titre": "Tekken’s King gets a Nike sneaker collab with low-poly Air Max 1 trainers"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-wont-ignore-the-the-witcher-3s-multiple-endings-we-have-a-solution-to-that/",
+          "titre": "The Witcher 4 won't ignore the The Witcher 3's multiple endings: 'we have a solution to that'"
         }
       ]
     },
     {
-      "id": "exclusive-here-s-pok-mon-s-next-tcg-card-from-fist-of-the-no",
-      "titre": "Exclusive: Here’s Pokémon’s next TCG card from Fist of the North Star co-creator",
-      "url": "https://www.videogameschronicle.com/news/exclusive-heres-pokemons-next-tcg-card-from-fist-of-the-north-star-co-creator/",
+      "id": "over-200-million-worth-of-stolen-nvidia-chips-recovered-from",
+      "titre": "Over $200 million worth of stolen Nvidia chips recovered from the back of two trucks in California",
+      "url": "https://www.pcgamer.com/hardware/over-usd200-million-worth-of-stolen-nvidia-chips-recovered-from-the-back-of-two-trucks-in-california/",
       "sources": [
-        "VGC"
+        "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 2.8,
+      "heures": 2.9,
       "chaleur": 6,
       "liens": [
         {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/exclusive-heres-pokemons-next-tcg-card-from-fist-of-the-north-star-co-creator/",
-          "titre": "Exclusive: Here’s Pokémon’s next TCG card from Fist of the North Star co-creator"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/over-usd200-million-worth-of-stolen-nvidia-chips-recovered-from-the-back-of-two-trucks-in-california/",
+          "titre": "Over $200 million worth of stolen Nvidia chips recovered from the back of two trucks in California"
         }
       ]
     },
     {
-      "id": "vampire-survivors-announces-final-update-that-s-not-actually",
-      "titre": "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027",
-      "url": "https://www.eurogamer.net/vampire-survivors-final-update-expansion-details",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 3.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/vampire-survivors-final-update-expansion-details",
-          "titre": "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027"
-        }
-      ]
-    },
-    {
-      "id": "halo-studios-head-pierre-hintze-departs-exec-producer-damon",
-      "titre": "Halo Studios head Pierre Hintze departs, exec producer Damon Conn and director of operations Angela Hession appointed as co-heads",
-      "url": "https://www.gamesindustry.biz/pierre-hintze-exits-halo-studios-exec-producer-damon-conn-and-director-of-operations-angela-hession-appointed-as-co-heads",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 3.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/pierre-hintze-exits-halo-studios-exec-producer-damon-conn-and-director-of-operations-angela-hession-appointed-as-co-heads",
-          "titre": "Halo Studios head Pierre Hintze departs, exec producer Damon Conn and director of operations Angela Hession appointed as co-heads"
-        }
-      ]
-    },
-    {
-      "id": "castlevania-belmont-s-curse-update-version-1-1-5-out-now-for",
-      "titre": "Castlevania: Belmont's Curse Update (Version 1.1.5) Out Now For Switch",
-      "url": "https://www.nintendolife.com/news/2026/12/castlevania-belmonts-curse-update-version-1-1-5-out-now-for-switch",
+      "id": "we-can-t-thank-you-enough-queen-s-domain-speeds-past-yet-an",
+      "titre": "\"We Can't Thank You Enough\" - Queen's Domain Speeds Past Yet Another Sales Milestone",
+      "url": "https://www.nintendolife.com/news/2026/12/we-cant-thank-you-enough-queens-domain-speeds-past-yet-another-sales-milestone",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 10.8,
+      "heures": 3.5,
       "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/castlevania-belmonts-curse-update-version-1-1-5-out-now-for-switch",
-          "titre": "Castlevania: Belmont's Curse Update (Version 1.1.5) Out Now For Switch"
+          "url": "https://www.nintendolife.com/news/2026/12/we-cant-thank-you-enough-queens-domain-speeds-past-yet-another-sales-milestone",
+          "titre": "\"We Can't Thank You Enough\" - Queen's Domain Speeds Past Yet Another Sales Milestone"
+        }
+      ]
+    },
+    {
+      "id": "until-dawn-2-has-gone-gold-meaning-it-s-ready-for-prime-time",
+      "titre": "Until Dawn 2 Has Gone Gold, Meaning It's Ready for Prime Time on PS5 Next Month",
+      "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2-has-gone-gold-meaning-its-ready-for-prime-time-on-ps5-next-month",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 3.5,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2-has-gone-gold-meaning-its-ready-for-prime-time-on-ps5-next-month",
+          "titre": "Until Dawn 2 Has Gone Gold, Meaning It's Ready for Prime Time on PS5 Next Month"
+        }
+      ]
+    },
+    {
+      "id": "thief-vr-developer-entered-administration-after-making-100-0",
+      "titre": "Thief VR developer entered administration after making £100,000 instead of the £2 million it expected",
+      "url": "https://www.pcgamer.com/games/vr/thief-vr-developer-entered-administration-after-making-gbp100-000-instead-of-the-gbp2-million-it-expected/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 3.5,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/vr/thief-vr-developer-entered-administration-after-making-gbp100-000-instead-of-the-gbp2-million-it-expected/",
+          "titre": "Thief VR developer entered administration after making £100,000 instead of the £2 million it expected"
+        }
+      ]
+    },
+    {
+      "id": "overcooked-creators-next-delightful-co-op-game-stage-fright",
+      "titre": "Overcooked creators’ next delightful co-op game, Stage Fright, feels like their next surprise hit",
+      "url": "https://www.videogameschronicle.com/features/overcooked-creators-next-delightful-co-op-game-stage-fright-feels-like-their-next-surprise-hit/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 3.6,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/features/overcooked-creators-next-delightful-co-op-game-stage-fright-feels-like-their-next-surprise-hit/",
+          "titre": "Overcooked creators’ next delightful co-op game, Stage Fright, feels like their next surprise hit"
+        }
+      ]
+    },
+    {
+      "id": "runescape-now-has-an-official-launcher-for-linux-the-best-an",
+      "titre": "RuneScape now has an official launcher for Linux, the best and coolest PC gaming operating system",
+      "url": "https://www.pcgamer.com/games/mmo/runescape-now-has-an-official-launcher-for-linux-the-best-and-coolest-pc-gaming-operating-system/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 3.7,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/mmo/runescape-now-has-an-official-launcher-for-linux-the-best-and-coolest-pc-gaming-operating-system/",
+          "titre": "RuneScape now has an official launcher for Linux, the best and coolest PC gaming operating system"
+        }
+      ]
+    },
+    {
+      "id": "japanese-charts-professor-layton-steams-its-way-to-the-gold",
+      "titre": "Japanese Charts: Professor Layton Steams Its Way To The Gold Medal",
+      "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-professor-layton-steams-its-way-to-the-gold-medal",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 4.2,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-professor-layton-steams-its-way-to-the-gold-medal",
+          "titre": "Japanese Charts: Professor Layton Steams Its Way To The Gold Medal"
+        }
+      ]
+    },
+    {
+      "id": "the-next-new-entry-in-the-trails-series-launches-on-switch-2",
+      "titre": "The Next New Entry In The Trails Series Launches On Switch 2 In 2027",
+      "url": "https://www.nintendolife.com/news/2026/12/the-next-new-entry-in-the-trails-series-launches-on-switch-2-in-2027",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 7.0,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/the-next-new-entry-in-the-trails-series-launches-on-switch-2-in-2027",
+          "titre": "The Next New Entry In The Trails Series Launches On Switch 2 In 2027"
+        }
+      ]
+    },
+    {
+      "id": "revamp-lets-you-rule-as-dracula-on-switch-2-full-physical-re",
+      "titre": "ReVamp Lets You Rule As Dracula On Switch 2, Full Physical Release Confirmed",
+      "url": "https://www.nintendolife.com/news/2026/12/revamp-lets-you-rule-as-dracula-on-switch-2-full-physical-release-confirmed",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 7.7,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/revamp-lets-you-rule-as-dracula-on-switch-2-full-physical-release-confirmed",
+          "titre": "ReVamp Lets You Rule As Dracula On Switch 2, Full Physical Release Confirmed"
         }
       ]
     },
@@ -666,7 +924,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 2,
-      "heures": 15.6,
+      "heures": 21.7,
       "chaleur": 6,
       "liens": [
         {
@@ -690,7 +948,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 2,
-      "heures": 17.4,
+      "heures": 23.5,
       "chaleur": 6,
       "liens": [
         {
@@ -714,7 +972,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 2,
-      "heures": 19.3,
+      "heures": 25.5,
       "chaleur": 6,
       "liens": [
         {
@@ -730,6 +988,30 @@ const VEILLE = {
       ]
     },
     {
+      "id": "savvy-games-group-and-electronic-arts-officially-merge-with",
+      "titre": "Savvy Games Group and Electronic Arts officially merge, with Andrew Wilson as CEO",
+      "url": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts",
+      "sources": [
+        "Game Developer",
+        "GamesIndustry.biz"
+      ],
+      "reprises": 2,
+      "heures": 25.8,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts",
+          "titre": "Savvy Games Group and Electronic Arts officially merge, with Andrew Wilson as CEO"
+        },
+        {
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/electronic-arts-to-become-part-of-savvy-entertainment",
+          "titre": "Electronic Arts to become part of Savvy Entertainment"
+        }
+      ]
+    },
+    {
       "id": "following-its-purchase-the-saudi-public-investment-fund-is-c",
       "titre": "Following its purchase, the Saudi Public Investment Fund is consolidating EA into their Savvy Games Group to form the merged Savvy Entertainment",
       "url": "https://www.rockpapershotgun.com/following-its-purchase-the-saudi-public-investment-fund-is-consolidating-ea-into-their-savvy-games-group-to-form-the-merged-savvy-entertainment",
@@ -738,7 +1020,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 2,
-      "heures": 20.1,
+      "heures": 26.2,
       "chaleur": 6,
       "liens": [
         {
@@ -761,7 +1043,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 25.3,
+      "heures": 31.4,
       "chaleur": 6,
       "liens": [
         {
@@ -779,7 +1061,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 25.3,
+      "heures": 31.5,
       "chaleur": 6,
       "liens": [
         {
@@ -797,49 +1079,13 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 25.8,
+      "heures": 31.9,
       "chaleur": 6,
       "liens": [
         {
           "source": "VGC",
           "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-2-mission-list/",
           "titre": "GTA 6 Chapter 2 Mission List: Every Mission in Order & Point Of No Return"
-        }
-      ]
-    },
-    {
-      "id": "gta-6-when-to-sell-audacity-s-dacity-coin-for-maximum-profit",
-      "titre": "GTA 6: When to sell AudaCity’s Dacity Coin for maximum profit",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-sell-audacity-coin-profit/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 25.8,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/guide/gta-6-sell-audacity-coin-profit/",
-          "titre": "GTA 6: When to sell AudaCity’s Dacity Coin for maximum profit"
-        }
-      ]
-    },
-    {
-      "id": "gta-6-skunk-ape-questline-walkthrough-all-effigy-locations-a",
-      "titre": "GTA 6 Skunk Ape questline walkthrough: All effigy locations and choices",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-skunk-ape-questline-walkthrough-all-effigy-locations-and-choices/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 25.8,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/guide/gta-6-skunk-ape-questline-walkthrough-all-effigy-locations-and-choices/",
-          "titre": "GTA 6 Skunk Ape questline walkthrough: All effigy locations and choices"
         }
       ]
     },
@@ -851,7 +1097,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 25.9,
+      "heures": 32.0,
       "chaleur": 6,
       "liens": [
         {
@@ -862,74 +1108,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "gta-6-receives-eight-nominations-across-six-categories-for-n",
-      "titre": "GTA 6 receives eight nominations across six categories for New York Game Awards 2027",
-      "url": "https://www.gamesindustry.biz/gta-6-receives-eight-nominations-across-six-categories-for-new-york-game-awards-2027",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 27.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/gta-6-receives-eight-nominations-across-six-categories-for-new-york-game-awards-2027",
-          "titre": "GTA 6 receives eight nominations across six categories for New York Game Awards 2027"
-        }
-      ]
-    },
-    {
-      "id": "review-8bitdo-gc-bluetooth-gamepad-for-switch-1-2-a-faithful",
-      "titre": "Review: 8BitDo GC Bluetooth Gamepad For Switch 1 & 2 - A Faithful Recreation With Some Annoying Quirks",
-      "url": "https://www.nintendolife.com/reviews/8bitdo-gc-bluetooth-gamepad-for-switch-1-and-2-a-faithful-recreation-with-some-annoying-quirks",
+      "id": "castlevania-belmont-s-curse-update-version-1-1-5-out-now-for",
+      "titre": "Castlevania: Belmont's Curse Update (Version 1.1.5) Out Now For Switch",
+      "url": "https://www.nintendolife.com/news/2026/12/castlevania-belmonts-curse-update-version-1-1-5-out-now-for-switch",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 18.8,
+      "heures": 16.9,
       "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/reviews/8bitdo-gc-bluetooth-gamepad-for-switch-1-and-2-a-faithful-recreation-with-some-annoying-quirks",
-          "titre": "Review: 8BitDo GC Bluetooth Gamepad For Switch 1 & 2 - A Faithful Recreation With Some Annoying Quirks"
-        }
-      ]
-    },
-    {
-      "id": "rollercoaster-tycoon-3-complete-edition-gets-surprise-switch",
-      "titre": "RollerCoaster Tycoon 3: Complete Edition Gets Surprise Switch 2 Upgrade",
-      "url": "https://www.nintendolife.com/news/2026/12/rollercoaster-tycoon-3-complete-edition-gets-surprise-switch-2-upgrade",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 19.8,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/rollercoaster-tycoon-3-complete-edition-gets-surprise-switch-2-upgrade",
-          "titre": "RollerCoaster Tycoon 3: Complete Edition Gets Surprise Switch 2 Upgrade"
-        }
-      ]
-    },
-    {
-      "id": "review-professor-layton-and-the-new-world-of-steam-ps5-an-un",
-      "titre": "Review: Professor Layton and the New World of Steam (PS5) - An Uneven But Enjoyable Puzzler",
-      "url": "https://www.pushsquare.com/reviews/ps5/professor-layton-and-the-new-world-of-steam",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 19.8,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/reviews/ps5/professor-layton-and-the-new-world-of-steam",
-          "titre": "Review: Professor Layton and the New World of Steam (PS5) - An Uneven But Enjoyable Puzzler"
+          "url": "https://www.nintendolife.com/news/2026/12/castlevania-belmonts-curse-update-version-1-1-5-out-now-for-switch",
+          "titre": "Castlevania: Belmont's Curse Update (Version 1.1.5) Out Now For Switch"
         }
       ]
     },
@@ -941,7 +1133,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 20.8,
+      "heures": 26.9,
       "chaleur": 5,
       "liens": [
         {
@@ -959,7 +1151,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 21.3,
+      "heures": 27.5,
       "chaleur": 5,
       "liens": [
         {
@@ -970,241 +1162,43 @@ const VEILLE = {
       ]
     },
     {
-      "id": "cranky-watermelon-removes-boomerang-fu-from-xbox-store-in-so",
-      "titre": "Cranky Watermelon removes Boomerang Fu from Xbox store in solidarity with BDS boycott, inspired by fellow indie studios House House and Maddy Makes Games",
-      "url": "https://www.rockpapershotgun.com/cranky-watermelon-removes-boomerang-fu-from-xbox-store-in-solidarity-with-bds-boycott-inspired-by-fellow-indie-studios-house-house-and-maddy-makes-games",
+      "id": "stranger-than-heaven-demo-punches-onto-ps5-progress-carries",
+      "titre": "Stranger Than Heaven Demo Punches onto PS5, Progress Carries to Next Month's Full Release",
+      "url": "https://www.pushsquare.com/news/2026/12/stranger-than-heaven-demo-punches-onto-ps5-progress-carries-to-next-months-full-release",
       "sources": [
-        "Rock Paper Shotgun"
+        "Push Square"
       ],
       "reprises": 1,
-      "heures": 22.8,
-      "chaleur": 5,
+      "heures": 4.5,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/cranky-watermelon-removes-boomerang-fu-from-xbox-store-in-solidarity-with-bds-boycott-inspired-by-fellow-indie-studios-house-house-and-maddy-makes-games",
-          "titre": "Cranky Watermelon removes Boomerang Fu from Xbox store in solidarity with BDS boycott, inspired by fellow indie studios House House and Maddy Makes Games"
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/stranger-than-heaven-demo-punches-onto-ps5-progress-carries-to-next-months-full-release",
+          "titre": "Stranger Than Heaven Demo Punches onto PS5, Progress Carries to Next Month's Full Release"
         }
       ]
     },
     {
-      "id": "mini-review-raider-kid-and-the-ruby-chest-switch-a-winning-g",
-      "titre": "Mini Review: Raider Kid And The Ruby Chest (Switch) - A Winning GBC-Style 'Microvania'",
-      "url": "https://www.nintendolife.com/reviews/switch-eshop/raider-kid-and-the-ruby-chest",
+      "id": "hands-on-overcooked-dev-s-escape-room-puzzler-is-feeling-lik",
+      "titre": "Hands On: 'Overcooked' Dev's Escape Room Puzzler Is Feeling Like Something Special",
+      "url": "https://www.nintendolife.com/previews/hands-on-overcooked-devs-escape-room-puzzler-is-feeling-like-something-special",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 23.8,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/reviews/switch-eshop/raider-kid-and-the-ruby-chest",
-          "titre": "Mini Review: Raider Kid And The Ruby Chest (Switch) - A Winning GBC-Style 'Microvania'"
-        }
-      ]
-    },
-    {
-      "id": "armored-core-6-fires-of-rubicon-quadruples-its-player-number",
-      "titre": "Armored Core 6 Fires of Rubicon quadruples its player numbers on Steam following the reveal of Prisoner's Vigil",
-      "url": "https://www.eurogamer.net/armored-core-6-steam-player-numbers-boost-prisoners-vigil-reveal",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 27.7,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/armored-core-6-steam-player-numbers-boost-prisoners-vigil-reveal",
-          "titre": "Armored Core 6 Fires of Rubicon quadruples its player numbers on Steam following the reveal of Prisoner's Vigil"
-        }
-      ]
-    },
-    {
-      "id": "everything-we-know-about-exodus-the-space-rpg-from-former-ma",
-      "titre": "Everything we know about Exodus, the space RPG from former Mass Effect devs",
-      "url": "https://www.pcgamer.com/games/rpg/exodus-guide/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 10.9,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/exodus-guide/",
-          "titre": "Everything we know about Exodus, the space RPG from former Mass Effect devs"
-        }
-      ]
-    },
-    {
-      "id": "pikmin-4-has-been-updated-to-version-2-0-1-here-are-the-full",
-      "titre": "Pikmin 4 Has Been Updated To Version 2.0.1, Here Are The Full Patch Notes",
-      "url": "https://www.nintendolife.com/news/2026/12/pikmin-4-has-been-updated-to-version-2-0-1-here-are-the-full-patch-notes",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 11.6,
+      "heures": 5.0,
       "chaleur": 4,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/pikmin-4-has-been-updated-to-version-2-0-1-here-are-the-full-patch-notes",
-          "titre": "Pikmin 4 Has Been Updated To Version 2.0.1, Here Are The Full Patch Notes"
-        }
-      ]
-    },
-    {
-      "id": "wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-t",
-      "titre": "WoW: Forever sleuth discovers 'Dwarf lips' hidden in elf hair texture, horrifying everyone",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-texture-horrifying-everyone/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 14.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-texture-horrifying-everyone/",
-          "titre": "WoW: Forever sleuth discovers 'Dwarf lips' hidden in elf hair texture, horrifying everyone"
-        }
-      ]
-    },
-    {
-      "id": "after-92-hours-of-grinding-path-of-exile-2-player-sacrifices",
-      "titre": "After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character to become the first martyr of its 1.0 release",
-      "url": "https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 15.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/",
-          "titre": "After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character to become the first martyr of its 1.0 release"
-        }
-      ]
-    },
-    {
-      "id": "eu-state-aid-rules-now-cover-games-letting-member-states-fun",
-      "titre": "EU state aid rules now cover games, letting member states fund studios without Commission sign-off",
-      "url": "https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 16.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off",
-          "titre": "EU state aid rules now cover games, letting member states fund studios without Commission sign-off"
-        }
-      ]
-    },
-    {
-      "id": "google-reverses-decision-to-disable-search-in-schools-that-r",
-      "titre": "Google reverses decision to disable search in schools that reject its AI tools after FTC hits it with a $1 billion fine",
-      "url": "https://www.pcgamer.com/software/ai/google-reverses-decision-to-disable-search-in-schools-that-reject-its-ai-tools-after-ftc-hits-it-with-a-usd1-billion-fine/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 17.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/ai/google-reverses-decision-to-disable-search-in-schools-that-reject-its-ai-tools-after-ftc-hits-it-with-a-usd1-billion-fine/",
-          "titre": "Google reverses decision to disable search in schools that reject its AI tools after FTC hits it with a $1 billion fine"
-        }
-      ]
-    },
-    {
-      "id": "as-we-wait-the-elder-scrolls-6-the-developers-of-skyrim-s-be",
-      "titre": "As we wait The Elder Scrolls 6, the developers of Skyrim's best imitator have knocked out a whole new game",
-      "url": "https://www.pcgamer.com/games/rpg/as-we-wait-the-elder-scrolls-6-the-developers-of-skyrims-best-imitator-have-knocked-out-a-whole-new-game/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 18.3,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/as-we-wait-the-elder-scrolls-6-the-developers-of-skyrims-best-imitator-have-knocked-out-a-whole-new-game/",
-          "titre": "As we wait The Elder Scrolls 6, the developers of Skyrim's best imitator have knocked out a whole new game"
-        }
-      ]
-    },
-    {
-      "id": "big-walk-s-jake-strasser-on-the-making-of-pc-gamer-s-2026-go",
-      "titre": "Big Walk's Jake Strasser on the making of PC Gamer's 2026 GOTY",
-      "url": "https://www.pcgamer.com/games/puzzle/big-walks-jake-strasser-on-the-making-of-pc-gamers-2026-goty/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 18.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/puzzle/big-walks-jake-strasser-on-the-making-of-pc-gamers-2026-goty/",
-          "titre": "Big Walk's Jake Strasser on the making of PC Gamer's 2026 GOTY"
-        }
-      ]
-    },
-    {
-      "id": "pragmata-has-sold-over-3-million-copies-so-far-continuing-ca",
-      "titre": "Pragmata has sold over 3 million copies so far, continuing Capcom's generational hot streak",
-      "url": "https://www.eurogamer.net/pragmata-sold-over-3-million-capcom",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 18.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/pragmata-sold-over-3-million-capcom",
-          "titre": "Pragmata has sold over 3 million copies so far, continuing Capcom's generational hot streak"
-        }
-      ]
-    },
-    {
-      "id": "1047-games-shares-candid-postmortem-of-splitgate-empulse-str",
-      "titre": "1047 Games shares candid postmortem of Splitgate, Empulse struggles",
-      "url": "https://www.gamedeveloper.com/business/splitgate-developers-1047-games-reveal-they-are-still-around-in-postmortem-assessment",
-      "sources": [
-        "Game Developer"
-      ],
-      "reprises": 1,
-      "heures": 18.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/splitgate-developers-1047-games-reveal-they-are-still-around-in-postmortem-assessment",
-          "titre": "1047 Games shares candid postmortem of Splitgate, Empulse struggles"
+          "url": "https://www.nintendolife.com/previews/hands-on-overcooked-devs-escape-room-puzzler-is-feeling-like-something-special",
+          "titre": "Hands On: 'Overcooked' Dev's Escape Room Puzzler Is Feeling Like Something Special"
         }
       ]
     }
   ],
   "alertes": [
-    "Marathon's getting a free starter edition next year, as Bungie continue trying to make it easier to get your mates into running"
+    "GameMaker restructures, lays off undisclosed number of staff"
   ]
 };
