@@ -1,6 +1,6 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "16/12/2026 à 23h57",
+  "collecte": "17/12/2026 à 05h39",
   "seuil": 14,
   "sujets": [
     {
@@ -16,7 +16,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 6,
-      "heures": 4.9,
+      "heures": 10.6,
       "chaleur": 21,
       "liens": [
         {
@@ -62,8 +62,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 4,
-      "heures": 6.8,
-      "chaleur": 13,
+      "heures": 12.5,
+      "chaleur": 12,
       "liens": [
         {
           "source": "Game Developer",
@@ -97,8 +97,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 3,
-      "heures": 3.5,
-      "chaleur": 12,
+      "heures": 9.2,
+      "chaleur": 10,
       "liens": [
         {
           "source": "PC Gamer",
@@ -118,54 +118,6 @@ const VEILLE = {
       ]
     },
     {
-      "id": "report-don-t-nod-s-lost-records-bloom-and-rage-is-being-adap",
-      "titre": "Report: Don't Nod's Lost Records: Bloom and Rage is being adapted for TV",
-      "url": "https://www.gamedeveloper.com/business/report-don-t-nod-s-lost-records-gets-a-tv-series-adaptation",
-      "sources": [
-        "Game Developer"
-      ],
-      "reprises": 1,
-      "heures": 3.8,
-      "chaleur": 10,
-      "liens": [
-        {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/report-don-t-nod-s-lost-records-gets-a-tv-series-adaptation",
-          "titre": "Report: Don't Nod's Lost Records: Bloom and Rage is being adapted for TV"
-        }
-      ]
-    },
-    {
-      "id": "epic-games-cco-says-grand-theft-auto-6-s-features-are-not-ou",
-      "titre": "Epic Games CCO says Grand Theft Auto 6's features are not \"out of reach of AI\"",
-      "url": "https://www.gamesindustry.biz/epic-games-cco-says-grand-theft-auto-6s-features-are-not-out-of-reach-of-ai",
-      "sources": [
-        "Eurogamer",
-        "Game Developer",
-        "GamesIndustry.biz"
-      ],
-      "reprises": 3,
-      "heures": 4.5,
-      "chaleur": 10,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/epic-games-cco-says-grand-theft-auto-6s-features-are-not-out-of-reach-of-ai",
-          "titre": "Epic Games CCO says Grand Theft Auto 6's features are not \"out of reach of AI\""
-        },
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/grand-theft-auto-6-weird-florida-loving-homage",
-          "titre": "Grand Theft Auto 6 is no mockery of \"weird Florida\" - it's a loving homage"
-        },
-        {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/opinion-why-it-s-hard-to-estimate-the-budget-of-grand-theft-auto-vi",
-          "titre": "Opinion: Why it's hard to estimate Grand Theft Auto VI's budget"
-        }
-      ]
-    },
-    {
       "id": "star-citizen-spinoff-squadron-42-and-its-budget-inflating-ca",
       "titre": "Star Citizen spinoff Squadron 42 and its budget-inflating cast of famous faces finally has a release date, almost a decade and a half after it was first announced",
       "url": "https://www.rockpapershotgun.com/star-citizen-spinoff-squadron-42-and-its-budget-inflating-cast-of-famous-faces-finally-has-a-release-date-almost-a-decade-and-a-half-after-it-was-first-announced",
@@ -175,8 +127,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 3,
-      "heures": 6.5,
-      "chaleur": 10,
+      "heures": 12.2,
+      "chaleur": 9,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -196,21 +148,93 @@ const VEILLE = {
       ]
     },
     {
-      "id": "mega-man-dual-override-english-voice-actors-officially-revea",
-      "titre": "Mega Man: Dual Override English Voice Actors Officially Revealed",
-      "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-english-voice-actors-officially-revealed",
+      "id": "castlevania-belmont-s-curse-update-version-1-1-5-out-now-for",
+      "titre": "Castlevania: Belmont's Curse Update (Version 1.1.5) Out Now For Switch",
+      "url": "https://www.nintendolife.com/news/2026/12/castlevania-belmonts-curse-update-version-1-1-5-out-now-for-switch",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 3.6,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/castlevania-belmonts-curse-update-version-1-1-5-out-now-for-switch",
+          "titre": "Castlevania: Belmont's Curse Update (Version 1.1.5) Out Now For Switch"
+        }
+      ]
+    },
+    {
+      "id": "report-don-t-nod-s-lost-records-bloom-and-rage-is-being-adap",
+      "titre": "Report: Don't Nod's Lost Records: Bloom and Rage is being adapted for TV",
+      "url": "https://www.gamedeveloper.com/business/report-don-t-nod-s-lost-records-gets-a-tv-series-adaptation",
+      "sources": [
+        "Game Developer"
+      ],
+      "reprises": 1,
+      "heures": 9.5,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/report-don-t-nod-s-lost-records-gets-a-tv-series-adaptation",
+          "titre": "Report: Don't Nod's Lost Records: Bloom and Rage is being adapted for TV"
+        }
+      ]
+    },
+    {
+      "id": "nintendo-is-reportedly-toughening-its-switch-eshop-guideline",
+      "titre": "Nintendo is reportedly toughening its Switch eShop guidelines to prevent ‘slop’ and clone games",
+      "url": "https://www.videogameschronicle.com/news/nintendo-is-reportedly-toughening-its-switch-eshop-guidelines-to-prevent-slop-and-clone-games/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 16.3,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/nintendo-is-reportedly-toughening-its-switch-eshop-guidelines-to-prevent-slop-and-clone-games/",
+          "titre": "Nintendo is reportedly toughening its Switch eShop guidelines to prevent ‘slop’ and clone games"
+        }
+      ]
+    },
+    {
+      "id": "between-the-record-breaking-launch-of-gta-6-and-a-renewed-lo",
+      "titre": "Between the record-breaking launch of GTA 6 and a renewed love for single-player, CD Projekt Red feels confident in The Witcher 4",
+      "url": "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 18.0,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact",
+          "titre": "Between the record-breaking launch of GTA 6 and a renewed love for single-player, CD Projekt Red feels confident in The Witcher 4"
+        }
+      ]
+    },
+    {
+      "id": "mega-man-dual-override-sees-the-return-of-eight-robot-master",
+      "titre": "Mega Man: Dual Override Sees The Return Of Eight Robot Masters",
+      "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-sees-the-return-of-eight-robot-masters",
       "sources": [
         "Nintendo Life",
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 0.0,
-      "chaleur": 9,
+      "heures": 4.7,
+      "chaleur": 7,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-english-voice-actors-officially-revealed",
-          "titre": "Mega Man: Dual Override English Voice Actors Officially Revealed"
+          "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-sees-the-return-of-eight-robot-masters",
+          "titre": "Mega Man: Dual Override Sees The Return Of Eight Robot Masters"
         },
         {
           "source": "Push Square",
@@ -228,8 +252,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 2,
-      "heures": 2.7,
-      "chaleur": 9,
+      "heures": 8.4,
+      "chaleur": 7,
       "liens": [
         {
           "source": "Game Developer",
@@ -244,62 +268,62 @@ const VEILLE = {
       ]
     },
     {
-      "id": "nintendo-is-reportedly-toughening-its-switch-eshop-guideline",
-      "titre": "Nintendo is reportedly toughening its Switch eShop guidelines to prevent ‘slop’ and clone games",
-      "url": "https://www.videogameschronicle.com/news/nintendo-is-reportedly-toughening-its-switch-eshop-guidelines-to-prevent-slop-and-clone-games/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 10.6,
-      "chaleur": 9,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/nintendo-is-reportedly-toughening-its-switch-eshop-guidelines-to-prevent-slop-and-clone-games/",
-          "titre": "Nintendo is reportedly toughening its Switch eShop guidelines to prevent ‘slop’ and clone games"
-        }
-      ]
-    },
-    {
-      "id": "between-the-record-breaking-launch-of-gta-6-and-a-renewed-lo",
-      "titre": "Between the record-breaking launch of GTA 6 and a renewed love for single-player, CD Projekt Red feels confident in The Witcher 4",
-      "url": "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 12.3,
-      "chaleur": 8,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact",
-          "titre": "Between the record-breaking launch of GTA 6 and a renewed love for single-player, CD Projekt Red feels confident in The Witcher 4"
-        }
-      ]
-    },
-    {
-      "id": "pragmata-has-sold-over-3-million-copies-so-far-continuing-ca",
-      "titre": "Pragmata has sold over 3 million copies so far, continuing Capcom's generational hot streak",
-      "url": "https://www.eurogamer.net/pragmata-sold-over-3-million-capcom",
+      "id": "epic-games-cco-says-grand-theft-auto-6-s-features-are-not-ou",
+      "titre": "Epic Games CCO says Grand Theft Auto 6's features are not \"out of reach of AI\"",
+      "url": "https://www.gamesindustry.biz/epic-games-cco-says-grand-theft-auto-6s-features-are-not-out-of-reach-of-ai",
       "sources": [
         "Eurogamer",
-        "Game Developer"
+        "GamesIndustry.biz"
       ],
       "reprises": 2,
-      "heures": 5.5,
+      "heures": 10.2,
       "chaleur": 7,
       "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/pragmata-sold-over-3-million-capcom",
-          "titre": "Pragmata has sold over 3 million copies so far, continuing Capcom's generational hot streak"
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/epic-games-cco-says-grand-theft-auto-6s-features-are-not-out-of-reach-of-ai",
+          "titre": "Epic Games CCO says Grand Theft Auto 6's features are not \"out of reach of AI\""
         },
         {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/007-first-light-reaches-over-5-million-copies-sold",
-          "titre": "007 First Light reaches over 5 million copies sold"
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/grand-theft-auto-6-weird-florida-loving-homage",
+          "titre": "Grand Theft Auto 6 is no mockery of \"weird Florida\" - it's a loving homage"
+        }
+      ]
+    },
+    {
+      "id": "everything-we-know-about-exodus-the-space-rpg-from-former-ma",
+      "titre": "Everything we know about Exodus, the space RPG from former Mass Effect devs",
+      "url": "https://www.pcgamer.com/games/rpg/exodus-guide/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 3.7,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/exodus-guide/",
+          "titre": "Everything we know about Exodus, the space RPG from former Mass Effect devs"
+        }
+      ]
+    },
+    {
+      "id": "review-8bitdo-gc-bluetooth-gamepad-for-switch-1-2-a-faithful",
+      "titre": "Review: 8BitDo GC Bluetooth Gamepad For Switch 1 & 2 - A Faithful Recreation With Some Annoying Quirks",
+      "url": "https://www.nintendolife.com/reviews/8bitdo-gc-bluetooth-gamepad-for-switch-1-and-2-a-faithful-recreation-with-some-annoying-quirks",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 11.7,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/reviews/8bitdo-gc-bluetooth-gamepad-for-switch-1-and-2-a-faithful-recreation-with-some-annoying-quirks",
+          "titre": "Review: 8BitDo GC Bluetooth Gamepad For Switch 1 & 2 - A Faithful Recreation With Some Annoying Quirks"
         }
       ]
     },
@@ -312,8 +336,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 2,
-      "heures": 6.7,
-      "chaleur": 7,
+      "heures": 12.4,
+      "chaleur": 6,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -336,8 +360,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 2,
-      "heures": 7.2,
-      "chaleur": 7,
+      "heures": 12.9,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -359,8 +383,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.4,
-      "chaleur": 7,
+      "heures": 13.1,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
@@ -378,8 +402,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 11.2,
-      "chaleur": 7,
+      "heures": 16.9,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Push Square",
@@ -394,204 +418,6 @@ const VEILLE = {
       ]
     },
     {
-      "id": "wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-t",
-      "titre": "WoW: Forever sleuth discovers 'Dwarf lips' hidden in elf hair texture, horrifying everyone",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-texture-horrifying-everyone/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 1.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-texture-horrifying-everyone/",
-          "titre": "WoW: Forever sleuth discovers 'Dwarf lips' hidden in elf hair texture, horrifying everyone"
-        }
-      ]
-    },
-    {
-      "id": "activision-s-new-halo-studio-brings-back-an-old-halo-veteran",
-      "titre": "Activision's new Halo studio brings back an old Halo veteran to help 'shape the next Halo game'",
-      "url": "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 1.5,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
-          "titre": "Activision's new Halo studio brings back an old Halo veteran to help 'shape the next Halo game'"
-        }
-      ]
-    },
-    {
-      "id": "after-92-hours-of-grinding-path-of-exile-2-player-sacrifices",
-      "titre": "After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character to become the first martyr of its 1.0 release",
-      "url": "https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 2.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/",
-          "titre": "After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character to become the first martyr of its 1.0 release"
-        }
-      ]
-    },
-    {
-      "id": "eu-state-aid-rules-now-cover-games-letting-member-states-fun",
-      "titre": "EU state aid rules now cover games, letting member states fund studios without Commission sign-off",
-      "url": "https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 3.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off",
-          "titre": "EU state aid rules now cover games, letting member states fund studios without Commission sign-off"
-        }
-      ]
-    },
-    {
-      "id": "review-8bitdo-gc-bluetooth-gamepad-for-switch-1-2-a-faithful",
-      "titre": "Review: 8BitDo GC Bluetooth Gamepad For Switch 1 & 2 - A Faithful Recreation With Some Annoying Quirks",
-      "url": "https://www.nintendolife.com/reviews/8bitdo-gc-bluetooth-gamepad-for-switch-1-and-2-a-faithful-recreation-with-some-annoying-quirks",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 6.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/reviews/8bitdo-gc-bluetooth-gamepad-for-switch-1-and-2-a-faithful-recreation-with-some-annoying-quirks",
-          "titre": "Review: 8BitDo GC Bluetooth Gamepad For Switch 1 & 2 - A Faithful Recreation With Some Annoying Quirks"
-        }
-      ]
-    },
-    {
-      "id": "rollercoaster-tycoon-3-complete-edition-gets-surprise-switch",
-      "titre": "RollerCoaster Tycoon 3: Complete Edition Gets Surprise Switch 2 Upgrade",
-      "url": "https://www.nintendolife.com/news/2026/12/rollercoaster-tycoon-3-complete-edition-gets-surprise-switch-2-upgrade",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 7.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/rollercoaster-tycoon-3-complete-edition-gets-surprise-switch-2-upgrade",
-          "titre": "RollerCoaster Tycoon 3: Complete Edition Gets Surprise Switch 2 Upgrade"
-        }
-      ]
-    },
-    {
-      "id": "review-professor-layton-and-the-new-world-of-steam-ps5-an-un",
-      "titre": "Review: Professor Layton and the New World of Steam (PS5) - An Uneven But Enjoyable Puzzler",
-      "url": "https://www.pushsquare.com/reviews/ps5/professor-layton-and-the-new-world-of-steam",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 7.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/reviews/ps5/professor-layton-and-the-new-world-of-steam",
-          "titre": "Review: Professor Layton and the New World of Steam (PS5) - An Uneven But Enjoyable Puzzler"
-        }
-      ]
-    },
-    {
-      "id": "demi-and-the-fractured-dream-s-tightly-woven-mix-of-zelda-an",
-      "titre": "Demi and the Fractured Dream's tightly woven mix of Zelda and Jak and Daxter makes its February release date all the more tantalising",
-      "url": "https://www.rockpapershotgun.com/demi-and-the-fractured-dreams-tightly-woven-mix-of-zelda-and-jak-and-daxter-makes-its-february-release-date-all-the-more-tantalising",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 7.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/demi-and-the-fractured-dreams-tightly-woven-mix-of-zelda-and-jak-and-daxter-makes-its-february-release-date-all-the-more-tantalising",
-          "titre": "Demi and the Fractured Dream's tightly woven mix of Zelda and Jak and Daxter makes its February release date all the more tantalising"
-        }
-      ]
-    },
-    {
-      "id": "kotor-s-ps5-remake-was-meant-to-close-the-game-awards-xbox-l",
-      "titre": "KOTOR's PS5 Remake Was Meant to Close The Game Awards, Xbox Leak Almost Led to Its Removal",
-      "url": "https://www.pushsquare.com/news/2026/12/kotors-ps5-remake-was-meant-to-close-the-game-awards-xbox-leak-almost-led-to-its-removal",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 8.5,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/kotors-ps5-remake-was-meant-to-close-the-game-awards-xbox-leak-almost-led-to-its-removal",
-          "titre": "KOTOR's PS5 Remake Was Meant to Close The Game Awards, Xbox Leak Almost Led to Its Removal"
-        }
-      ]
-    },
-    {
-      "id": "cranky-watermelon-removes-boomerang-fu-from-xbox-store-in-so",
-      "titre": "Cranky Watermelon removes Boomerang Fu from Xbox store in solidarity with BDS boycott, inspired by fellow indie studios House House and Maddy Makes Games",
-      "url": "https://www.rockpapershotgun.com/cranky-watermelon-removes-boomerang-fu-from-xbox-store-in-solidarity-with-bds-boycott-inspired-by-fellow-indie-studios-house-house-and-maddy-makes-games",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 10.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/cranky-watermelon-removes-boomerang-fu-from-xbox-store-in-solidarity-with-bds-boycott-inspired-by-fellow-indie-studios-house-house-and-maddy-makes-games",
-          "titre": "Cranky Watermelon removes Boomerang Fu from Xbox store in solidarity with BDS boycott, inspired by fellow indie studios House House and Maddy Makes Games"
-        }
-      ]
-    },
-    {
-      "id": "mini-review-raider-kid-and-the-ruby-chest-switch-a-winning-g",
-      "titre": "Mini Review: Raider Kid And The Ruby Chest (Switch) - A Winning GBC-Style 'Microvania'",
-      "url": "https://www.nintendolife.com/reviews/switch-eshop/raider-kid-and-the-ruby-chest",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 11.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/reviews/switch-eshop/raider-kid-and-the-ruby-chest",
-          "titre": "Mini Review: Raider Kid And The Ruby Chest (Switch) - A Winning GBC-Style 'Microvania'"
-        }
-      ]
-    },
-    {
       "id": "we-made-a-lot-of-mistakes-over-the-years-splitgate-develope",
       "titre": "\"We made a lot of mistakes over the years\" - Splitgate developer 1047 Games avoids closure after securing funding from original investors",
       "url": "https://www.gamesindustry.biz/splitgate-developer-1047-games-avoids-closure-after-securing-funding-from-original-investors",
@@ -599,7 +425,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 12.4,
+      "heures": 18.1,
       "chaleur": 6,
       "liens": [
         {
@@ -617,7 +443,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 12.5,
+      "heures": 18.2,
       "chaleur": 6,
       "liens": [
         {
@@ -635,7 +461,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 12.9,
+      "heures": 18.6,
       "chaleur": 6,
       "liens": [
         {
@@ -653,7 +479,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 12.9,
+      "heures": 18.7,
       "chaleur": 6,
       "liens": [
         {
@@ -671,7 +497,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 13.0,
+      "heures": 18.7,
       "chaleur": 6,
       "liens": [
         {
@@ -689,7 +515,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 13.0,
+      "heures": 18.7,
       "chaleur": 6,
       "liens": [
         {
@@ -708,7 +534,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 2,
-      "heures": 13.1,
+      "heures": 18.8,
       "chaleur": 6,
       "liens": [
         {
@@ -731,37 +557,13 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 13.9,
+      "heures": 19.6,
       "chaleur": 6,
       "liens": [
         {
           "source": "VGC",
           "url": "https://www.videogameschronicle.com/guide/gta-6-kitty-litter-lab-locations/",
           "titre": "GTA 6 All Kitty Litter lab locations: Where to find all drug labs & North Balsero code"
-        }
-      ]
-    },
-    {
-      "id": "fire-emblem-fortunes-weave-s-second-expansion-pass-update-is",
-      "titre": "Fire Emblem: Fortunes Weave's second Expansion Pass update is live now, and lets you \"enlist the aid of powerful gods\", but there's a catch",
-      "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass-gods-restrictions",
-      "sources": [
-        "Eurogamer",
-        "Nintendo Life"
-      ],
-      "reprises": 2,
-      "heures": 14.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass-gods-restrictions",
-          "titre": "Fire Emblem: Fortunes Weave's second Expansion Pass update is live now, and lets you \"enlist the aid of powerful gods\", but there's a catch"
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-version-1-2-0-now-live-here-are-the-full-patch-notes",
-          "titre": "Fire Emblem: Fortune's Weave (Version 1.2.0) Now Live, Here Are The Full Patch Notes"
         }
       ]
     },
@@ -773,13 +575,121 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 14.7,
+      "heures": 20.4,
       "chaleur": 6,
       "liens": [
         {
           "source": "GamesIndustry.biz",
           "url": "https://www.gamesindustry.biz/gta-6-receives-eight-nominations-across-six-categories-for-new-york-game-awards-2027",
           "titre": "GTA 6 receives eight nominations across six categories for New York Game Awards 2027"
+        }
+      ]
+    },
+    {
+      "id": "rollercoaster-tycoon-3-complete-edition-gets-surprise-switch",
+      "titre": "RollerCoaster Tycoon 3: Complete Edition Gets Surprise Switch 2 Upgrade",
+      "url": "https://www.nintendolife.com/news/2026/12/rollercoaster-tycoon-3-complete-edition-gets-surprise-switch-2-upgrade",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 12.7,
+      "chaleur": 5,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/rollercoaster-tycoon-3-complete-edition-gets-surprise-switch-2-upgrade",
+          "titre": "RollerCoaster Tycoon 3: Complete Edition Gets Surprise Switch 2 Upgrade"
+        }
+      ]
+    },
+    {
+      "id": "review-professor-layton-and-the-new-world-of-steam-ps5-an-un",
+      "titre": "Review: Professor Layton and the New World of Steam (PS5) - An Uneven But Enjoyable Puzzler",
+      "url": "https://www.pushsquare.com/reviews/ps5/professor-layton-and-the-new-world-of-steam",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 12.7,
+      "chaleur": 5,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/reviews/ps5/professor-layton-and-the-new-world-of-steam",
+          "titre": "Review: Professor Layton and the New World of Steam (PS5) - An Uneven But Enjoyable Puzzler"
+        }
+      ]
+    },
+    {
+      "id": "demi-and-the-fractured-dream-s-tightly-woven-mix-of-zelda-an",
+      "titre": "Demi and the Fractured Dream's tightly woven mix of Zelda and Jak and Daxter makes its February release date all the more tantalising",
+      "url": "https://www.rockpapershotgun.com/demi-and-the-fractured-dreams-tightly-woven-mix-of-zelda-and-jak-and-daxter-makes-its-february-release-date-all-the-more-tantalising",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 13.6,
+      "chaleur": 5,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/demi-and-the-fractured-dreams-tightly-woven-mix-of-zelda-and-jak-and-daxter-makes-its-february-release-date-all-the-more-tantalising",
+          "titre": "Demi and the Fractured Dream's tightly woven mix of Zelda and Jak and Daxter makes its February release date all the more tantalising"
+        }
+      ]
+    },
+    {
+      "id": "kotor-s-ps5-remake-was-meant-to-close-the-game-awards-xbox-l",
+      "titre": "KOTOR's PS5 Remake Was Meant to Close The Game Awards, Xbox Leak Almost Led to Its Removal",
+      "url": "https://www.pushsquare.com/news/2026/12/kotors-ps5-remake-was-meant-to-close-the-game-awards-xbox-leak-almost-led-to-its-removal",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 14.2,
+      "chaleur": 5,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/kotors-ps5-remake-was-meant-to-close-the-game-awards-xbox-leak-almost-led-to-its-removal",
+          "titre": "KOTOR's PS5 Remake Was Meant to Close The Game Awards, Xbox Leak Almost Led to Its Removal"
+        }
+      ]
+    },
+    {
+      "id": "cranky-watermelon-removes-boomerang-fu-from-xbox-store-in-so",
+      "titre": "Cranky Watermelon removes Boomerang Fu from Xbox store in solidarity with BDS boycott, inspired by fellow indie studios House House and Maddy Makes Games",
+      "url": "https://www.rockpapershotgun.com/cranky-watermelon-removes-boomerang-fu-from-xbox-store-in-solidarity-with-bds-boycott-inspired-by-fellow-indie-studios-house-house-and-maddy-makes-games",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 15.7,
+      "chaleur": 5,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/cranky-watermelon-removes-boomerang-fu-from-xbox-store-in-solidarity-with-bds-boycott-inspired-by-fellow-indie-studios-house-house-and-maddy-makes-games",
+          "titre": "Cranky Watermelon removes Boomerang Fu from Xbox store in solidarity with BDS boycott, inspired by fellow indie studios House House and Maddy Makes Games"
+        }
+      ]
+    },
+    {
+      "id": "mini-review-raider-kid-and-the-ruby-chest-switch-a-winning-g",
+      "titre": "Mini Review: Raider Kid And The Ruby Chest (Switch) - A Winning GBC-Style 'Microvania'",
+      "url": "https://www.nintendolife.com/reviews/switch-eshop/raider-kid-and-the-ruby-chest",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 16.7,
+      "chaleur": 5,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/reviews/switch-eshop/raider-kid-and-the-ruby-chest",
+          "titre": "Mini Review: Raider Kid And The Ruby Chest (Switch) - A Winning GBC-Style 'Microvania'"
         }
       ]
     },
@@ -791,7 +701,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 13.2,
+      "heures": 18.9,
       "chaleur": 5,
       "liens": [
         {
@@ -809,7 +719,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 14.8,
+      "heures": 20.5,
       "chaleur": 5,
       "liens": [
         {
@@ -820,20 +730,92 @@ const VEILLE = {
       ]
     },
     {
-      "id": "warframe-switch-2-update-adds-40hz-mode-and-docked-vrr-suppo",
-      "titre": "Warframe Switch 2 Update Adds 40Hz Mode And Docked VRR Support",
-      "url": "https://www.nintendolife.com/news/2026/12/warframe-switch-2-update-adds-40hz-mode-and-docked-vrr-support",
+      "id": "pikmin-4-has-been-updated-to-version-2-0-1-here-are-the-full",
+      "titre": "Pikmin 4 Has Been Updated To Version 2.0.1, Here Are The Full Patch Notes",
+      "url": "https://www.nintendolife.com/news/2026/12/pikmin-4-has-been-updated-to-version-2-0-1-here-are-the-full-patch-notes",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 23.5,
-      "chaleur": 5,
+      "heures": 4.4,
+      "chaleur": 4,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/warframe-switch-2-update-adds-40hz-mode-and-docked-vrr-support",
-          "titre": "Warframe Switch 2 Update Adds 40Hz Mode And Docked VRR Support"
+          "url": "https://www.nintendolife.com/news/2026/12/pikmin-4-has-been-updated-to-version-2-0-1-here-are-the-full-patch-notes",
+          "titre": "Pikmin 4 Has Been Updated To Version 2.0.1, Here Are The Full Patch Notes"
+        }
+      ]
+    },
+    {
+      "id": "wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-t",
+      "titre": "WoW: Forever sleuth discovers 'Dwarf lips' hidden in elf hair texture, horrifying everyone",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-texture-horrifying-everyone/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 7.0,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-texture-horrifying-everyone/",
+          "titre": "WoW: Forever sleuth discovers 'Dwarf lips' hidden in elf hair texture, horrifying everyone"
+        }
+      ]
+    },
+    {
+      "id": "activision-s-new-halo-studio-brings-back-an-old-halo-veteran",
+      "titre": "Activision's new Halo studio brings back an old Halo veteran to help 'shape the next Halo game'",
+      "url": "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 7.2,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
+          "titre": "Activision's new Halo studio brings back an old Halo veteran to help 'shape the next Halo game'"
+        }
+      ]
+    },
+    {
+      "id": "after-92-hours-of-grinding-path-of-exile-2-player-sacrifices",
+      "titre": "After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character to become the first martyr of its 1.0 release",
+      "url": "https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 8.6,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/",
+          "titre": "After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character to become the first martyr of its 1.0 release"
+        }
+      ]
+    },
+    {
+      "id": "eu-state-aid-rules-now-cover-games-letting-member-states-fun",
+      "titre": "EU state aid rules now cover games, letting member states fund studios without Commission sign-off",
+      "url": "https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off",
+      "sources": [
+        "GamesIndustry.biz"
+      ],
+      "reprises": 1,
+      "heures": 8.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off",
+          "titre": "EU state aid rules now cover games, letting member states fund studios without Commission sign-off"
         }
       ]
     },
@@ -845,7 +827,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.3,
+      "heures": 10.0,
       "chaleur": 4,
       "liens": [
         {
@@ -863,7 +845,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.4,
+      "heures": 11.1,
       "chaleur": 4,
       "liens": [
         {
@@ -881,13 +863,31 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.5,
+      "heures": 11.2,
       "chaleur": 4,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/puzzle/big-walks-jake-strasser-on-the-making-of-pc-gamers-2026-goty/",
           "titre": "Big Walk's Jake Strasser on the making of PC Gamer's 2026 GOTY"
+        }
+      ]
+    },
+    {
+      "id": "pragmata-has-sold-over-3-million-copies-so-far-continuing-ca",
+      "titre": "Pragmata has sold over 3 million copies so far, continuing Capcom's generational hot streak",
+      "url": "https://www.eurogamer.net/pragmata-sold-over-3-million-capcom",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 11.2,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/pragmata-sold-over-3-million-capcom",
+          "titre": "Pragmata has sold over 3 million copies so far, continuing Capcom's generational hot streak"
         }
       ]
     },
@@ -899,7 +899,7 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 5.7,
+      "heures": 11.4,
       "chaleur": 4,
       "liens": [
         {
@@ -917,7 +917,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.9,
+      "heures": 11.6,
       "chaleur": 4,
       "liens": [
         {
@@ -935,8 +935,8 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 6.3,
-      "chaleur": 4,
+      "heures": 12.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -953,8 +953,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.4,
-      "chaleur": 4,
+      "heures": 12.1,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -971,8 +971,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 6.5,
-      "chaleur": 4,
+      "heures": 12.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -989,8 +989,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.5,
-      "chaleur": 4,
+      "heures": 12.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -1007,8 +1007,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.0,
-      "chaleur": 4,
+      "heures": 12.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -1025,31 +1025,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.8,
-      "chaleur": 4,
+      "heures": 13.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/hardware/streaming/nvidias-superb-android-tv-box-nvidia-shield-could-make-a-comeback-if-recently-discovered-codenames-mean-anything/",
           "titre": "Nvidia's superb Android TV box, Nvidia Shield, could make a comeback if recently discovered codenames mean anything"
-        }
-      ]
-    },
-    {
-      "id": "why-the-witcher-4-is-doubling-down-on-schools-even-though-au",
-      "titre": "Why The Witcher 4 is doubling down on schools even though author Andrzej Sapkowski calls them 'unworthy of development and narratively incorrect'",
-      "url": "https://www.pcgamer.com/games/the-witcher/why-the-witcher-4-is-doubling-down-on-schools-even-though-author-andrzej-sapkowski-calls-them-unworthy-of-development-and-narratively-incorrect/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 7.9,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/why-the-witcher-4-is-doubling-down-on-schools-even-though-author-andrzej-sapkowski-calls-them-unworthy-of-development-and-narratively-incorrect/",
-          "titre": "Why The Witcher 4 is doubling down on schools even though author Andrzej Sapkowski calls them 'unworthy of development and narratively incorrect'"
         }
       ]
     },
@@ -1061,8 +1043,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 8.0,
-      "chaleur": 4,
+      "heures": 13.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -1079,8 +1061,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 9.7,
-      "chaleur": 4,
+      "heures": 15.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -1097,8 +1079,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 10.2,
-      "chaleur": 4,
+      "heures": 15.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -1115,8 +1097,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 10.5,
-      "chaleur": 4,
+      "heures": 16.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -1133,8 +1115,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 10.5,
-      "chaleur": 4,
+      "heures": 16.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -1151,8 +1133,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 11.0,
-      "chaleur": 4,
+      "heures": 16.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -1169,8 +1151,8 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 11.0,
-      "chaleur": 4,
+      "heures": 16.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -1187,8 +1169,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 11.5,
-      "chaleur": 4,
+      "heures": 17.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -1205,8 +1187,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 11.5,
-      "chaleur": 4,
+      "heures": 17.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -1216,7 +1198,5 @@ const VEILLE = {
       ]
     }
   ],
-  "alertes": [
-    "Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast"
-  ]
+  "alertes": []
 };
