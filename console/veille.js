@@ -1,29 +1,35 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "17/12/2026 à 23h32",
+  "collecte": "18/12/2026 à 05h05",
   "seuil": 14,
   "sujets": [
     {
-      "id": "report-head-of-halo-studios-pierre-hintze-is-departing-the-c",
-      "titre": "Report: Head of Halo Studios Pierre Hintze is departing the company",
-      "url": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company",
+      "id": "capcom-updates-mega-man-dual-override-switch-2-box-art-with",
+      "titre": "Capcom Updates Mega Man: Dual Override Switch 2 Box Art With Game-Key Card Notice",
+      "url": "https://www.nintendolife.com/news/2026/12/capcom-updates-mega-man-dual-override-switch-2-box-art-with-game-key-card-notice",
       "sources": [
-        "Game Developer",
-        "GamesIndustry.biz"
+        "Nintendo Life",
+        "Push Square",
+        "VGC"
       ],
-      "reprises": 2,
-      "heures": 3.8,
-      "chaleur": 11,
+      "reprises": 3,
+      "heures": 3.1,
+      "chaleur": 14,
       "liens": [
         {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company",
-          "titre": "Report: Head of Halo Studios Pierre Hintze is departing the company"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/capcom-updates-mega-man-dual-override-switch-2-box-art-with-game-key-card-notice",
+          "titre": "Capcom Updates Mega Man: Dual Override Switch 2 Box Art With Game-Key Card Notice"
         },
         {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/pierre-hintze-exits-halo-studios-exec-producer-damon-conn-and-director-of-operations-angela-hession-appointed-as-co-heads",
-          "titre": "Halo Studios head Pierre Hintze departs, exec producer Damon Conn and director of operations Angela Hession appointed as co-heads"
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/mega-man-has-a-new-voice-actor-as-capcom-confirms-dual-override-cast/",
+          "titre": "Mega Man has a new voice actor as Capcom confirms Dual Override cast"
+        },
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/mega-man-dual-overrides-ps5-ps4-release-date-has-been-set",
+          "titre": "Mega Man: Dual Override's PS5, PS4 Release Date Has Been Set"
         }
       ]
     },
@@ -37,7 +43,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 3,
-      "heures": 28.5,
+      "heures": 34.1,
       "chaleur": 11,
       "liens": [
         {
@@ -58,6 +64,30 @@ const VEILLE = {
       ]
     },
     {
+      "id": "report-head-of-halo-studios-pierre-hintze-is-departing-the-c",
+      "titre": "Report: Head of Halo Studios Pierre Hintze is departing the company",
+      "url": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company",
+      "sources": [
+        "Game Developer",
+        "GamesIndustry.biz"
+      ],
+      "reprises": 2,
+      "heures": 9.3,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company",
+          "titre": "Report: Head of Halo Studios Pierre Hintze is departing the company"
+        },
+        {
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/pierre-hintze-exits-halo-studios-exec-producer-damon-conn-and-director-of-operations-angela-hession-appointed-as-co-heads",
+          "titre": "Halo Studios head Pierre Hintze departs, exec producer Damon Conn and director of operations Angela Hession appointed as co-heads"
+        }
+      ]
+    },
+    {
       "id": "blackbird-interactive-unionizes-with-cwa-canada",
       "titre": "Blackbird Interactive unionizes with CWA Canada",
       "url": "https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada",
@@ -67,8 +97,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 3,
-      "heures": 7.4,
-      "chaleur": 10,
+      "heures": 12.9,
+      "chaleur": 9,
       "liens": [
         {
           "source": "Game Developer",
@@ -97,8 +127,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 3,
-      "heures": 10.7,
-      "chaleur": 10,
+      "heures": 16.3,
+      "chaleur": 9,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -118,26 +148,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "professor-layton-and-the-new-world-of-steam-update-incoming",
-      "titre": "Professor Layton And The New World Of Steam Update Incoming, Here Are The Patch Notes",
-      "url": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-incoming-here-are-the-patch-notes",
+      "id": "nintendo-music-update-adds-two-mario-picross-albums-here-s-e",
+      "titre": "Nintendo Music Update Adds Two Mario Picross Albums, Here's Every Song Included",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-music-update-adds-two-mario-picross-albums-heres-every-song-included",
       "sources": [
-        "Nintendo Life",
-        "Push Square"
+        "Nintendo Life"
       ],
-      "reprises": 2,
-      "heures": 5.0,
-      "chaleur": 9,
+      "reprises": 1,
+      "heures": 0.7,
+      "chaleur": 8,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-incoming-here-are-the-patch-notes",
-          "titre": "Professor Layton And The New World Of Steam Update Incoming, Here Are The Patch Notes"
-        },
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/reviews/ps5/professor-layton-and-the-new-world-of-steam",
-          "titre": "Review: Professor Layton and the New World of Steam (PS5) - An Uneven But Enjoyable Puzzler"
+          "url": "https://www.nintendolife.com/news/2026/12/nintendo-music-update-adds-two-mario-picross-albums-heres-every-song-included",
+          "titre": "Nintendo Music Update Adds Two Mario Picross Albums, Here's Every Song Included"
         }
       ]
     },
@@ -149,91 +173,13 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 8.4,
-      "chaleur": 9,
+      "heures": 14.0,
+      "chaleur": 8,
       "liens": [
         {
           "source": "VGC",
           "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
           "titre": "GTA 6 smashes US sales records, fuelling the games industry’s biggest November on record"
-        }
-      ]
-    },
-    {
-      "id": "the-11-biggest-games-industry-stories-of-2026-year-in-review",
-      "titre": "The 11 biggest games industry stories of 2026 | Year in Review",
-      "url": "https://www.gamesindustry.biz/the-11-biggest-games-industry-stories-of-2026-year-in-review",
-      "sources": [
-        "GamesIndustry.biz",
-        "Nintendo Life"
-      ],
-      "reprises": 2,
-      "heures": 11.6,
-      "chaleur": 9,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/the-11-biggest-games-industry-stories-of-2026-year-in-review",
-          "titre": "The 11 biggest games industry stories of 2026 | Year in Review"
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/your-switch-year-in-review-for-2026-will-arrive-next-month",
-          "titre": "Your Switch 'Year In Review' For 2026 Will Arrive Next Month"
-        }
-      ]
-    },
-    {
-      "id": "sony-ceo-says-human-stories-are-key-to-playstation-s-success",
-      "titre": "Sony CEO Says 'Human Stories' Are Key to PlayStation's Success",
-      "url": "https://www.pushsquare.com/news/2026/12/sony-ceo-says-human-stories-are-key-to-playstations-success",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 3.5,
-      "chaleur": 8,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/sony-ceo-says-human-stories-are-key-to-playstations-success",
-          "titre": "Sony CEO Says 'Human Stories' Are Key to PlayStation's Success"
-        }
-      ]
-    },
-    {
-      "id": "nintendo-is-reportedly-toughening-its-switch-eshop-guideline",
-      "titre": "Nintendo is reportedly toughening its Switch eShop guidelines to prevent ‘slop’ and clone games",
-      "url": "https://www.videogameschronicle.com/news/nintendo-is-reportedly-toughening-its-switch-eshop-guidelines-to-prevent-slop-and-clone-games/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 34.2,
-      "chaleur": 8,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/nintendo-is-reportedly-toughening-its-switch-eshop-guidelines-to-prevent-slop-and-clone-games/",
-          "titre": "Nintendo is reportedly toughening its Switch eShop guidelines to prevent ‘slop’ and clone games"
-        }
-      ]
-    },
-    {
-      "id": "between-the-record-breaking-launch-of-gta-6-and-a-renewed-lo",
-      "titre": "Between the record-breaking launch of GTA 6 and a renewed love for single-player, CD Projekt Red feels confident in The Witcher 4",
-      "url": "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 35.9,
-      "chaleur": 8,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact",
-          "titre": "Between the record-breaking launch of GTA 6 and a renewed love for single-player, CD Projekt Red feels confident in The Witcher 4"
         }
       ]
     },
@@ -245,7 +191,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.1,
+      "heures": 9.6,
       "chaleur": 7,
       "liens": [
         {
@@ -263,7 +209,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 5.7,
+      "heures": 11.2,
       "chaleur": 7,
       "liens": [
         {
@@ -282,7 +228,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 2,
-      "heures": 6.0,
+      "heures": 11.6,
       "chaleur": 7,
       "liens": [
         {
@@ -298,6 +244,114 @@ const VEILLE = {
       ]
     },
     {
+      "id": "report-don-t-nod-s-lost-records-bloom-and-rage-is-being-adap",
+      "titre": "Report: Don't Nod's Lost Records: Bloom and Rage is being adapted for TV",
+      "url": "https://www.gamedeveloper.com/business/report-don-t-nod-s-lost-records-gets-a-tv-series-adaptation",
+      "sources": [
+        "Game Developer"
+      ],
+      "reprises": 1,
+      "heures": 32.9,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/report-don-t-nod-s-lost-records-gets-a-tv-series-adaptation",
+          "titre": "Report: Don't Nod's Lost Records: Bloom and Rage is being adapted for TV"
+        }
+      ]
+    },
+    {
+      "id": "dragon-quest-monsters-the-withered-world-is-getting-a-free-u",
+      "titre": "Dragon Quest Monsters: The Withered World Is Getting A Free Update Early Next Month",
+      "url": "https://www.nintendolife.com/news/2026/12/dragon-quest-monsters-the-withered-world-is-getting-a-free-update-early-next-month",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 2.0,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/dragon-quest-monsters-the-withered-world-is-getting-a-free-update-early-next-month",
+          "titre": "Dragon Quest Monsters: The Withered World Is Getting A Free Update Early Next Month"
+        }
+      ]
+    },
+    {
+      "id": "random-rayman-for-smash-series-brand-producer-completely-und",
+      "titre": "Random: Rayman For Smash? Series Brand Producer Completely Understands Fan Enthusiasm",
+      "url": "https://www.nintendolife.com/news/2026/12/random-rayman-for-smash-series-brand-producer-completely-understands-fan-enthusiasm",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 3.6,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/random-rayman-for-smash-series-brand-producer-completely-understands-fan-enthusiasm",
+          "titre": "Random: Rayman For Smash? Series Brand Producer Completely Understands Fan Enthusiasm"
+        }
+      ]
+    },
+    {
+      "id": "6-underappreciated-games-to-buy-in-the-steam-winter-sale",
+      "titre": "6 underappreciated games to buy in the Steam Winter Sale",
+      "url": "https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 4.6,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale/",
+          "titre": "6 underappreciated games to buy in the Steam Winter Sale"
+        }
+      ]
+    },
+    {
+      "id": "sony-ceo-says-human-stories-are-key-to-playstation-s-success",
+      "titre": "Sony CEO Says 'Human Stories' Are Key to PlayStation's Success",
+      "url": "https://www.pushsquare.com/news/2026/12/sony-ceo-says-human-stories-are-key-to-playstations-success",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 9.1,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/sony-ceo-says-human-stories-are-key-to-playstations-success",
+          "titre": "Sony CEO Says 'Human Stories' Are Key to PlayStation's Success"
+        }
+      ]
+    },
+    {
+      "id": "professor-layton-and-the-new-world-of-steam-update-incoming",
+      "titre": "Professor Layton And The New World Of Steam Update Incoming, Here Are The Patch Notes",
+      "url": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-incoming-here-are-the-patch-notes",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 10.6,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-incoming-here-are-the-patch-notes",
+          "titre": "Professor Layton And The New World Of Steam Update Incoming, Here Are The Patch Notes"
+        }
+      ]
+    },
+    {
       "id": "gta-6-secret-fishing-lure-candy-fish-location",
       "titre": "GTA 6: Secret fishing lure, Candy Fish location",
       "url": "https://www.videogameschronicle.com/guide/gta-6-secret-fishing-lure-candy-fish-location/",
@@ -305,8 +359,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 7.3,
-      "chaleur": 7,
+      "heures": 12.9,
+      "chaleur": 6,
       "liens": [
         {
           "source": "VGC",
@@ -323,8 +377,8 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 8.5,
-      "chaleur": 7,
+      "heures": 14.1,
+      "chaleur": 6,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -341,8 +395,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 8.5,
-      "chaleur": 7,
+      "heures": 14.1,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Push Square",
@@ -359,8 +413,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 9.5,
-      "chaleur": 7,
+      "heures": 15.1,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Eurogamer",
@@ -377,37 +431,13 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 9.5,
-      "chaleur": 7,
+      "heures": 15.1,
+      "chaleur": 6,
       "liens": [
         {
           "source": "GamesIndustry.biz",
           "url": "https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026",
           "titre": "GTA 6 and Ocarina of Time boost US video game spending 31% to $7.14bn in November 2026"
-        }
-      ]
-    },
-    {
-      "id": "mega-man-has-a-new-voice-actor-as-capcom-confirms-dual-overr",
-      "titre": "Mega Man has a new voice actor as Capcom confirms Dual Override cast",
-      "url": "https://www.videogameschronicle.com/news/mega-man-has-a-new-voice-actor-as-capcom-confirms-dual-override-cast/",
-      "sources": [
-        "Push Square",
-        "VGC"
-      ],
-      "reprises": 2,
-      "heures": 9.9,
-      "chaleur": 7,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/mega-man-has-a-new-voice-actor-as-capcom-confirms-dual-override-cast/",
-          "titre": "Mega Man has a new voice actor as Capcom confirms Dual Override cast"
-        },
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/mega-man-dual-overrides-ps5-ps4-release-date-has-been-set",
-          "titre": "Mega Man: Dual Override's PS5, PS4 Release Date Has Been Set"
         }
       ]
     },
@@ -419,199 +449,13 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 10.0,
-      "chaleur": 7,
+      "heures": 15.6,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/gta-6-lucia-caminos-no-one-way-to-be-latina",
           "titre": "GTA 6's Lucia Caminos shows us there is no one way to be Latina"
-        }
-      ]
-    },
-    {
-      "id": "trails-beyond-the-horizon-2-plus-sky-3rd-zero-and-azure-rema",
-      "titre": "Trails beyond the Horizon 2 Plus Sky 3rd, Zero, and Azure Remakes Announced in Massive Moment for JRPG Series",
-      "url": "https://www.pushsquare.com/news/2026/12/trails-beyond-the-horizon-2-plus-sky-3rd-zero-and-azure-remakes-announced-in-massive-moment-for-jrpg-series",
-      "sources": [
-        "Nintendo Life",
-        "Push Square"
-      ],
-      "reprises": 2,
-      "heures": 11.5,
-      "chaleur": 7,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/trails-beyond-the-horizon-2-plus-sky-3rd-zero-and-azure-remakes-announced-in-massive-moment-for-jrpg-series",
-          "titre": "Trails beyond the Horizon 2 Plus Sky 3rd, Zero, and Azure Remakes Announced in Massive Moment for JRPG Series"
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/the-next-two-trails-remakes-have-been-announced",
-          "titre": "The Next Two 'Trails' Remakes Have Been Announced"
-        }
-      ]
-    },
-    {
-      "id": "report-don-t-nod-s-lost-records-bloom-and-rage-is-being-adap",
-      "titre": "Report: Don't Nod's Lost Records: Bloom and Rage is being adapted for TV",
-      "url": "https://www.gamedeveloper.com/business/report-don-t-nod-s-lost-records-gets-a-tv-series-adaptation",
-      "sources": [
-        "Game Developer"
-      ],
-      "reprises": 1,
-      "heures": 27.4,
-      "chaleur": 7,
-      "liens": [
-        {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/report-don-t-nod-s-lost-records-gets-a-tv-series-adaptation",
-          "titre": "Report: Don't Nod's Lost Records: Bloom and Rage is being adapted for TV"
-        }
-      ]
-    },
-    {
-      "id": "paradox-employees-told-to-embrace-ai-or-else-be-ready-to-sho",
-      "titre": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'",
-      "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 2.5,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
-          "titre": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'"
-        }
-      ]
-    },
-    {
-      "id": "this-is-going-to-be-a-bloodbath-wow-forever-s-upcoming-perm",
-      "titre": "'This is going to be a bloodbath': WoW: Forever's upcoming permadeath mode has players worried Blizzard is dropping it too early",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 2.5,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early/",
-          "titre": "'This is going to be a bloodbath': WoW: Forever's upcoming permadeath mode has players worried Blizzard is dropping it too early"
-        }
-      ]
-    },
-    {
-      "id": "the-steam-winter-sale-returns-for-2026",
-      "titre": "The Steam Winter Sale returns for 2026",
-      "url": "https://www.pcgamer.com/games/steam-winter-sale-2026-live/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 5.5,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/steam-winter-sale-2026-live/",
-          "titre": "The Steam Winter Sale returns for 2026"
-        }
-      ]
-    },
-    {
-      "id": "caves-of-qud-gets-a-surprise-free-upgrade-for-switch-2",
-      "titre": "Caves Of Qud Gets A Surprise Free Upgrade For Switch 2",
-      "url": "https://www.nintendolife.com/news/2026/12/caves-of-qud-gets-a-surprise-free-upgrade-for-switch-2",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 6.5,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/caves-of-qud-gets-a-surprise-free-upgrade-for-switch-2",
-          "titre": "Caves Of Qud Gets A Surprise Free Upgrade For Switch 2"
-        }
-      ]
-    },
-    {
-      "id": "these-20-games-arrive-on-the-nintendo-eshop-this-week-17th-d",
-      "titre": "These 20+ Games Arrive On The Nintendo eShop This Week (17th December)",
-      "url": "https://www.nintendolife.com/news/2026/12/these-20plus-games-arrive-on-the-nintendo-eshop-this-week-17th-december",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 7.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/these-20plus-games-arrive-on-the-nintendo-eshop-this-week-17th-december",
-          "titre": "These 20+ Games Arrive On The Nintendo eShop This Week (17th December)"
-        }
-      ]
-    },
-    {
-      "id": "reminder-there-s-still-time-to-rate-your-favourite-switch-1",
-      "titre": "Reminder: There's Still Time To Rate Your Favourite Switch 1 & 2 Games This Year",
-      "url": "https://www.nintendolife.com/news/2026/12/reminder-theres-still-time-to-rate-your-favourite-switch-1-and-2-games-this-year",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 7.5,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/reminder-theres-still-time-to-rate-your-favourite-switch-1-and-2-games-this-year",
-          "titre": "Reminder: There's Still Time To Rate Your Favourite Switch 1 & 2 Games This Year"
-        }
-      ]
-    },
-    {
-      "id": "japanese-charts-professor-layton-steams-its-way-to-the-gold",
-      "titre": "Japanese Charts: Professor Layton Steams Its Way To The Gold Medal",
-      "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-professor-layton-steams-its-way-to-the-gold-medal",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 8.8,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-professor-layton-steams-its-way-to-the-gold-medal",
-          "titre": "Japanese Charts: Professor Layton Steams Its Way To The Gold Medal"
-        }
-      ]
-    },
-    {
-      "id": "the-next-new-entry-in-the-trails-series-launches-on-switch-2",
-      "titre": "The Next New Entry In The Trails Series Launches On Switch 2 In 2027",
-      "url": "https://www.nintendolife.com/news/2026/12/the-next-new-entry-in-the-trails-series-launches-on-switch-2-in-2027",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 11.5,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/the-next-new-entry-in-the-trails-series-launches-on-switch-2-in-2027",
-          "titre": "The Next New Entry In The Trails Series Launches On Switch 2 In 2027"
         }
       ]
     },
@@ -623,7 +467,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 12.2,
+      "heures": 17.7,
       "chaleur": 6,
       "liens": [
         {
@@ -641,7 +485,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 13.1,
+      "heures": 18.7,
       "chaleur": 6,
       "liens": [
         {
@@ -660,7 +504,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 2,
-      "heures": 26.3,
+      "heures": 31.8,
       "chaleur": 6,
       "liens": [
         {
@@ -676,98 +520,92 @@ const VEILLE = {
       ]
     },
     {
-      "id": "epic-games-coo-says-grand-theft-auto-6-s-features-are-not-ou",
-      "titre": "Epic Games COO says Grand Theft Auto 6's features are not \"out of reach of AI\"",
-      "url": "https://www.gamesindustry.biz/epic-games-cco-says-grand-theft-auto-6s-features-are-not-out-of-reach-of-ai",
+      "id": "caves-of-qud-gets-a-surprise-free-upgrade-for-switch-2",
+      "titre": "Caves Of Qud Gets A Surprise Free Upgrade For Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/12/caves-of-qud-gets-a-surprise-free-upgrade-for-switch-2",
       "sources": [
-        "Eurogamer",
-        "GamesIndustry.biz"
+        "Nintendo Life"
       ],
-      "reprises": 2,
-      "heures": 28.1,
-      "chaleur": 6,
+      "reprises": 1,
+      "heures": 12.1,
+      "chaleur": 5,
       "liens": [
         {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/epic-games-cco-says-grand-theft-auto-6s-features-are-not-out-of-reach-of-ai",
-          "titre": "Epic Games COO says Grand Theft Auto 6's features are not \"out of reach of AI\""
-        },
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/grand-theft-auto-6-weird-florida-loving-homage",
-          "titre": "Grand Theft Auto 6 is no mockery of \"weird Florida\" - it's a loving homage"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/caves-of-qud-gets-a-surprise-free-upgrade-for-switch-2",
+          "titre": "Caves Of Qud Gets A Surprise Free Upgrade For Switch 2"
         }
       ]
     },
     {
-      "id": "star-citizen-spinoff-squadron-42-and-its-budget-inflating-ca",
-      "titre": "Star Citizen spinoff Squadron 42 and its budget-inflating cast of famous faces finally has a release date, almost a decade and a half after it was first announced",
-      "url": "https://www.rockpapershotgun.com/star-citizen-spinoff-squadron-42-and-its-budget-inflating-cast-of-famous-faces-finally-has-a-release-date-almost-a-decade-and-a-half-after-it-was-first-announced",
+      "id": "these-20-games-arrive-on-the-nintendo-eshop-this-week-17th-d",
+      "titre": "These 20+ Games Arrive On The Nintendo eShop This Week (17th December)",
+      "url": "https://www.nintendolife.com/news/2026/12/these-20plus-games-arrive-on-the-nintendo-eshop-this-week-17th-december",
       "sources": [
-        "Eurogamer",
-        "Rock Paper Shotgun"
+        "Nintendo Life"
       ],
-      "reprises": 2,
-      "heures": 30.0,
-      "chaleur": 6,
+      "reprises": 1,
+      "heures": 12.6,
+      "chaleur": 5,
       "liens": [
         {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/star-citizen-spinoff-squadron-42-and-its-budget-inflating-cast-of-famous-faces-finally-has-a-release-date-almost-a-decade-and-a-half-after-it-was-first-announced",
-          "titre": "Star Citizen spinoff Squadron 42 and its budget-inflating cast of famous faces finally has a release date, almost a decade and a half after it was first announced"
-        },
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors",
-          "titre": "11 years later, Star Citizen spin-off Squadron 42 gets a release date, but it's struggling to hide its age"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/these-20plus-games-arrive-on-the-nintendo-eshop-this-week-17th-december",
+          "titre": "These 20+ Games Arrive On The Nintendo eShop This Week (17th December)"
         }
       ]
     },
     {
-      "id": "savvy-games-group-and-electronic-arts-officially-merge-with",
-      "titre": "Savvy Games Group and Electronic Arts officially merge, with Andrew Wilson as CEO",
-      "url": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts",
+      "id": "reminder-there-s-still-time-to-rate-your-favourite-switch-1",
+      "titre": "Reminder: There's Still Time To Rate Your Favourite Switch 1 & 2 Games This Year",
+      "url": "https://www.nintendolife.com/news/2026/12/reminder-theres-still-time-to-rate-your-favourite-switch-1-and-2-games-this-year",
       "sources": [
-        "Game Developer",
-        "GamesIndustry.biz"
+        "Nintendo Life"
       ],
-      "reprises": 2,
-      "heures": 30.4,
-      "chaleur": 6,
+      "reprises": 1,
+      "heures": 13.1,
+      "chaleur": 5,
       "liens": [
         {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts",
-          "titre": "Savvy Games Group and Electronic Arts officially merge, with Andrew Wilson as CEO"
-        },
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/electronic-arts-to-become-part-of-savvy-entertainment",
-          "titre": "Electronic Arts to become part of Savvy Entertainment"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/reminder-theres-still-time-to-rate-your-favourite-switch-1-and-2-games-this-year",
+          "titre": "Reminder: There's Still Time To Rate Your Favourite Switch 1 & 2 Games This Year"
         }
       ]
     },
     {
-      "id": "following-its-purchase-the-saudi-public-investment-fund-is-c",
-      "titre": "Following its purchase, the Saudi Public Investment Fund is consolidating EA into their Savvy Games Group to form the merged Savvy Entertainment",
-      "url": "https://www.rockpapershotgun.com/following-its-purchase-the-saudi-public-investment-fund-is-consolidating-ea-into-their-savvy-games-group-to-form-the-merged-savvy-entertainment",
+      "id": "japanese-charts-professor-layton-steams-its-way-to-the-gold",
+      "titre": "Japanese Charts: Professor Layton Steams Its Way To The Gold Medal",
+      "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-professor-layton-steams-its-way-to-the-gold-medal",
       "sources": [
-        "Eurogamer",
-        "Rock Paper Shotgun"
+        "Nintendo Life"
       ],
-      "reprises": 2,
-      "heures": 30.8,
-      "chaleur": 6,
+      "reprises": 1,
+      "heures": 14.3,
+      "chaleur": 5,
       "liens": [
         {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/following-its-purchase-the-saudi-public-investment-fund-is-consolidating-ea-into-their-savvy-games-group-to-form-the-merged-savvy-entertainment",
-          "titre": "Following its purchase, the Saudi Public Investment Fund is consolidating EA into their Savvy Games Group to form the merged Savvy Entertainment"
-        },
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-professor-layton-steams-its-way-to-the-gold-medal",
+          "titre": "Japanese Charts: Professor Layton Steams Its Way To The Gold Medal"
+        }
+      ]
+    },
+    {
+      "id": "the-next-new-entry-in-the-trails-series-launches-on-switch-2",
+      "titre": "The Next New Entry In The Trails Series Launches On Switch 2 In 2027",
+      "url": "https://www.nintendolife.com/news/2026/12/the-next-new-entry-in-the-trails-series-launches-on-switch-2-in-2027",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 17.1,
+      "chaleur": 5,
+      "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/saudi-arabia-public-investment-fund-savvy-games-group-ea-merger",
-          "titre": "Saudi Arabia's Public Investment Fund confirms EA merger with Savvy Games Group"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/the-next-new-entry-in-the-trails-series-launches-on-switch-2-in-2027",
+          "titre": "The Next New Entry In The Trails Series Launches On Switch 2 In 2027"
         }
       ]
     },
@@ -779,7 +617,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 12.3,
+      "heures": 17.8,
       "chaleur": 5,
       "liens": [
         {
@@ -790,56 +628,56 @@ const VEILLE = {
       ]
     },
     {
-      "id": "castlevania-belmont-s-curse-update-version-1-1-5-out-now-for",
-      "titre": "Castlevania: Belmont's Curse Update (Version 1.1.5) Out Now For Switch",
-      "url": "https://www.nintendolife.com/news/2026/12/castlevania-belmonts-curse-update-version-1-1-5-out-now-for-switch",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 21.5,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/castlevania-belmonts-curse-update-version-1-1-5-out-now-for-switch",
-          "titre": "Castlevania: Belmont's Curse Update (Version 1.1.5) Out Now For Switch"
-        }
-      ]
-    },
-    {
-      "id": "demi-and-the-fractured-dream-s-tightly-woven-mix-of-zelda-an",
-      "titre": "Demi and the Fractured Dream's tightly woven mix of Zelda and Jak and Daxter makes its February release date all the more tantalising",
-      "url": "https://www.rockpapershotgun.com/demi-and-the-fractured-dreams-tightly-woven-mix-of-zelda-and-jak-and-daxter-makes-its-february-release-date-all-the-more-tantalising",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 31.5,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/demi-and-the-fractured-dreams-tightly-woven-mix-of-zelda-and-jak-and-daxter-makes-its-february-release-date-all-the-more-tantalising",
-          "titre": "Demi and the Fractured Dream's tightly woven mix of Zelda and Jak and Daxter makes its February release date all the more tantalising"
-        }
-      ]
-    },
-    {
-      "id": "kotor-s-ps5-remake-was-meant-to-close-the-game-awards-xbox-l",
-      "titre": "KOTOR's PS5 Remake Was Meant to Close The Game Awards, Xbox Leak Almost Led to Its Removal",
-      "url": "https://www.pushsquare.com/news/2026/12/kotors-ps5-remake-was-meant-to-close-the-game-awards-xbox-leak-almost-led-to-its-removal",
+      "id": "ps5-s-massive-2027-hyped-in-2-minute-montage-trailer",
+      "titre": "PS5's Massive 2027 Hyped in 2-Minute Montage Trailer",
+      "url": "https://www.pushsquare.com/news/2026/12/ps5s-massive-2027-hyped-in-2-minute-montage-trailer",
       "sources": [
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 32.0,
-      "chaleur": 5,
+      "heures": 4.1,
+      "chaleur": 4,
       "liens": [
         {
           "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/kotors-ps5-remake-was-meant-to-close-the-game-awards-xbox-leak-almost-led-to-its-removal",
-          "titre": "KOTOR's PS5 Remake Was Meant to Close The Game Awards, Xbox Leak Almost Led to Its Removal"
+          "url": "https://www.pushsquare.com/news/2026/12/ps5s-massive-2027-hyped-in-2-minute-montage-trailer",
+          "titre": "PS5's Massive 2027 Hyped in 2-Minute Montage Trailer"
+        }
+      ]
+    },
+    {
+      "id": "paradox-employees-told-to-embrace-ai-or-else-be-ready-to-sho",
+      "titre": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'",
+      "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 8.0,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
+          "titre": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'"
+        }
+      ]
+    },
+    {
+      "id": "this-is-going-to-be-a-bloodbath-wow-forever-s-upcoming-perm",
+      "titre": "'This is going to be a bloodbath': WoW: Forever's upcoming permadeath mode has players worried Blizzard is dropping it too early",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 8.0,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early/",
+          "titre": "'This is going to be a bloodbath': WoW: Forever's upcoming permadeath mode has players worried Blizzard is dropping it too early"
         }
       ]
     },
@@ -851,7 +689,7 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 4.5,
+      "heures": 10.1,
       "chaleur": 4,
       "liens": [
         {
@@ -869,7 +707,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 4.5,
+      "heures": 10.1,
       "chaleur": 4,
       "liens": [
         {
@@ -887,7 +725,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 5.0,
+      "heures": 10.6,
       "chaleur": 4,
       "liens": [
         {
@@ -905,7 +743,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.3,
+      "heures": 10.9,
       "chaleur": 4,
       "liens": [
         {
@@ -923,7 +761,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 5.5,
+      "heures": 11.1,
       "chaleur": 4,
       "liens": [
         {
@@ -941,7 +779,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.5,
+      "heures": 11.1,
       "chaleur": 4,
       "liens": [
         {
@@ -959,7 +797,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 5.8,
+      "heures": 11.3,
       "chaleur": 4,
       "liens": [
         {
@@ -977,7 +815,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 5.8,
+      "heures": 11.3,
       "chaleur": 4,
       "liens": [
         {
@@ -995,7 +833,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 6.1,
+      "heures": 11.6,
       "chaleur": 4,
       "liens": [
         {
@@ -1013,7 +851,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 6.4,
+      "heures": 11.9,
       "chaleur": 4,
       "liens": [
         {
@@ -1031,7 +869,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.4,
+      "heures": 12.0,
       "chaleur": 4,
       "liens": [
         {
@@ -1049,8 +887,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 6.5,
-      "chaleur": 4,
+      "heures": 12.1,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -1067,8 +905,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 6.5,
-      "chaleur": 4,
+      "heures": 12.1,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -1085,8 +923,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.9,
-      "chaleur": 4,
+      "heures": 12.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -1103,8 +941,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.5,
-      "chaleur": 4,
+      "heures": 13.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -1121,8 +959,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 8.0,
-      "chaleur": 4,
+      "heures": 13.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -1139,8 +977,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 8.0,
-      "chaleur": 4,
+      "heures": 13.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -1157,8 +995,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 8.0,
-      "chaleur": 4,
+      "heures": 13.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -1175,8 +1013,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 8.2,
-      "chaleur": 4,
+      "heures": 13.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "VGC",
@@ -1184,7 +1022,135 @@ const VEILLE = {
           "titre": "Overcooked creators’ next delightful co-op game, Stage Fright, feels like their next surprise hit"
         }
       ]
+    },
+    {
+      "id": "runescape-now-has-an-official-launcher-for-linux-the-best-an",
+      "titre": "RuneScape now has an official launcher for Linux, the best and coolest PC gaming operating system",
+      "url": "https://www.pcgamer.com/games/mmo/runescape-now-has-an-official-launcher-for-linux-the-best-and-coolest-pc-gaming-operating-system/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 13.8,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/mmo/runescape-now-has-an-official-launcher-for-linux-the-best-and-coolest-pc-gaming-operating-system/",
+          "titre": "RuneScape now has an official launcher for Linux, the best and coolest PC gaming operating system"
+        }
+      ]
+    },
+    {
+      "id": "stranger-than-heaven-demo-punches-onto-ps5-progress-carries",
+      "titre": "Stranger Than Heaven Demo Punches onto PS5, Progress Carries to Next Month's Full Release",
+      "url": "https://www.pushsquare.com/news/2026/12/stranger-than-heaven-demo-punches-onto-ps5-progress-carries-to-next-months-full-release",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 14.6,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/stranger-than-heaven-demo-punches-onto-ps5-progress-carries-to-next-months-full-release",
+          "titre": "Stranger Than Heaven Demo Punches onto PS5, Progress Carries to Next Month's Full Release"
+        }
+      ]
+    },
+    {
+      "id": "hands-on-overcooked-dev-s-escape-room-puzzler-is-feeling-lik",
+      "titre": "Hands On: 'Overcooked' Dev's Escape Room Puzzler Is Feeling Like Something Special",
+      "url": "https://www.nintendolife.com/previews/hands-on-overcooked-devs-escape-room-puzzler-is-feeling-like-something-special",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 15.1,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/previews/hands-on-overcooked-devs-escape-room-puzzler-is-feeling-like-something-special",
+          "titre": "Hands On: 'Overcooked' Dev's Escape Room Puzzler Is Feeling Like Something Special"
+        }
+      ]
+    },
+    {
+      "id": "overwatch-s-ranked-6v6-role-queue-is-proving-to-be-a-popular",
+      "titre": "Overwatch's ranked 6v6 role queue is proving to be a popular addition, as Aaron Keller reveals that 'around 15% of all play hours in Overwatch are now within this mode'",
+      "url": "https://www.pcgamer.com/games/fps/overwatchs-ranked-6v6-role-queue-is-proving-to-be-a-popular-addition-as-aaron-keller-reveals-that-around-15-percent-of-all-play-hours-in-overwatch-are-now-within-this-mode/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 15.5,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/overwatchs-ranked-6v6-role-queue-is-proving-to-be-a-popular-addition-as-aaron-keller-reveals-that-around-15-percent-of-all-play-hours-in-overwatch-are-now-within-this-mode/",
+          "titre": "Overwatch's ranked 6v6 role queue is proving to be a popular addition, as Aaron Keller reveals that 'around 15% of all play hours in Overwatch are now within this mode'"
+        }
+      ]
+    },
+    {
+      "id": "creative-assembly-finally-give-total-war-warhammer-40-000-s",
+      "titre": "Creative Assembly finally give Total War: Warhammer 40,000's riskiest, sneakiest faction the Eldar a proper video showing",
+      "url": "https://www.rockpapershotgun.com/creative-assembly-finally-give-total-war-warhammer-40000s-riskiest-sneakiest-faction-the-eldar-a-proper-video-showing",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 15.6,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/creative-assembly-finally-give-total-war-warhammer-40000s-riskiest-sneakiest-faction-the-eldar-a-proper-video-showing",
+          "titre": "Creative Assembly finally give Total War: Warhammer 40,000's riskiest, sneakiest faction the Eldar a proper video showing"
+        }
+      ]
+    },
+    {
+      "id": "methodical-games-the-new-halo-stewards-hire-a-bungie-veteran",
+      "titre": "Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios sees leadership shake-up",
+      "url": "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 15.8,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran",
+          "titre": "Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios sees leadership shake-up"
+        }
+      ]
+    },
+    {
+      "id": "another-lies-of-p-sequel-trademark-hints-at-setting-protagon",
+      "titre": "Another Lies of P Sequel Trademark Hints at Setting, Protagonist",
+      "url": "https://www.pushsquare.com/news/2026/12/another-lies-of-p-sequel-trademark-hints-at-setting-protagonist",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 15.8,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/another-lies-of-p-sequel-trademark-hints-at-setting-protagonist",
+          "titre": "Another Lies of P Sequel Trademark Hints at Setting, Protagonist"
+        }
+      ]
     }
   ],
-  "alertes": []
+  "alertes": [
+    "Capcom Updates Mega Man: Dual Override Switch 2 Box Art With Game-Key Card Notice"
+  ]
 };
