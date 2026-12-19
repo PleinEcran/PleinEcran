@@ -1,6 +1,6 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "19/12/2026 à 16h55",
+  "collecte": "19/12/2026 à 21h10",
   "seuil": 14,
   "sujets": [
     {
@@ -11,24 +11,18 @@ const VEILLE = {
         "Eurogamer",
         "Game Developer",
         "Nintendo Life",
-        "PC Gamer",
         "Push Square",
         "Rock Paper Shotgun",
         "VGC"
       ],
-      "reprises": 7,
-      "heures": 21.4,
-      "chaleur": 21,
+      "reprises": 6,
+      "heures": 25.7,
+      "chaleur": 18,
       "liens": [
         {
           "source": "Game Developer",
           "url": "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm",
           "titre": "007 First Light sequel announced in conjunction with Amazon MGM"
-        },
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it/",
-          "titre": "A First Light sequel is in the works, and IO Interactive is making it"
         },
         {
           "source": "Rock Paper Shotgun",
@@ -49,6 +43,11 @@ const VEILLE = {
           "source": "VGC",
           "url": "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/",
           "titre": "007 First Light is officially getting a sequel"
+        },
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/007-first-light-sequel-announced-in-development-now",
+          "titre": "007 First Light Sequel Announced, in Development Now"
         }
       ]
     },
@@ -63,7 +62,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 4,
-      "heures": 6.3,
+      "heures": 10.5,
       "chaleur": 13,
       "liens": [
         {
@@ -98,7 +97,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 3,
-      "heures": 25.0,
+      "heures": 29.2,
       "chaleur": 12,
       "liens": [
         {
@@ -119,54 +118,6 @@ const VEILLE = {
       ]
     },
     {
-      "id": "call-of-duty-modern-warfare-4-is-free-to-play-this-weekend-i",
-      "titre": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
-      "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
-      "sources": [
-        "Eurogamer",
-        "Nintendo Life"
-      ],
-      "reprises": 2,
-      "heures": 1.6,
-      "chaleur": 11,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
-          "titre": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode"
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
-          "titre": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2"
-        }
-      ]
-    },
-    {
-      "id": "halo-is-finally-getting-a-movie-and-fallout-s-producers-are",
-      "titre": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
-      "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
-      "sources": [
-        "Eurogamer",
-        "GamesIndustry.biz"
-      ],
-      "reprises": 2,
-      "heures": 3.9,
-      "chaleur": 11,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
-          "titre": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal"
-        },
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
-          "titre": "Xbox partners with Skydance for Halo movie and Warcraft TV series"
-        }
-      ]
-    },
-    {
       "id": "ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam",
       "titre": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
       "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
@@ -176,7 +127,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 3,
-      "heures": 20.9,
+      "heures": 25.1,
       "chaleur": 11,
       "liens": [
         {
@@ -206,7 +157,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 3,
-      "heures": 5.4,
+      "heures": 9.6,
       "chaleur": 10,
       "liens": [
         {
@@ -227,38 +178,50 @@ const VEILLE = {
       ]
     },
     {
-      "id": "valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next",
-      "titre": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still",
-      "url": "https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still",
+      "id": "call-of-duty-modern-warfare-4-is-free-to-play-this-weekend-i",
+      "titre": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
+      "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
       "sources": [
-        "Rock Paper Shotgun"
+        "Eurogamer",
+        "Nintendo Life"
       ],
-      "reprises": 1,
-      "heures": 0.1,
-      "chaleur": 8,
+      "reprises": 2,
+      "heures": 5.8,
+      "chaleur": 9,
       "liens": [
         {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still",
-          "titre": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still"
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
+          "titre": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode"
+        },
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
+          "titre": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2"
         }
       ]
     },
     {
-      "id": "runescape-dragonwilds-switch-2-performance-update-on-the-way",
-      "titre": "RuneScape: Dragonwilds Switch 2 Performance Update On The Way",
-      "url": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
+      "id": "halo-is-finally-getting-a-movie-and-fallout-s-producers-are",
+      "titre": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
+      "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
       "sources": [
-        "Nintendo Life"
+        "Eurogamer",
+        "GamesIndustry.biz"
       ],
-      "reprises": 1,
-      "heures": 2.9,
-      "chaleur": 8,
+      "reprises": 2,
+      "heures": 8.1,
+      "chaleur": 9,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
-          "titre": "RuneScape: Dragonwilds Switch 2 Performance Update On The Way"
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
+          "titre": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal"
+        },
+        {
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
+          "titre": "Xbox partners with Skydance for Halo movie and Warcraft TV series"
         }
       ]
     },
@@ -270,7 +233,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 18.6,
+      "heures": 22.9,
       "chaleur": 8,
       "liens": [
         {
@@ -289,7 +252,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 2,
-      "heures": 23.0,
+      "heures": 27.2,
       "chaleur": 8,
       "liens": [
         {
@@ -312,7 +275,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 25.7,
+      "heures": 30.0,
       "chaleur": 8,
       "liens": [
         {
@@ -331,7 +294,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 2,
-      "heures": 28.7,
+      "heures": 32.9,
       "chaleur": 8,
       "liens": [
         {
@@ -354,7 +317,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 4.9,
+      "heures": 9.2,
       "chaleur": 7,
       "liens": [
         {
@@ -373,7 +336,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 5.9,
+      "heures": 10.2,
       "chaleur": 7,
       "liens": [
         {
@@ -389,98 +352,236 @@ const VEILLE = {
       ]
     },
     {
-      "id": "bioshock-remake-passes-1-million-wishlists-less-than-a-week",
-      "titre": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
-      "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
+      "id": "this-modded-version-of-ps2-s-the-getaway-shows-how-groundbre",
+      "titre": "This Modded Version of PS2's The Getaway Shows How Groundbreaking It Was",
+      "url": "https://www.pushsquare.com/news/2026/12/this-modded-version-of-ps2s-the-getaway-shows-how-groundbreaking-it-was",
       "sources": [
-        "Eurogamer"
+        "Push Square"
       ],
       "reprises": 1,
-      "heures": 0.4,
+      "heures": 0.2,
       "chaleur": 6,
       "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
-          "titre": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal"
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/this-modded-version-of-ps2s-the-getaway-shows-how-groundbreaking-it-was",
+          "titre": "This Modded Version of PS2's The Getaway Shows How Groundbreaking It Was"
         }
       ]
     },
     {
-      "id": "feature-a-public-apology-to-rex-from-xenoblade-chronicles-2",
-      "titre": "Feature: A Public Apology To Rex From Xenoblade Chronicles 2",
-      "url": "https://www.nintendolife.com/features/a-public-apology-to-rex-from-xenoblade-chronicles-2",
+      "id": "guild-wars-3-reveals-final-playable-race-glowing-elves-with",
+      "titre": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
+      "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 1.0,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
+          "titre": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'"
+        }
+      ]
+    },
+    {
+      "id": "feature-going-platinum-god-of-war-ragnarok-a-tremendous-sequ",
+      "titre": "Feature: Going Platinum: God of War Ragnarok, a Tremendous Sequel and a Pleasure to Plat",
+      "url": "https://www.pushsquare.com/features/going-platinum-god-of-war-ragnarok-a-tremendous-sequel-and-a-pleasure-to-plat",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 1.2,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/going-platinum-god-of-war-ragnarok-a-tremendous-sequel-and-a-pleasure-to-plat",
+          "titre": "Feature: Going Platinum: God of War Ragnarok, a Tremendous Sequel and a Pleasure to Plat"
+        }
+      ]
+    },
+    {
+      "id": "moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidv",
+      "titre": "Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years",
+      "url": "https://www.rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 2.3,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years",
+          "titre": "Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years"
+        }
+      ]
+    },
+    {
+      "id": "the-witcher-4-is-still-all-about-cool-sidequests-this-is-som",
+      "titre": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 2.4,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
+          "titre": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'"
+        }
+      ]
+    },
+    {
+      "id": "this-is-an-inside-job-ps5-s-social-engineering-scandal-gets",
+      "titre": "'This Is an Inside Job': PS5's Social Engineering Scandal Gets Bleaker by the Day",
+      "url": "https://www.pushsquare.com/news/2026/12/this-is-an-inside-job-ps5s-social-engineering-scandal-gets-bleaker-by-the-day",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 2.7,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/this-is-an-inside-job-ps5s-social-engineering-scandal-gets-bleaker-by-the-day",
+          "titre": "'This Is an Inside Job': PS5's Social Engineering Scandal Gets Bleaker by the Day"
+        }
+      ]
+    },
+    {
+      "id": "ps5-s-most-pre-ordered-2027-games-puts-god-of-war-laufey-on",
+      "titre": "PS5's Most Pre-Ordered 2027 Games Puts God of War Laufey on Top",
+      "url": "https://www.pushsquare.com/news/2026/12/ps5s-most-pre-ordered-2027-games-puts-god-of-war-laufey-on-top",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 3.2,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/ps5s-most-pre-ordered-2027-games-puts-god-of-war-laufey-on-top",
+          "titre": "PS5's Most Pre-Ordered 2027 Games Puts God of War Laufey on Top"
+        }
+      ]
+    },
+    {
+      "id": "how-one-of-the-world-s-first-internet-gaming-services-came-t",
+      "titre": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
+      "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 3.2,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
+          "titre": "How one of the world's first internet gaming services came to own one of Japan's most famous developers"
+        }
+      ]
+    },
+    {
+      "id": "the-best-game-i-played-all-year-was-a-puzzling-horror-fever",
+      "titre": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
+      "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 3.2,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
+          "titre": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters"
+        }
+      ]
+    },
+    {
+      "id": "metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a",
+      "titre": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
+      "url": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 3.2,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
+          "titre": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone"
+        }
+      ]
+    },
+    {
+      "id": "raft-s-first-expansion-the-deep-looks-like-a-thalassophobic",
+      "titre": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities",
+      "url": "https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 3.2,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities",
+          "titre": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities"
+        }
+      ]
+    },
+    {
+      "id": "valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next",
+      "titre": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still",
+      "url": "https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 4.3,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still",
+          "titre": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still"
+        }
+      ]
+    },
+    {
+      "id": "runescape-dragonwilds-switch-2-performance-update-on-the-way",
+      "titre": "RuneScape: Dragonwilds Switch 2 Performance Update On The Way",
+      "url": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 0.9,
+      "heures": 7.2,
       "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/a-public-apology-to-rex-from-xenoblade-chronicles-2",
-          "titre": "Feature: A Public Apology To Rex From Xenoblade Chronicles 2"
-        }
-      ]
-    },
-    {
-      "id": "my-christmas-list-of-dream-mmos-that-ll-probably-never-happe",
-      "titre": "My Christmas list of dream MMOs that'll probably never happen",
-      "url": "https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 0.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen/",
-          "titre": "My Christmas list of dream MMOs that'll probably never happen"
-        }
-      ]
-    },
-    {
-      "id": "doom-s-game-director-thinks-there-s-still-potential-in-the-s",
-      "titre": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'",
-      "url": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 3.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
-          "titre": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'"
-        }
-      ]
-    },
-    {
-      "id": "queen-s-domain-2026-s-best-metroidvania-has-sold-half-a-mill",
-      "titre": "Queen's Domain, 2026's best metroidvania, has sold half a million copies",
-      "url": "https://www.pcgamer.com/games/rpg/queens-domain-2026s-best-metroidvania-has-sold-half-a-million-copies/",
-      "sources": [
-        "PC Gamer",
-        "VGC"
-      ],
-      "reprises": 2,
-      "heures": 24.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/queens-domain-2026s-best-metroidvania-has-sold-half-a-million-copies/",
-          "titre": "Queen's Domain, 2026's best metroidvania, has sold half a million copies"
-        },
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/features/best-game-soundtracks-of-2026/",
-          "titre": "The best game soundtracks of 2026, chosen by game composers"
+          "url": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
+          "titre": "RuneScape: Dragonwilds Switch 2 Performance Update On The Way"
         }
       ]
     },
@@ -492,7 +593,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 25.7,
+      "heures": 29.9,
       "chaleur": 6,
       "liens": [
         {
@@ -510,7 +611,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 26.0,
+      "heures": 30.2,
       "chaleur": 6,
       "liens": [
         {
@@ -528,7 +629,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 26.4,
+      "heures": 30.7,
       "chaleur": 6,
       "liens": [
         {
@@ -546,31 +647,13 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 27.4,
+      "heures": 31.6,
       "chaleur": 6,
       "liens": [
         {
           "source": "GamesIndustry.biz",
           "url": "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data",
           "titre": "GTA 6 still accounts for 55% of players' gaming time three weeks after launch, according to new data"
-        }
-      ]
-    },
-    {
-      "id": "epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-g",
-      "titre": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people'",
-      "url": "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 27.5,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/",
-          "titre": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people'"
         }
       ]
     },
@@ -582,7 +665,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 23.2,
+      "heures": 27.4,
       "chaleur": 5,
       "liens": [
         {
@@ -600,7 +683,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 24.1,
+      "heures": 28.3,
       "chaleur": 5,
       "liens": [
         {
@@ -618,7 +701,7 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 24.9,
+      "heures": 29.1,
       "chaleur": 5,
       "liens": [
         {
@@ -636,7 +719,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 25.9,
+      "heures": 30.2,
       "chaleur": 5,
       "liens": [
         {
@@ -654,13 +737,103 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 30.7,
+      "heures": 34.9,
       "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/dispatch-is-going-fully-uncensored-on-switch-1-and-2-in-an-upcoming-update",
           "titre": "Dispatch Is Going Fully Uncensored On Switch 1 & 2 In An Upcoming Update"
+        }
+      ]
+    },
+    {
+      "id": "of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-a",
+      "titre": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick",
+      "url": "https://www.pcgamer.com/games/rpg/of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-awards-its-the-conventional-pick/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 4.2,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-awards-its-the-conventional-pick/",
+          "titre": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick"
+        }
+      ]
+    },
+    {
+      "id": "bioshock-remake-passes-1-million-wishlists-less-than-a-week",
+      "titre": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
+      "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 4.6,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
+          "titre": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal"
+        }
+      ]
+    },
+    {
+      "id": "feature-a-public-apology-to-rex-from-xenoblade-chronicles-2",
+      "titre": "Feature: A Public Apology To Rex From Xenoblade Chronicles 2",
+      "url": "https://www.nintendolife.com/features/a-public-apology-to-rex-from-xenoblade-chronicles-2",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 5.2,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/a-public-apology-to-rex-from-xenoblade-chronicles-2",
+          "titre": "Feature: A Public Apology To Rex From Xenoblade Chronicles 2"
+        }
+      ]
+    },
+    {
+      "id": "my-christmas-list-of-dream-mmos-that-ll-probably-never-happe",
+      "titre": "My Christmas list of dream MMOs that'll probably never happen",
+      "url": "https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 5.2,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen/",
+          "titre": "My Christmas list of dream MMOs that'll probably never happen"
+        }
+      ]
+    },
+    {
+      "id": "doom-s-game-director-thinks-there-s-still-potential-in-the-s",
+      "titre": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'",
+      "url": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 7.3,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
+          "titre": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'"
         }
       ]
     },
@@ -672,7 +845,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.6,
+      "heures": 8.9,
       "chaleur": 4,
       "liens": [
         {
@@ -690,7 +863,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 4.8,
+      "heures": 9.1,
       "chaleur": 4,
       "liens": [
         {
@@ -708,7 +881,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 4.9,
+      "heures": 9.2,
       "chaleur": 4,
       "liens": [
         {
@@ -726,7 +899,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 4.9,
+      "heures": 9.2,
       "chaleur": 4,
       "liens": [
         {
@@ -744,8 +917,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 11.2,
-      "chaleur": 4,
+      "heures": 15.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -762,7 +935,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 15.8,
+      "heures": 20.1,
       "chaleur": 3,
       "liens": [
         {
@@ -780,7 +953,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 16.7,
+      "heures": 21.0,
       "chaleur": 3,
       "liens": [
         {
@@ -798,7 +971,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 20.9,
+      "heures": 25.1,
       "chaleur": 3,
       "liens": [
         {
@@ -816,7 +989,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 22.2,
+      "heures": 26.4,
       "chaleur": 3,
       "liens": [
         {
@@ -834,7 +1007,7 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 22.2,
+      "heures": 26.5,
       "chaleur": 3,
       "liens": [
         {
@@ -852,7 +1025,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 22.8,
+      "heures": 27.0,
       "chaleur": 3,
       "liens": [
         {
@@ -870,31 +1043,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 22.9,
+      "heures": 27.2,
       "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/adventure/the-spirit-of-90s-fmv-games-is-alive-and-well-in-china/",
           "titre": "The spirit of '90s FMV games is alive and well in China"
-        }
-      ]
-    },
-    {
-      "id": "hipfire-is-the-best-fire-how-aim-down-sights-made-shooters-b",
-      "titre": "Hipfire is the best-fire: How 'aim-down-sights' made shooters boring",
-      "url": "https://www.pcgamer.com/games/fps/hipfire-is-the-best-fire-how-aim-down-sights-made-shooters-boring/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 23.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/hipfire-is-the-best-fire-how-aim-down-sights-made-shooters-boring/",
-          "titre": "Hipfire is the best-fire: How 'aim-down-sights' made shooters boring"
         }
       ]
     },
@@ -906,49 +1061,13 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 23.1,
+      "heures": 27.4,
       "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst",
           "titre": "Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst"
-        }
-      ]
-    },
-    {
-      "id": "cd-projekt-will-introduce-whole-new-monsters-in-the-witcher",
-      "titre": "CD Projekt will introduce whole new monsters in The Witcher 4 and is redesigning the old ones: 'We've made the entire beauty pass over them'",
-      "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 23.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them/",
-          "titre": "CD Projekt will introduce whole new monsters in The Witcher 4 and is redesigning the old ones: 'We've made the entire beauty pass over them'"
-        }
-      ]
-    },
-    {
-      "id": "the-producer-behind-cregger-s-resident-evil-film-and-the-dis",
-      "titre": "The producer behind Cregger's Resident Evil film and the distributor of Exit 8 are joining forces with Red Barrels for an Outlast film",
-      "url": "https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 23.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film/",
-          "titre": "The producer behind Cregger's Resident Evil film and the distributor of Exit 8 are joining forces with Red Barrels for an Outlast film"
         }
       ]
     },
@@ -960,7 +1079,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 24.3,
+      "heures": 28.5,
       "chaleur": 3,
       "liens": [
         {
@@ -978,7 +1097,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 24.7,
+      "heures": 28.9,
       "chaleur": 3,
       "liens": [
         {
@@ -996,7 +1115,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 25.4,
+      "heures": 29.7,
       "chaleur": 3,
       "liens": [
         {
@@ -1014,13 +1133,31 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 27.1,
+      "heures": 31.4,
       "chaleur": 3,
       "liens": [
         {
           "source": "GamesIndustry.biz",
           "url": "https://www.gamesindustry.biz/2026-drew-the-battle-lines-for-the-industrys-next-decade-year-in-review",
           "titre": "2026 drew the battle lines for the industry's next decade | Year in Review"
+        }
+      ]
+    },
+    {
+      "id": "the-best-game-soundtracks-of-2026-chosen-by-game-composers",
+      "titre": "The best game soundtracks of 2026, chosen by game composers",
+      "url": "https://www.videogameschronicle.com/features/best-game-soundtracks-of-2026/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 31.4,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/features/best-game-soundtracks-of-2026/",
+          "titre": "The best game soundtracks of 2026, chosen by game composers"
         }
       ]
     },
@@ -1032,7 +1169,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 27.4,
+      "heures": 31.7,
       "chaleur": 3,
       "liens": [
         {
@@ -1050,157 +1187,13 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 27.5,
+      "heures": 31.7,
       "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in-mired-in-accusations-of-generative-ai-use-and-creative-theft",
           "titre": "PS1 classic RPG Alundra finally hits PC as a cynical cash-in mired in accusations of generative AI use and creative theft"
-        }
-      ]
-    },
-    {
-      "id": "fanatical-s-winter-sale-has-just-added-even-more-discounts-i",
-      "titre": "Fanatical’s Winter Sale has just added even more discounts, including nearly 40% off Star Wars Galactic Racer",
-      "url": "https://www.videogameschronicle.com/news/fanaticals-winter-sale-has-just-added-even-more-discounts-including-nearly-40-off-star-wars-galactic-racer/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 27.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/fanaticals-winter-sale-has-just-added-even-more-discounts-including-nearly-40-off-star-wars-galactic-racer/",
-          "titre": "Fanatical’s Winter Sale has just added even more discounts, including nearly 40% off Star Wars Galactic Racer"
-        }
-      ]
-    },
-    {
-      "id": "star-wars-galactic-racer-let-me-finally-live-my-dream-of-dri",
-      "titre": "Star Wars: Galactic Racer let me finally live my dream of driving intergalactic junk heaps",
-      "url": "https://www.rockpapershotgun.com/star-wars-galactic-racer-let-me-finally-live-my-dream-of-driving-intergalactic-junk-heaps",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 28.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/star-wars-galactic-racer-let-me-finally-live-my-dream-of-driving-intergalactic-junk-heaps",
-          "titre": "Star Wars: Galactic Racer let me finally live my dream of driving intergalactic junk heaps"
-        }
-      ]
-    },
-    {
-      "id": "grand-theft-auto-6-complete-walkthrough-hub",
-      "titre": "Grand Theft Auto 6 complete walkthrough hub",
-      "url": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 29.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
-          "titre": "Grand Theft Auto 6 complete walkthrough hub"
-        }
-      ]
-    },
-    {
-      "id": "denshattack-s-biggest-update-in-months-adds-rhythm-showdown",
-      "titre": "Denshattack's biggest update in months adds Rhythm Showdown mode, a musical note-matcher based on the campaign's Guitar Hero tribute level",
-      "url": "https://www.rockpapershotgun.com/denshattacks-biggest-update-in-months-adds-rhythm-showdown-mode-a-musical-note-matcher-based-on-the-campaigns-guitar-hero-tribute-level",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 29.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/denshattacks-biggest-update-in-months-adds-rhythm-showdown-mode-a-musical-note-matcher-based-on-the-campaigns-guitar-hero-tribute-level",
-          "titre": "Denshattack's biggest update in months adds Rhythm Showdown mode, a musical note-matcher based on the campaign's Guitar Hero tribute level"
-        }
-      ]
-    },
-    {
-      "id": "atlus-confirms-persona-3-reload-has-now-surpassed-4-million",
-      "titre": "Atlus Confirms Persona 3 Reload Has Now Surpassed 4 Million Units Sold",
-      "url": "https://www.nintendolife.com/news/2026/12/atlus-confirms-persona-3-reload-has-now-surpassed-4-million-units-sold",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 29.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/atlus-confirms-persona-3-reload-has-now-surpassed-4-million-units-sold",
-          "titre": "Atlus Confirms Persona 3 Reload Has Now Surpassed 4 Million Units Sold"
-        }
-      ]
-    },
-    {
-      "id": "the-game-awards-2026-attracts-205m-global-livestreams-up-20",
-      "titre": "The Game Awards 2026 attracts 205m global livestreams, up 20% from last year's figures",
-      "url": "https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 31.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures",
-          "titre": "The Game Awards 2026 attracts 205m global livestreams, up 20% from last year's figures"
-        }
-      ]
-    },
-    {
-      "id": "guild-wars-3-s-fourth-and-final-playable-species-has-been-re",
-      "titre": "Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series",
-      "url": "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 31.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti",
-          "titre": "Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series"
-        }
-      ]
-    },
-    {
-      "id": "dave-the-diver-is-getting-official-mod-support-in-2027-thoug",
-      "titre": "Dave the Diver is getting official mod support in 2027, though the chaser to that shot is the Like a Dragon and Godzilla DLCs being delisted this month",
-      "url": "https://www.rockpapershotgun.com/dave-the-diver-is-getting-official-mod-support-in-2027-though-the-chaser-to-that-shot-is-the-like-a-dragon-and-godzilla-dlcs-being-delisted-this-month",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 32.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/dave-the-diver-is-getting-official-mod-support-in-2027-though-the-chaser-to-that-shot-is-the-like-a-dragon-and-godzilla-dlcs-being-delisted-this-month",
-          "titre": "Dave the Diver is getting official mod support in 2027, though the chaser to that shot is the Like a Dragon and Godzilla DLCs being delisted this month"
         }
       ]
     }
