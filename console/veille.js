@@ -1,6 +1,6 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "19/12/2026 à 04h56",
+  "collecte": "19/12/2026 à 11h53",
   "seuil": 14,
   "sujets": [
     {
@@ -17,8 +17,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 7,
-      "heures": 9.4,
-      "chaleur": 22,
+      "heures": 16.4,
+      "chaleur": 21,
       "liens": [
         {
           "source": "Game Developer",
@@ -53,62 +53,68 @@ const VEILLE = {
       ]
     },
     {
-      "id": "ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam",
-      "titre": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
-      "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
+      "id": "what-we-ve-been-playing-i-liked-the-talking-frogs",
+      "titre": "What we've been playing - \"I liked the talking frogs\"",
+      "url": "https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs",
       "sources": [
         "Eurogamer",
-        "PC Gamer",
-        "Push Square"
+        "Nintendo Life",
+        "Push Square",
+        "Rock Paper Shotgun"
       ],
-      "reprises": 3,
-      "heures": 8.9,
-      "chaleur": 12,
+      "reprises": 4,
+      "heures": 1.2,
+      "chaleur": 15,
       "liens": [
         {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
-          "titre": "Ace Combat 8: Wings of Theve launches a free demo on Steam"
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs",
+          "titre": "What we've been playing - \"I liked the talking frogs\""
         },
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free",
-          "titre": "After flying high this year, the first four missions of Ace Combat 8 are free to play in a new demo"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-19th-december",
+          "titre": "Talking Point: What Are You Playing This Weekend? (19th December)"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-413",
+          "titre": "What are we all playing this weekend?"
         },
         {
           "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/ace-combat-8-ps5-demo-lets-you-sample-one-of-2026s-best-games-for-free",
-          "titre": "Ace Combat 8 PS5 Demo Lets You Sample One of 2026's Best Games for Free"
+          "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-663",
+          "titre": "Talking Point: What Are You Playing This Weekend? - Issue 663"
         }
       ]
     },
     {
-      "id": "playstation-s-in-no-rush-to-release-a-ps6-and-push-a-generat",
-      "titre": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
-      "url": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
+      "id": "rgg-studio-boss-says-it-would-be-fine-if-like-a-dragon-s-gro",
+      "titre": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
+      "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
       "sources": [
         "Eurogamer",
-        "Push Square",
-        "VGC"
+        "Game Developer",
+        "Rock Paper Shotgun"
       ],
       "reprises": 3,
-      "heures": 11.0,
+      "heures": 0.3,
       "chaleur": 12,
       "liens": [
         {
           "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
-          "titre": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says"
+          "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
+          "titre": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared"
         },
         {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/sony-president-and-ceo-says-theres-no-need-to-aggressively-push-ps6-yet-as-memory-shortages-continue-to-raise-costs/",
-          "titre": "Sony president and CEO says there’s no need to aggressively push PS6 yet, as memory shortages continue to raise costs"
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance",
+          "titre": "'It's fine if they all leave:' RGG studio head dismisses growing female fanbase in livestream appearance"
         },
         {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/sony-ceo-says-human-stories-are-key-to-playstations-success",
-          "titre": "Sony CEO Says 'Human Stories' Are Key to PlayStation's Success"
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom",
+          "titre": "Every female Like A Dragon player ditching the series would be fine as long as plenty of blokes stick around, RGG studio head says for reasons I can't fathom"
         }
       ]
     },
@@ -122,7 +128,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 3,
-      "heures": 13.0,
+      "heures": 19.9,
       "chaleur": 12,
       "liens": [
         {
@@ -143,32 +149,56 @@ const VEILLE = {
       ]
     },
     {
-      "id": "rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be",
-      "titre": "Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst",
-      "url": "https://www.rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst",
+      "id": "ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam",
+      "titre": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
+      "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
       "sources": [
-        "Game Developer",
+        "Eurogamer",
         "PC Gamer",
-        "Rock Paper Shotgun"
+        "Push Square"
       ],
       "reprises": 3,
-      "heures": 11.2,
-      "chaleur": 10,
+      "heures": 15.8,
+      "chaleur": 11,
       "liens": [
         {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst",
-          "titre": "Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
+          "titre": "Ace Combat 8: Wings of Theve launches a free demo on Steam"
         },
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free",
+          "titre": "After flying high this year, the first four missions of Ace Combat 8 are free to play in a new demo"
+        },
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/ace-combat-8-ps5-demo-lets-you-sample-one-of-2026s-best-games-for-free",
+          "titre": "Ace Combat 8 PS5 Demo Lets You Sample One of 2026's Best Games for Free"
+        }
+      ]
+    },
+    {
+      "id": "vampire-survivors-dev-surprise-launches-a-party-game-where-y",
+      "titre": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
+      "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
+      "sources": [
+        "Eurogamer",
+        "PC Gamer"
+      ],
+      "reprises": 2,
+      "heures": 0.9,
+      "chaleur": 9,
+      "liens": [
         {
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds/",
-          "titre": "Rand Miller, creator of Myst, is retiring from Cyan Worlds"
+          "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
+          "titre": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday"
         },
         {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo",
-          "titre": "Myst creator Rand Miller retires, Cyan Worlds taps new CEO"
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/vampire-survivors-party-game-free",
+          "titre": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time"
         }
       ]
     },
@@ -180,8 +210,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.6,
-      "chaleur": 9,
+      "heures": 13.6,
+      "chaleur": 8,
       "liens": [
         {
           "source": "PC Gamer",
@@ -191,20 +221,26 @@ const VEILLE = {
       ]
     },
     {
-      "id": "psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-swi",
-      "titre": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2",
-      "url": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
+      "id": "playstation-s-in-no-rush-to-release-a-ps6-and-push-a-generat",
+      "titre": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
+      "url": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
       "sources": [
-        "Nintendo Life"
+        "Eurogamer",
+        "VGC"
       ],
-      "reprises": 1,
-      "heures": 2.0,
+      "reprises": 2,
+      "heures": 18.0,
       "chaleur": 8,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
-          "titre": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2"
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
+          "titre": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says"
+        },
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/sony-president-and-ceo-says-theres-no-need-to-aggressively-push-ps6-yet-as-memory-shortages-continue-to-raise-costs/",
+          "titre": "Sony president and CEO says there’s no need to aggressively push PS6 yet, as memory shortages continue to raise costs"
         }
       ]
     },
@@ -216,7 +252,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 13.7,
+      "heures": 20.7,
       "chaleur": 8,
       "liens": [
         {
@@ -235,7 +271,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 2,
-      "heures": 16.7,
+      "heures": 23.6,
       "chaleur": 8,
       "liens": [
         {
@@ -251,26 +287,44 @@ const VEILLE = {
       ]
     },
     {
-      "id": "stranger-than-heaven-s-ps5-demo-roasted-as-rgg-studio-boss-i",
-      "titre": "Stranger Than Heaven's PS5 Demo Roasted, as RGG Studio Boss Is Put on Blast",
-      "url": "https://www.pushsquare.com/news/2026/12/stranger-than-heavens-ps5-demo-roasted-as-rgg-studio-boss-is-put-on-blast",
+      "id": "psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-swi",
+      "titre": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
       "sources": [
-        "Push Square",
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 9.0,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
+          "titre": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2"
+        }
+      ]
+    },
+    {
+      "id": "rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be",
+      "titre": "Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst",
+      "url": "https://www.rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst",
+      "sources": [
+        "PC Gamer",
         "Rock Paper Shotgun"
       ],
       "reprises": 2,
-      "heures": 10.2,
-      "chaleur": 7,
+      "heures": 18.1,
+      "chaleur": 6,
       "liens": [
         {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/stranger-than-heavens-ps5-demo-roasted-as-rgg-studio-boss-is-put-on-blast",
-          "titre": "Stranger Than Heaven's PS5 Demo Roasted, as RGG Studio Boss Is Put on Blast"
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst",
+          "titre": "Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst"
         },
         {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/stranger-than-heaven-unusually-leaves-would-be-pc-players-in-purgatory-for-a-little-bit-longer-as-its-demo-wont-hit-our-game-boxes-until-launch",
-          "titre": "Stranger Than Heaven unusually leaves would-be PC players in purgatory for a little bit longer, as its demo won't hit our game boxes until launch"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds/",
+          "titre": "Rand Miller, creator of Myst, is retiring from Cyan Worlds"
         }
       ]
     },
@@ -282,73 +336,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 11.9,
-      "chaleur": 7,
+      "heures": 18.9,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/guides/70plus-of-the-best-discounted-switch-1-and-2-games-in-nintendos-holiday-deals-sale-europe",
           "titre": "Guide: 70+ Of The Best Discounted Switch 1 & 2 Games In Nintendo's 'Holiday Deals' Sale (Europe)"
-        }
-      ]
-    },
-    {
-      "id": "final-fantasy-40th-anniversary-uniqlo-range-officially-annou",
-      "titre": "Final Fantasy 40th Anniversary Uniqlo Range Officially Announced",
-      "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-40th-anniversary-uniqlo-range-officially-announced",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 3.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-40th-anniversary-uniqlo-range-officially-announced",
-          "titre": "Final Fantasy 40th Anniversary Uniqlo Range Officially Announced"
-        }
-      ]
-    },
-    {
-      "id": "peak-welcomes-smoother-switch-2-gameplay-in-new-update-here",
-      "titre": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
-      "url": "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 11.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
-          "titre": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes"
-        }
-      ]
-    },
-    {
-      "id": "it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growi",
-      "titre": "'It's fine if they all leave:' RGG studio head dismisses growing female fanbase in livestream appearance",
-      "url": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance",
-      "sources": [
-        "Game Developer",
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 2,
-      "heures": 12.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance",
-          "titre": "'It's fine if they all leave:' RGG studio head dismisses growing female fanbase in livestream appearance"
-        },
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom",
-          "titre": "Every female Like A Dragon player ditching the series would be fine as long as plenty of blokes stick around, RGG studio head says for reasons I can't fathom"
         }
       ]
     },
@@ -361,7 +355,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 2,
-      "heures": 12.7,
+      "heures": 19.7,
       "chaleur": 6,
       "liens": [
         {
@@ -384,7 +378,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 13.7,
+      "heures": 20.6,
       "chaleur": 6,
       "liens": [
         {
@@ -402,7 +396,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 14.0,
+      "heures": 21.0,
       "chaleur": 6,
       "liens": [
         {
@@ -420,7 +414,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 14.5,
+      "heures": 21.4,
       "chaleur": 6,
       "liens": [
         {
@@ -438,7 +432,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 15.4,
+      "heures": 22.3,
       "chaleur": 6,
       "liens": [
         {
@@ -456,7 +450,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 15.5,
+      "heures": 22.4,
       "chaleur": 6,
       "liens": [
         {
@@ -467,20 +461,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "gta-6-stole-the-most-players-from-minecraft",
-      "titre": "GTA 6 stole the most players from Minecraft",
-      "url": "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
+      "id": "peak-welcomes-smoother-switch-2-gameplay-in-new-update-here",
+      "titre": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
+      "url": "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
       "sources": [
-        "GamesIndustry.biz"
+        "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 35.1,
-      "chaleur": 6,
+      "heures": 18.1,
+      "chaleur": 5,
       "liens": [
         {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
-          "titre": "GTA 6 stole the most players from Minecraft"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
+          "titre": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes"
         }
       ]
     },
@@ -492,7 +486,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 12.1,
+      "heures": 19.0,
       "chaleur": 5,
       "liens": [
         {
@@ -510,7 +504,7 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 12.9,
+      "heures": 19.8,
       "chaleur": 5,
       "liens": [
         {
@@ -528,31 +522,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 13.9,
+      "heures": 20.9,
       "chaleur": 5,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/sonys-live-action-zelda-movie-to-get-first-trailer-before-xmas",
           "titre": "Sony's Live Action Zelda Movie to Get First Trailer Before Xmas"
-        }
-      ]
-    },
-    {
-      "id": "a-redditor-is-building-a-browser-for-the-steam-deck-on-their",
-      "titre": "A Redditor is building a browser for the Steam Deck on their Steam Deck, and it allows for picture-in-picture while you play",
-      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/a-redditor-is-building-a-browser-for-the-steam-deck-on-their-steam-deck-and-it-allows-for-picture-in-picture-while-you-play/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 17.8,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/a-redditor-is-building-a-browser-for-the-steam-deck-on-their-steam-deck-and-it-allows-for-picture-in-picture-while-you-play/",
-          "titre": "A Redditor is building a browser for the Steam Deck on their Steam Deck, and it allows for picture-in-picture while you play"
         }
       ]
     },
@@ -564,7 +540,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 18.7,
+      "heures": 25.6,
       "chaleur": 5,
       "liens": [
         {
@@ -582,7 +558,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 24.5,
+      "heures": 31.5,
       "chaleur": 5,
       "liens": [
         {
@@ -593,56 +569,56 @@ const VEILLE = {
       ]
     },
     {
-      "id": "capcom-updates-mega-man-dual-override-switch-2-box-art-with",
-      "titre": "Capcom Updates Mega Man: Dual Override Switch 2 Box Art With Game-Key Card Notice",
-      "url": "https://www.nintendolife.com/news/2026/12/capcom-updates-mega-man-dual-override-switch-2-box-art-with-game-key-card-notice",
+      "id": "random-we-thought-it-d-make-a-nice-little-christmas-gift-vam",
+      "titre": "Random: \"We Thought It'd Make A Nice Little Christmas Gift\" - Vampire Survivors Dev Surprises Fans With \"Couch-Like\" Vampire Party",
+      "url": "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 26.9,
-      "chaleur": 5,
+      "heures": 6.1,
+      "chaleur": 4,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/capcom-updates-mega-man-dual-override-switch-2-box-art-with-game-key-card-notice",
-          "titre": "Capcom Updates Mega Man: Dual Override Switch 2 Box Art With Game-Key Card Notice"
+          "url": "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party",
+          "titre": "Random: \"We Thought It'd Make A Nice Little Christmas Gift\" - Vampire Survivors Dev Surprises Fans With \"Couch-Like\" Vampire Party"
+        }
+      ]
+    },
+    {
+      "id": "final-fantasy-40th-anniversary-uniqlo-range-officially-annou",
+      "titre": "Final Fantasy 40th Anniversary Uniqlo Range Officially Announced",
+      "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-40th-anniversary-uniqlo-range-officially-announced",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 10.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-40th-anniversary-uniqlo-range-officially-announced",
+          "titre": "Final Fantasy 40th Anniversary Uniqlo Range Officially Announced"
         }
       ]
     },
     {
       "id": "dean-hall-has-a-new-submarine-management-game-out-and-a-new",
-      "titre": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
+      "titre": "Dean Hall has a new submarine management game out, and a new games store to launch it on",
       "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
       "sources": [
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.8,
+      "heures": 11.7,
       "chaleur": 4,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
-          "titre": "Dean Hall has a new submarine management game out, and a new games platform to launch it on"
-        }
-      ]
-    },
-    {
-      "id": "talking-point-what-are-you-playing-this-weekend-issue-663",
-      "titre": "Talking Point: What Are You Playing This Weekend? - Issue 663",
-      "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-663",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 4.9,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-663",
-          "titre": "Talking Point: What Are You Playing This Weekend? - Issue 663"
+          "titre": "Dean Hall has a new submarine management game out, and a new games store to launch it on"
         }
       ]
     },
@@ -654,13 +630,31 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 8.9,
-      "chaleur": 4,
+      "heures": 15.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
           "titre": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool"
+        }
+      ]
+    },
+    {
+      "id": "stranger-than-heaven-s-ps5-demo-roasted-as-rgg-studio-boss-i",
+      "titre": "Stranger Than Heaven's PS5 Demo Roasted, as RGG Studio Boss Is Put on Blast",
+      "url": "https://www.pushsquare.com/news/2026/12/stranger-than-heavens-ps5-demo-roasted-as-rgg-studio-boss-is-put-on-blast",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 17.1,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/stranger-than-heavens-ps5-demo-roasted-as-rgg-studio-boss-is-put-on-blast",
+          "titre": "Stranger Than Heaven's PS5 Demo Roasted, as RGG Studio Boss Is Put on Blast"
         }
       ]
     },
@@ -672,31 +666,13 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 10.2,
-      "chaleur": 4,
+      "heures": 17.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Game Developer",
           "url": "https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation",
           "titre": "Sony CEO says the company is not rushing its next-generation consoles"
-        }
-      ]
-    },
-    {
-      "id": "vampire-survivors-maker-releases-a-surprise-party-game-about",
-      "titre": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
-      "url": "https://www.eurogamer.net/vampire-survivors-party-game-free",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 10.3,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/vampire-survivors-party-game-free",
-          "titre": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time"
         }
       ]
     },
@@ -708,8 +684,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 10.8,
-      "chaleur": 4,
+      "heures": 17.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -726,8 +702,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 10.9,
-      "chaleur": 4,
+      "heures": 17.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -744,8 +720,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 11.1,
-      "chaleur": 4,
+      "heures": 18.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -762,8 +738,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 11.6,
-      "chaleur": 4,
+      "heures": 18.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -780,8 +756,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 11.9,
-      "chaleur": 4,
+      "heures": 18.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -798,7 +774,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 12.3,
+      "heures": 19.3,
       "chaleur": 3,
       "liens": [
         {
@@ -816,7 +792,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 12.7,
+      "heures": 19.6,
       "chaleur": 3,
       "liens": [
         {
@@ -834,7 +810,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 13.4,
+      "heures": 20.4,
       "chaleur": 3,
       "liens": [
         {
@@ -852,7 +828,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 15.2,
+      "heures": 22.1,
       "chaleur": 3,
       "liens": [
         {
@@ -870,7 +846,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 15.4,
+      "heures": 22.4,
       "chaleur": 3,
       "liens": [
         {
@@ -888,7 +864,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 15.5,
+      "heures": 22.4,
       "chaleur": 3,
       "liens": [
         {
@@ -906,7 +882,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 16.0,
+      "heures": 22.9,
       "chaleur": 3,
       "liens": [
         {
@@ -924,7 +900,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 16.3,
+      "heures": 23.2,
       "chaleur": 3,
       "liens": [
         {
@@ -942,7 +918,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 16.9,
+      "heures": 23.9,
       "chaleur": 3,
       "liens": [
         {
@@ -960,7 +936,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 17.2,
+      "heures": 24.1,
       "chaleur": 3,
       "liens": [
         {
@@ -978,7 +954,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 17.2,
+      "heures": 24.2,
       "chaleur": 3,
       "liens": [
         {
@@ -996,7 +972,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 17.4,
+      "heures": 24.4,
       "chaleur": 3,
       "liens": [
         {
@@ -1014,7 +990,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 17.4,
+      "heures": 24.4,
       "chaleur": 3,
       "liens": [
         {
@@ -1032,7 +1008,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 19.6,
+      "heures": 26.5,
       "chaleur": 3,
       "liens": [
         {
@@ -1050,7 +1026,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 19.7,
+      "heures": 26.6,
       "chaleur": 3,
       "liens": [
         {
@@ -1068,7 +1044,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 20.9,
+      "heures": 27.9,
       "chaleur": 3,
       "liens": [
         {
@@ -1086,31 +1062,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 22.9,
+      "heures": 29.9,
       "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/injustice-3-first-broadcast-teased-for-january-2027",
           "titre": "Injustice 3 \"First Broadcast\" Teased For January 2027"
-        }
-      ]
-    },
-    {
-      "id": "dragon-quest-monsters-the-withered-world-is-getting-a-free-u",
-      "titre": "Dragon Quest Monsters: The Withered World Is Getting A Free Update Early Next Month",
-      "url": "https://www.nintendolife.com/news/2026/12/dragon-quest-monsters-the-withered-world-is-getting-a-free-update-early-next-month",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 25.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/dragon-quest-monsters-the-withered-world-is-getting-a-free-update-early-next-month",
-          "titre": "Dragon Quest Monsters: The Withered World Is Getting A Free Update Early Next Month"
         }
       ]
     },
@@ -1122,7 +1080,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 27.9,
+      "heures": 34.9,
       "chaleur": 3,
       "liens": [
         {
@@ -1131,61 +1089,9 @@ const VEILLE = {
           "titre": "PS5's Massive 2027 Hyped in 2-Minute Montage Trailer"
         }
       ]
-    },
-    {
-      "id": "head-of-halo-studios-pierre-hintze-is-departing-the-company",
-      "titre": "Head of Halo Studios Pierre Hintze is departing the company",
-      "url": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company",
-      "sources": [
-        "Game Developer"
-      ],
-      "reprises": 1,
-      "heures": 33.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company",
-          "titre": "Head of Halo Studios Pierre Hintze is departing the company"
-        }
-      ]
-    },
-    {
-      "id": "there-has-to-be-something-special-sony-ceo-seems-open-minde",
-      "titre": "'There Has to Be Something Special': Sony CEO Seems Open-Minded But Sceptical of AI",
-      "url": "https://www.pushsquare.com/news/2026/12/there-has-to-be-something-special-sony-ceo-seems-open-minded-but-sceptical-of-ai",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 34.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/there-has-to-be-something-special-sony-ceo-seems-open-minded-but-sceptical-of-ai",
-          "titre": "'There Has to Be Something Special': Sony CEO Seems Open-Minded But Sceptical of AI"
-        }
-      ]
-    },
-    {
-      "id": "sword-hero-is-a-grim-open-world-rpg-inspired-by-gothic-that",
-      "titre": "Sword Hero is a grim open world RPG inspired by Gothic that's much more intriguing than its tepid title suggests",
-      "url": "https://www.rockpapershotgun.com/sword-hero-is-a-grim-open-world-rpg-inspired-by-gothic-thats-much-more-intriguing-than-its-tepid-title-suggests",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 35.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/sword-hero-is-a-grim-open-world-rpg-inspired-by-gothic-thats-much-more-intriguing-than-its-tepid-title-suggests",
-          "titre": "Sword Hero is a grim open world RPG inspired by Gothic that's much more intriguing than its tepid title suggests"
-        }
-      ]
     }
   ],
-  "alertes": []
+  "alertes": [
+    "What we've been playing - \"I liked the talking frogs\""
+  ]
 };
