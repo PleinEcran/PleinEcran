@@ -1,6 +1,6 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "18/12/2026 à 23h35",
+  "collecte": "19/12/2026 à 04h56",
   "seuil": 14,
   "sujets": [
     {
@@ -17,7 +17,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 7,
-      "heures": 4.1,
+      "heures": 9.4,
       "chaleur": 22,
       "liens": [
         {
@@ -62,8 +62,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 3,
-      "heures": 3.5,
-      "chaleur": 14,
+      "heures": 8.9,
+      "chaleur": 12,
       "liens": [
         {
           "source": "PC Gamer",
@@ -83,36 +83,6 @@ const VEILLE = {
       ]
     },
     {
-      "id": "we-re-finally-getting-our-first-legend-of-zelda-trailer-cour",
-      "titre": "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week",
-      "url": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
-      "sources": [
-        "Eurogamer",
-        "Nintendo Life",
-        "VGC"
-      ],
-      "reprises": 3,
-      "heures": 7.6,
-      "chaleur": 13,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
-          "titre": "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week"
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-next-week-22nd-december",
-          "titre": "The Legend Of Zelda Movie Gets A Nintendo Direct Next Week, 22nd December"
-        },
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/a-nintendo-direct-focused-on-the-legend-of-zelda-movie-will-be-broadcast-next-week/",
-          "titre": "A Nintendo Direct focused on The Legend of Zelda movie will be broadcast next week"
-        }
-      ]
-    },
-    {
       "id": "playstation-s-in-no-rush-to-release-a-ps6-and-push-a-generat",
       "titre": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
       "url": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
@@ -122,7 +92,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 3,
-      "heures": 5.7,
+      "heures": 11.0,
       "chaleur": 12,
       "liens": [
         {
@@ -143,20 +113,32 @@ const VEILLE = {
       ]
     },
     {
-      "id": "steam-won-t-allow-third-party-events-to-fill-in-for-the-canc",
-      "titre": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place",
-      "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
+      "id": "we-re-finally-getting-our-first-legend-of-zelda-trailer-cour",
+      "titre": "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week",
+      "url": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
       "sources": [
-        "PC Gamer"
+        "Eurogamer",
+        "Nintendo Life",
+        "VGC"
       ],
-      "reprises": 1,
-      "heures": 1.3,
-      "chaleur": 11,
+      "reprises": 3,
+      "heures": 13.0,
+      "chaleur": 12,
       "liens": [
         {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
-          "titre": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place"
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
+          "titre": "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week"
+        },
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-next-week-22nd-december",
+          "titre": "The Legend Of Zelda Movie Gets A Nintendo Direct Next Week, 22nd December"
+        },
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/a-nintendo-direct-focused-on-the-legend-of-zelda-movie-will-be-broadcast-next-week/",
+          "titre": "A Nintendo Direct focused on The Legend of Zelda movie will be broadcast next week"
         }
       ]
     },
@@ -170,7 +152,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 3,
-      "heures": 5.8,
+      "heures": 11.2,
       "chaleur": 10,
       "liens": [
         {
@@ -191,6 +173,42 @@ const VEILLE = {
       ]
     },
     {
+      "id": "steam-won-t-allow-third-party-events-to-fill-in-for-the-canc",
+      "titre": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place",
+      "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 6.6,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
+          "titre": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place"
+        }
+      ]
+    },
+    {
+      "id": "psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-swi",
+      "titre": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 2.0,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
+          "titre": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2"
+        }
+      ]
+    },
+    {
       "id": "gta-6-helps-boost-uk-retail-sales-index-by-0-3-in-november-o",
       "titre": "GTA 6 helps boost UK retail sales index by 0.3% in November, ONS reports",
       "url": "https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports",
@@ -198,37 +216,13 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 8.4,
-      "chaleur": 9,
+      "heures": 13.7,
+      "chaleur": 8,
       "liens": [
         {
           "source": "GamesIndustry.biz",
           "url": "https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports",
           "titre": "GTA 6 helps boost UK retail sales index by 0.3% in November, ONS reports"
-        }
-      ]
-    },
-    {
-      "id": "fanatical-s-winter-sale-has-just-added-even-more-discounts-i",
-      "titre": "Fanatical’s Winter Sale has just added even more discounts, including nearly 40% off Star Wars Galactic Racer",
-      "url": "https://www.videogameschronicle.com/news/fanaticals-winter-sale-has-just-added-even-more-discounts-including-nearly-40-off-star-wars-galactic-racer/",
-      "sources": [
-        "PC Gamer",
-        "VGC"
-      ],
-      "reprises": 2,
-      "heures": 10.6,
-      "chaleur": 9,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/fanaticals-winter-sale-has-just-added-even-more-discounts-including-nearly-40-off-star-wars-galactic-racer/",
-          "titre": "Fanatical’s Winter Sale has just added even more discounts, including nearly 40% off Star Wars Galactic Racer"
-        },
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale/",
-          "titre": "6 underappreciated games to buy in the Steam Winter Sale"
         }
       ]
     },
@@ -241,8 +235,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 2,
-      "heures": 11.3,
-      "chaleur": 9,
+      "heures": 16.7,
+      "chaleur": 8,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -265,7 +259,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 2,
-      "heures": 4.8,
+      "heures": 10.2,
       "chaleur": 7,
       "liens": [
         {
@@ -288,13 +282,49 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 6.6,
+      "heures": 11.9,
       "chaleur": 7,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/guides/70plus-of-the-best-discounted-switch-1-and-2-games-in-nintendos-holiday-deals-sale-europe",
           "titre": "Guide: 70+ Of The Best Discounted Switch 1 & 2 Games In Nintendo's 'Holiday Deals' Sale (Europe)"
+        }
+      ]
+    },
+    {
+      "id": "final-fantasy-40th-anniversary-uniqlo-range-officially-annou",
+      "titre": "Final Fantasy 40th Anniversary Uniqlo Range Officially Announced",
+      "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-40th-anniversary-uniqlo-range-officially-announced",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 3.9,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-40th-anniversary-uniqlo-range-officially-announced",
+          "titre": "Final Fantasy 40th Anniversary Uniqlo Range Officially Announced"
+        }
+      ]
+    },
+    {
+      "id": "peak-welcomes-smoother-switch-2-gameplay-in-new-update-here",
+      "titre": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
+      "url": "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 11.2,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
+          "titre": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes"
         }
       ]
     },
@@ -307,8 +337,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 2,
-      "heures": 6.8,
-      "chaleur": 7,
+      "heures": 12.2,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Game Developer",
@@ -331,8 +361,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 2,
-      "heures": 7.4,
-      "chaleur": 7,
+      "heures": 12.7,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
@@ -354,8 +384,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 8.3,
-      "chaleur": 7,
+      "heures": 13.7,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -372,8 +402,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 8.7,
-      "chaleur": 7,
+      "heures": 14.0,
+      "chaleur": 6,
       "liens": [
         {
           "source": "VGC",
@@ -390,8 +420,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 9.1,
-      "chaleur": 7,
+      "heures": 14.5,
+      "chaleur": 6,
       "liens": [
         {
           "source": "VGC",
@@ -408,8 +438,8 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 10.0,
-      "chaleur": 7,
+      "heures": 15.4,
+      "chaleur": 6,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -426,8 +456,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 10.1,
-      "chaleur": 7,
+      "heures": 15.5,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
@@ -437,38 +467,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "bioshock-co-creator-ken-levine-reckons-ai-can-remove-incredi",
-      "titre": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
-      "url": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
+      "id": "gta-6-stole-the-most-players-from-minecraft",
+      "titre": "GTA 6 stole the most players from Minecraft",
+      "url": "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
       "sources": [
-        "Eurogamer"
+        "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 3.6,
+      "heures": 35.1,
       "chaleur": 6,
       "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
-          "titre": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool"
-        }
-      ]
-    },
-    {
-      "id": "peak-welcomes-smoother-switch-2-gameplay-in-new-update-here",
-      "titre": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
-      "url": "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 5.8,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
-          "titre": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes"
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
+          "titre": "GTA 6 stole the most players from Minecraft"
         }
       ]
     },
@@ -480,8 +492,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 6.7,
-      "chaleur": 6,
+      "heures": 12.1,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Eurogamer",
@@ -498,8 +510,8 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 7.5,
-      "chaleur": 6,
+      "heures": 12.9,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Game Developer",
@@ -516,127 +528,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 8.6,
-      "chaleur": 6,
+      "heures": 13.9,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/sonys-live-action-zelda-movie-to-get-first-trailer-before-xmas",
           "titre": "Sony's Live Action Zelda Movie to Get First Trailer Before Xmas"
-        }
-      ]
-    },
-    {
-      "id": "gta-6-stole-the-most-players-from-minecraft",
-      "titre": "GTA 6 stole the most players from Minecraft",
-      "url": "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 29.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
-          "titre": "GTA 6 stole the most players from Minecraft"
-        }
-      ]
-    },
-    {
-      "id": "gamemaker-restructures-lays-off-undisclosed-number-of-staff",
-      "titre": "GameMaker restructures, lays off undisclosed number of staff",
-      "url": "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff",
-      "sources": [
-        "Game Developer",
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 2,
-      "heures": 30.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff",
-          "titre": "GameMaker restructures, lays off undisclosed number of staff"
-        },
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/undertale-and-spelunky-engine-builders-gamemaker-lay-off-staff-citing-need-to-change-our-business-model",
-          "titre": "Undertale and Spelunky engine builders GameMaker lay off staff, citing need to \"change our business model\""
-        }
-      ]
-    },
-    {
-      "id": "gta-6-tops-newzoo-s-november-console-revenue-and-mau-charts",
-      "titre": "GTA 6 tops Newzoo's November console revenue and MAU charts after 12 days on sale",
-      "url": "https://www.gamesindustry.biz/gta-6-tops-newzoos-november-console-revenue-and-mau-charts-after-12-days-on-sale",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 32.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/gta-6-tops-newzoos-november-console-revenue-and-mau-charts-after-12-days-on-sale",
-          "titre": "GTA 6 tops Newzoo's November console revenue and MAU charts after 12 days on sale"
-        }
-      ]
-    },
-    {
-      "id": "gta-6-is-already-the-ps5-s-best-selling-game-in-usa",
-      "titre": "GTA 6 Is Already the PS5's Best-Selling Game in USA",
-      "url": "https://www.pushsquare.com/news/2026/12/gta-6-is-already-the-ps5s-best-selling-game-in-usa",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 32.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/gta-6-is-already-the-ps5s-best-selling-game-in-usa",
-          "titre": "GTA 6 Is Already the PS5's Best-Selling Game in USA"
-        }
-      ]
-    },
-    {
-      "id": "surprising-no-one-gta-6-had-the-biggest-video-game-launch-in",
-      "titre": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 33.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
-          "titre": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too"
-        }
-      ]
-    },
-    {
-      "id": "gta-6-s-lucia-caminos-shows-us-there-is-no-one-way-to-be-lat",
-      "titre": "GTA 6's Lucia Caminos shows us there is no one way to be Latina",
-      "url": "https://www.eurogamer.net/gta-6-lucia-caminos-no-one-way-to-be-latina",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 34.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/gta-6-lucia-caminos-no-one-way-to-be-latina",
-          "titre": "GTA 6's Lucia Caminos shows us there is no one way to be Latina"
         }
       ]
     },
@@ -648,7 +546,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 12.4,
+      "heures": 17.8,
       "chaleur": 5,
       "liens": [
         {
@@ -666,7 +564,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 13.3,
+      "heures": 18.7,
       "chaleur": 5,
       "liens": [
         {
@@ -684,7 +582,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 19.2,
+      "heures": 24.5,
       "chaleur": 5,
       "liens": [
         {
@@ -702,13 +600,67 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 21.6,
+      "heures": 26.9,
       "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/capcom-updates-mega-man-dual-override-switch-2-box-art-with-game-key-card-notice",
           "titre": "Capcom Updates Mega Man: Dual Override Switch 2 Box Art With Game-Key Card Notice"
+        }
+      ]
+    },
+    {
+      "id": "dean-hall-has-a-new-submarine-management-game-out-and-a-new",
+      "titre": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
+      "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 4.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
+          "titre": "Dean Hall has a new submarine management game out, and a new games platform to launch it on"
+        }
+      ]
+    },
+    {
+      "id": "talking-point-what-are-you-playing-this-weekend-issue-663",
+      "titre": "Talking Point: What Are You Playing This Weekend? - Issue 663",
+      "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-663",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 4.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-663",
+          "titre": "Talking Point: What Are You Playing This Weekend? - Issue 663"
+        }
+      ]
+    },
+    {
+      "id": "bioshock-co-creator-ken-levine-reckons-ai-can-remove-incredi",
+      "titre": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
+      "url": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 8.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
+          "titre": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool"
         }
       ]
     },
@@ -720,7 +672,7 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 4.9,
+      "heures": 10.2,
       "chaleur": 4,
       "liens": [
         {
@@ -738,7 +690,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 5.0,
+      "heures": 10.3,
       "chaleur": 4,
       "liens": [
         {
@@ -756,7 +708,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.4,
+      "heures": 10.8,
       "chaleur": 4,
       "liens": [
         {
@@ -774,7 +726,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.6,
+      "heures": 10.9,
       "chaleur": 4,
       "liens": [
         {
@@ -792,7 +744,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.7,
+      "heures": 11.1,
       "chaleur": 4,
       "liens": [
         {
@@ -810,7 +762,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.3,
+      "heures": 11.6,
       "chaleur": 4,
       "liens": [
         {
@@ -828,7 +780,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.6,
+      "heures": 11.9,
       "chaleur": 4,
       "liens": [
         {
@@ -846,8 +798,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 7.0,
-      "chaleur": 4,
+      "heures": 12.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -864,8 +816,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 7.3,
-      "chaleur": 4,
+      "heures": 12.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -882,8 +834,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 8.1,
-      "chaleur": 4,
+      "heures": 13.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -900,8 +852,8 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 9.8,
-      "chaleur": 4,
+      "heures": 15.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -918,8 +870,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 10.1,
-      "chaleur": 4,
+      "heures": 15.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -936,13 +888,31 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 10.1,
-      "chaleur": 4,
+      "heures": 15.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in-mired-in-accusations-of-generative-ai-use-and-creative-theft",
           "titre": "PS1 classic RPG Alundra finally hits PC as a cynical cash-in mired in accusations of generative AI use and creative theft"
+        }
+      ]
+    },
+    {
+      "id": "fanatical-s-winter-sale-has-just-added-even-more-discounts-i",
+      "titre": "Fanatical’s Winter Sale has just added even more discounts, including nearly 40% off Star Wars Galactic Racer",
+      "url": "https://www.videogameschronicle.com/news/fanaticals-winter-sale-has-just-added-even-more-discounts-including-nearly-40-off-star-wars-galactic-racer/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 16.0,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/fanaticals-winter-sale-has-just-added-even-more-discounts-including-nearly-40-off-star-wars-galactic-racer/",
+          "titre": "Fanatical’s Winter Sale has just added even more discounts, including nearly 40% off Star Wars Galactic Racer"
         }
       ]
     },
@@ -954,8 +924,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 10.9,
-      "chaleur": 4,
+      "heures": 16.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -972,8 +942,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 11.6,
-      "chaleur": 4,
+      "heures": 16.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -990,8 +960,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 11.8,
-      "chaleur": 4,
+      "heures": 17.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -1008,8 +978,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 11.9,
-      "chaleur": 4,
+      "heures": 17.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "VGC",
@@ -1026,7 +996,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 12.1,
+      "heures": 17.4,
       "chaleur": 3,
       "liens": [
         {
@@ -1044,7 +1014,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 12.1,
+      "heures": 17.4,
       "chaleur": 3,
       "liens": [
         {
@@ -1062,7 +1032,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 14.2,
+      "heures": 19.6,
       "chaleur": 3,
       "liens": [
         {
@@ -1080,7 +1050,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 14.3,
+      "heures": 19.7,
       "chaleur": 3,
       "liens": [
         {
@@ -1098,7 +1068,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 15.6,
+      "heures": 20.9,
       "chaleur": 3,
       "liens": [
         {
@@ -1116,7 +1086,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 17.6,
+      "heures": 22.9,
       "chaleur": 3,
       "liens": [
         {
@@ -1134,31 +1104,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 20.5,
+      "heures": 25.9,
       "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/dragon-quest-monsters-the-withered-world-is-getting-a-free-update-early-next-month",
           "titre": "Dragon Quest Monsters: The Withered World Is Getting A Free Update Early Next Month"
-        }
-      ]
-    },
-    {
-      "id": "random-rayman-for-smash-series-brand-producer-completely-und",
-      "titre": "Random: Rayman For Smash? Series Brand Producer Completely Understands Fan Enthusiasm",
-      "url": "https://www.nintendolife.com/news/2026/12/random-rayman-for-smash-series-brand-producer-completely-understands-fan-enthusiasm",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 22.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/random-rayman-for-smash-series-brand-producer-completely-understands-fan-enthusiasm",
-          "titre": "Random: Rayman For Smash? Series Brand Producer Completely Understands Fan Enthusiasm"
         }
       ]
     },
@@ -1170,7 +1122,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 22.6,
+      "heures": 27.9,
       "chaleur": 3,
       "liens": [
         {
@@ -1188,7 +1140,7 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 27.8,
+      "heures": 33.2,
       "chaleur": 3,
       "liens": [
         {
@@ -1197,10 +1149,43 @@ const VEILLE = {
           "titre": "Head of Halo Studios Pierre Hintze is departing the company"
         }
       ]
+    },
+    {
+      "id": "there-has-to-be-something-special-sony-ceo-seems-open-minde",
+      "titre": "'There Has to Be Something Special': Sony CEO Seems Open-Minded But Sceptical of AI",
+      "url": "https://www.pushsquare.com/news/2026/12/there-has-to-be-something-special-sony-ceo-seems-open-minded-but-sceptical-of-ai",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 34.4,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/there-has-to-be-something-special-sony-ceo-seems-open-minded-but-sceptical-of-ai",
+          "titre": "'There Has to Be Something Special': Sony CEO Seems Open-Minded But Sceptical of AI"
+        }
+      ]
+    },
+    {
+      "id": "sword-hero-is-a-grim-open-world-rpg-inspired-by-gothic-that",
+      "titre": "Sword Hero is a grim open world RPG inspired by Gothic that's much more intriguing than its tepid title suggests",
+      "url": "https://www.rockpapershotgun.com/sword-hero-is-a-grim-open-world-rpg-inspired-by-gothic-thats-much-more-intriguing-than-its-tepid-title-suggests",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 35.2,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/sword-hero-is-a-grim-open-world-rpg-inspired-by-gothic-thats-much-more-intriguing-than-its-tepid-title-suggests",
+          "titre": "Sword Hero is a grim open world RPG inspired by Gothic that's much more intriguing than its tepid title suggests"
+        }
+      ]
     }
   ],
-  "alertes": [
-    "007 First Light sequel announced in conjunction with Amazon MGM",
-    "Ace Combat 8: Wings of Theve launches a free demo on Steam"
-  ]
+  "alertes": []
 };
