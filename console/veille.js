@@ -1,6 +1,6 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "19/12/2026 à 11h53",
+  "collecte": "19/12/2026 à 16h55",
   "seuil": 14,
   "sujets": [
     {
@@ -17,7 +17,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 7,
-      "heures": 16.4,
+      "heures": 21.4,
       "chaleur": 21,
       "liens": [
         {
@@ -63,8 +63,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 4,
-      "heures": 1.2,
-      "chaleur": 15,
+      "heures": 6.3,
+      "chaleur": 13,
       "liens": [
         {
           "source": "Eurogamer",
@@ -89,36 +89,6 @@ const VEILLE = {
       ]
     },
     {
-      "id": "rgg-studio-boss-says-it-would-be-fine-if-like-a-dragon-s-gro",
-      "titre": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
-      "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
-      "sources": [
-        "Eurogamer",
-        "Game Developer",
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 3,
-      "heures": 0.3,
-      "chaleur": 12,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
-          "titre": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared"
-        },
-        {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance",
-          "titre": "'It's fine if they all leave:' RGG studio head dismisses growing female fanbase in livestream appearance"
-        },
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom",
-          "titre": "Every female Like A Dragon player ditching the series would be fine as long as plenty of blokes stick around, RGG studio head says for reasons I can't fathom"
-        }
-      ]
-    },
-    {
       "id": "we-re-finally-getting-our-first-legend-of-zelda-trailer-cour",
       "titre": "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week",
       "url": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
@@ -128,7 +98,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 3,
-      "heures": 19.9,
+      "heures": 25.0,
       "chaleur": 12,
       "liens": [
         {
@@ -149,6 +119,54 @@ const VEILLE = {
       ]
     },
     {
+      "id": "call-of-duty-modern-warfare-4-is-free-to-play-this-weekend-i",
+      "titre": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
+      "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
+      "sources": [
+        "Eurogamer",
+        "Nintendo Life"
+      ],
+      "reprises": 2,
+      "heures": 1.6,
+      "chaleur": 11,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
+          "titre": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode"
+        },
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
+          "titre": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2"
+        }
+      ]
+    },
+    {
+      "id": "halo-is-finally-getting-a-movie-and-fallout-s-producers-are",
+      "titre": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
+      "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
+      "sources": [
+        "Eurogamer",
+        "GamesIndustry.biz"
+      ],
+      "reprises": 2,
+      "heures": 3.9,
+      "chaleur": 11,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
+          "titre": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal"
+        },
+        {
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
+          "titre": "Xbox partners with Skydance for Halo movie and Warcraft TV series"
+        }
+      ]
+    },
+    {
       "id": "ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam",
       "titre": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
       "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
@@ -158,7 +176,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 3,
-      "heures": 15.8,
+      "heures": 20.9,
       "chaleur": 11,
       "liens": [
         {
@@ -179,26 +197,68 @@ const VEILLE = {
       ]
     },
     {
-      "id": "vampire-survivors-dev-surprise-launches-a-party-game-where-y",
-      "titre": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
-      "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
+      "id": "rgg-studio-boss-says-it-would-be-fine-if-like-a-dragon-s-gro",
+      "titre": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
+      "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
       "sources": [
         "Eurogamer",
-        "PC Gamer"
+        "Game Developer",
+        "Rock Paper Shotgun"
       ],
-      "reprises": 2,
-      "heures": 0.9,
-      "chaleur": 9,
+      "reprises": 3,
+      "heures": 5.4,
+      "chaleur": 10,
       "liens": [
         {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
-          "titre": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday"
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
+          "titre": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared"
         },
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/vampire-survivors-party-game-free",
-          "titre": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time"
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance",
+          "titre": "'It's fine if they all leave:' RGG studio head dismisses growing female fanbase in livestream appearance"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom",
+          "titre": "Every female Like A Dragon player ditching the series would be fine as long as plenty of blokes stick around, RGG studio head says for reasons I can't fathom"
+        }
+      ]
+    },
+    {
+      "id": "valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next",
+      "titre": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still",
+      "url": "https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 0.1,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still",
+          "titre": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still"
+        }
+      ]
+    },
+    {
+      "id": "runescape-dragonwilds-switch-2-performance-update-on-the-way",
+      "titre": "RuneScape: Dragonwilds Switch 2 Performance Update On The Way",
+      "url": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 2.9,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
+          "titre": "RuneScape: Dragonwilds Switch 2 Performance Update On The Way"
         }
       ]
     },
@@ -210,7 +270,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 13.6,
+      "heures": 18.6,
       "chaleur": 8,
       "liens": [
         {
@@ -229,7 +289,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 2,
-      "heures": 18.0,
+      "heures": 23.0,
       "chaleur": 8,
       "liens": [
         {
@@ -252,7 +312,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 20.7,
+      "heures": 25.7,
       "chaleur": 8,
       "liens": [
         {
@@ -271,7 +331,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 2,
-      "heures": 23.6,
+      "heures": 28.7,
       "chaleur": 8,
       "liens": [
         {
@@ -287,62 +347,116 @@ const VEILLE = {
       ]
     },
     {
-      "id": "psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-swi",
-      "titre": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2",
-      "url": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
+      "id": "guide-best-nintendo-switch-1-2-party-games",
+      "titre": "Guide: Best Nintendo Switch 1 & 2 Party Games",
+      "url": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-party-games",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 9.0,
-      "chaleur": 6,
+      "heures": 4.9,
+      "chaleur": 7,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
-          "titre": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2"
+          "url": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-party-games",
+          "titre": "Guide: Best Nintendo Switch 1 & 2 Party Games"
         }
       ]
     },
     {
-      "id": "rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be",
-      "titre": "Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst",
-      "url": "https://www.rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst",
+      "id": "vampire-survivors-dev-surprise-launches-a-party-game-where-y",
+      "titre": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
+      "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
       "sources": [
-        "PC Gamer",
-        "Rock Paper Shotgun"
+        "Eurogamer",
+        "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 18.1,
-      "chaleur": 6,
+      "heures": 5.9,
+      "chaleur": 7,
       "liens": [
         {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst",
-          "titre": "Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
+          "titre": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday"
         },
         {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds/",
-          "titre": "Rand Miller, creator of Myst, is retiring from Cyan Worlds"
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/vampire-survivors-party-game-free",
+          "titre": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time"
         }
       ]
     },
     {
-      "id": "guide-70-of-the-best-discounted-switch-1-2-games-in-nintendo",
-      "titre": "Guide: 70+ Of The Best Discounted Switch 1 & 2 Games In Nintendo's 'Holiday Deals' Sale (Europe)",
-      "url": "https://www.nintendolife.com/guides/70plus-of-the-best-discounted-switch-1-and-2-games-in-nintendos-holiday-deals-sale-europe",
+      "id": "bioshock-remake-passes-1-million-wishlists-less-than-a-week",
+      "titre": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
+      "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 0.4,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
+          "titre": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal"
+        }
+      ]
+    },
+    {
+      "id": "feature-a-public-apology-to-rex-from-xenoblade-chronicles-2",
+      "titre": "Feature: A Public Apology To Rex From Xenoblade Chronicles 2",
+      "url": "https://www.nintendolife.com/features/a-public-apology-to-rex-from-xenoblade-chronicles-2",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 18.9,
+      "heures": 0.9,
       "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/guides/70plus-of-the-best-discounted-switch-1-and-2-games-in-nintendos-holiday-deals-sale-europe",
-          "titre": "Guide: 70+ Of The Best Discounted Switch 1 & 2 Games In Nintendo's 'Holiday Deals' Sale (Europe)"
+          "url": "https://www.nintendolife.com/features/a-public-apology-to-rex-from-xenoblade-chronicles-2",
+          "titre": "Feature: A Public Apology To Rex From Xenoblade Chronicles 2"
+        }
+      ]
+    },
+    {
+      "id": "my-christmas-list-of-dream-mmos-that-ll-probably-never-happe",
+      "titre": "My Christmas list of dream MMOs that'll probably never happen",
+      "url": "https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 0.9,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen/",
+          "titre": "My Christmas list of dream MMOs that'll probably never happen"
+        }
+      ]
+    },
+    {
+      "id": "doom-s-game-director-thinks-there-s-still-potential-in-the-s",
+      "titre": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'",
+      "url": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 3.1,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
+          "titre": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'"
         }
       ]
     },
@@ -355,7 +469,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 2,
-      "heures": 19.7,
+      "heures": 24.7,
       "chaleur": 6,
       "liens": [
         {
@@ -378,7 +492,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 20.6,
+      "heures": 25.7,
       "chaleur": 6,
       "liens": [
         {
@@ -396,7 +510,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 21.0,
+      "heures": 26.0,
       "chaleur": 6,
       "liens": [
         {
@@ -414,7 +528,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 21.4,
+      "heures": 26.4,
       "chaleur": 6,
       "liens": [
         {
@@ -432,7 +546,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 22.3,
+      "heures": 27.4,
       "chaleur": 6,
       "liens": [
         {
@@ -450,7 +564,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 22.4,
+      "heures": 27.5,
       "chaleur": 6,
       "liens": [
         {
@@ -468,7 +582,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 18.1,
+      "heures": 23.2,
       "chaleur": 5,
       "liens": [
         {
@@ -486,7 +600,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 19.0,
+      "heures": 24.1,
       "chaleur": 5,
       "liens": [
         {
@@ -504,7 +618,7 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 19.8,
+      "heures": 24.9,
       "chaleur": 5,
       "liens": [
         {
@@ -522,7 +636,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 20.9,
+      "heures": 25.9,
       "chaleur": 5,
       "liens": [
         {
@@ -540,7 +654,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 25.6,
+      "heures": 30.7,
       "chaleur": 5,
       "liens": [
         {
@@ -551,20 +665,74 @@ const VEILLE = {
       ]
     },
     {
-      "id": "nintendo-music-update-adds-two-mario-picross-albums-here-s-e",
-      "titre": "Nintendo Music Update Adds Two Mario Picross Albums, Here's Every Song Included",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendo-music-update-adds-two-mario-picross-albums-heres-every-song-included",
+      "id": "four-years-since-it-left-early-access-popular-survival-sim-r",
+      "titre": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
+      "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
       "sources": [
-        "Nintendo Life"
+        "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 31.5,
-      "chaleur": 5,
+      "heures": 4.6,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/nintendo-music-update-adds-two-mario-picross-albums-heres-every-song-included",
-          "titre": "Nintendo Music Update Adds Two Mario Picross Albums, Here's Every Song Included"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
+          "titre": "Four years since it left early access, popular survival sim Raft is getting its first expansion"
+        }
+      ]
+    },
+    {
+      "id": "an-outlast-movie-is-once-again-in-the-works",
+      "titre": "An Outlast movie is once again in the works",
+      "url": "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 4.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
+          "titre": "An Outlast movie is once again in the works"
+        }
+      ]
+    },
+    {
+      "id": "marathon-s-bold-design-and-lore-outshines-even-bungie-s-lege",
+      "titre": "Marathon's bold design and lore outshines even Bungie's legendary gunplay",
+      "url": "https://www.rockpapershotgun.com/marathons-bold-design-and-lore-outshines-even-bungies-legendary-gunplay",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 4.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/marathons-bold-design-and-lore-outshines-even-bungies-legendary-gunplay",
+          "titre": "Marathon's bold design and lore outshines even Bungie's legendary gunplay"
+        }
+      ]
+    },
+    {
+      "id": "guide-these-9-ps5-ps-plus-games-are-coming-out-next-week-21s",
+      "titre": "Guide: These 9+ PS5 & PS Plus Games Are Coming Out Next Week (21st-27th December)",
+      "url": "https://www.pushsquare.com/guides/these-9plus-ps5-and-ps-plus-games-are-coming-out-next-week-21st-27th-december",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 4.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/guides/these-9plus-ps5-and-ps-plus-games-are-coming-out-next-week-21st-27th-december",
+          "titre": "Guide: These 9+ PS5 & PS Plus Games Are Coming Out Next Week (21st-27th December)"
         }
       ]
     },
@@ -576,7 +744,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 6.1,
+      "heures": 11.2,
       "chaleur": 4,
       "liens": [
         {
@@ -594,8 +762,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 10.8,
-      "chaleur": 4,
+      "heures": 15.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -612,8 +780,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 11.7,
-      "chaleur": 4,
+      "heures": 16.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -630,7 +798,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 15.9,
+      "heures": 20.9,
       "chaleur": 3,
       "liens": [
         {
@@ -648,7 +816,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 17.1,
+      "heures": 22.2,
       "chaleur": 3,
       "liens": [
         {
@@ -666,7 +834,7 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 17.2,
+      "heures": 22.2,
       "chaleur": 3,
       "liens": [
         {
@@ -684,7 +852,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 17.7,
+      "heures": 22.8,
       "chaleur": 3,
       "liens": [
         {
@@ -702,7 +870,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 17.9,
+      "heures": 22.9,
       "chaleur": 3,
       "liens": [
         {
@@ -720,13 +888,31 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 18.0,
+      "heures": 23.1,
       "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/fps/hipfire-is-the-best-fire-how-aim-down-sights-made-shooters-boring/",
           "titre": "Hipfire is the best-fire: How 'aim-down-sights' made shooters boring"
+        }
+      ]
+    },
+    {
+      "id": "rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be",
+      "titre": "Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst",
+      "url": "https://www.rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 23.1,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst",
+          "titre": "Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst"
         }
       ]
     },
@@ -738,7 +924,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 18.6,
+      "heures": 23.6,
       "chaleur": 3,
       "liens": [
         {
@@ -756,7 +942,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 18.9,
+      "heures": 23.9,
       "chaleur": 3,
       "liens": [
         {
@@ -774,7 +960,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 19.3,
+      "heures": 24.3,
       "chaleur": 3,
       "liens": [
         {
@@ -792,7 +978,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 19.6,
+      "heures": 24.7,
       "chaleur": 3,
       "liens": [
         {
@@ -810,7 +996,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 20.4,
+      "heures": 25.4,
       "chaleur": 3,
       "liens": [
         {
@@ -828,7 +1014,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 22.1,
+      "heures": 27.1,
       "chaleur": 3,
       "liens": [
         {
@@ -846,7 +1032,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 22.4,
+      "heures": 27.4,
       "chaleur": 3,
       "liens": [
         {
@@ -864,7 +1050,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 22.4,
+      "heures": 27.5,
       "chaleur": 3,
       "liens": [
         {
@@ -882,31 +1068,13 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 22.9,
+      "heures": 27.9,
       "chaleur": 3,
       "liens": [
         {
           "source": "VGC",
           "url": "https://www.videogameschronicle.com/news/fanaticals-winter-sale-has-just-added-even-more-discounts-including-nearly-40-off-star-wars-galactic-racer/",
           "titre": "Fanatical’s Winter Sale has just added even more discounts, including nearly 40% off Star Wars Galactic Racer"
-        }
-      ]
-    },
-    {
-      "id": "destiny-2-restoration-projects-cease-development-after-meeti",
-      "titre": "Destiny 2 restoration projects cease development after meeting with Bungie to discuss the game's future: 'This is something we have chosen to do out of our own volition'",
-      "url": "https://www.pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 23.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition/",
-          "titre": "Destiny 2 restoration projects cease development after meeting with Bungie to discuss the game's future: 'This is something we have chosen to do out of our own volition'"
         }
       ]
     },
@@ -918,31 +1086,13 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 23.9,
+      "heures": 28.9,
       "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/star-wars-galactic-racer-let-me-finally-live-my-dream-of-driving-intergalactic-junk-heaps",
           "titre": "Star Wars: Galactic Racer let me finally live my dream of driving intergalactic junk heaps"
-        }
-      ]
-    },
-    {
-      "id": "holy-crap-that-intel-chip-is-mostly-cache-now-i-guess-someon",
-      "titre": "Holy crap, that Intel chip is mostly cache now. I guess someone finally told them we like AMD's X3D processors",
-      "url": "https://www.pcgamer.com/hardware/processors/holy-crap-that-intel-chip-is-mostly-cache-now-i-guess-someone-finally-told-them-we-like-amds-x3d-processors/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 24.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/processors/holy-crap-that-intel-chip-is-mostly-cache-now-i-guess-someone-finally-told-them-we-like-amds-x3d-processors/",
-          "titre": "Holy crap, that Intel chip is mostly cache now. I guess someone finally told them we like AMD's X3D processors"
         }
       ]
     },
@@ -954,7 +1104,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 24.2,
+      "heures": 29.2,
       "chaleur": 3,
       "liens": [
         {
@@ -972,7 +1122,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 24.4,
+      "heures": 29.4,
       "chaleur": 3,
       "liens": [
         {
@@ -990,7 +1140,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 24.4,
+      "heures": 29.4,
       "chaleur": 3,
       "liens": [
         {
@@ -1008,7 +1158,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 26.5,
+      "heures": 31.5,
       "chaleur": 3,
       "liens": [
         {
@@ -1026,7 +1176,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 26.6,
+      "heures": 31.6,
       "chaleur": 3,
       "liens": [
         {
@@ -1044,7 +1194,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 27.9,
+      "heures": 32.9,
       "chaleur": 3,
       "liens": [
         {
@@ -1053,45 +1203,7 @@ const VEILLE = {
           "titre": "Dave the Diver is getting official mod support in 2027, though the chaser to that shot is the Like a Dragon and Godzilla DLCs being delisted this month"
         }
       ]
-    },
-    {
-      "id": "injustice-3-first-broadcast-teased-for-january-2027",
-      "titre": "Injustice 3 \"First Broadcast\" Teased For January 2027",
-      "url": "https://www.nintendolife.com/news/2026/12/injustice-3-first-broadcast-teased-for-january-2027",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 29.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/injustice-3-first-broadcast-teased-for-january-2027",
-          "titre": "Injustice 3 \"First Broadcast\" Teased For January 2027"
-        }
-      ]
-    },
-    {
-      "id": "ps5-s-massive-2027-hyped-in-2-minute-montage-trailer",
-      "titre": "PS5's Massive 2027 Hyped in 2-Minute Montage Trailer",
-      "url": "https://www.pushsquare.com/news/2026/12/ps5s-massive-2027-hyped-in-2-minute-montage-trailer",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 34.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/ps5s-massive-2027-hyped-in-2-minute-montage-trailer",
-          "titre": "PS5's Massive 2027 Hyped in 2-Minute Montage Trailer"
-        }
-      ]
     }
   ],
-  "alertes": [
-    "What we've been playing - \"I liked the talking frogs\""
-  ]
+  "alertes": []
 };
