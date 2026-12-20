@@ -1,6 +1,6 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "20/12/2026 à 07h56",
+  "collecte": "20/12/2026 à 14h22",
   "seuil": 14,
   "sujets": [
     {
@@ -13,8 +13,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 3,
-      "heures": 9.1,
-      "chaleur": 12,
+      "heures": 15.5,
+      "chaleur": 11,
       "liens": [
         {
           "source": "PC Gamer",
@@ -40,12 +40,11 @@ const VEILLE = {
       "sources": [
         "Eurogamer",
         "Nintendo Life",
-        "Push Square",
         "Rock Paper Shotgun"
       ],
-      "reprises": 4,
-      "heures": 21.3,
-      "chaleur": 12,
+      "reprises": 3,
+      "heures": 27.7,
+      "chaleur": 9,
       "liens": [
         {
           "source": "Eurogamer",
@@ -61,11 +60,24 @@ const VEILLE = {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-413",
           "titre": "What are we all playing this weekend?"
-        },
+        }
+      ]
+    },
+    {
+      "id": "guide-here-are-50-switch-eshop-games-under-10-to-pick-up-ove",
+      "titre": "Guide: Here Are 50+ Switch eShop Games Under $10 To Pick Up Over The Holidays (North America)",
+      "url": "https://www.nintendolife.com/guides/here-are-50plus-switch-eshop-games-under-usd10-to-pick-up-over-the-holidays-north-america",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 0.4,
+      "chaleur": 8,
+      "liens": [
         {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-663",
-          "titre": "Talking Point: What Are You Playing This Weekend? - Issue 663"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/guides/here-are-50plus-switch-eshop-games-under-usd10-to-pick-up-over-the-holidays-north-america",
+          "titre": "Guide: Here Are 50+ Switch eShop Games Under $10 To Pick Up Over The Holidays (North America)"
         }
       ]
     },
@@ -78,7 +90,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 2,
-      "heures": 16.6,
+      "heures": 23.0,
       "chaleur": 8,
       "liens": [
         {
@@ -94,6 +106,150 @@ const VEILLE = {
       ]
     },
     {
+      "id": "tim-sweeney-says-kotaku-s-ai-advice-will-lead-developers-to",
+      "titre": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
+      "url": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 0.4,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
+          "titre": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\""
+        }
+      ]
+    },
+    {
+      "id": "free-ps5-open-world-ananta-s-microtransactions-revealed",
+      "titre": "Free PS5 Open World Ananta's Microtransactions Revealed",
+      "url": "https://www.pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 0.9,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed",
+          "titre": "Free PS5 Open World Ananta's Microtransactions Revealed"
+        }
+      ]
+    },
+    {
+      "id": "megabonk-s-secretive-creator-revealed-to-be-youtuber-danidev",
+      "titre": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is",
+      "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 1.7,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
+          "titre": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is"
+        }
+      ]
+    },
+    {
+      "id": "two-person-indie-hit-queen-s-domain-sells-500-000-copies-in",
+      "titre": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
+      "url": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 1.9,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
+          "titre": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months"
+        }
+      ]
+    },
+    {
+      "id": "the-hitman-influences-helped-but-007-first-light-was-a-spy-s",
+      "titre": "The Hitman influences helped, but 007 First Light was a spy story all of Bond's own",
+      "url": "https://www.rockpapershotgun.com/the-hitman-influences-helped-but-007-first-light-was-a-spy-story-all-of-bonds-own",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 2.4,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-hitman-influences-helped-but-007-first-light-was-a-spy-story-all-of-bonds-own",
+          "titre": "The Hitman influences helped, but 007 First Light was a spy story all of Bond's own"
+        }
+      ]
+    },
+    {
+      "id": "like-a-dragon-boss-says-he-s-truly-sorry-for-upsetting-fans",
+      "titre": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\"",
+      "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 2.4,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
+          "titre": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\""
+        }
+      ]
+    },
+    {
+      "id": "arrowhead-games-is-finally-addressing-helldivers-2-s-most-an",
+      "titre": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
+      "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 3.2,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
+          "titre": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'"
+        }
+      ]
+    },
+    {
+      "id": "gallery-here-s-another-look-at-the-duskbloods-limited-editio",
+      "titre": "Gallery: Here's Another Look At The Duskbloods Limited Edition Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 6.4,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2",
+          "titre": "Gallery: Here's Another Look At The Duskbloods Limited Edition Switch 2"
+        }
+      ]
+    },
+    {
       "id": "sony-preparing-enhanced-shopping-experience-in-2027-as-many",
       "titre": "Sony Preparing 'Enhanced Shopping Experience' in 2027 as Many Pre-Orders Get Cancelled",
       "url": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
@@ -101,73 +257,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 6.9,
-      "chaleur": 7,
+      "heures": 13.4,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
           "titre": "Sony Preparing 'Enhanced Shopping Experience' in 2027 as Many Pre-Orders Get Cancelled"
-        }
-      ]
-    },
-    {
-      "id": "ken-levine-says-he-s-not-meaningfully-involved-with-the-bios",
-      "titre": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
-      "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
-      "sources": [
-        "Eurogamer",
-        "PC Gamer"
-      ],
-      "reprises": 2,
-      "heures": 7.6,
-      "chaleur": 7,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
-          "titre": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'"
-        },
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
-          "titre": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool"
-        }
-      ]
-    },
-    {
-      "id": "avatar-legends-the-fighting-game-bolsters-roster-with-new-dl",
-      "titre": "Avatar Legends: The Fighting Game Bolsters Roster With New DLC Fighter",
-      "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-bolsters-roster-with-new-dlc-fighter",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 1.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-bolsters-roster-with-new-dlc-fighter",
-          "titre": "Avatar Legends: The Fighting Game Bolsters Roster With New DLC Fighter"
-        }
-      ]
-    },
-    {
-      "id": "guide-best-nintendo-switch-1-2-party-games",
-      "titre": "Guide: Best Nintendo Switch 1 & 2 Party Games",
-      "url": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-party-games",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 19.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-party-games",
-          "titre": "Guide: Best Nintendo Switch 1 & 2 Party Games"
         }
       ]
     },
@@ -179,7 +275,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 15.1,
+      "heures": 21.5,
       "chaleur": 5,
       "liens": [
         {
@@ -197,13 +293,103 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 17.9,
+      "heures": 24.4,
       "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
           "titre": "RuneScape: Dragonwilds Switch 2 Performance Update On The Way"
+        }
+      ]
+    },
+    {
+      "id": "the-sunday-papers",
+      "titre": "The Sunday Papers",
+      "url": "https://www.rockpapershotgun.com/the-sunday-papers-841",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 4.4,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-sunday-papers-841",
+          "titre": "The Sunday Papers"
+        }
+      ]
+    },
+    {
+      "id": "poll-which-mega-man-5-box-art-is-the-best",
+      "titre": "Poll: Which Mega Man 5 Box Art Is The Best?",
+      "url": "https://www.nintendolife.com/features/poll-which-mega-man-5-box-art-is-the-best",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 4.4,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/poll-which-mega-man-5-box-art-is-the-best",
+          "titre": "Poll: Which Mega Man 5 Box Art Is The Best?"
+        }
+      ]
+    },
+    {
+      "id": "pok-mon-champions-producer-outlines-plans-for-future-game-u",
+      "titre": "﻿Pokémon Champions﻿ Producer Outlines Plans For Future Game Updates",
+      "url": "https://www.nintendolife.com/news/2026/12/pokemon-champions-producer-outlines-plans-for-future-game-updates",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 5.3,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/pokemon-champions-producer-outlines-plans-for-future-game-updates",
+          "titre": "﻿Pokémon Champions﻿ Producer Outlines Plans For Future Game Updates"
+        }
+      ]
+    },
+    {
+      "id": "avatar-legends-the-fighting-game-bolsters-roster-with-new-dl",
+      "titre": "Avatar Legends: The Fighting Game Bolsters Roster With New DLC Fighter",
+      "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-bolsters-roster-with-new-dlc-fighter",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 7.5,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-bolsters-roster-with-new-dlc-fighter",
+          "titre": "Avatar Legends: The Fighting Game Bolsters Roster With New DLC Fighter"
+        }
+      ]
+    },
+    {
+      "id": "ken-levine-says-he-s-not-meaningfully-involved-with-the-bios",
+      "titre": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
+      "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 14.0,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
+          "titre": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'"
         }
       ]
     },
@@ -215,8 +401,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 9.0,
-      "chaleur": 4,
+      "heures": 15.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -233,8 +419,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 9.2,
-      "chaleur": 4,
+      "heures": 15.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -251,8 +437,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 9.3,
-      "chaleur": 4,
+      "heures": 15.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -269,8 +455,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 10.4,
-      "chaleur": 4,
+      "heures": 16.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -287,8 +473,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 10.9,
-      "chaleur": 4,
+      "heures": 17.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -305,8 +491,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 11.8,
-      "chaleur": 4,
+      "heures": 18.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -323,8 +509,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 11.9,
-      "chaleur": 4,
+      "heures": 18.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -341,7 +527,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 13.0,
+      "heures": 19.5,
       "chaleur": 3,
       "liens": [
         {
@@ -359,7 +545,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 13.2,
+      "heures": 19.7,
       "chaleur": 3,
       "liens": [
         {
@@ -377,7 +563,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 13.4,
+      "heures": 19.9,
       "chaleur": 3,
       "liens": [
         {
@@ -395,7 +581,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 13.9,
+      "heures": 20.4,
       "chaleur": 3,
       "liens": [
         {
@@ -413,7 +599,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 13.9,
+      "heures": 20.4,
       "chaleur": 3,
       "liens": [
         {
@@ -431,7 +617,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 13.9,
+      "heures": 20.4,
       "chaleur": 3,
       "liens": [
         {
@@ -449,7 +635,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 13.9,
+      "heures": 20.4,
       "chaleur": 3,
       "liens": [
         {
@@ -467,7 +653,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 14.0,
+      "heures": 20.5,
       "chaleur": 3,
       "liens": [
         {
@@ -485,7 +671,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 14.9,
+      "heures": 21.4,
       "chaleur": 3,
       "liens": [
         {
@@ -503,7 +689,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 15.4,
+      "heures": 21.9,
       "chaleur": 3,
       "liens": [
         {
@@ -521,7 +707,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 15.9,
+      "heures": 22.4,
       "chaleur": 3,
       "liens": [
         {
@@ -539,7 +725,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 15.9,
+      "heures": 22.4,
       "chaleur": 3,
       "liens": [
         {
@@ -557,7 +743,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 18.1,
+      "heures": 24.5,
       "chaleur": 3,
       "liens": [
         {
@@ -575,7 +761,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 19.7,
+      "heures": 26.1,
       "chaleur": 3,
       "liens": [
         {
@@ -593,7 +779,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 19.9,
+      "heures": 26.3,
       "chaleur": 3,
       "liens": [
         {
@@ -611,7 +797,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 19.9,
+      "heures": 26.4,
       "chaleur": 3,
       "liens": [
         {
@@ -629,7 +815,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 19.9,
+      "heures": 26.4,
       "chaleur": 3,
       "liens": [
         {
@@ -647,31 +833,13 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 20.4,
+      "heures": 26.8,
       "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
           "titre": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared"
-        }
-      ]
-    },
-    {
-      "id": "vampire-survivors-dev-surprise-launches-a-party-game-where-y",
-      "titre": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
-      "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 20.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
-          "titre": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday"
         }
       ]
     },
@@ -683,49 +851,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 26.2,
+      "heures": 32.6,
       "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party",
           "titre": "Random: \"We Thought It'd Make A Nice Little Christmas Gift\" - Vampire Survivors Dev Surprises Fans With \"Couch-Like\" Vampire Party"
-        }
-      ]
-    },
-    {
-      "id": "final-fantasy-40th-anniversary-uniqlo-range-officially-annou",
-      "titre": "Final Fantasy 40th Anniversary Uniqlo Range Officially Announced",
-      "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-40th-anniversary-uniqlo-range-officially-announced",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 30.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-40th-anniversary-uniqlo-range-officially-announced",
-          "titre": "Final Fantasy 40th Anniversary Uniqlo Range Officially Announced"
-        }
-      ]
-    },
-    {
-      "id": "dean-hall-has-a-new-submarine-management-game-out-and-a-new",
-      "titre": "Dean Hall has a new submarine management game out, and a new games store to launch it on",
-      "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 31.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
-          "titre": "Dean Hall has a new submarine management game out, and a new games store to launch it on"
         }
       ]
     }
