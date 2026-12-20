@@ -1,6 +1,6 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "20/12/2026 à 14h22",
+  "collecte": "20/12/2026 à 19h57",
   "seuil": 14,
   "sujets": [
     {
@@ -13,7 +13,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 3,
-      "heures": 15.5,
+      "heures": 21.1,
       "chaleur": 11,
       "liens": [
         {
@@ -43,7 +43,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 3,
-      "heures": 27.7,
+      "heures": 33.3,
       "chaleur": 9,
       "liens": [
         {
@@ -64,6 +64,132 @@ const VEILLE = {
       ]
     },
     {
+      "id": "just-10-percent-of-steam-playtime-in-2026-went-to-new-releas",
+      "titre": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
+      "url": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 2.7,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
+          "titre": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games"
+        }
+      ]
+    },
+    {
+      "id": "nighthawks-is-a-vampire-rpg-that-understands-the-value-of-on",
+      "titre": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
+      "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 2.0,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
+          "titre": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you"
+        }
+      ]
+    },
+    {
+      "id": "what-s-your-top-videogame-track-of-2026",
+      "titre": "What's your top videogame track of 2026?",
+      "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 2.0,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
+          "titre": "What's your top videogame track of 2026?"
+        }
+      ]
+    },
+    {
+      "id": "the-witcher-review-2007",
+      "titre": "The Witcher review (2007)",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 2.0,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
+          "titre": "The Witcher review (2007)"
+        }
+      ]
+    },
+    {
+      "id": "witch-beam-s-wren-brier-discusses-the-design-behind-unpackin",
+      "titre": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'",
+      "url": "https://www.pcgamer.com/gaming-industry/witch-beams-wren-brier-discusses-the-design-behind-unpackings-heartbreaking-boyfriend-level-he-wasnt-meant-to-be-this-much-of-a-jerk-but-game-design-necessitated-it/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 2.0,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/witch-beams-wren-brier-discusses-the-design-behind-unpackings-heartbreaking-boyfriend-level-he-wasnt-meant-to-be-this-much-of-a-jerk-but-game-design-necessitated-it/",
+          "titre": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'"
+        }
+      ]
+    },
+    {
+      "id": "opinion-2026-convinced-me-real-time-day-night-cycles-can-do",
+      "titre": "Opinion: 2026 Convinced Me, Real-Time Day & Night Cycles Can Do One",
+      "url": "https://www.nintendolife.com/features/opinion-2026-convinced-me-real-time-day-and-night-cycles-can-do-one",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 4.0,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/opinion-2026-convinced-me-real-time-day-and-night-cycles-can-do-one",
+          "titre": "Opinion: 2026 Convinced Me, Real-Time Day & Night Cycles Can Do One"
+        }
+      ]
+    },
+    {
+      "id": "silksong-s-sea-of-sorrow-isn-t-just-the-best-dlc-team-cherry",
+      "titre": "Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest",
+      "url": "https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 4.0,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/",
+          "titre": "Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest"
+        }
+      ]
+    },
+    {
       "id": "guide-here-are-50-switch-eshop-games-under-10-to-pick-up-ove",
       "titre": "Guide: Here Are 50+ Switch eShop Games Under $10 To Pick Up Over The Holidays (North America)",
       "url": "https://www.nintendolife.com/guides/here-are-50plus-switch-eshop-games-under-usd10-to-pick-up-over-the-holidays-north-america",
@@ -71,163 +197,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 0.4,
-      "chaleur": 8,
+      "heures": 6.0,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/guides/here-are-50plus-switch-eshop-games-under-usd10-to-pick-up-over-the-holidays-north-america",
           "titre": "Guide: Here Are 50+ Switch eShop Games Under $10 To Pick Up Over The Holidays (North America)"
-        }
-      ]
-    },
-    {
-      "id": "call-of-duty-modern-warfare-4-is-free-to-play-this-weekend-i",
-      "titre": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
-      "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
-      "sources": [
-        "Eurogamer",
-        "Nintendo Life"
-      ],
-      "reprises": 2,
-      "heures": 23.0,
-      "chaleur": 8,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
-          "titre": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode"
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
-          "titre": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2"
-        }
-      ]
-    },
-    {
-      "id": "tim-sweeney-says-kotaku-s-ai-advice-will-lead-developers-to",
-      "titre": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
-      "url": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 0.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
-          "titre": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\""
-        }
-      ]
-    },
-    {
-      "id": "free-ps5-open-world-ananta-s-microtransactions-revealed",
-      "titre": "Free PS5 Open World Ananta's Microtransactions Revealed",
-      "url": "https://www.pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 0.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed",
-          "titre": "Free PS5 Open World Ananta's Microtransactions Revealed"
-        }
-      ]
-    },
-    {
-      "id": "megabonk-s-secretive-creator-revealed-to-be-youtuber-danidev",
-      "titre": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is",
-      "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 1.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
-          "titre": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is"
-        }
-      ]
-    },
-    {
-      "id": "two-person-indie-hit-queen-s-domain-sells-500-000-copies-in",
-      "titre": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
-      "url": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 1.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
-          "titre": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months"
-        }
-      ]
-    },
-    {
-      "id": "the-hitman-influences-helped-but-007-first-light-was-a-spy-s",
-      "titre": "The Hitman influences helped, but 007 First Light was a spy story all of Bond's own",
-      "url": "https://www.rockpapershotgun.com/the-hitman-influences-helped-but-007-first-light-was-a-spy-story-all-of-bonds-own",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 2.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-hitman-influences-helped-but-007-first-light-was-a-spy-story-all-of-bonds-own",
-          "titre": "The Hitman influences helped, but 007 First Light was a spy story all of Bond's own"
-        }
-      ]
-    },
-    {
-      "id": "like-a-dragon-boss-says-he-s-truly-sorry-for-upsetting-fans",
-      "titre": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\"",
-      "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 2.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
-          "titre": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\""
-        }
-      ]
-    },
-    {
-      "id": "arrowhead-games-is-finally-addressing-helldivers-2-s-most-an",
-      "titre": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
-      "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 3.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
-          "titre": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'"
         }
       ]
     },
@@ -239,7 +215,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 6.4,
+      "heures": 12.0,
       "chaleur": 6,
       "liens": [
         {
@@ -257,7 +233,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 13.4,
+      "heures": 19.0,
       "chaleur": 6,
       "liens": [
         {
@@ -275,7 +251,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 21.5,
+      "heures": 27.1,
       "chaleur": 5,
       "liens": [
         {
@@ -293,13 +269,211 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 24.4,
+      "heures": 30.0,
       "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
           "titre": "RuneScape: Dragonwilds Switch 2 Performance Update On The Way"
+        }
+      ]
+    },
+    {
+      "id": "megabonk-developer-vedinad-was-youtuber-dani-all-along-and-h",
+      "titre": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
+      "url": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 4.6,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
+          "titre": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience"
+        }
+      ]
+    },
+    {
+      "id": "ps5-gets-cosy-with-new-animated-wallpaper-complete-with-asmr",
+      "titre": "PS5 Gets Cosy with New Animated Wallpaper, Complete with ASMR Sounds",
+      "url": "https://www.pushsquare.com/news/2026/12/ps5-gets-cosy-with-new-animated-wallpaper-complete-with-asmr-sounds",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 4.7,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/ps5-gets-cosy-with-new-animated-wallpaper-complete-with-asmr-sounds",
+          "titre": "PS5 Gets Cosy with New Animated Wallpaper, Complete with ASMR Sounds"
+        }
+      ]
+    },
+    {
+      "id": "dang-league-of-legends-players-sure-do-love-aram-mayehm",
+      "titre": "Dang, League of Legends players sure do love ARAM Mayehm",
+      "url": "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 5.0,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/",
+          "titre": "Dang, League of Legends players sure do love ARAM Mayehm"
+        }
+      ]
+    },
+    {
+      "id": "the-creators-of-command-conquer-renegade-x-just-released-a-f",
+      "titre": "The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious",
+      "url": "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 5.6,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/",
+          "titre": "The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious"
+        }
+      ]
+    },
+    {
+      "id": "tim-sweeney-says-kotaku-s-ai-advice-will-lead-developers-to",
+      "titre": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
+      "url": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 6.0,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
+          "titre": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\""
+        }
+      ]
+    },
+    {
+      "id": "free-ps5-open-world-ananta-s-microtransactions-revealed",
+      "titre": "Free PS5 Open World Ananta's Microtransactions Revealed",
+      "url": "https://www.pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 6.5,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed",
+          "titre": "Free PS5 Open World Ananta's Microtransactions Revealed"
+        }
+      ]
+    },
+    {
+      "id": "megabonk-s-secretive-creator-revealed-to-be-youtuber-danidev",
+      "titre": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is",
+      "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 7.3,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
+          "titre": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is"
+        }
+      ]
+    },
+    {
+      "id": "two-person-indie-hit-queen-s-domain-sells-500-000-copies-in",
+      "titre": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
+      "url": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 7.4,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
+          "titre": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months"
+        }
+      ]
+    },
+    {
+      "id": "the-hitman-influences-helped-but-007-first-light-was-a-spy-s",
+      "titre": "The Hitman influences helped, but 007 First Light was a spy story all of Bond's own",
+      "url": "https://www.rockpapershotgun.com/the-hitman-influences-helped-but-007-first-light-was-a-spy-story-all-of-bonds-own",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 8.0,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-hitman-influences-helped-but-007-first-light-was-a-spy-story-all-of-bonds-own",
+          "titre": "The Hitman influences helped, but 007 First Light was a spy story all of Bond's own"
+        }
+      ]
+    },
+    {
+      "id": "like-a-dragon-boss-says-he-s-truly-sorry-for-upsetting-fans",
+      "titre": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\"",
+      "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 8.0,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
+          "titre": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\""
+        }
+      ]
+    },
+    {
+      "id": "arrowhead-games-is-finally-addressing-helldivers-2-s-most-an",
+      "titre": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
+      "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 8.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
+          "titre": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'"
         }
       ]
     },
@@ -311,7 +485,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 4.4,
+      "heures": 10.0,
       "chaleur": 4,
       "liens": [
         {
@@ -329,7 +503,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 4.4,
+      "heures": 10.0,
       "chaleur": 4,
       "liens": [
         {
@@ -347,7 +521,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 5.3,
+      "heures": 10.9,
       "chaleur": 4,
       "liens": [
         {
@@ -365,8 +539,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 7.5,
-      "chaleur": 4,
+      "heures": 13.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -383,7 +557,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 14.0,
+      "heures": 19.6,
       "chaleur": 3,
       "liens": [
         {
@@ -401,7 +575,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 15.5,
+      "heures": 21.0,
       "chaleur": 3,
       "liens": [
         {
@@ -419,7 +593,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 15.7,
+      "heures": 21.3,
       "chaleur": 3,
       "liens": [
         {
@@ -437,7 +611,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 15.7,
+      "heures": 21.3,
       "chaleur": 3,
       "liens": [
         {
@@ -455,7 +629,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 16.8,
+      "heures": 22.4,
       "chaleur": 3,
       "liens": [
         {
@@ -473,7 +647,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 17.4,
+      "heures": 23.0,
       "chaleur": 3,
       "liens": [
         {
@@ -491,7 +665,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 18.2,
+      "heures": 23.8,
       "chaleur": 3,
       "liens": [
         {
@@ -509,7 +683,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 18.4,
+      "heures": 24.0,
       "chaleur": 3,
       "liens": [
         {
@@ -527,7 +701,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 19.5,
+      "heures": 25.1,
       "chaleur": 3,
       "liens": [
         {
@@ -545,7 +719,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 19.7,
+      "heures": 25.2,
       "chaleur": 3,
       "liens": [
         {
@@ -563,7 +737,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 19.9,
+      "heures": 25.5,
       "chaleur": 3,
       "liens": [
         {
@@ -581,67 +755,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 20.4,
+      "heures": 26.0,
       "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/ps5s-most-pre-ordered-2027-games-puts-god-of-war-laufey-on-top",
           "titre": "PS5's Most Pre-Ordered 2027 Games Puts God of War Laufey on Top"
-        }
-      ]
-    },
-    {
-      "id": "how-one-of-the-world-s-first-internet-gaming-services-came-t",
-      "titre": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
-      "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 20.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
-          "titre": "How one of the world's first internet gaming services came to own one of Japan's most famous developers"
-        }
-      ]
-    },
-    {
-      "id": "metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a",
-      "titre": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
-      "url": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 20.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
-          "titre": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone"
-        }
-      ]
-    },
-    {
-      "id": "the-best-game-i-played-all-year-was-a-puzzling-horror-fever",
-      "titre": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
-      "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 20.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
-          "titre": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters"
         }
       ]
     },
@@ -653,31 +773,13 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 20.5,
+      "heures": 26.0,
       "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities",
           "titre": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities"
-        }
-      ]
-    },
-    {
-      "id": "of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-a",
-      "titre": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick",
-      "url": "https://www.pcgamer.com/games/rpg/of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-awards-its-the-conventional-pick/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 21.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-awards-its-the-conventional-pick/",
-          "titre": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick"
         }
       ]
     },
@@ -689,7 +791,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 21.9,
+      "heures": 27.4,
       "chaleur": 3,
       "liens": [
         {
@@ -707,7 +809,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 22.4,
+      "heures": 28.0,
       "chaleur": 3,
       "liens": [
         {
@@ -718,56 +820,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "my-christmas-list-of-dream-mmos-that-ll-probably-never-happe",
-      "titre": "My Christmas list of dream MMOs that'll probably never happen",
-      "url": "https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen/",
+      "id": "call-of-duty-modern-warfare-4-is-free-to-play-this-weekend-i",
+      "titre": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
+      "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
       "sources": [
-        "PC Gamer"
+        "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 22.4,
+      "heures": 28.6,
       "chaleur": 3,
       "liens": [
         {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen/",
-          "titre": "My Christmas list of dream MMOs that'll probably never happen"
-        }
-      ]
-    },
-    {
-      "id": "doom-s-game-director-thinks-there-s-still-potential-in-the-s",
-      "titre": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'",
-      "url": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 24.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
-          "titre": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'"
-        }
-      ]
-    },
-    {
-      "id": "four-years-since-it-left-early-access-popular-survival-sim-r",
-      "titre": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
-      "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 26.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
-          "titre": "Four years since it left early access, popular survival sim Raft is getting its first expansion"
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
+          "titre": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode"
         }
       ]
     },
@@ -779,7 +845,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 26.3,
+      "heures": 31.9,
       "chaleur": 3,
       "liens": [
         {
@@ -797,7 +863,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 26.4,
+      "heures": 32.0,
       "chaleur": 3,
       "liens": [
         {
@@ -815,7 +881,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 26.4,
+      "heures": 32.0,
       "chaleur": 3,
       "liens": [
         {
@@ -833,31 +899,13 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 26.8,
+      "heures": 32.4,
       "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
           "titre": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared"
-        }
-      ]
-    },
-    {
-      "id": "random-we-thought-it-d-make-a-nice-little-christmas-gift-vam",
-      "titre": "Random: \"We Thought It'd Make A Nice Little Christmas Gift\" - Vampire Survivors Dev Surprises Fans With \"Couch-Like\" Vampire Party",
-      "url": "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 32.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party",
-          "titre": "Random: \"We Thought It'd Make A Nice Little Christmas Gift\" - Vampire Survivors Dev Surprises Fans With \"Couch-Like\" Vampire Party"
         }
       ]
     }
