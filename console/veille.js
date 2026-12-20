@@ -1,6 +1,6 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "20/12/2026 à 19h57",
+  "collecte": "20/12/2026 à 23h23",
   "seuil": 14,
   "sujets": [
     {
@@ -13,7 +13,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 3,
-      "heures": 21.1,
+      "heures": 24.5,
       "chaleur": 11,
       "liens": [
         {
@@ -34,32 +34,74 @@ const VEILLE = {
       ]
     },
     {
-      "id": "what-we-ve-been-playing-i-liked-the-talking-frogs",
-      "titre": "What we've been playing - \"I liked the talking frogs\"",
-      "url": "https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs",
+      "id": "the-pearl-abyss-game-that-looks-like-a-creature-collecting-g",
+      "titre": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
+      "url": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
       "sources": [
-        "Eurogamer",
-        "Nintendo Life",
-        "Rock Paper Shotgun"
+        "PC Gamer"
       ],
-      "reprises": 3,
-      "heures": 33.3,
+      "reprises": 1,
+      "heures": 2.7,
       "chaleur": 9,
       "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/what-weve-been-playing-i-liked-the-talking-frogs",
-          "titre": "What we've been playing - \"I liked the talking frogs\""
-        },
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
+          "titre": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window"
+        }
+      ]
+    },
+    {
+      "id": "witcher-4-director-says-there-is-a-promise-to-the-shot-of-ci",
+      "titre": "Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'",
+      "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 1.2,
+      "chaleur": 6,
+      "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-19th-december",
-          "titre": "Talking Point: What Are You Playing This Weekend? (19th December)"
-        },
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
+          "titre": "Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'"
+        }
+      ]
+    },
+    {
+      "id": "hooded-horse-execs-say-any-success-for-a-niche-genre-helps-e",
+      "titre": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'",
+      "url": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 1.9,
+      "chaleur": 6,
+      "liens": [
         {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-413",
-          "titre": "What are we all playing this weekend?"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/",
+          "titre": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'"
+        }
+      ]
+    },
+    {
+      "id": "the-witcher-4-s-director-says-there-are-clues-about-the-new",
+      "titre": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 3.4,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
+          "titre": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice"
         }
       ]
     },
@@ -71,121 +113,13 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 2.7,
-      "chaleur": 8,
+      "heures": 6.1,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
           "titre": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games"
-        }
-      ]
-    },
-    {
-      "id": "nighthawks-is-a-vampire-rpg-that-understands-the-value-of-on",
-      "titre": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
-      "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 2.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
-          "titre": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you"
-        }
-      ]
-    },
-    {
-      "id": "what-s-your-top-videogame-track-of-2026",
-      "titre": "What's your top videogame track of 2026?",
-      "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 2.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
-          "titre": "What's your top videogame track of 2026?"
-        }
-      ]
-    },
-    {
-      "id": "the-witcher-review-2007",
-      "titre": "The Witcher review (2007)",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 2.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
-          "titre": "The Witcher review (2007)"
-        }
-      ]
-    },
-    {
-      "id": "witch-beam-s-wren-brier-discusses-the-design-behind-unpackin",
-      "titre": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'",
-      "url": "https://www.pcgamer.com/gaming-industry/witch-beams-wren-brier-discusses-the-design-behind-unpackings-heartbreaking-boyfriend-level-he-wasnt-meant-to-be-this-much-of-a-jerk-but-game-design-necessitated-it/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 2.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/witch-beams-wren-brier-discusses-the-design-behind-unpackings-heartbreaking-boyfriend-level-he-wasnt-meant-to-be-this-much-of-a-jerk-but-game-design-necessitated-it/",
-          "titre": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'"
-        }
-      ]
-    },
-    {
-      "id": "opinion-2026-convinced-me-real-time-day-night-cycles-can-do",
-      "titre": "Opinion: 2026 Convinced Me, Real-Time Day & Night Cycles Can Do One",
-      "url": "https://www.nintendolife.com/features/opinion-2026-convinced-me-real-time-day-and-night-cycles-can-do-one",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 4.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/opinion-2026-convinced-me-real-time-day-and-night-cycles-can-do-one",
-          "titre": "Opinion: 2026 Convinced Me, Real-Time Day & Night Cycles Can Do One"
-        }
-      ]
-    },
-    {
-      "id": "silksong-s-sea-of-sorrow-isn-t-just-the-best-dlc-team-cherry",
-      "titre": "Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest",
-      "url": "https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 4.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/",
-          "titre": "Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest"
         }
       ]
     },
@@ -197,31 +131,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 6.0,
+      "heures": 9.4,
       "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/guides/here-are-50plus-switch-eshop-games-under-usd10-to-pick-up-over-the-holidays-north-america",
           "titre": "Guide: Here Are 50+ Switch eShop Games Under $10 To Pick Up Over The Holidays (North America)"
-        }
-      ]
-    },
-    {
-      "id": "gallery-here-s-another-look-at-the-duskbloods-limited-editio",
-      "titre": "Gallery: Here's Another Look At The Duskbloods Limited Edition Switch 2",
-      "url": "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 12.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2",
-          "titre": "Gallery: Here's Another Look At The Duskbloods Limited Edition Switch 2"
         }
       ]
     },
@@ -233,13 +149,31 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 19.0,
+      "heures": 22.4,
       "chaleur": 6,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
           "titre": "Sony Preparing 'Enhanced Shopping Experience' in 2027 as Many Pre-Orders Get Cancelled"
+        }
+      ]
+    },
+    {
+      "id": "gallery-here-s-another-look-at-the-duskbloods-limited-editio",
+      "titre": "Gallery: Here's Another Look At The Duskbloods Limited Edition Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 15.4,
+      "chaleur": 5,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2",
+          "titre": "Gallery: Here's Another Look At The Duskbloods Limited Edition Switch 2"
         }
       ]
     },
@@ -251,7 +185,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 27.1,
+      "heures": 30.5,
       "chaleur": 5,
       "liens": [
         {
@@ -269,13 +203,121 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 30.0,
+      "heures": 33.4,
       "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
           "titre": "RuneScape: Dragonwilds Switch 2 Performance Update On The Way"
+        }
+      ]
+    },
+    {
+      "id": "nighthawks-is-a-vampire-rpg-that-understands-the-value-of-on",
+      "titre": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
+      "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 5.4,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
+          "titre": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you"
+        }
+      ]
+    },
+    {
+      "id": "what-s-your-top-videogame-track-of-2026",
+      "titre": "What's your top videogame track of 2026?",
+      "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 5.4,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
+          "titre": "What's your top videogame track of 2026?"
+        }
+      ]
+    },
+    {
+      "id": "the-witcher-review-2007",
+      "titre": "The Witcher review (2007)",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 5.4,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
+          "titre": "The Witcher review (2007)"
+        }
+      ]
+    },
+    {
+      "id": "witch-beam-s-wren-brier-discusses-the-design-behind-unpackin",
+      "titre": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'",
+      "url": "https://www.pcgamer.com/gaming-industry/witch-beams-wren-brier-discusses-the-design-behind-unpackings-heartbreaking-boyfriend-level-he-wasnt-meant-to-be-this-much-of-a-jerk-but-game-design-necessitated-it/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 5.4,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/witch-beams-wren-brier-discusses-the-design-behind-unpackings-heartbreaking-boyfriend-level-he-wasnt-meant-to-be-this-much-of-a-jerk-but-game-design-necessitated-it/",
+          "titre": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'"
+        }
+      ]
+    },
+    {
+      "id": "opinion-2026-convinced-me-real-time-day-night-cycles-can-do",
+      "titre": "Opinion: 2026 Convinced Me, Real-Time Day & Night Cycles Can Do One",
+      "url": "https://www.nintendolife.com/features/opinion-2026-convinced-me-real-time-day-and-night-cycles-can-do-one",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 7.4,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/opinion-2026-convinced-me-real-time-day-and-night-cycles-can-do-one",
+          "titre": "Opinion: 2026 Convinced Me, Real-Time Day & Night Cycles Can Do One"
+        }
+      ]
+    },
+    {
+      "id": "silksong-s-sea-of-sorrow-isn-t-just-the-best-dlc-team-cherry",
+      "titre": "Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest",
+      "url": "https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 7.4,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/",
+          "titre": "Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest"
         }
       ]
     },
@@ -287,7 +329,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 4.6,
+      "heures": 8.0,
       "chaleur": 4,
       "liens": [
         {
@@ -305,7 +347,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 4.7,
+      "heures": 8.1,
       "chaleur": 4,
       "liens": [
         {
@@ -316,20 +358,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "dang-league-of-legends-players-sure-do-love-aram-mayehm",
-      "titre": "Dang, League of Legends players sure do love ARAM Mayehm",
+      "id": "dang-league-of-legends-players-sure-do-love-aram-mayhem",
+      "titre": "Dang, League of Legends players sure do love ARAM Mayhem",
       "url": "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/",
       "sources": [
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.0,
+      "heures": 8.4,
       "chaleur": 4,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/",
-          "titre": "Dang, League of Legends players sure do love ARAM Mayehm"
+          "titre": "Dang, League of Legends players sure do love ARAM Mayhem"
         }
       ]
     },
@@ -341,7 +383,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.6,
+      "heures": 9.1,
       "chaleur": 4,
       "liens": [
         {
@@ -359,7 +401,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 6.0,
+      "heures": 9.5,
       "chaleur": 4,
       "liens": [
         {
@@ -377,7 +419,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 6.5,
+      "heures": 9.9,
       "chaleur": 4,
       "liens": [
         {
@@ -395,7 +437,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.3,
+      "heures": 10.7,
       "chaleur": 4,
       "liens": [
         {
@@ -413,7 +455,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 7.4,
+      "heures": 10.9,
       "chaleur": 4,
       "liens": [
         {
@@ -431,7 +473,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 8.0,
+      "heures": 11.4,
       "chaleur": 4,
       "liens": [
         {
@@ -449,7 +491,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 8.0,
+      "heures": 11.4,
       "chaleur": 4,
       "liens": [
         {
@@ -467,8 +509,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 8.8,
-      "chaleur": 4,
+      "heures": 12.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -485,8 +527,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 10.0,
-      "chaleur": 4,
+      "heures": 13.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -503,8 +545,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 10.0,
-      "chaleur": 4,
+      "heures": 13.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -521,8 +563,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 10.9,
-      "chaleur": 4,
+      "heures": 14.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -539,7 +581,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 13.0,
+      "heures": 16.5,
       "chaleur": 3,
       "liens": [
         {
@@ -557,7 +599,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 19.6,
+      "heures": 23.1,
       "chaleur": 3,
       "liens": [
         {
@@ -575,49 +617,13 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 21.0,
+      "heures": 24.5,
       "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
           "titre": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of"
-        }
-      ]
-    },
-    {
-      "id": "persona-4-revival-s-new-graphics-come-with-some-beefy-recomm",
-      "titre": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
-      "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 21.3,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
-          "titre": "Persona 4 Revival's new graphics come with some beefy recommended hardware"
-        }
-      ]
-    },
-    {
-      "id": "the-witcher-4-s-game-director-is-still-grieving-the-death-of",
-      "titre": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 21.3,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
-          "titre": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'"
         }
       ]
     },
@@ -629,7 +635,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 22.4,
+      "heures": 25.8,
       "chaleur": 3,
       "liens": [
         {
@@ -647,31 +653,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 23.0,
+      "heures": 26.4,
       "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/this-modded-version-of-ps2s-the-getaway-shows-how-groundbreaking-it-was",
           "titre": "This Modded Version of PS2's The Getaway Shows How Groundbreaking It Was"
-        }
-      ]
-    },
-    {
-      "id": "guild-wars-3-reveals-final-playable-race-glowing-elves-with",
-      "titre": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
-      "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 23.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
-          "titre": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'"
         }
       ]
     },
@@ -683,7 +671,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 24.0,
+      "heures": 27.4,
       "chaleur": 3,
       "liens": [
         {
@@ -701,31 +689,13 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 25.1,
+      "heures": 28.5,
       "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years",
           "titre": "Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years"
-        }
-      ]
-    },
-    {
-      "id": "the-witcher-4-is-still-all-about-cool-sidequests-this-is-som",
-      "titre": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 25.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
-          "titre": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'"
         }
       ]
     },
@@ -737,7 +707,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 25.5,
+      "heures": 28.9,
       "chaleur": 3,
       "liens": [
         {
@@ -755,7 +725,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 26.0,
+      "heures": 29.4,
       "chaleur": 3,
       "liens": [
         {
@@ -773,7 +743,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 26.0,
+      "heures": 29.5,
       "chaleur": 3,
       "liens": [
         {
@@ -791,7 +761,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 27.4,
+      "heures": 30.9,
       "chaleur": 3,
       "liens": [
         {
@@ -809,7 +779,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 28.0,
+      "heures": 31.4,
       "chaleur": 3,
       "liens": [
         {
@@ -827,7 +797,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 28.6,
+      "heures": 32.0,
       "chaleur": 3,
       "liens": [
         {
@@ -845,7 +815,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 31.9,
+      "heures": 35.3,
       "chaleur": 3,
       "liens": [
         {
@@ -863,7 +833,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 32.0,
+      "heures": 35.4,
       "chaleur": 3,
       "liens": [
         {
@@ -881,7 +851,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 32.0,
+      "heures": 35.4,
       "chaleur": 3,
       "liens": [
         {
@@ -899,7 +869,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 32.4,
+      "heures": 35.8,
       "chaleur": 3,
       "liens": [
         {
