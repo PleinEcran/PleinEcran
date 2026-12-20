@@ -1,56 +1,8 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "20/12/2026 à 00h49",
+  "collecte": "20/12/2026 à 07h56",
   "seuil": 14,
   "sujets": [
-    {
-      "id": "007-first-light-sequel-announced-in-conjunction-with-amazon",
-      "titre": "007 First Light sequel announced in conjunction with Amazon MGM",
-      "url": "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm",
-      "sources": [
-        "Eurogamer",
-        "Game Developer",
-        "Nintendo Life",
-        "Push Square",
-        "Rock Paper Shotgun",
-        "VGC"
-      ],
-      "reprises": 6,
-      "heures": 29.3,
-      "chaleur": 18,
-      "liens": [
-        {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm",
-          "titre": "007 First Light sequel announced in conjunction with Amazon MGM"
-        },
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/bond-romp-007-first-light-is-getting-a-sequel-with-io-promising-a-creative-approach-and-yet-more-gadgets-but-presumably-no-robert-pattinson",
-          "titre": "Bond romp 007 First Light is getting a sequel, with IO promising a \"creative approach\" and yet more gadgets but presumably no Robert Pattinson"
-        },
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer",
-          "titre": "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\""
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/007-first-light-sequel-is-now-in-development-at-io-interactive",
-          "titre": "007 First Light Sequel Is Now In Development At IO Interactive"
-        },
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/",
-          "titre": "007 First Light is officially getting a sequel"
-        },
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/007-first-light-sequel-announced-in-development-now",
-          "titre": "007 First Light Sequel Announced, in Development Now"
-        }
-      ]
-    },
     {
       "id": "the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announ",
       "titre": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
@@ -61,8 +13,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 3,
-      "heures": 2.0,
-      "chaleur": 14,
+      "heures": 9.1,
+      "chaleur": 12,
       "liens": [
         {
           "source": "PC Gamer",
@@ -92,7 +44,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 4,
-      "heures": 14.2,
+      "heures": 21.3,
       "chaleur": 12,
       "liens": [
         {
@@ -118,60 +70,6 @@ const VEILLE = {
       ]
     },
     {
-      "id": "we-re-finally-getting-our-first-legend-of-zelda-trailer-cour",
-      "titre": "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week",
-      "url": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
-      "sources": [
-        "Eurogamer",
-        "Nintendo Life",
-        "VGC"
-      ],
-      "reprises": 3,
-      "heures": 32.9,
-      "chaleur": 12,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
-          "titre": "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week"
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-next-week-22nd-december",
-          "titre": "The Legend Of Zelda Movie Gets A Nintendo Direct Next Week, 22nd December"
-        },
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/a-nintendo-direct-focused-on-the-legend-of-zelda-movie-will-be-broadcast-next-week/",
-          "titre": "A Nintendo Direct focused on The Legend of Zelda movie will be broadcast next week"
-        }
-      ]
-    },
-    {
-      "id": "ken-levine-says-he-s-not-meaningfully-involved-with-the-bios",
-      "titre": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
-      "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
-      "sources": [
-        "Eurogamer",
-        "PC Gamer"
-      ],
-      "reprises": 2,
-      "heures": 0.5,
-      "chaleur": 9,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
-          "titre": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'"
-        },
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
-          "titre": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool"
-        }
-      ]
-    },
-    {
       "id": "call-of-duty-modern-warfare-4-is-free-to-play-this-weekend-i",
       "titre": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
       "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
@@ -180,8 +78,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 2,
-      "heures": 9.5,
-      "chaleur": 9,
+      "heures": 16.6,
+      "chaleur": 8,
       "liens": [
         {
           "source": "Eurogamer",
@@ -196,140 +94,80 @@ const VEILLE = {
       ]
     },
     {
-      "id": "rgg-studio-boss-says-it-would-be-fine-if-like-a-dragon-s-gro",
-      "titre": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
-      "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
-      "sources": [
-        "Eurogamer",
-        "Game Developer",
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 3,
-      "heures": 13.3,
-      "chaleur": 9,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
-          "titre": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared"
-        },
-        {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance",
-          "titre": "'It's fine if they all leave:' RGG studio head dismisses growing female fanbase in livestream appearance"
-        },
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom",
-          "titre": "Every female Like A Dragon player ditching the series would be fine as long as plenty of blokes stick around, RGG studio head says for reasons I can't fathom"
-        }
-      ]
-    },
-    {
-      "id": "gta-6-helps-boost-uk-retail-sales-index-by-0-3-in-november-o",
-      "titre": "GTA 6 helps boost UK retail sales index by 0.3% in November, ONS reports",
-      "url": "https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 33.6,
-      "chaleur": 8,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/gta-6-helps-boost-uk-retail-sales-index-by-03-in-november-ons-reports",
-          "titre": "GTA 6 helps boost UK retail sales index by 0.3% in November, ONS reports"
-        }
-      ]
-    },
-    {
-      "id": "vampire-party-is-the-latest-vampire-survivors-spin-off-that",
-      "titre": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of",
-      "url": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 1.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
-          "titre": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of"
-        }
-      ]
-    },
-    {
-      "id": "persona-4-revival-s-new-graphics-come-with-some-beefy-recomm",
-      "titre": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
-      "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 2.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
-          "titre": "Persona 4 Revival's new graphics come with some beefy recommended hardware"
-        }
-      ]
-    },
-    {
-      "id": "the-witcher-4-s-game-director-is-still-grieving-the-death-of",
-      "titre": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 2.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
-          "titre": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'"
-        }
-      ]
-    },
-    {
-      "id": "your-life-is-literally-your-money-in-coinflict-a-competitive",
-      "titre": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
-      "url": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 3.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
-          "titre": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet"
-        }
-      ]
-    },
-    {
-      "id": "this-modded-version-of-ps2-s-the-getaway-shows-how-groundbre",
-      "titre": "This Modded Version of PS2's The Getaway Shows How Groundbreaking It Was",
-      "url": "https://www.pushsquare.com/news/2026/12/this-modded-version-of-ps2s-the-getaway-shows-how-groundbreaking-it-was",
+      "id": "sony-preparing-enhanced-shopping-experience-in-2027-as-many",
+      "titre": "Sony Preparing 'Enhanced Shopping Experience' in 2027 as Many Pre-Orders Get Cancelled",
+      "url": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
       "sources": [
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 3.8,
-      "chaleur": 6,
+      "heures": 6.9,
+      "chaleur": 7,
       "liens": [
         {
           "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/this-modded-version-of-ps2s-the-getaway-shows-how-groundbreaking-it-was",
-          "titre": "This Modded Version of PS2's The Getaway Shows How Groundbreaking It Was"
+          "url": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
+          "titre": "Sony Preparing 'Enhanced Shopping Experience' in 2027 as Many Pre-Orders Get Cancelled"
+        }
+      ]
+    },
+    {
+      "id": "ken-levine-says-he-s-not-meaningfully-involved-with-the-bios",
+      "titre": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
+      "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
+      "sources": [
+        "Eurogamer",
+        "PC Gamer"
+      ],
+      "reprises": 2,
+      "heures": 7.6,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
+          "titre": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'"
+        },
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
+          "titre": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool"
+        }
+      ]
+    },
+    {
+      "id": "avatar-legends-the-fighting-game-bolsters-roster-with-new-dl",
+      "titre": "Avatar Legends: The Fighting Game Bolsters Roster With New DLC Fighter",
+      "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-bolsters-roster-with-new-dlc-fighter",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 1.0,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-bolsters-roster-with-new-dlc-fighter",
+          "titre": "Avatar Legends: The Fighting Game Bolsters Roster With New DLC Fighter"
+        }
+      ]
+    },
+    {
+      "id": "guide-best-nintendo-switch-1-2-party-games",
+      "titre": "Guide: Best Nintendo Switch 1 & 2 Party Games",
+      "url": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-party-games",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 19.9,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-party-games",
+          "titre": "Guide: Best Nintendo Switch 1 & 2 Party Games"
         }
       ]
     },
@@ -341,8 +179,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 8.0,
-      "chaleur": 6,
+      "heures": 15.1,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -359,8 +197,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 10.8,
-      "chaleur": 6,
+      "heures": 17.9,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -370,206 +208,92 @@ const VEILLE = {
       ]
     },
     {
-      "id": "guide-best-nintendo-switch-1-2-party-games",
-      "titre": "Guide: Best Nintendo Switch 1 & 2 Party Games",
-      "url": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-party-games",
+      "id": "vampire-party-is-the-latest-vampire-survivors-spin-off-that",
+      "titre": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of",
+      "url": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
       "sources": [
-        "Nintendo Life"
+        "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 12.8,
-      "chaleur": 6,
+      "heures": 9.0,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-party-games",
-          "titre": "Guide: Best Nintendo Switch 1 & 2 Party Games"
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
+          "titre": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of"
         }
       ]
     },
     {
-      "id": "vampire-survivors-dev-surprise-launches-a-party-game-where-y",
-      "titre": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
-      "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
+      "id": "persona-4-revival-s-new-graphics-come-with-some-beefy-recomm",
+      "titre": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
+      "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
       "sources": [
-        "Eurogamer",
         "PC Gamer"
       ],
-      "reprises": 2,
-      "heures": 13.8,
-      "chaleur": 6,
+      "reprises": 1,
+      "heures": 9.2,
+      "chaleur": 4,
       "liens": [
         {
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
-          "titre": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday"
-        },
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/vampire-survivors-party-game-free",
-          "titre": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time"
+          "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
+          "titre": "Persona 4 Revival's new graphics come with some beefy recommended hardware"
         }
       ]
     },
     {
-      "id": "nintendo-celebrates-switch-2-with-2026-highlights-reel",
-      "titre": "Nintendo Celebrates Switch 2 With 2026 Highlights Reel",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendo-celebrates-switch-2-with-2026-highlights-reel",
+      "id": "the-witcher-4-s-game-director-is-still-grieving-the-death-of",
+      "titre": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
       "sources": [
-        "Nintendo Life"
+        "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 33.6,
-      "chaleur": 6,
+      "heures": 9.3,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/nintendo-celebrates-switch-2-with-2026-highlights-reel",
-          "titre": "Nintendo Celebrates Switch 2 With 2026 Highlights Reel"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
+          "titre": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'"
         }
       ]
     },
     {
-      "id": "gta-6-gallivanter-baller-st-d-vehicle-location",
-      "titre": "GTA 6: Gallivanter Baller ST-D vehicle location",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-gallivanter-baller-st-d-vehicle-location/",
+      "id": "your-life-is-literally-your-money-in-coinflict-a-competitive",
+      "titre": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
+      "url": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
       "sources": [
-        "VGC"
+        "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 33.9,
-      "chaleur": 6,
+      "heures": 10.4,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/guide/gta-6-gallivanter-baller-st-d-vehicle-location/",
-          "titre": "GTA 6: Gallivanter Baller ST-D vehicle location"
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
+          "titre": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet"
         }
       ]
     },
     {
-      "id": "gta-6-all-1010-mural-locations-secret-mission-walkthrough",
-      "titre": "GTA 6: All 1010 Mural locations, secret mission walkthrough",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-all-1010-mural-locations-secret-mission-walkthrough/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 34.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/guide/gta-6-all-1010-mural-locations-secret-mission-walkthrough/",
-          "titre": "GTA 6: All 1010 Mural locations, secret mission walkthrough"
-        }
-      ]
-    },
-    {
-      "id": "gta-6-still-accounts-for-55-of-players-gaming-time-three-wee",
-      "titre": "GTA 6 still accounts for 55% of players' gaming time three weeks after launch, according to new data",
-      "url": "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 35.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data",
-          "titre": "GTA 6 still accounts for 55% of players' gaming time three weeks after launch, according to new data"
-        }
-      ]
-    },
-    {
-      "id": "playstation-s-in-no-rush-to-release-a-ps6-and-push-a-generat",
-      "titre": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
-      "url": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 30.9,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
-          "titre": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says"
-        }
-      ]
-    },
-    {
-      "id": "peak-welcomes-smoother-switch-2-gameplay-in-new-update-here",
-      "titre": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
-      "url": "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 31.1,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
-          "titre": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes"
-        }
-      ]
-    },
-    {
-      "id": "crusader-kings-developer-paradox-interactive-reportedly-intr",
-      "titre": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan backlash",
-      "url": "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 31.9,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash",
-          "titre": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan backlash"
-        }
-      ]
-    },
-    {
-      "id": "give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-r",
-      "titre": "Give yourself a game security primer with GDC's anti-cheat report",
-      "url": "https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report",
-      "sources": [
-        "Game Developer"
-      ],
-      "reprises": 1,
-      "heures": 32.8,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report",
-          "titre": "Give yourself a game security primer with GDC's anti-cheat report"
-        }
-      ]
-    },
-    {
-      "id": "sony-s-live-action-zelda-movie-to-get-first-trailer-before-x",
-      "titre": "Sony's Live Action Zelda Movie to Get First Trailer Before Xmas",
-      "url": "https://www.pushsquare.com/news/2026/12/sonys-live-action-zelda-movie-to-get-first-trailer-before-xmas",
+      "id": "this-modded-version-of-ps2-s-the-getaway-shows-how-groundbre",
+      "titre": "This Modded Version of PS2's The Getaway Shows How Groundbreaking It Was",
+      "url": "https://www.pushsquare.com/news/2026/12/this-modded-version-of-ps2s-the-getaway-shows-how-groundbreaking-it-was",
       "sources": [
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 33.8,
-      "chaleur": 5,
+      "heures": 10.9,
+      "chaleur": 4,
       "liens": [
         {
           "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/sonys-live-action-zelda-movie-to-get-first-trailer-before-xmas",
-          "titre": "Sony's Live Action Zelda Movie to Get First Trailer Before Xmas"
+          "url": "https://www.pushsquare.com/news/2026/12/this-modded-version-of-ps2s-the-getaway-shows-how-groundbreaking-it-was",
+          "titre": "This Modded Version of PS2's The Getaway Shows How Groundbreaking It Was"
         }
       ]
     },
@@ -581,7 +305,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.7,
+      "heures": 11.8,
       "chaleur": 4,
       "liens": [
         {
@@ -599,7 +323,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 4.8,
+      "heures": 11.9,
       "chaleur": 4,
       "liens": [
         {
@@ -617,8 +341,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 5.9,
-      "chaleur": 4,
+      "heures": 13.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -635,8 +359,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.1,
-      "chaleur": 4,
+      "heures": 13.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -653,8 +377,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 6.3,
-      "chaleur": 4,
+      "heures": 13.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -671,8 +395,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 6.8,
-      "chaleur": 4,
+      "heures": 13.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -689,31 +413,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.8,
-      "chaleur": 4,
+      "heures": 13.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
           "titre": "How one of the world's first internet gaming services came to own one of Japan's most famous developers"
-        }
-      ]
-    },
-    {
-      "id": "the-best-game-i-played-all-year-was-a-puzzling-horror-fever",
-      "titre": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
-      "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 6.8,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
-          "titre": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters"
         }
       ]
     },
@@ -725,13 +431,31 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.8,
-      "chaleur": 4,
+      "heures": 13.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
           "titre": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone"
+        }
+      ]
+    },
+    {
+      "id": "the-best-game-i-played-all-year-was-a-puzzling-horror-fever",
+      "titre": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
+      "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 13.9,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
+          "titre": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters"
         }
       ]
     },
@@ -743,8 +467,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 6.9,
-      "chaleur": 4,
+      "heures": 14.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -761,8 +485,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.8,
-      "chaleur": 4,
+      "heures": 14.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -779,8 +503,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 8.3,
-      "chaleur": 4,
+      "heures": 15.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -797,8 +521,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 8.8,
-      "chaleur": 4,
+      "heures": 15.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -815,8 +539,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 8.8,
-      "chaleur": 4,
+      "heures": 15.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -833,8 +557,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 10.9,
-      "chaleur": 4,
+      "heures": 18.1,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -851,7 +575,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 12.5,
+      "heures": 19.7,
       "chaleur": 3,
       "liens": [
         {
@@ -869,7 +593,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 12.7,
+      "heures": 19.9,
       "chaleur": 3,
       "liens": [
         {
@@ -887,7 +611,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 12.8,
+      "heures": 19.9,
       "chaleur": 3,
       "liens": [
         {
@@ -905,13 +629,49 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 12.8,
+      "heures": 19.9,
       "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/guides/these-9plus-ps5-and-ps-plus-games-are-coming-out-next-week-21st-27th-december",
           "titre": "Guide: These 9+ PS5 & PS Plus Games Are Coming Out Next Week (21st-27th December)"
+        }
+      ]
+    },
+    {
+      "id": "rgg-studio-boss-says-it-would-be-fine-if-like-a-dragon-s-gro",
+      "titre": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
+      "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 20.4,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
+          "titre": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared"
+        }
+      ]
+    },
+    {
+      "id": "vampire-survivors-dev-surprise-launches-a-party-game-where-y",
+      "titre": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
+      "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 20.9,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
+          "titre": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday"
         }
       ]
     },
@@ -923,7 +683,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 19.1,
+      "heures": 26.2,
       "chaleur": 3,
       "liens": [
         {
@@ -941,7 +701,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 23.7,
+      "heures": 30.9,
       "chaleur": 3,
       "liens": [
         {
@@ -959,7 +719,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 24.6,
+      "heures": 31.8,
       "chaleur": 3,
       "liens": [
         {
@@ -968,225 +728,7 @@ const VEILLE = {
           "titre": "Dean Hall has a new submarine management game out, and a new games store to launch it on"
         }
       ]
-    },
-    {
-      "id": "stranger-than-heaven-s-ps5-demo-roasted-as-rgg-studio-boss-i",
-      "titre": "Stranger Than Heaven's PS5 Demo Roasted, as RGG Studio Boss Is Put on Blast",
-      "url": "https://www.pushsquare.com/news/2026/12/stranger-than-heavens-ps5-demo-roasted-as-rgg-studio-boss-is-put-on-blast",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 30.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/stranger-than-heavens-ps5-demo-roasted-as-rgg-studio-boss-is-put-on-blast",
-          "titre": "Stranger Than Heaven's PS5 Demo Roasted, as RGG Studio Boss Is Put on Blast"
-        }
-      ]
-    },
-    {
-      "id": "sony-ceo-says-the-company-is-not-rushing-its-next-generation",
-      "titre": "Sony CEO says the company is not rushing its next-generation consoles",
-      "url": "https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation",
-      "sources": [
-        "Game Developer"
-      ],
-      "reprises": 1,
-      "heures": 30.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation",
-          "titre": "Sony CEO says the company is not rushing its next-generation consoles"
-        }
-      ]
-    },
-    {
-      "id": "rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be",
-      "titre": "Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst",
-      "url": "https://www.rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 31.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst",
-          "titre": "Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst"
-        }
-      ]
-    },
-    {
-      "id": "hooded-horse-release-new-trailer-for-long-awaited-space-rts",
-      "titre": "Hooded Horse release new trailer for long-awaited space RTS Falling Frontier, with the devs now working on a demo after a \"huge and productive\" 2026",
-      "url": "https://www.rockpapershotgun.com/hooded-horse-release-new-trailer-for-long-awaited-space-rts-falling-frontier-with-the-devs-now-working-on-a-demo-after-a-very-productive-2026",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 32.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/hooded-horse-release-new-trailer-for-long-awaited-space-rts-falling-frontier-with-the-devs-now-working-on-a-demo-after-a-very-productive-2026",
-          "titre": "Hooded Horse release new trailer for long-awaited space RTS Falling Frontier, with the devs now working on a demo after a \"huge and productive\" 2026"
-        }
-      ]
-    },
-    {
-      "id": "feature-ps-plus-members-should-consider-these-20-ps5-deals-b",
-      "titre": "Feature: PS Plus Members Should Consider These 20+ PS5 Deals Before PS Store's January Sale",
-      "url": "https://www.pushsquare.com/features/ps-plus-members-should-consider-these-20plus-ps5-deals-before-ps-stores-january-sale",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 32.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/ps-plus-members-should-consider-these-20plus-ps5-deals-before-ps-stores-january-sale",
-          "titre": "Feature: PS Plus Members Should Consider These 20+ PS5 Deals Before PS Store's January Sale"
-        }
-      ]
-    },
-    {
-      "id": "after-flying-high-this-year-the-first-four-missions-of-ace-c",
-      "titre": "After flying high this year, the first four missions of Ace Combat 8 are free to play in a new demo",
-      "url": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 32.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free",
-          "titre": "After flying high this year, the first four missions of Ace Combat 8 are free to play in a new demo"
-        }
-      ]
-    },
-    {
-      "id": "calling-all-beat-em-up-fans-toxic-crusaders-looks-like-a-fun",
-      "titre": "Calling All Beat 'Em Up Fans! Toxic Crusaders Looks Like a Fun Time on PS5",
-      "url": "https://www.pushsquare.com/news/2026/12/calling-all-beat-em-up-fans-toxic-crusaders-looks-like-a-fun-time-on-ps5",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 33.3,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/calling-all-beat-em-up-fans-toxic-crusaders-looks-like-a-fun-time-on-ps5",
-          "titre": "Calling All Beat 'Em Up Fans! Toxic Crusaders Looks Like a Fun Time on PS5"
-        }
-      ]
-    },
-    {
-      "id": "2026-drew-the-battle-lines-for-the-industry-s-next-decade-ye",
-      "titre": "2026 drew the battle lines for the industry's next decade | Year in Review",
-      "url": "https://www.gamesindustry.biz/2026-drew-the-battle-lines-for-the-industrys-next-decade-year-in-review",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 35.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/2026-drew-the-battle-lines-for-the-industrys-next-decade-year-in-review",
-          "titre": "2026 drew the battle lines for the industry's next decade | Year in Review"
-        }
-      ]
-    },
-    {
-      "id": "the-best-game-soundtracks-of-2026-chosen-by-game-composers",
-      "titre": "The best game soundtracks of 2026, chosen by game composers",
-      "url": "https://www.videogameschronicle.com/features/best-game-soundtracks-of-2026/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 35.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/features/best-game-soundtracks-of-2026/",
-          "titre": "The best game soundtracks of 2026, chosen by game composers"
-        }
-      ]
-    },
-    {
-      "id": "cd-projekt-red-has-an-entire-team-dedicated-to-witcher-4-sid",
-      "titre": "CD Projekt Red Has an Entire Team Dedicated to Witcher 4 Side Content",
-      "url": "https://www.pushsquare.com/news/2026/12/cd-projekt-red-has-an-entire-team-dedicated-to-witcher-4-side-content",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 35.3,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/cd-projekt-red-has-an-entire-team-dedicated-to-witcher-4-side-content",
-          "titre": "CD Projekt Red Has an Entire Team Dedicated to Witcher 4 Side Content"
-        }
-      ]
-    },
-    {
-      "id": "ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in",
-      "titre": "PS1 classic RPG Alundra finally hits PC as a cynical cash-in mired in accusations of generative AI use and creative theft",
-      "url": "https://www.rockpapershotgun.com/ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in-mired-in-accusations-of-generative-ai-use-and-creative-theft",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 35.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in-mired-in-accusations-of-generative-ai-use-and-creative-theft",
-          "titre": "PS1 classic RPG Alundra finally hits PC as a cynical cash-in mired in accusations of generative AI use and creative theft"
-        }
-      ]
-    },
-    {
-      "id": "fanatical-s-winter-sale-has-just-added-even-more-discounts-i",
-      "titre": "Fanatical’s Winter Sale has just added even more discounts, including nearly 40% off Star Wars Galactic Racer",
-      "url": "https://www.videogameschronicle.com/news/fanaticals-winter-sale-has-just-added-even-more-discounts-including-nearly-40-off-star-wars-galactic-racer/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 35.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/fanaticals-winter-sale-has-just-added-even-more-discounts-including-nearly-40-off-star-wars-galactic-racer/",
-          "titre": "Fanatical’s Winter Sale has just added even more discounts, including nearly 40% off Star Wars Galactic Racer"
-        }
-      ]
     }
   ],
-  "alertes": [
-    "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead"
-  ]
+  "alertes": []
 };
