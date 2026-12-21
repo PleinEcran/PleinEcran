@@ -1,35 +1,23 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "20/12/2026 à 23h23",
+  "collecte": "21/12/2026 à 05h19",
   "seuil": 14,
   "sujets": [
     {
-      "id": "the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announ",
-      "titre": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
-      "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
+      "id": "here-s-a-look-at-hyrule-warriors-age-of-calamity-box-art-for",
+      "titre": "Here's A Look At Hyrule Warriors: Age Of Calamity Box Art For Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2",
       "sources": [
-        "Eurogamer",
-        "GamesIndustry.biz",
-        "PC Gamer"
+        "Nintendo Life"
       ],
-      "reprises": 3,
-      "heures": 24.5,
-      "chaleur": 11,
+      "reprises": 1,
+      "heures": 2.4,
+      "chaleur": 8,
       "liens": [
         {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
-          "titre": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead"
-        },
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
-          "titre": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal"
-        },
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
-          "titre": "Xbox partners with Skydance for Halo movie and Warcraft TV series"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2",
+          "titre": "Here's A Look At Hyrule Warriors: Age Of Calamity Box Art For Switch 2"
         }
       ]
     },
@@ -41,8 +29,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 2.7,
-      "chaleur": 9,
+      "heures": 8.6,
+      "chaleur": 7,
       "liens": [
         {
           "source": "PC Gamer",
@@ -52,56 +40,56 @@ const VEILLE = {
       ]
     },
     {
-      "id": "witcher-4-director-says-there-is-a-promise-to-the-shot-of-ci",
-      "titre": "Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'",
-      "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
+      "id": "pragmata-producer-says-there-s-definitely-a-chance-to-go-bey",
+      "titre": "Pragmata Producer Says There's Definitely A Chance To Go Beyond One Game",
+      "url": "https://www.nintendolife.com/news/2026/12/pragmata-producer-says-theres-definitely-a-chance-to-go-beyond-one-game",
       "sources": [
-        "PC Gamer"
+        "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 1.2,
+      "heures": 3.8,
       "chaleur": 6,
       "liens": [
         {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
-          "titre": "Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/pragmata-producer-says-theres-definitely-a-chance-to-go-beyond-one-game",
+          "titre": "Pragmata Producer Says There's Definitely A Chance To Go Beyond One Game"
         }
       ]
     },
     {
-      "id": "hooded-horse-execs-say-any-success-for-a-niche-genre-helps-e",
-      "titre": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'",
-      "url": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/",
+      "id": "ps1-classics-show-up-on-steam-without-mention-of-their-origi",
+      "titre": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
+      "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
       "sources": [
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 1.9,
+      "heures": 4.2,
       "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/",
-          "titre": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'"
+          "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
+          "titre": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports"
         }
       ]
     },
     {
-      "id": "the-witcher-4-s-director-says-there-are-clues-about-the-new",
-      "titre": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
+      "id": "sony-preparing-enhanced-shopping-experience-in-2027-as-many",
+      "titre": "Sony Preparing 'Enhanced Shopping Experience' in 2027 as Many Pre-Orders Get Cancelled",
+      "url": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
       "sources": [
-        "PC Gamer"
+        "Push Square"
       ],
       "reprises": 1,
-      "heures": 3.4,
+      "heures": 28.3,
       "chaleur": 6,
       "liens": [
         {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
-          "titre": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice"
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
+          "titre": "Sony Preparing 'Enhanced Shopping Experience' in 2027 as Many Pre-Orders Get Cancelled"
         }
       ]
     },
@@ -113,8 +101,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 6.1,
-      "chaleur": 6,
+      "heures": 12.0,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Eurogamer",
@@ -131,8 +119,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 9.4,
-      "chaleur": 6,
+      "heures": 15.3,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -142,92 +130,74 @@ const VEILLE = {
       ]
     },
     {
-      "id": "sony-preparing-enhanced-shopping-experience-in-2027-as-many",
-      "titre": "Sony Preparing 'Enhanced Shopping Experience' in 2027 as Many Pre-Orders Get Cancelled",
-      "url": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 22.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
-          "titre": "Sony Preparing 'Enhanced Shopping Experience' in 2027 as Many Pre-Orders Get Cancelled"
-        }
-      ]
-    },
-    {
-      "id": "gallery-here-s-another-look-at-the-duskbloods-limited-editio",
-      "titre": "Gallery: Here's Another Look At The Duskbloods Limited Edition Switch 2",
-      "url": "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2",
+      "id": "soulcalibur-s-30th-anniversary-begins-with-official-logo-rev",
+      "titre": "Soulcalibur's 30th Anniversary Begins With Official Logo Reveal",
+      "url": "https://www.nintendolife.com/news/2026/12/soulcaliburs-30th-anniversary-begins-with-official-logo-reveal",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 15.4,
-      "chaleur": 5,
+      "heures": 4.8,
+      "chaleur": 4,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2",
-          "titre": "Gallery: Here's Another Look At The Duskbloods Limited Edition Switch 2"
+          "url": "https://www.nintendolife.com/news/2026/12/soulcaliburs-30th-anniversary-begins-with-official-logo-reveal",
+          "titre": "Soulcalibur's 30th Anniversary Begins With Official Logo Reveal"
         }
       ]
     },
     {
-      "id": "valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next",
-      "titre": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still",
-      "url": "https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 30.5,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still",
-          "titre": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still"
-        }
-      ]
-    },
-    {
-      "id": "runescape-dragonwilds-switch-2-performance-update-on-the-way",
-      "titre": "RuneScape: Dragonwilds Switch 2 Performance Update On The Way",
-      "url": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 33.4,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
-          "titre": "RuneScape: Dragonwilds Switch 2 Performance Update On The Way"
-        }
-      ]
-    },
-    {
-      "id": "nighthawks-is-a-vampire-rpg-that-understands-the-value-of-on",
-      "titre": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
-      "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
+      "id": "witcher-4-director-says-there-is-a-promise-to-the-shot-of-ci",
+      "titre": "Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'",
+      "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
       "sources": [
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.4,
+      "heures": 7.1,
       "chaleur": 4,
       "liens": [
         {
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
-          "titre": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you"
+          "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
+          "titre": "Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'"
+        }
+      ]
+    },
+    {
+      "id": "hooded-horse-execs-say-any-success-for-a-niche-genre-helps-e",
+      "titre": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'",
+      "url": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 7.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/",
+          "titre": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'"
+        }
+      ]
+    },
+    {
+      "id": "the-witcher-4-s-director-says-there-are-clues-about-the-new",
+      "titre": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 9.3,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
+          "titre": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice"
         }
       ]
     },
@@ -239,31 +209,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.4,
+      "heures": 11.3,
       "chaleur": 4,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
           "titre": "What's your top videogame track of 2026?"
-        }
-      ]
-    },
-    {
-      "id": "the-witcher-review-2007",
-      "titre": "The Witcher review (2007)",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 5.4,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
-          "titre": "The Witcher review (2007)"
         }
       ]
     },
@@ -275,13 +227,49 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.4,
+      "heures": 11.3,
       "chaleur": 4,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/gaming-industry/witch-beams-wren-brier-discusses-the-design-behind-unpackings-heartbreaking-boyfriend-level-he-wasnt-meant-to-be-this-much-of-a-jerk-but-game-design-necessitated-it/",
           "titre": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'"
+        }
+      ]
+    },
+    {
+      "id": "nighthawks-is-a-vampire-rpg-that-understands-the-value-of-on",
+      "titre": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
+      "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 11.3,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
+          "titre": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you"
+        }
+      ]
+    },
+    {
+      "id": "the-witcher-review-2007",
+      "titre": "The Witcher review (2007)",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 11.3,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
+          "titre": "The Witcher review (2007)"
         }
       ]
     },
@@ -293,8 +281,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 7.4,
-      "chaleur": 4,
+      "heures": 13.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -311,8 +299,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.4,
-      "chaleur": 4,
+      "heures": 13.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -329,8 +317,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 8.0,
-      "chaleur": 4,
+      "heures": 13.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -347,8 +335,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 8.1,
-      "chaleur": 4,
+      "heures": 14.1,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -365,8 +353,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 8.4,
-      "chaleur": 4,
+      "heures": 14.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -383,8 +371,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 9.1,
-      "chaleur": 4,
+      "heures": 15.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -401,8 +389,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 9.5,
-      "chaleur": 4,
+      "heures": 15.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -419,8 +407,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 9.9,
-      "chaleur": 4,
+      "heures": 15.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -437,8 +425,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 10.7,
-      "chaleur": 4,
+      "heures": 16.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -455,8 +443,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 10.9,
-      "chaleur": 4,
+      "heures": 16.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -473,8 +461,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 11.4,
-      "chaleur": 4,
+      "heures": 17.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -491,8 +479,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 11.4,
-      "chaleur": 4,
+      "heures": 17.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -509,7 +497,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 12.2,
+      "heures": 18.2,
       "chaleur": 3,
       "liens": [
         {
@@ -527,7 +515,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 13.4,
+      "heures": 19.3,
       "chaleur": 3,
       "liens": [
         {
@@ -545,7 +533,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 13.4,
+      "heures": 19.3,
       "chaleur": 3,
       "liens": [
         {
@@ -563,7 +551,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 14.3,
+      "heures": 20.2,
       "chaleur": 3,
       "liens": [
         {
@@ -581,7 +569,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 16.5,
+      "heures": 22.4,
       "chaleur": 3,
       "liens": [
         {
@@ -599,7 +587,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 23.1,
+      "heures": 29.0,
       "chaleur": 3,
       "liens": [
         {
@@ -617,7 +605,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 24.5,
+      "heures": 30.4,
       "chaleur": 3,
       "liens": [
         {
@@ -635,7 +623,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 25.8,
+      "heures": 31.8,
       "chaleur": 3,
       "liens": [
         {
@@ -653,7 +641,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 26.4,
+      "heures": 32.3,
       "chaleur": 3,
       "liens": [
         {
@@ -671,7 +659,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 27.4,
+      "heures": 33.3,
       "chaleur": 3,
       "liens": [
         {
@@ -689,7 +677,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 28.5,
+      "heures": 34.4,
       "chaleur": 3,
       "liens": [
         {
@@ -707,7 +695,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 28.9,
+      "heures": 34.8,
       "chaleur": 3,
       "liens": [
         {
@@ -725,7 +713,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 29.4,
+      "heures": 35.3,
       "chaleur": 3,
       "liens": [
         {
@@ -743,139 +731,13 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 29.5,
+      "heures": 35.4,
       "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities",
           "titre": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities"
-        }
-      ]
-    },
-    {
-      "id": "bioshock-remake-passes-1-million-wishlists-less-than-a-week",
-      "titre": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
-      "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 30.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
-          "titre": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal"
-        }
-      ]
-    },
-    {
-      "id": "feature-a-public-apology-to-rex-from-xenoblade-chronicles-2",
-      "titre": "Feature: A Public Apology To Rex From Xenoblade Chronicles 2",
-      "url": "https://www.nintendolife.com/features/a-public-apology-to-rex-from-xenoblade-chronicles-2",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 31.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/a-public-apology-to-rex-from-xenoblade-chronicles-2",
-          "titre": "Feature: A Public Apology To Rex From Xenoblade Chronicles 2"
-        }
-      ]
-    },
-    {
-      "id": "call-of-duty-modern-warfare-4-is-free-to-play-this-weekend-i",
-      "titre": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
-      "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 32.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
-          "titre": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode"
-        }
-      ]
-    },
-    {
-      "id": "an-outlast-movie-is-once-again-in-the-works",
-      "titre": "An Outlast movie is once again in the works",
-      "url": "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 35.3,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
-          "titre": "An Outlast movie is once again in the works"
-        }
-      ]
-    },
-    {
-      "id": "marathon-s-bold-design-and-lore-outshines-even-bungie-s-lege",
-      "titre": "Marathon's bold design and lore outshines even Bungie's legendary gunplay",
-      "url": "https://www.rockpapershotgun.com/marathons-bold-design-and-lore-outshines-even-bungies-legendary-gunplay",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 35.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/marathons-bold-design-and-lore-outshines-even-bungies-legendary-gunplay",
-          "titre": "Marathon's bold design and lore outshines even Bungie's legendary gunplay"
-        }
-      ]
-    },
-    {
-      "id": "guide-these-9-ps5-ps-plus-games-are-coming-out-next-week-21s",
-      "titre": "Guide: These 9+ PS5 & PS Plus Games Are Coming Out Next Week (21st-27th December)",
-      "url": "https://www.pushsquare.com/guides/these-9plus-ps5-and-ps-plus-games-are-coming-out-next-week-21st-27th-december",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 35.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/guides/these-9plus-ps5-and-ps-plus-games-are-coming-out-next-week-21st-27th-december",
-          "titre": "Guide: These 9+ PS5 & PS Plus Games Are Coming Out Next Week (21st-27th December)"
-        }
-      ]
-    },
-    {
-      "id": "rgg-studio-boss-says-it-would-be-fine-if-like-a-dragon-s-gro",
-      "titre": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
-      "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 35.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
-          "titre": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared"
         }
       ]
     }
