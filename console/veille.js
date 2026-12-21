@@ -1,23 +1,437 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "21/12/2026 à 05h19",
+  "collecte": "21/12/2026 à 14h56",
   "seuil": 14,
   "sujets": [
     {
-      "id": "here-s-a-look-at-hyrule-warriors-age-of-calamity-box-art-for",
-      "titre": "Here's A Look At Hyrule Warriors: Age Of Calamity Box Art For Switch 2",
-      "url": "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2",
+      "id": "judge-sides-with-sony-on-ps5-tariff-refunds-tosses-case-in-t",
+      "titre": "Judge Sides with Sony on PS5 Tariff Refunds, Tosses Case in the Trash",
+      "url": "https://www.pushsquare.com/news/2026/12/judge-sides-with-sony-on-ps5-tariff-refunds-tosses-case-in-the-trash",
+      "sources": [
+        "Eurogamer",
+        "Push Square",
+        "VGC"
+      ],
+      "reprises": 3,
+      "heures": 0.9,
+      "chaleur": 16,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/judge-sides-with-sony-on-ps5-tariff-refunds-tosses-case-in-the-trash",
+          "titre": "Judge Sides with Sony on PS5 Tariff Refunds, Tosses Case in the Trash"
+        },
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/sony-doesnt-have-to-pay-back-playstation-customers-for-tariff-refunds-from-the-us-government-judge-rules/",
+          "titre": "Sony doesn’t have to pay back PlayStation customers for tariff refunds from the US government, judge rules"
+        },
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling",
+          "titre": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour"
+        }
+      ]
+    },
+    {
+      "id": "bioshock-creator-says-that-grand-theft-auto-6-clearly-knocke",
+      "titre": "BioShock creator says that Grand Theft Auto 6 'clearly knocked it out the park' after this generation 'has struggled to feel next-gen'",
+      "url": "https://www.pcgamer.com/gaming-industry/bioshock-creator-says-that-grand-theft-auto-6-clearly-knocked-it-out-the-park-after-this-generation-has-struggled-to-feel-next-gen/",
+      "sources": [
+        "PC Gamer",
+        "VGC"
+      ],
+      "reprises": 2,
+      "heures": 0.6,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/bioshock-creator-says-that-grand-theft-auto-6-clearly-knocked-it-out-the-park-after-this-generation-has-struggled-to-feel-next-gen/",
+          "titre": "BioShock creator says that Grand Theft Auto 6 'clearly knocked it out the park' after this generation 'has struggled to feel next-gen'"
+        },
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/features/this-is-why-grand-theft-auto-6-is-vgcs-game-of-the-year-2026/",
+          "titre": "This is why Grand Theft Auto 6 is VGC’s Game of the Year 2026"
+        }
+      ]
+    },
+    {
+      "id": "gears-of-war-creator-cliff-bleszinski-says-vast-majority-of",
+      "titre": "Gears of War creator Cliff Bleszinski says \"vast majority\" of devs are using AI, though \"nobody's willing to admit they're doing it\"",
+      "url": "https://www.gamesindustry.biz/gears-of-war-creator-cliff-bleszinski-says-vast-majority-of-devs-are-using-ai-though-nobodys-willing-to-admit-theyre-doing-it",
+      "sources": [
+        "GamesIndustry.biz",
+        "VGC"
+      ],
+      "reprises": 2,
+      "heures": 1.1,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/gears-of-war-creator-cliff-bleszinski-says-vast-majority-of-devs-are-using-ai-though-nobodys-willing-to-admit-theyre-doing-it",
+          "titre": "Gears of War creator Cliff Bleszinski says \"vast majority\" of devs are using AI, though \"nobody's willing to admit they're doing it\""
+        },
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/cliff-bleszinski-says-the-vast-majority-of-devs-he-knows-use-ai-but-its-a-scarlet-letter-so-nobody-admits-it/",
+          "titre": "Cliff Bleszinski says the vast majority of devs he knows use AI but it’s ‘a scarlet letter’ so nobody admits it"
+        }
+      ]
+    },
+    {
+      "id": "lance-henriksen-the-actor-famed-for-bishop-in-aliens-and-who",
+      "titre": "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died",
+      "url": "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien",
+      "sources": [
+        "Eurogamer",
+        "PC Gamer"
+      ],
+      "reprises": 2,
+      "heures": 1.9,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien",
+          "titre": "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died"
+        },
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/movies-tv/lance-henriksen-actor-in-aliens-the-terminator-and-mass-effect-has-died/",
+          "titre": "Lance Henriksen, actor in Aliens, The Terminator and Mass Effect, has died"
+        }
+      ]
+    },
+    {
+      "id": "new-007-first-light-game-won-t-be-linked-to-the-new-robert-p",
+      "titre": "New 007 First Light game won't be linked to the new Robert Pattinson Bond films, IOI says",
+      "url": "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies",
+      "sources": [
+        "Eurogamer",
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 2,
+      "heures": 2.9,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies",
+          "titre": "New 007 First Light game won't be linked to the new Robert Pattinson Bond films, IOI says"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-hitman-influences-helped-but-007-first-light-was-a-spy-story-all-of-bonds-own",
+          "titre": "The Hitman influences helped, but 007 First Light was a spy story all of Bond's own"
+        }
+      ]
+    },
+    {
+      "id": "two-of-playstation-s-most-pre-ordered-2027-games-come-from-x",
+      "titre": "Two of PlayStation's most pre-ordered 2027 games come from Xbox",
+      "url": "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 3.2,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox",
+          "titre": "Two of PlayStation's most pre-ordered 2027 games come from Xbox"
+        }
+      ]
+    },
+    {
+      "id": "one-of-2025-s-best-games-could-be-coming-to-switch-2",
+      "titre": "One Of 2025's Best Games Could Be Coming To Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/12/one-of-2025s-best-games-could-be-coming-to-switch-2",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 2.4,
+      "heures": 0.2,
       "chaleur": 8,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2",
-          "titre": "Here's A Look At Hyrule Warriors: Age Of Calamity Box Art For Switch 2"
+          "url": "https://www.nintendolife.com/news/2026/12/one-of-2025s-best-games-could-be-coming-to-switch-2",
+          "titre": "One Of 2025's Best Games Could Be Coming To Switch 2"
+        }
+      ]
+    },
+    {
+      "id": "fanatical-s-winter-sale-continues-this-week-with-discounts-o",
+      "titre": "Fanatical’s Winter Sale continues this week, with discounts of up to 63% off PlayStation games on PC",
+      "url": "https://www.videogameschronicle.com/news/fanaticals-winter-sale-continues-this-week-with-discounts-of-up-to-63-off-playstation-games-on-pc/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 1.4,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/fanaticals-winter-sale-continues-this-week-with-discounts-of-up-to-63-off-playstation-games-on-pc/",
+          "titre": "Fanatical’s Winter Sale continues this week, with discounts of up to 63% off PlayStation games on PC"
+        }
+      ]
+    },
+    {
+      "id": "uk-charts-nintendo-s-dominating-with-6-games-in-the-top-10",
+      "titre": "UK Charts: Nintendo's Dominating With 6 Games In The Top 10",
+      "url": "https://www.nintendolife.com/news/2026/12/uk-charts-nintendos-dominating-with-6-games-in-the-top-10",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 1.4,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/uk-charts-nintendos-dominating-with-6-games-in-the-top-10",
+          "titre": "UK Charts: Nintendo's Dominating With 6 Games In The Top 10"
+        }
+      ]
+    },
+    {
+      "id": "what-have-you-bought-in-the-steam-winter-sale-and-why",
+      "titre": "What have you bought in the Steam Winter Sale? (And why?)",
+      "url": "https://www.rockpapershotgun.com/what-have-you-bought-in-the-steam-winter-sale-and-why",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 1.9,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/what-have-you-bought-in-the-steam-winter-sale-and-why",
+          "titre": "What have you bought in the Steam Winter Sale? (And why?)"
+        }
+      ]
+    },
+    {
+      "id": "the-legend-of-zelda-movie-gets-a-nintendo-direct-this-week-2",
+      "titre": "The Legend Of Zelda Movie Gets A Nintendo Direct This Week, 22nd December",
+      "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-this-week-22nd-december",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 9.9,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-this-week-22nd-december",
+          "titre": "The Legend Of Zelda Movie Gets A Nintendo Direct This Week, 22nd December"
+        }
+      ]
+    },
+    {
+      "id": "indie-dev-will-be-thinking-very-hard-about-my-future-after-a",
+      "titre": "Indie dev 'will be thinking very hard about my future' after an AI slop clone of their racing game rattled them",
+      "url": "https://www.pcgamer.com/gaming-industry/game-development/indie-dev-will-be-thinking-very-hard-about-my-future-after-an-ai-slop-clone-of-their-racing-game-rattled-them/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 0.6,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/game-development/indie-dev-will-be-thinking-very-hard-about-my-future-after-an-ai-slop-clone-of-their-racing-game-rattled-them/",
+          "titre": "Indie dev 'will be thinking very hard about my future' after an AI slop clone of their racing game rattled them"
+        }
+      ]
+    },
+    {
+      "id": "christmas-is-days-away-but-it-s-time-to-play-skeal-right-now",
+      "titre": "Christmas is days away, but it's time to play Skeal right now",
+      "url": "https://www.rockpapershotgun.com/christmas-is-days-away-but-its-time-to-play-skeal-right-now",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 0.7,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/christmas-is-days-away-but-its-time-to-play-skeal-right-now",
+          "titre": "Christmas is days away, but it's time to play Skeal right now"
+        }
+      ]
+    },
+    {
+      "id": "capcom-wants-more-onimusha-and-if-it-does-do-a-sequel-to-way",
+      "titre": "Capcom wants more Onimusha, and if it does do a sequel to Way of the Sword, hopes it won't take another six years to make",
+      "url": "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 0.9,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk",
+          "titre": "Capcom wants more Onimusha, and if it does do a sequel to Way of the Sword, hopes it won't take another six years to make"
+        }
+      ]
+    },
+    {
+      "id": "we-ll-continue-to-make-games-that-resonate-with-grown-men-y",
+      "titre": "'We'll Continue to Make Games That Resonate with Grown Men': Yakuza Boss Apologises for Controversial Comments",
+      "url": "https://www.pushsquare.com/news/2026/12/well-continue-to-make-games-that-resonate-with-grown-men-yakuza-boss-apologises-for-controversial-comments",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 1.4,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/well-continue-to-make-games-that-resonate-with-grown-men-yakuza-boss-apologises-for-controversial-comments",
+          "titre": "'We'll Continue to Make Games That Resonate with Grown Men': Yakuza Boss Apologises for Controversial Comments"
+        }
+      ]
+    },
+    {
+      "id": "feature-50-ps5-games-to-buy-in-ps-store-s-massive-january-sa",
+      "titre": "Feature: 50+ PS5 Games to Buy in PS Store's Massive January Sale",
+      "url": "https://www.pushsquare.com/features/50plus-ps5-games-to-buy-in-ps-stores-massive-january-sale",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 1.9,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/50plus-ps5-games-to-buy-in-ps-stores-massive-january-sale",
+          "titre": "Feature: 50+ PS5 Games to Buy in PS Store's Massive January Sale"
+        }
+      ]
+    },
+    {
+      "id": "games-industry-legal-trends-to-watch-in-2027-from-unauthoris",
+      "titre": "Games industry legal trends to watch in 2027: from unauthorised AI ports to pressure on virtual currencies | Year in Review",
+      "url": "https://www.gamesindustry.biz/games-industry-legal-trends-to-watch-in-2027-from-unauthorised-ai-ports-to-pressure-on-virtual-currencies-year-in-review",
+      "sources": [
+        "GamesIndustry.biz"
+      ],
+      "reprises": 1,
+      "heures": 2.5,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/games-industry-legal-trends-to-watch-in-2027-from-unauthorised-ai-ports-to-pressure-on-virtual-currencies-year-in-review",
+          "titre": "Games industry legal trends to watch in 2027: from unauthorised AI ports to pressure on virtual currencies | Year in Review"
+        }
+      ]
+    },
+    {
+      "id": "new-3d-printer-remote-controlled-to-produce-christmas-tat-sa",
+      "titre": "New 3D printer remote controlled to produce Christmas tat, Santa’s elves sought for questioning",
+      "url": "https://www.pcgamer.com/software/security/new-3d-printer-remote-controlled-to-produce-christmas-tat-santas-elves-sought-for-questioning/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 2.5,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/security/new-3d-printer-remote-controlled-to-produce-christmas-tat-santas-elves-sought-for-questioning/",
+          "titre": "New 3D printer remote controlled to produce Christmas tat, Santa’s elves sought for questioning"
+        }
+      ]
+    },
+    {
+      "id": "zero-parades-is-this-year-s-best-videogame-bazaar",
+      "titre": "Zero Parades is this year's best videogame bazaar",
+      "url": "https://www.rockpapershotgun.com/zero-parades-is-this-years-best-videogame-bazaar",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 2.9,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/zero-parades-is-this-years-best-videogame-bazaar",
+          "titre": "Zero Parades is this year's best videogame bazaar"
+        }
+      ]
+    },
+    {
+      "id": "guide-these-9-ps5-ps-plus-games-are-coming-out-this-week-21s",
+      "titre": "Guide: These 9+ PS5 & PS Plus Games Are Coming Out This Week (21st-27th December)",
+      "url": "https://www.pushsquare.com/guides/these-9plus-ps5-and-ps-plus-games-are-coming-out-this-week-21st-27th-december",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 2.9,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/guides/these-9plus-ps5-and-ps-plus-games-are-coming-out-this-week-21st-27th-december",
+          "titre": "Guide: These 9+ PS5 & PS Plus Games Are Coming Out This Week (21st-27th December)"
+        }
+      ]
+    },
+    {
+      "id": "til-my-christmas-tree-may-have-been-vulnerable-to-cyberattac",
+      "titre": "TIL: My Christmas tree may have been vulnerable to cyberattack, as security flaw affecting 37 million Govee smart devices exposed",
+      "url": "https://www.pcgamer.com/hardware/lighting/til-my-christmas-tree-may-have-been-vulnerable-to-cyberattack-as-security-flaw-affecting-37-million-govee-smart-devices-exposed/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 3.4,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/lighting/til-my-christmas-tree-may-have-been-vulnerable-to-cyberattack-as-security-flaw-affecting-37-million-govee-smart-devices-exposed/",
+          "titre": "TIL: My Christmas tree may have been vulnerable to cyberattack, as security flaw affecting 37 million Govee smart devices exposed"
+        }
+      ]
+    },
+    {
+      "id": "we-re-a-small-team-with-no-server-costs-we-don-t-need-to-se",
+      "titre": "\"We're a small team with no server costs, we don't need to sell millions\" – Splitgate dev 1047 Games abandons live-service titles to focus on budget-priced indies",
+      "url": "https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies",
+      "sources": [
+        "GamesIndustry.biz"
+      ],
+      "reprises": 1,
+      "heures": 3.6,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies",
+          "titre": "\"We're a small team with no server costs, we don't need to sell millions\" – Splitgate dev 1047 Games abandons live-service titles to focus on budget-priced indies"
         }
       ]
     },
@@ -29,8 +443,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 8.6,
-      "chaleur": 7,
+      "heures": 18.2,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
@@ -40,20 +454,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "pragmata-producer-says-there-s-definitely-a-chance-to-go-bey",
-      "titre": "Pragmata Producer Says There's Definitely A Chance To Go Beyond One Game",
-      "url": "https://www.nintendolife.com/news/2026/12/pragmata-producer-says-theres-definitely-a-chance-to-go-beyond-one-game",
+      "id": "here-s-a-look-at-hyrule-warriors-age-of-calamity-box-art-for",
+      "titre": "Here's A Look At Hyrule Warriors: Age Of Calamity Box Art For Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 3.8,
-      "chaleur": 6,
+      "heures": 12.0,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/pragmata-producer-says-theres-definitely-a-chance-to-go-beyond-one-game",
-          "titre": "Pragmata Producer Says There's Definitely A Chance To Go Beyond One Game"
+          "url": "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2",
+          "titre": "Here's A Look At Hyrule Warriors: Age Of Calamity Box Art For Switch 2"
         }
       ]
     },
@@ -65,31 +479,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.2,
-      "chaleur": 6,
+      "heures": 13.8,
+      "chaleur": 5,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
           "titre": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports"
-        }
-      ]
-    },
-    {
-      "id": "sony-preparing-enhanced-shopping-experience-in-2027-as-many",
-      "titre": "Sony Preparing 'Enhanced Shopping Experience' in 2027 as Many Pre-Orders Get Cancelled",
-      "url": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 28.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
-          "titre": "Sony Preparing 'Enhanced Shopping Experience' in 2027 as Many Pre-Orders Get Cancelled"
         }
       ]
     },
@@ -101,7 +497,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 12.0,
+      "heures": 21.6,
       "chaleur": 5,
       "liens": [
         {
@@ -119,7 +515,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 15.3,
+      "heures": 24.9,
       "chaleur": 5,
       "liens": [
         {
@@ -130,20 +526,146 @@ const VEILLE = {
       ]
     },
     {
-      "id": "soulcalibur-s-30th-anniversary-begins-with-official-logo-rev",
-      "titre": "Soulcalibur's 30th Anniversary Begins With Official Logo Reveal",
-      "url": "https://www.nintendolife.com/news/2026/12/soulcaliburs-30th-anniversary-begins-with-official-logo-reveal",
+      "id": "strategy-game-terror-endless-night-asks-the-age-old-maritime",
+      "titre": "Strategy game Terror: Endless Night asks the age-old maritime question: when is it okay to start eating your crew?",
+      "url": "https://www.rockpapershotgun.com/strategy-game-terror-endless-night-asks-the-age-old-maritime-question-when-is-it-okay-to-start-eating-your-crew",
       "sources": [
-        "Nintendo Life"
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 4.4,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/strategy-game-terror-endless-night-asks-the-age-old-maritime-question-when-is-it-okay-to-start-eating-your-crew",
+          "titre": "Strategy game Terror: Endless Night asks the age-old maritime question: when is it okay to start eating your crew?"
+        }
+      ]
+    },
+    {
+      "id": "the-legend-will-never-die-soul-calibur-30th-anniversary-mes",
+      "titre": "\"The Legend Will Never Die\" - Soul Calibur 30th anniversary message sends fans in a spin as hopes erupt for a series revival",
+      "url": "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 4.6,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game",
+          "titre": "\"The Legend Will Never Die\" - Soul Calibur 30th anniversary message sends fans in a spin as hopes erupt for a series revival"
+        }
+      ]
+    },
+    {
+      "id": "ready-or-not-dev-void-interactive-is-the-latest-indie-to-lau",
+      "titre": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story",
+      "url": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
+      "sources": [
+        "GamesIndustry.biz"
       ],
       "reprises": 1,
       "heures": 4.8,
       "chaleur": 4,
       "liens": [
         {
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
+          "titre": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story"
+        }
+      ]
+    },
+    {
+      "id": "teamwork-and-joyful-determination-conquered-a-seemingly-impo",
+      "titre": "Teamwork and joyful determination conquered a seemingly impossible challenge in Big Walk, and it's the most fun I've had all year",
+      "url": "https://www.eurogamer.net/big-walk-best-of-2026",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 4.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/big-walk-best-of-2026",
+          "titre": "Teamwork and joyful determination conquered a seemingly impossible challenge in Big Walk, and it's the most fun I've had all year"
+        }
+      ]
+    },
+    {
+      "id": "turns-out-starcraft-with-words-is-so-good-i-ve-played-it-for",
+      "titre": "Turns out 'StarCraft with words' is so good I've played it for 109 hours in one month",
+      "url": "https://www.pcgamer.com/games/towers-of-babble-impressions-2026/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 4.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/towers-of-babble-impressions-2026/",
+          "titre": "Turns out 'StarCraft with words' is so good I've played it for 109 hours in one month"
+        }
+      ]
+    },
+    {
+      "id": "capcom-discounts-monster-hunter-stories-3-to-celebrate-spin",
+      "titre": "Capcom Discounts Monster Hunter Stories 3 To Celebrate Spin-Off Series Surpassing Five Million Sales",
+      "url": "https://www.nintendolife.com/news/2026/12/capcom-discounts-monster-hunter-stories-3-to-celebrate-spin-off-series-surpassing-five-million-sales",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 9.2,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/capcom-discounts-monster-hunter-stories-3-to-celebrate-spin-off-series-surpassing-five-million-sales",
+          "titre": "Capcom Discounts Monster Hunter Stories 3 To Celebrate Spin-Off Series Surpassing Five Million Sales"
+        }
+      ]
+    },
+    {
+      "id": "pragmata-producer-says-there-s-definitely-a-chance-to-go-bey",
+      "titre": "Pragmata Producer Says There's Definitely A Chance To Go Beyond One Game",
+      "url": "https://www.nintendolife.com/news/2026/12/pragmata-producer-says-theres-definitely-a-chance-to-go-beyond-one-game",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 13.4,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/pragmata-producer-says-theres-definitely-a-chance-to-go-beyond-one-game",
+          "titre": "Pragmata Producer Says There's Definitely A Chance To Go Beyond One Game"
+        }
+      ]
+    },
+    {
+      "id": "soulcalibur-s-30th-anniversary-begins-with-official-logo-rev",
+      "titre": "SoulCalibur's 30th Anniversary Begins With Official Logo Reveal",
+      "url": "https://www.nintendolife.com/news/2026/12/soulcaliburs-30th-anniversary-begins-with-official-logo-reveal",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 14.4,
+      "chaleur": 3,
+      "liens": [
+        {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/soulcaliburs-30th-anniversary-begins-with-official-logo-reveal",
-          "titre": "Soulcalibur's 30th Anniversary Begins With Official Logo Reveal"
+          "titre": "SoulCalibur's 30th Anniversary Begins With Official Logo Reveal"
         }
       ]
     },
@@ -155,8 +677,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.1,
-      "chaleur": 4,
+      "heures": 16.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -173,8 +695,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.9,
-      "chaleur": 4,
+      "heures": 17.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -191,67 +713,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 9.3,
-      "chaleur": 4,
+      "heures": 18.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
           "titre": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice"
-        }
-      ]
-    },
-    {
-      "id": "what-s-your-top-videogame-track-of-2026",
-      "titre": "What's your top videogame track of 2026?",
-      "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 11.3,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
-          "titre": "What's your top videogame track of 2026?"
-        }
-      ]
-    },
-    {
-      "id": "witch-beam-s-wren-brier-discusses-the-design-behind-unpackin",
-      "titre": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'",
-      "url": "https://www.pcgamer.com/gaming-industry/witch-beams-wren-brier-discusses-the-design-behind-unpackings-heartbreaking-boyfriend-level-he-wasnt-meant-to-be-this-much-of-a-jerk-but-game-design-necessitated-it/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 11.3,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/witch-beams-wren-brier-discusses-the-design-behind-unpackings-heartbreaking-boyfriend-level-he-wasnt-meant-to-be-this-much-of-a-jerk-but-game-design-necessitated-it/",
-          "titre": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'"
-        }
-      ]
-    },
-    {
-      "id": "nighthawks-is-a-vampire-rpg-that-understands-the-value-of-on",
-      "titre": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
-      "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 11.3,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
-          "titre": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you"
         }
       ]
     },
@@ -263,13 +731,67 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 11.3,
-      "chaleur": 4,
+      "heures": 20.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
           "titre": "The Witcher review (2007)"
+        }
+      ]
+    },
+    {
+      "id": "witch-beam-s-wren-brier-discusses-the-design-behind-unpackin",
+      "titre": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'",
+      "url": "https://www.pcgamer.com/gaming-industry/witch-beams-wren-brier-discusses-the-design-behind-unpackings-heartbreaking-boyfriend-level-he-wasnt-meant-to-be-this-much-of-a-jerk-but-game-design-necessitated-it/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 20.9,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/witch-beams-wren-brier-discusses-the-design-behind-unpackings-heartbreaking-boyfriend-level-he-wasnt-meant-to-be-this-much-of-a-jerk-but-game-design-necessitated-it/",
+          "titre": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'"
+        }
+      ]
+    },
+    {
+      "id": "what-s-your-top-videogame-track-of-2026",
+      "titre": "What's your top videogame track of 2026?",
+      "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 20.9,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
+          "titre": "What's your top videogame track of 2026?"
+        }
+      ]
+    },
+    {
+      "id": "nighthawks-is-a-vampire-rpg-that-understands-the-value-of-on",
+      "titre": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
+      "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 20.9,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
+          "titre": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you"
         }
       ]
     },
@@ -281,31 +803,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 13.3,
+      "heures": 22.9,
       "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/features/opinion-2026-convinced-me-real-time-day-and-night-cycles-can-do-one",
           "titre": "Opinion: 2026 Convinced Me, Real-Time Day & Night Cycles Can Do One"
-        }
-      ]
-    },
-    {
-      "id": "silksong-s-sea-of-sorrow-isn-t-just-the-best-dlc-team-cherry",
-      "titre": "Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest",
-      "url": "https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 13.3,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/",
-          "titre": "Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest"
         }
       ]
     },
@@ -317,7 +821,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 13.9,
+      "heures": 23.6,
       "chaleur": 3,
       "liens": [
         {
@@ -335,49 +839,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 14.1,
+      "heures": 23.7,
       "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/ps5-gets-cosy-with-new-animated-wallpaper-complete-with-asmr-sounds",
           "titre": "PS5 Gets Cosy with New Animated Wallpaper, Complete with ASMR Sounds"
-        }
-      ]
-    },
-    {
-      "id": "dang-league-of-legends-players-sure-do-love-aram-mayhem",
-      "titre": "Dang, League of Legends players sure do love ARAM Mayhem",
-      "url": "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 14.3,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/",
-          "titre": "Dang, League of Legends players sure do love ARAM Mayhem"
-        }
-      ]
-    },
-    {
-      "id": "the-creators-of-command-conquer-renegade-x-just-released-a-f",
-      "titre": "The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious",
-      "url": "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 15.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/",
-          "titre": "The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious"
         }
       ]
     },
@@ -389,7 +857,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 15.4,
+      "heures": 25.0,
       "chaleur": 3,
       "liens": [
         {
@@ -407,31 +875,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 15.8,
+      "heures": 25.4,
       "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed",
           "titre": "Free PS5 Open World Ananta's Microtransactions Revealed"
-        }
-      ]
-    },
-    {
-      "id": "megabonk-s-secretive-creator-revealed-to-be-youtuber-danidev",
-      "titre": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is",
-      "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 16.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
-          "titre": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is"
         }
       ]
     },
@@ -443,31 +893,13 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 16.8,
+      "heures": 26.4,
       "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
           "titre": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months"
-        }
-      ]
-    },
-    {
-      "id": "the-hitman-influences-helped-but-007-first-light-was-a-spy-s",
-      "titre": "The Hitman influences helped, but 007 First Light was a spy story all of Bond's own",
-      "url": "https://www.rockpapershotgun.com/the-hitman-influences-helped-but-007-first-light-was-a-spy-story-all-of-bonds-own",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 17.3,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-hitman-influences-helped-but-007-first-light-was-a-spy-story-all-of-bonds-own",
-          "titre": "The Hitman influences helped, but 007 First Light was a spy story all of Bond's own"
         }
       ]
     },
@@ -479,31 +911,13 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 17.4,
+      "heures": 27.0,
       "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
           "titre": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\""
-        }
-      ]
-    },
-    {
-      "id": "arrowhead-games-is-finally-addressing-helldivers-2-s-most-an",
-      "titre": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
-      "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 18.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
-          "titre": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'"
         }
       ]
     },
@@ -515,7 +929,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 19.3,
+      "heures": 28.9,
       "chaleur": 3,
       "liens": [
         {
@@ -533,7 +947,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 19.3,
+      "heures": 28.9,
       "chaleur": 3,
       "liens": [
         {
@@ -551,7 +965,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 20.2,
+      "heures": 29.9,
       "chaleur": 3,
       "liens": [
         {
@@ -569,7 +983,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 22.4,
+      "heures": 32.0,
       "chaleur": 3,
       "liens": [
         {
@@ -578,169 +992,9 @@ const VEILLE = {
           "titre": "Avatar Legends: The Fighting Game Bolsters Roster With New DLC Fighter"
         }
       ]
-    },
-    {
-      "id": "ken-levine-says-he-s-not-meaningfully-involved-with-the-bios",
-      "titre": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
-      "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 29.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
-          "titre": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'"
-        }
-      ]
-    },
-    {
-      "id": "vampire-party-is-the-latest-vampire-survivors-spin-off-that",
-      "titre": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of",
-      "url": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 30.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
-          "titre": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of"
-        }
-      ]
-    },
-    {
-      "id": "your-life-is-literally-your-money-in-coinflict-a-competitive",
-      "titre": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
-      "url": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 31.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
-          "titre": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet"
-        }
-      ]
-    },
-    {
-      "id": "this-modded-version-of-ps2-s-the-getaway-shows-how-groundbre",
-      "titre": "This Modded Version of PS2's The Getaway Shows How Groundbreaking It Was",
-      "url": "https://www.pushsquare.com/news/2026/12/this-modded-version-of-ps2s-the-getaway-shows-how-groundbreaking-it-was",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 32.3,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/this-modded-version-of-ps2s-the-getaway-shows-how-groundbreaking-it-was",
-          "titre": "This Modded Version of PS2's The Getaway Shows How Groundbreaking It Was"
-        }
-      ]
-    },
-    {
-      "id": "feature-going-platinum-god-of-war-ragnarok-a-tremendous-sequ",
-      "titre": "Feature: Going Platinum: God of War Ragnarok, a Tremendous Sequel and a Pleasure to Plat",
-      "url": "https://www.pushsquare.com/features/going-platinum-god-of-war-ragnarok-a-tremendous-sequel-and-a-pleasure-to-plat",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 33.3,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/going-platinum-god-of-war-ragnarok-a-tremendous-sequel-and-a-pleasure-to-plat",
-          "titre": "Feature: Going Platinum: God of War Ragnarok, a Tremendous Sequel and a Pleasure to Plat"
-        }
-      ]
-    },
-    {
-      "id": "moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidv",
-      "titre": "Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years",
-      "url": "https://www.rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 34.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years",
-          "titre": "Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years"
-        }
-      ]
-    },
-    {
-      "id": "this-is-an-inside-job-ps5-s-social-engineering-scandal-gets",
-      "titre": "'This Is an Inside Job': PS5's Social Engineering Scandal Gets Bleaker by the Day",
-      "url": "https://www.pushsquare.com/news/2026/12/this-is-an-inside-job-ps5s-social-engineering-scandal-gets-bleaker-by-the-day",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 34.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/this-is-an-inside-job-ps5s-social-engineering-scandal-gets-bleaker-by-the-day",
-          "titre": "'This Is an Inside Job': PS5's Social Engineering Scandal Gets Bleaker by the Day"
-        }
-      ]
-    },
-    {
-      "id": "ps5-s-most-pre-ordered-2027-games-puts-god-of-war-laufey-on",
-      "titre": "PS5's Most Pre-Ordered 2027 Games Puts God of War Laufey on Top",
-      "url": "https://www.pushsquare.com/news/2026/12/ps5s-most-pre-ordered-2027-games-puts-god-of-war-laufey-on-top",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 35.3,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/ps5s-most-pre-ordered-2027-games-puts-god-of-war-laufey-on-top",
-          "titre": "PS5's Most Pre-Ordered 2027 Games Puts God of War Laufey on Top"
-        }
-      ]
-    },
-    {
-      "id": "raft-s-first-expansion-the-deep-looks-like-a-thalassophobic",
-      "titre": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities",
-      "url": "https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 35.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities",
-          "titre": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities"
-        }
-      ]
     }
   ],
-  "alertes": []
+  "alertes": [
+    "Judge Sides with Sony on PS5 Tariff Refunds, Tosses Case in the Trash"
+  ]
 };
