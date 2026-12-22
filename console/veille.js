@@ -1,68 +1,56 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "22/12/2026 à 06h33",
+  "collecte": "22/12/2026 à 15h47",
   "seuil": 14,
   "sujets": [
     {
-      "id": "sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-pri",
-      "titre": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases",
-      "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/",
+      "id": "talking-point-what-did-you-think-of-the-first-zelda-movie-tr",
+      "titre": "Talking Point: What Did You Think Of The First Zelda Movie Trailer?",
+      "url": "https://www.nintendolife.com/features/talking-point-what-did-you-think-of-the-first-zelda-movie-trailer",
       "sources": [
-        "Eurogamer",
-        "PC Gamer",
+        "Nintendo Life",
+        "Push Square",
         "VGC"
       ],
       "reprises": 3,
-      "heures": 9.9,
-      "chaleur": 14,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/",
-          "titre": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases"
-        },
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/sony-doesnt-have-to-pay-back-playstation-customers-for-tariff-refunds-from-the-us-government-judge-rules/",
-          "titre": "Sony doesn’t have to pay back PlayStation customers for tariff refunds from the US government, judge rules"
-        },
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling",
-          "titre": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour"
-        }
-      ]
-    },
-    {
-      "id": "gta-6-delivers-biggest-video-game-launch-in-us-history-zelda",
-      "titre": "GTA 6 Delivers \"Biggest Video Game Launch In US History\", Zelda Debuts In Second And DK Bananza Returns",
-      "url": "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 3.1,
-      "chaleur": 9,
+      "heures": 0.5,
+      "chaleur": 15,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
-          "titre": "GTA 6 Delivers \"Biggest Video Game Launch In US History\", Zelda Debuts In Second And DK Bananza Returns"
+          "url": "https://www.nintendolife.com/features/talking-point-what-did-you-think-of-the-first-zelda-movie-trailer",
+          "titre": "Talking Point: What Did You Think Of The First Zelda Movie Trailer?"
+        },
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/sonys-zelda-movie-revealed-in-first-full-trailer-cast-photos-released",
+          "titre": "Sony's Zelda Movie Revealed in First Full Trailer, Cast Photos Released"
+        },
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/",
+          "titre": "Nintendo reveals the first trailer from The Legend of Zelda movie"
         }
       ]
     },
     {
-      "id": "following-destiny-2-s-final-update-the-mmo-fps-mobile-spin-o",
-      "titre": "Following Destiny 2's final update, the MMO FPS' mobile spin-off is shutting down next year",
-      "url": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
+      "id": "3-new-ps-plus-extra-games-available-now-in-final-update-of-2",
+      "titre": "3 New PS Plus Extra Games Available Now in Final Update of 2026",
+      "url": "https://www.pushsquare.com/news/2026/12/3-new-ps-plus-extra-games-available-now-in-final-update-of-2026",
       "sources": [
         "Eurogamer",
-        "PC Gamer"
+        "PC Gamer",
+        "Push Square"
       ],
-      "reprises": 2,
-      "heures": 11.6,
-      "chaleur": 7,
+      "reprises": 3,
+      "heures": 5.3,
+      "chaleur": 10,
       "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/3-new-ps-plus-extra-games-available-now-in-final-update-of-2026",
+          "titre": "3 New PS Plus Extra Games Available Now in Final Update of 2026"
+        },
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
@@ -76,104 +64,470 @@ const VEILLE = {
       ]
     },
     {
-      "id": "avatar-legends-the-fighting-game-gets-switch-2-crossplay-new",
-      "titre": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay, New DLC Character And Much More In Patch 5.0",
-      "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-new-dlc-character-and-much-more-in-patch-5-0",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 5.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-new-dlc-character-and-much-more-in-patch-5-0",
-          "titre": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay, New DLC Character And Much More In Patch 5.0"
-        }
-      ]
-    },
-    {
-      "id": "logitech-g-pro-x3-superstrike-review",
-      "titre": "Logitech G Pro X3 Superstrike review",
-      "url": "https://www.pcgamer.com/hardware/gaming-mice/logitech-g-pro-x3-superstrike-review/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 13.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/gaming-mice/logitech-g-pro-x3-superstrike-review/",
-          "titre": "Logitech G Pro X3 Superstrike review"
-        }
-      ]
-    },
-    {
-      "id": "it-s-a-christmas-miracle-the-last-amd-gpu-price-hike-of-the",
-      "titre": "It's a Christmas miracle! The last AMD GPU price hike of the year has been cancelled... to save more misery until 2027",
-      "url": "https://www.pcgamer.com/hardware/graphics-cards/its-a-christmas-miracle-the-last-amd-gpu-price-hike-of-the-year-has-been-cancelled-to-save-more-misery-until-2027/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 15.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/graphics-cards/its-a-christmas-miracle-the-last-amd-gpu-price-hike-of-the-year-has-been-cancelled-to-save-more-misery-until-2027/",
-          "titre": "It's a Christmas miracle! The last AMD GPU price hike of the year has been cancelled... to save more misery until 2027"
-        }
-      ]
-    },
-    {
-      "id": "io-interactive-confirms-that-its-first-light-sequel-won-t-be",
-      "titre": "IO Interactive confirms that its First Light sequel won't be related to Robert Pattinson's James Bond films: 'They're two completely different things'",
-      "url": "https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/",
-      "sources": [
-        "Eurogamer",
-        "PC Gamer"
-      ],
-      "reprises": 2,
-      "heures": 15.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/",
-          "titre": "IO Interactive confirms that its First Light sequel won't be related to Robert Pattinson's James Bond films: 'They're two completely different things'"
-        },
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies",
-          "titre": "New 007 First Light game won't be linked to the new Robert Pattinson Bond films, IOI says"
-        }
-      ]
-    },
-    {
-      "id": "bioshock-creator-says-that-grand-theft-auto-6-clearly-knocke",
-      "titre": "BioShock creator says that Grand Theft Auto 6 'clearly knocked it out the park' after this generation 'has struggled to feel next-gen'",
-      "url": "https://www.pcgamer.com/gaming-industry/bioshock-creator-says-that-grand-theft-auto-6-clearly-knocked-it-out-the-park-after-this-generation-has-struggled-to-feel-next-gen/",
+      "id": "sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-pri",
+      "titre": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases",
+      "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/",
       "sources": [
         "PC Gamer",
         "VGC"
       ],
       "reprises": 2,
-      "heures": 16.3,
-      "chaleur": 6,
+      "heures": 19.2,
+      "chaleur": 10,
       "liens": [
         {
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/bioshock-creator-says-that-grand-theft-auto-6-clearly-knocked-it-out-the-park-after-this-generation-has-struggled-to-feel-next-gen/",
-          "titre": "BioShock creator says that Grand Theft Auto 6 'clearly knocked it out the park' after this generation 'has struggled to feel next-gen'"
+          "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/",
+          "titre": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases"
         },
         {
           "source": "VGC",
-          "url": "https://www.videogameschronicle.com/features/this-is-why-grand-theft-auto-6-is-vgcs-game-of-the-year-2026/",
-          "titre": "This is why Grand Theft Auto 6 is VGC’s Game of the Year 2026"
+          "url": "https://www.videogameschronicle.com/news/sony-doesnt-have-to-pay-back-playstation-customers-for-tariff-refunds-from-the-us-government-judge-rules/",
+          "titre": "Sony doesn’t have to pay back PlayStation customers for tariff refunds from the US government, judge rules"
+        }
+      ]
+    },
+    {
+      "id": "legend-of-zelda-movie-gets-a-proper-trailer-cast-reveals-and",
+      "titre": "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill",
+      "url": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 1.2,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill",
+          "titre": "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill"
+        }
+      ]
+    },
+    {
+      "id": "halo-combat-evolved-s-development-will-be-adapted-into-a-sat",
+      "titre": "Halo: Combat Evolved's development will be adapted into a satirical comedy movie about how Bungie 'got swallowed whole by Microsoft and very nearly destroyed themselves'",
+      "url": "https://www.pcgamer.com/games/halo/halo-combat-evolveds-development-will-be-adapted-into-a-satirical-comedy-movie-about-how-bungie-got-swallowed-whole-by-microsoft-and-very-nearly-destroyed-themselves/",
+      "sources": [
+        "GamesIndustry.biz",
+        "PC Gamer"
+      ],
+      "reprises": 2,
+      "heures": 1.3,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/halo/halo-combat-evolveds-development-will-be-adapted-into-a-satirical-comedy-movie-about-how-bungie-got-swallowed-whole-by-microsoft-and-very-nearly-destroyed-themselves/",
+          "titre": "Halo: Combat Evolved's development will be adapted into a satirical comedy movie about how Bungie 'got swallowed whole by Microsoft and very nearly destroyed themselves'"
+        },
+        {
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/new-satirical-comedy-based-on-bungies-development-of-halo-in-the-works",
+          "titre": "New satirical comedy based on Bungie's development of Halo in the works"
+        }
+      ]
+    },
+    {
+      "id": "way-of-the-sword-devs-want-more-regular-onimusha-releases",
+      "titre": "Way of the Sword devs want more regular Onimusha releases",
+      "url": "https://www.videogameschronicle.com/news/way-of-the-sword-devs-want-more-regular-onimusha-releases/",
+      "sources": [
+        "Eurogamer",
+        "VGC"
+      ],
+      "reprises": 2,
+      "heures": 3.0,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/way-of-the-sword-devs-want-more-regular-onimusha-releases/",
+          "titre": "Way of the Sword devs want more regular Onimusha releases"
+        },
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk",
+          "titre": "Capcom wants more Onimusha, and if it does do a sequel to Way of the Sword, hopes it won't take another six years to make"
+        }
+      ]
+    },
+    {
+      "id": "pragmata-s-diana-becomes-a-cup-noodle-in-ps5-s-best-free-dlc",
+      "titre": "Pragmata's Diana Becomes a Cup Noodle in PS5's Best Free DLC of 2026",
+      "url": "https://www.pushsquare.com/news/2026/12/pragmatas-diana-becomes-a-cup-noodle-in-ps5s-best-free-dlc-of-2026",
+      "sources": [
+        "Nintendo Life",
+        "Push Square"
+      ],
+      "reprises": 2,
+      "heures": 3.3,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/pragmatas-diana-becomes-a-cup-noodle-in-ps5s-best-free-dlc-of-2026",
+          "titre": "Pragmata's Diana Becomes a Cup Noodle in PS5's Best Free DLC of 2026"
+        },
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit",
+          "titre": "Capcom Officially Reveals Pragmata X Cup Noodle Diana Outfit"
+        }
+      ]
+    },
+    {
+      "id": "mass-effect-5-footage-appears-online-showing-planned-feature",
+      "titre": "Mass Effect 5 footage appears online, showing planned features",
+      "url": "https://www.videogameschronicle.com/news/mass-effect-5-footage-appears-online-showing-planned-features/",
+      "sources": [
+        "PC Gamer",
+        "VGC"
+      ],
+      "reprises": 2,
+      "heures": 3.7,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/mass-effect-5-footage-appears-online-showing-planned-features/",
+          "titre": "Mass Effect 5 footage appears online, showing planned features"
+        },
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/mass-effect/mass-effect-universe-prototype-footage-shows-off-a-planned-biotic-ability-and-a-more-cinematic-camera/",
+          "titre": "Mass Effect: Universe prototype footage shows off a planned biotic ability and a 'more cinematic camera'"
+        }
+      ]
+    },
+    {
+      "id": "world-of-warcraft-forever-review",
+      "titre": "World of Warcraft: Forever review",
+      "url": "https://www.eurogamer.net/world-of-warcraft-forever-review",
+      "sources": [
+        "Eurogamer",
+        "PC Gamer"
+      ],
+      "reprises": 2,
+      "heures": 3.8,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/world-of-warcraft-forever-review",
+          "titre": "World of Warcraft: Forever review"
+        },
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forevers-rapid-fire-balance-changes-will-not-be-the-norm-going-forward-say-devs/",
+          "titre": "World of Warcraft: Forever's rapid-fire balance changes 'will not be the norm' going forward, say devs"
+        }
+      ]
+    },
+    {
+      "id": "playstation-socials-delete-nostalgic-christmas-post-after-it",
+      "titre": "PlayStation socials delete nostalgic Christmas post after it's pointed out the incoming no-disk mandate has killed that experience for good",
+      "url": "https://www.pcgamer.com/gaming-industry/playstation-socials-delete-nostalgic-christmas-post-after-its-pointed-out-the-incoming-no-disk-mandate-has-killed-that-experience-for-good/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 1.3,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/playstation-socials-delete-nostalgic-christmas-post-after-its-pointed-out-the-incoming-no-disk-mandate-has-killed-that-experience-for-good/",
+          "titre": "PlayStation socials delete nostalgic Christmas post after it's pointed out the incoming no-disk mandate has killed that experience for good"
+        }
+      ]
+    },
+    {
+      "id": "redditor-builds-5-board-that-wakes-their-pc-and-tv-with-just",
+      "titre": "Redditor builds $5 board that wakes their PC and TV with just the Steam Controller, and you can build it too",
+      "url": "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 2.1,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too/",
+          "titre": "Redditor builds $5 board that wakes their PC and TV with just the Steam Controller, and you can build it too"
+        }
+      ]
+    },
+    {
+      "id": "playstation-dunked-on-after-asking-players-which-games-they",
+      "titre": "PlayStation dunked on after asking players which games they remember unwrapping at Christmas, apparently forgetting it's ending production of discs",
+      "url": "https://www.eurogamer.net/playstation-germany-x-post-deleted-christmas-tree-disc-memories",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 3.8,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/playstation-germany-x-post-deleted-christmas-tree-disc-memories",
+          "titre": "PlayStation dunked on after asking players which games they remember unwrapping at Christmas, apparently forgetting it's ending production of discs"
+        }
+      ]
+    },
+    {
+      "id": "steam-fan-turns-actual-valve-into-gift-card-for-their-brothe",
+      "titre": "Steam fan turns actual valve into gift card for their brother's Christmas present: 'it quickly escalated'",
+      "url": "https://www.pcgamer.com/hardware/steam-fan-turns-actual-valve-into-gift-card-for-their-brothers-christmas-present-it-quickly-escalated/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 4.0,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/steam-fan-turns-actual-valve-into-gift-card-for-their-brothers-christmas-present-it-quickly-escalated/",
+          "titre": "Steam fan turns actual valve into gift card for their brother's Christmas present: 'it quickly escalated'"
+        }
+      ]
+    },
+    {
+      "id": "the-nintendo-museum-s-new-zelda-merch-might-be-its-coolest-c",
+      "titre": "The Nintendo Museum's New Zelda Merch Might Be Its Coolest Collection Yet",
+      "url": "https://www.nintendolife.com/news/2026/12/the-nintendo-museums-new-zelda-merch-might-be-its-coolest-collection-yet",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 4.8,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/the-nintendo-museums-new-zelda-merch-might-be-its-coolest-collection-yet",
+          "titre": "The Nintendo Museum's New Zelda Merch Might Be Its Coolest Collection Yet"
+        }
+      ]
+    },
+    {
+      "id": "the-gta-6-spoiler-interview-pt-2-rockstar-explains-gta-6-s-e",
+      "titre": "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influences, and more",
+      "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 5.0,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/",
+          "titre": "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influences, and more"
+        }
+      ]
+    },
+    {
+      "id": "where-are-you-in-gta-6-only-a-fraction-of-players-have-manag",
+      "titre": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 5.9,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies",
+          "titre": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3"
+        }
+      ]
+    },
+    {
+      "id": "modders-making-crusader-kings-3-s-the-elder-scrolls-total-co",
+      "titre": "Modders making Crusader Kings 3's The Elder Scrolls total conversion mod announce split from series in protest of Paradox's gen AI use",
+      "url": "https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 0.1,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use",
+          "titre": "Modders making Crusader Kings 3's The Elder Scrolls total conversion mod announce split from series in protest of Paradox's gen AI use"
+        }
+      ]
+    },
+    {
+      "id": "guide-new-ps5-games-release-dates-in-2027",
+      "titre": "Guide: New PS5 Games Release Dates in 2027",
+      "url": "https://www.pushsquare.com/guides/ps5-release-dates",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 0.8,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/guides/ps5-release-dates",
+          "titre": "Guide: New PS5 Games Release Dates in 2027"
+        }
+      ]
+    },
+    {
+      "id": "we-broke-some-bones-to-reset-them-marathon-s-symbiosis-upda",
+      "titre": "\"We broke some bones to reset them\" - Marathon's Symbiosis update and move towards PvE resulted in \"highest in-game satisfaction ever\", Bungie says",
+      "url": "https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 1.3,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update",
+          "titre": "\"We broke some bones to reset them\" - Marathon's Symbiosis update and move towards PvE resulted in \"highest in-game satisfaction ever\", Bungie says"
+        }
+      ]
+    },
+    {
+      "id": "sony-to-sell-iconic-sony-city-building-in-tokyo",
+      "titre": "Sony to Sell Iconic Sony City Building in Tokyo",
+      "url": "https://www.pushsquare.com/news/2026/12/sony-to-sell-iconic-sony-city-building-in-tokyo",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 2.3,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/sony-to-sell-iconic-sony-city-building-in-tokyo",
+          "titre": "Sony to Sell Iconic Sony City Building in Tokyo"
+        }
+      ]
+    },
+    {
+      "id": "relaxing-gem-cutting-game-abyssal-lapidary-reminds-me-of-har",
+      "titre": "Relaxing gem cutting game Abyssal Lapidary reminds me of Hardspace Shipbreaker, another game where you become expert in skills you'll never need in real life",
+      "url": "https://www.rockpapershotgun.com/relaxing-gem-cutting-game-abyssal-lapidary-reminds-me-of-hardspace-shipbreaker-another-game-where-you-become-expert-in-skills-youll-never-need-in-real-life",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 2.5,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/relaxing-gem-cutting-game-abyssal-lapidary-reminds-me-of-hardspace-shipbreaker-another-game-where-you-become-expert-in-skills-youll-never-need-in-real-life",
+          "titre": "Relaxing gem cutting game Abyssal Lapidary reminds me of Hardspace Shipbreaker, another game where you become expert in skills you'll never need in real life"
+        }
+      ]
+    },
+    {
+      "id": "bioshock-creator-ken-levine-briefly-consulted-on-the-new-rem",
+      "titre": "BioShock creator Ken Levine briefly consulted on the new remake, but says, \"There's always the risk of 'is it going to work?'\"",
+      "url": "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 3.4,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k",
+          "titre": "BioShock creator Ken Levine briefly consulted on the new remake, but says, \"There's always the risk of 'is it going to work?'\""
+        }
+      ]
+    },
+    {
+      "id": "resident-evil-requiem-unleashes-the-spookiest-stalker-i-face",
+      "titre": "Resident Evil Requiem unleashes the spookiest stalker I faced this year, and she's proof Capcom's still got it",
+      "url": "https://www.rockpapershotgun.com/resident-evil-requiem-unleashes-the-spookiest-stalker-i-faced-this-year-and-shes-proof-capcoms-still-got-it",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 3.8,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/resident-evil-requiem-unleashes-the-spookiest-stalker-i-faced-this-year-and-shes-proof-capcoms-still-got-it",
+          "titre": "Resident Evil Requiem unleashes the spookiest stalker I faced this year, and she's proof Capcom's still got it"
+        }
+      ]
+    },
+    {
+      "id": "alundra-devs-matrix-corporation-warn-of-firm-action-against",
+      "titre": "Alundra devs Matrix Corporation warn of \"firm action\" against the RPG's dodgy-looking Steam remaster, while confirming they weren't involved",
+      "url": "https://www.rockpapershotgun.com/alundra-devs-matrix-corporation-warn-of-firm-action-against-the-rpgs-dodgy-looking-steam-remaster-while-confirming-they-werent-involved",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 5.2,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/alundra-devs-matrix-corporation-warn-of-firm-action-against-the-rpgs-dodgy-looking-steam-remaster-while-confirming-they-werent-involved",
+          "titre": "Alundra devs Matrix Corporation warn of \"firm action\" against the RPG's dodgy-looking Steam remaster, while confirming they weren't involved"
+        }
+      ]
+    },
+    {
+      "id": "missed-any-nintendo-life-video-reviews-this-year-we-got-you",
+      "titre": "Missed Any Nintendo Life Video Reviews This Year? We Got You",
+      "url": "https://www.nintendolife.com/news/2026/12/missed-any-nintendo-life-video-reviews-this-year-we-got-you",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 5.5,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/missed-any-nintendo-life-video-reviews-this-year-we-got-you",
+          "titre": "Missed Any Nintendo Life Video Reviews This Year? We Got You"
+        }
+      ]
+    },
+    {
+      "id": "gta-6-delivers-biggest-video-game-launch-in-us-history-zelda",
+      "titre": "GTA 6 Delivers \"Biggest Video Game Launch In US History\", Zelda Debuts In Second And DK Bananza Returns",
+      "url": "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 12.3,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
+          "titre": "GTA 6 Delivers \"Biggest Video Game Launch In US History\", Zelda Debuts In Second And DK Bananza Returns"
         }
       ]
     },
@@ -186,7 +540,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 2,
-      "heures": 16.8,
+      "heures": 26.0,
       "chaleur": 6,
       "liens": [
         {
@@ -209,7 +563,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 18.8,
+      "heures": 28.0,
       "chaleur": 6,
       "liens": [
         {
@@ -220,20 +574,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "the-legend-of-zelda-movie-gets-a-nintendo-direct-this-week-2",
-      "titre": "The Legend Of Zelda Movie Gets A Nintendo Direct This Week, 22nd December",
-      "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-this-week-22nd-december",
+      "id": "avatar-legends-the-fighting-game-gets-switch-2-crossplay-new",
+      "titre": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay, New DLC Character And Much More In Patch 5.0",
+      "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-new-dlc-character-and-much-more-in-patch-5-0",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 25.6,
-      "chaleur": 6,
+      "heures": 14.3,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-this-week-22nd-december",
-          "titre": "The Legend Of Zelda Movie Gets A Nintendo Direct This Week, 22nd December"
+          "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-new-dlc-character-and-much-more-in-patch-5-0",
+          "titre": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay, New DLC Character And Much More In Patch 5.0"
         }
       ]
     },
@@ -245,7 +599,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 12.7,
+      "heures": 22.0,
       "chaleur": 5,
       "liens": [
         {
@@ -263,7 +617,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 15.8,
+      "heures": 25.0,
       "chaleur": 5,
       "liens": [
         {
@@ -281,7 +635,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 17.0,
+      "heures": 26.3,
       "chaleur": 5,
       "liens": [
         {
@@ -299,7 +653,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 17.1,
+      "heures": 26.3,
       "chaleur": 5,
       "liens": [
         {
@@ -317,7 +671,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 17.6,
+      "heures": 26.8,
       "chaleur": 5,
       "liens": [
         {
@@ -328,38 +682,164 @@ const VEILLE = {
       ]
     },
     {
-      "id": "here-s-a-look-at-hyrule-warriors-age-of-calamity-box-art-for",
-      "titre": "Here's A Look At Hyrule Warriors: Age Of Calamity Box Art For Switch 2",
-      "url": "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2",
+      "id": "doom-developer-confirms-that-it-looked-into-making-a-perfect",
+      "titre": "Doom developer confirms that it looked into making a Perfect Dark reboot: 'There was some exploration happening'",
+      "url": "https://www.pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening/",
       "sources": [
-        "Nintendo Life"
+        "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 27.6,
-      "chaleur": 5,
+      "heures": 4.2,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2",
-          "titre": "Here's A Look At Hyrule Warriors: Age Of Calamity Box Art For Switch 2"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening/",
+          "titre": "Doom developer confirms that it looked into making a Perfect Dark reboot: 'There was some exploration happening'"
         }
       ]
     },
     {
-      "id": "capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit",
-      "titre": "Capcom Officially Reveals Pragmata X Cup Noodle Diana Outfit",
-      "url": "https://www.nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit",
+      "id": "arknights-endfield-devs-on-how-they-re-expanding-and-rethink",
+      "titre": "Arknights: Endfield devs on how they’re expanding and rethinking gameplay with Version 2.0",
+      "url": "https://www.videogameschronicle.com/features/arknights-endfield-devs-on-how-theyre-expanding-and-rethinking-gameplay-with-version-2-0/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 4.3,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/features/arknights-endfield-devs-on-how-theyre-expanding-and-rethinking-gameplay-with-version-2-0/",
+          "titre": "Arknights: Endfield devs on how they’re expanding and rethinking gameplay with Version 2.0"
+        }
+      ]
+    },
+    {
+      "id": "organisers-of-parallels-indie-game-event-apologise-to-unpack",
+      "titre": "Organisers of Parallels indie game event apologise to Unpacking developer after investigation found Zionism allegations were \"baseless\"",
+      "url": "https://www.rockpapershotgun.com/organisers-of-parallels-indie-game-event-apologise-to-unpacking-developer-after-investigation-found-zionism-allegations-were-baseless",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 4.3,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/organisers-of-parallels-indie-game-event-apologise-to-unpacking-developer-after-investigation-found-zionism-allegations-were-baseless",
+          "titre": "Organisers of Parallels indie game event apologise to Unpacking developer after investigation found Zionism allegations were \"baseless\""
+        }
+      ]
+    },
+    {
+      "id": "you-re-reading-more-into-this-than-is-there-epic-prohibits",
+      "titre": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
+      "url": "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 4.7,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training",
+          "titre": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself"
+        }
+      ]
+    },
+    {
+      "id": "netease-live-service-title-destiny-rising-to-cease-operation",
+      "titre": "NetEase live-service title Destiny: Rising to \"cease operations\" in February 2027",
+      "url": "https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027",
+      "sources": [
+        "GamesIndustry.biz"
+      ],
+      "reprises": 1,
+      "heures": 4.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027",
+          "titre": "NetEase live-service title Destiny: Rising to \"cease operations\" in February 2027"
+        }
+      ]
+    },
+    {
+      "id": "a-stranger-showing-unexpected-mercy-in-marathon-felt-like-a",
+      "titre": "A stranger showing unexpected mercy in Marathon felt like a moment of brilliant rebellion in Bungie's otherwise brutal world",
+      "url": "https://www.eurogamer.net/marathon-best-of-2026",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 5.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/marathon-best-of-2026",
+          "titre": "A stranger showing unexpected mercy in Marathon felt like a moment of brilliant rebellion in Bungie's otherwise brutal world"
+        }
+      ]
+    },
+    {
+      "id": "push-square-s-annual-game-of-the-year-bonanza-begins-now",
+      "titre": "Push Square's Annual Game of the Year Bonanza Begins Now",
+      "url": "https://www.pushsquare.com/news/2026/12/push-squares-annual-game-of-the-year-bonanza-begins-now",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 5.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/push-squares-annual-game-of-the-year-bonanza-begins-now",
+          "titre": "Push Square's Annual Game of the Year Bonanza Begins Now"
+        }
+      ]
+    },
+    {
+      "id": "gamesindustry-biz-presents-the-year-in-numbers-2026-year-in",
+      "titre": "GamesIndustry.biz presents... the Year In Numbers 2026 | Year in Review",
+      "url": "https://www.gamesindustry.biz/gamesindustrybiz-presents-the-year-in-numbers-2026-year-in-review",
+      "sources": [
+        "GamesIndustry.biz"
+      ],
+      "reprises": 1,
+      "heures": 6.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/gamesindustrybiz-presents-the-year-in-numbers-2026-year-in-review",
+          "titre": "GamesIndustry.biz presents... the Year In Numbers 2026 | Year in Review"
+        }
+      ]
+    },
+    {
+      "id": "metacritic-reveals-the-worst-video-games-of-2026",
+      "titre": "Metacritic Reveals \"The Worst Video Games Of 2026\"",
+      "url": "https://www.nintendolife.com/news/2026/12/metacritic-reveals-the-worst-video-games-of-2026",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 4.6,
+      "heures": 9.3,
       "chaleur": 4,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit",
-          "titre": "Capcom Officially Reveals Pragmata X Cup Noodle Diana Outfit"
+          "url": "https://www.nintendolife.com/news/2026/12/metacritic-reveals-the-worst-video-games-of-2026",
+          "titre": "Metacritic Reveals \"The Worst Video Games Of 2026\""
         }
       ]
     },
@@ -371,8 +851,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 5.6,
-      "chaleur": 4,
+      "heures": 14.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -389,8 +869,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 6.6,
-      "chaleur": 4,
+      "heures": 15.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -407,8 +887,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.6,
-      "chaleur": 4,
+      "heures": 15.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -425,8 +905,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 8.3,
-      "chaleur": 4,
+      "heures": 17.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -443,8 +923,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 10.5,
-      "chaleur": 4,
+      "heures": 19.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -461,8 +941,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 11.6,
-      "chaleur": 4,
+      "heures": 20.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -479,7 +959,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 12.4,
+      "heures": 21.6,
       "chaleur": 3,
       "liens": [
         {
@@ -497,7 +977,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 12.8,
+      "heures": 22.0,
       "chaleur": 3,
       "liens": [
         {
@@ -515,7 +995,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 13.0,
+      "heures": 22.2,
       "chaleur": 3,
       "liens": [
         {
@@ -533,7 +1013,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 13.1,
+      "heures": 22.3,
       "chaleur": 3,
       "liens": [
         {
@@ -551,7 +1031,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 13.2,
+      "heures": 22.4,
       "chaleur": 3,
       "liens": [
         {
@@ -569,49 +1049,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 13.6,
+      "heures": 22.8,
       "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/software/ai/hatsune-mikus-husband-receives-a-medal-of-honor-from-the-emperor-of-japan-for-a-generous-donation-to-mikus-hometown/",
           "titre": "Hatsune Miku's 'husband' receives a medal of honor from the Emperor of Japan for a generous donation to Miku's hometown"
-        }
-      ]
-    },
-    {
-      "id": "mass-effect-universe-prototype-footage-shows-off-a-planned-b",
-      "titre": "Mass Effect: Universe prototype footage shows off a planned biotic ability and a 'more cinematic camera'",
-      "url": "https://www.pcgamer.com/games/mass-effect/mass-effect-universe-prototype-footage-shows-off-a-planned-biotic-ability-and-a-more-cinematic-camera/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 13.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/mass-effect/mass-effect-universe-prototype-footage-shows-off-a-planned-biotic-ability-and-a-more-cinematic-camera/",
-          "titre": "Mass Effect: Universe prototype footage shows off a planned biotic ability and a 'more cinematic camera'"
-        }
-      ]
-    },
-    {
-      "id": "lucky-gamestop-shopper-gets-16-gb-of-pny-ram-for-just-five-d",
-      "titre": "Lucky GameStop shopper gets 16 GB of PNY RAM for just 'five dollars and some change'",
-      "url": "https://www.pcgamer.com/hardware/memory/lucky-gamestop-shopper-gets-16-gb-of-pny-ram-for-just-five-dollars-and-some-change/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 14.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/memory/lucky-gamestop-shopper-gets-16-gb-of-pny-ram-for-just-five-dollars-and-some-change/",
-          "titre": "Lucky GameStop shopper gets 16 GB of PNY RAM for just 'five dollars and some change'"
         }
       ]
     },
@@ -623,7 +1067,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 15.1,
+      "heures": 24.3,
       "chaleur": 3,
       "liens": [
         {
@@ -641,31 +1085,13 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 15.6,
+      "heures": 24.8,
       "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/just-try-to-resist-pressing-the-button-in-seaside-physics-simulation-sandcastle-that-summons-up-a-tidal-wave-to-wipe-out-all-your-carefully-built-fortresses",
           "titre": "Just try to resist pressing the button in seaside physics simulation Sandcastle that summons up a tidal wave to wipe out all your carefully built fortresses"
-        }
-      ]
-    },
-    {
-      "id": "indie-dev-will-be-thinking-very-hard-about-my-future-after-a",
-      "titre": "Indie dev 'will be thinking very hard about my future' after an AI slop clone of their racing game rattled them",
-      "url": "https://www.pcgamer.com/gaming-industry/game-development/indie-dev-will-be-thinking-very-hard-about-my-future-after-an-ai-slop-clone-of-their-racing-game-rattled-them/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 16.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/game-development/indie-dev-will-be-thinking-very-hard-about-my-future-after-an-ai-slop-clone-of-their-racing-game-rattled-them/",
-          "titre": "Indie dev 'will be thinking very hard about my future' after an AI slop clone of their racing game rattled them"
         }
       ]
     },
@@ -677,7 +1103,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 16.3,
+      "heures": 25.6,
       "chaleur": 3,
       "liens": [
         {
@@ -695,31 +1121,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 16.6,
+      "heures": 25.8,
       "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/judge-sides-with-sony-on-ps5-tariff-refunds-tosses-case-in-the-trash",
           "titre": "Judge Sides with Sony on PS5 Tariff Refunds, Tosses Case in the Trash"
-        }
-      ]
-    },
-    {
-      "id": "capcom-wants-more-onimusha-and-if-it-does-do-a-sequel-to-way",
-      "titre": "Capcom wants more Onimusha, and if it does do a sequel to Way of the Sword, hopes it won't take another six years to make",
-      "url": "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 16.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk",
-          "titre": "Capcom wants more Onimusha, and if it does do a sequel to Way of the Sword, hopes it won't take another six years to make"
         }
       ]
     },
@@ -731,7 +1139,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 17.1,
+      "heures": 26.3,
       "chaleur": 3,
       "liens": [
         {
@@ -740,241 +1148,9 @@ const VEILLE = {
           "titre": "'We'll Continue to Make Games That Resonate with Grown Men': Yakuza Boss Apologises for Controversial Comments"
         }
       ]
-    },
-    {
-      "id": "lance-henriksen-the-actor-famed-for-bishop-in-aliens-and-who",
-      "titre": "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died",
-      "url": "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 17.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien",
-          "titre": "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died"
-        }
-      ]
-    },
-    {
-      "id": "feature-50-ps5-games-to-buy-in-ps-store-s-massive-january-sa",
-      "titre": "Feature: 50+ PS5 Games to Buy in PS Store's Massive January Sale",
-      "url": "https://www.pushsquare.com/features/50plus-ps5-games-to-buy-in-ps-stores-massive-january-sale",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 17.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/50plus-ps5-games-to-buy-in-ps-stores-massive-january-sale",
-          "titre": "Feature: 50+ PS5 Games to Buy in PS Store's Massive January Sale"
-        }
-      ]
-    },
-    {
-      "id": "games-industry-legal-trends-to-watch-in-2027-from-unauthoris",
-      "titre": "Games industry legal trends to watch in 2027: from unauthorised AI ports to pressure on virtual currencies | Year in Review",
-      "url": "https://www.gamesindustry.biz/games-industry-legal-trends-to-watch-in-2027-from-unauthorised-ai-ports-to-pressure-on-virtual-currencies-year-in-review",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 18.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/games-industry-legal-trends-to-watch-in-2027-from-unauthorised-ai-ports-to-pressure-on-virtual-currencies-year-in-review",
-          "titre": "Games industry legal trends to watch in 2027: from unauthorised AI ports to pressure on virtual currencies | Year in Review"
-        }
-      ]
-    },
-    {
-      "id": "zero-parades-is-this-year-s-best-videogame-bazaar",
-      "titre": "Zero Parades is this year's best videogame bazaar",
-      "url": "https://www.rockpapershotgun.com/zero-parades-is-this-years-best-videogame-bazaar",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 18.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/zero-parades-is-this-years-best-videogame-bazaar",
-          "titre": "Zero Parades is this year's best videogame bazaar"
-        }
-      ]
-    },
-    {
-      "id": "guide-these-9-ps5-ps-plus-games-are-coming-out-this-week-21s",
-      "titre": "Guide: These 9+ PS5 & PS Plus Games Are Coming Out This Week (21st-27th December)",
-      "url": "https://www.pushsquare.com/guides/these-9plus-ps5-and-ps-plus-games-are-coming-out-this-week-21st-27th-december",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 18.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/guides/these-9plus-ps5-and-ps-plus-games-are-coming-out-this-week-21st-27th-december",
-          "titre": "Guide: These 9+ PS5 & PS Plus Games Are Coming Out This Week (21st-27th December)"
-        }
-      ]
-    },
-    {
-      "id": "we-re-a-small-team-with-no-server-costs-we-don-t-need-to-se",
-      "titre": "\"We're a small team with no server costs, we don't need to sell millions\" – Splitgate dev 1047 Games abandons live-service titles to focus on budget-priced indies",
-      "url": "https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 19.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies",
-          "titre": "\"We're a small team with no server costs, we don't need to sell millions\" – Splitgate dev 1047 Games abandons live-service titles to focus on budget-priced indies"
-        }
-      ]
-    },
-    {
-      "id": "strategy-game-terror-endless-night-asks-the-age-old-maritime",
-      "titre": "Strategy game Terror: Endless Night asks the age-old maritime question: when is it okay to start eating your crew?",
-      "url": "https://www.rockpapershotgun.com/strategy-game-terror-endless-night-asks-the-age-old-maritime-question-when-is-it-okay-to-start-eating-your-crew",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 20.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/strategy-game-terror-endless-night-asks-the-age-old-maritime-question-when-is-it-okay-to-start-eating-your-crew",
-          "titre": "Strategy game Terror: Endless Night asks the age-old maritime question: when is it okay to start eating your crew?"
-        }
-      ]
-    },
-    {
-      "id": "the-legend-will-never-die-soul-calibur-30th-anniversary-mes",
-      "titre": "\"The Legend Will Never Die\" - Soul Calibur 30th anniversary message sends fans in a spin as hopes erupt for a series revival",
-      "url": "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 20.3,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game",
-          "titre": "\"The Legend Will Never Die\" - Soul Calibur 30th anniversary message sends fans in a spin as hopes erupt for a series revival"
-        }
-      ]
-    },
-    {
-      "id": "ready-or-not-dev-void-interactive-is-the-latest-indie-to-lau",
-      "titre": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story",
-      "url": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 20.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
-          "titre": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story"
-        }
-      ]
-    },
-    {
-      "id": "teamwork-and-joyful-determination-conquered-a-seemingly-impo",
-      "titre": "Teamwork and joyful determination conquered a seemingly impossible challenge in Big Walk, and it's the most fun I've had all year",
-      "url": "https://www.eurogamer.net/big-walk-best-of-2026",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 20.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/big-walk-best-of-2026",
-          "titre": "Teamwork and joyful determination conquered a seemingly impossible challenge in Big Walk, and it's the most fun I've had all year"
-        }
-      ]
-    },
-    {
-      "id": "capcom-discounts-monster-hunter-stories-3-to-celebrate-spin",
-      "titre": "Capcom Discounts Monster Hunter Stories 3 To Celebrate Spin-Off Series Surpassing Five Million Sales",
-      "url": "https://www.nintendolife.com/news/2026/12/capcom-discounts-monster-hunter-stories-3-to-celebrate-spin-off-series-surpassing-five-million-sales",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 24.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/capcom-discounts-monster-hunter-stories-3-to-celebrate-spin-off-series-surpassing-five-million-sales",
-          "titre": "Capcom Discounts Monster Hunter Stories 3 To Celebrate Spin-Off Series Surpassing Five Million Sales"
-        }
-      ]
-    },
-    {
-      "id": "pragmata-producer-says-there-s-definitely-a-chance-to-go-bey",
-      "titre": "Pragmata Producer Says There's Definitely A Chance To Go Beyond One Game",
-      "url": "https://www.nintendolife.com/news/2026/12/pragmata-producer-says-theres-definitely-a-chance-to-go-beyond-one-game",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 29.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/pragmata-producer-says-theres-definitely-a-chance-to-go-beyond-one-game",
-          "titre": "Pragmata Producer Says There's Definitely A Chance To Go Beyond One Game"
-        }
-      ]
-    },
-    {
-      "id": "soulcalibur-s-30th-anniversary-begins-with-official-logo-rev",
-      "titre": "SoulCalibur's 30th Anniversary Begins With Official Logo Reveal",
-      "url": "https://www.nintendolife.com/news/2026/12/soulcaliburs-30th-anniversary-begins-with-official-logo-reveal",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 30.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/soulcaliburs-30th-anniversary-begins-with-official-logo-reveal",
-          "titre": "SoulCalibur's 30th Anniversary Begins With Official Logo Reveal"
-        }
-      ]
     }
   ],
-  "alertes": []
+  "alertes": [
+    "Talking Point: What Did You Think Of The First Zelda Movie Trailer?"
+  ]
 };
