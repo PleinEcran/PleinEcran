@@ -1,6 +1,6 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "21/12/2026 à 22h57",
+  "collecte": "22/12/2026 à 06h33",
   "seuil": 14,
   "sujets": [
     {
@@ -13,8 +13,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 3,
-      "heures": 2.3,
-      "chaleur": 16,
+      "heures": 9.9,
+      "chaleur": 14,
       "liens": [
         {
           "source": "PC Gamer",
@@ -34,6 +34,24 @@ const VEILLE = {
       ]
     },
     {
+      "id": "gta-6-delivers-biggest-video-game-launch-in-us-history-zelda",
+      "titre": "GTA 6 Delivers \"Biggest Video Game Launch In US History\", Zelda Debuts In Second And DK Bananza Returns",
+      "url": "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 3.1,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns",
+          "titre": "GTA 6 Delivers \"Biggest Video Game Launch In US History\", Zelda Debuts In Second And DK Bananza Returns"
+        }
+      ]
+    },
+    {
       "id": "following-destiny-2-s-final-update-the-mmo-fps-mobile-spin-o",
       "titre": "Following Destiny 2's final update, the MMO FPS' mobile spin-off is shutting down next year",
       "url": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
@@ -42,8 +60,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 4.0,
-      "chaleur": 9,
+      "heures": 11.6,
+      "chaleur": 7,
       "liens": [
         {
           "source": "Eurogamer",
@@ -58,6 +76,24 @@ const VEILLE = {
       ]
     },
     {
+      "id": "avatar-legends-the-fighting-game-gets-switch-2-crossplay-new",
+      "titre": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay, New DLC Character And Much More In Patch 5.0",
+      "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-new-dlc-character-and-much-more-in-patch-5-0",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 5.1,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-new-dlc-character-and-much-more-in-patch-5-0",
+          "titre": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay, New DLC Character And Much More In Patch 5.0"
+        }
+      ]
+    },
+    {
       "id": "logitech-g-pro-x3-superstrike-review",
       "titre": "Logitech G Pro X3 Superstrike review",
       "url": "https://www.pcgamer.com/hardware/gaming-mice/logitech-g-pro-x3-superstrike-review/",
@@ -65,8 +101,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.3,
-      "chaleur": 7,
+      "heures": 13.9,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
@@ -83,8 +119,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.4,
-      "chaleur": 7,
+      "heures": 15.0,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
@@ -102,8 +138,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 7.5,
-      "chaleur": 7,
+      "heures": 15.1,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
@@ -126,8 +162,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 2,
-      "heures": 8.7,
-      "chaleur": 7,
+      "heures": 16.3,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
@@ -150,8 +186,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 2,
-      "heures": 9.2,
-      "chaleur": 7,
+      "heures": 16.8,
+      "chaleur": 6,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -173,8 +209,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 11.2,
-      "chaleur": 7,
+      "heures": 18.8,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Eurogamer",
@@ -184,56 +220,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "next-year-begins-the-journey-to-bring-destiny-s-future-into",
-      "titre": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
-      "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
+      "id": "the-legend-of-zelda-movie-gets-a-nintendo-direct-this-week-2",
+      "titre": "The Legend Of Zelda Movie Gets A Nintendo Direct This Week, 22nd December",
+      "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-this-week-22nd-december",
       "sources": [
-        "PC Gamer"
+        "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 0.7,
+      "heures": 25.6,
       "chaleur": 6,
       "liens": [
         {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
-          "titre": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too"
-        }
-      ]
-    },
-    {
-      "id": "doom-studio-head-shoots-down-talk-of-a-fallout-fps-but-confi",
-      "titre": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
-      "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 2.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
-          "titre": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game"
-        }
-      ]
-    },
-    {
-      "id": "guide-all-ps-plus-games-available-now",
-      "titre": "Guide: All PS Plus Games Available Now",
-      "url": "https://www.pushsquare.com/guides/all-ps-plus-games-available-now",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 4.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/guides/all-ps-plus-games-available-now",
-          "titre": "Guide: All PS Plus Games Available Now"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-this-week-22nd-december",
+          "titre": "The Legend Of Zelda Movie Gets A Nintendo Direct This Week, 22nd December"
         }
       ]
     },
@@ -245,8 +245,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.1,
-      "chaleur": 6,
+      "heures": 12.7,
+      "chaleur": 5,
       "liens": [
         {
           "source": "PC Gamer",
@@ -263,8 +263,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 8.2,
-      "chaleur": 6,
+      "heures": 15.8,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -281,8 +281,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 9.4,
-      "chaleur": 6,
+      "heures": 17.0,
+      "chaleur": 5,
       "liens": [
         {
           "source": "VGC",
@@ -299,8 +299,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 9.5,
-      "chaleur": 6,
+      "heures": 17.1,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -317,31 +317,13 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 10.0,
-      "chaleur": 6,
+      "heures": 17.6,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/what-have-you-bought-in-the-steam-winter-sale-and-why",
           "titre": "What have you bought in the Steam Winter Sale? (And why?)"
-        }
-      ]
-    },
-    {
-      "id": "the-legend-of-zelda-movie-gets-a-nintendo-direct-this-week-2",
-      "titre": "The Legend Of Zelda Movie Gets A Nintendo Direct This Week, 22nd December",
-      "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-this-week-22nd-december",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 18.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-this-week-22nd-december",
-          "titre": "The Legend Of Zelda Movie Gets A Nintendo Direct This Week, 22nd December"
         }
       ]
     },
@@ -353,7 +335,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 20.0,
+      "heures": 27.6,
       "chaleur": 5,
       "liens": [
         {
@@ -364,38 +346,128 @@ const VEILLE = {
       ]
     },
     {
-      "id": "just-10-percent-of-steam-playtime-in-2026-went-to-new-releas",
-      "titre": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
-      "url": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 29.7,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
-          "titre": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games"
-        }
-      ]
-    },
-    {
-      "id": "guide-here-are-50-switch-eshop-games-under-10-to-pick-up-ove",
-      "titre": "Guide: Here Are 50+ Switch eShop Games Under $10 To Pick Up Over The Holidays (North America)",
-      "url": "https://www.nintendolife.com/guides/here-are-50plus-switch-eshop-games-under-usd10-to-pick-up-over-the-holidays-north-america",
+      "id": "capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit",
+      "titre": "Capcom Officially Reveals Pragmata X Cup Noodle Diana Outfit",
+      "url": "https://www.nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 33.0,
-      "chaleur": 5,
+      "heures": 4.6,
+      "chaleur": 4,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/guides/here-are-50plus-switch-eshop-games-under-usd10-to-pick-up-over-the-holidays-north-america",
-          "titre": "Guide: Here Are 50+ Switch eShop Games Under $10 To Pick Up Over The Holidays (North America)"
+          "url": "https://www.nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit",
+          "titre": "Capcom Officially Reveals Pragmata X Cup Noodle Diana Outfit"
+        }
+      ]
+    },
+    {
+      "id": "divinity-original-sin-2-adds-cross-gen-multiplayer-in-surpri",
+      "titre": "Divinity: Original Sin 2 Adds Cross-Gen Multiplayer In Surprise Game Update",
+      "url": "https://www.nintendolife.com/news/2026/12/divinity-original-sin-2-adds-cross-gen-multiplayer-in-surprise-game-update",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 5.6,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/divinity-original-sin-2-adds-cross-gen-multiplayer-in-surprise-game-update",
+          "titre": "Divinity: Original Sin 2 Adds Cross-Gen Multiplayer In Surprise Game Update"
+        }
+      ]
+    },
+    {
+      "id": "review-silver-palace-ps5-sherlock-holmes-goes-gacha-in-this",
+      "titre": "Review: Silver Palace (PS5) - Sherlock Holmes Goes Gacha in This Surprisingly Good RPG",
+      "url": "https://www.pushsquare.com/reviews/ps5/silver-palace",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 6.6,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/reviews/ps5/silver-palace",
+          "titre": "Review: Silver Palace (PS5) - Sherlock Holmes Goes Gacha in This Surprisingly Good RPG"
+        }
+      ]
+    },
+    {
+      "id": "the-half-life-3-subreddit-has-gone-feral",
+      "titre": "The Half-Life 3 subreddit has gone feral",
+      "url": "https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 6.6,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/",
+          "titre": "The Half-Life 3 subreddit has gone feral"
+        }
+      ]
+    },
+    {
+      "id": "next-year-begins-the-journey-to-bring-destiny-s-future-into",
+      "titre": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
+      "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 8.3,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
+          "titre": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too"
+        }
+      ]
+    },
+    {
+      "id": "doom-studio-head-shoots-down-talk-of-a-fallout-fps-but-confi",
+      "titre": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
+      "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 10.5,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
+          "titre": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game"
+        }
+      ]
+    },
+    {
+      "id": "guide-all-ps-plus-games-available-now",
+      "titre": "Guide: All PS Plus Games Available Now",
+      "url": "https://www.pushsquare.com/guides/all-ps-plus-games-available-now",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 11.6,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/guides/all-ps-plus-games-available-now",
+          "titre": "Guide: All PS Plus Games Available Now"
         }
       ]
     },
@@ -407,8 +479,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 4.8,
-      "chaleur": 4,
+      "heures": 12.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -425,8 +497,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.2,
-      "chaleur": 4,
+      "heures": 12.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -443,8 +515,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.4,
-      "chaleur": 4,
+      "heures": 13.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -461,8 +533,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 5.5,
-      "chaleur": 4,
+      "heures": 13.1,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -479,8 +551,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 5.6,
-      "chaleur": 4,
+      "heures": 13.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -497,8 +569,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.9,
-      "chaleur": 4,
+      "heures": 13.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -515,8 +587,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.3,
-      "chaleur": 4,
+      "heures": 13.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -533,8 +605,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.1,
-      "chaleur": 4,
+      "heures": 14.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -551,8 +623,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 7.5,
-      "chaleur": 4,
+      "heures": 15.1,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -569,8 +641,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 8.0,
-      "chaleur": 4,
+      "heures": 15.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -587,8 +659,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 8.6,
-      "chaleur": 4,
+      "heures": 16.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -605,8 +677,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 8.7,
-      "chaleur": 4,
+      "heures": 16.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -623,8 +695,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 9.0,
-      "chaleur": 4,
+      "heures": 16.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -641,8 +713,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 9.0,
-      "chaleur": 4,
+      "heures": 16.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -659,8 +731,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 9.5,
-      "chaleur": 4,
+      "heures": 17.1,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -677,8 +749,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 9.9,
-      "chaleur": 4,
+      "heures": 17.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -695,8 +767,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 10.0,
-      "chaleur": 4,
+      "heures": 17.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -713,31 +785,13 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 10.5,
-      "chaleur": 4,
+      "heures": 18.1,
+      "chaleur": 3,
       "liens": [
         {
           "source": "GamesIndustry.biz",
           "url": "https://www.gamesindustry.biz/games-industry-legal-trends-to-watch-in-2027-from-unauthorised-ai-ports-to-pressure-on-virtual-currencies-year-in-review",
           "titre": "Games industry legal trends to watch in 2027: from unauthorised AI ports to pressure on virtual currencies | Year in Review"
-        }
-      ]
-    },
-    {
-      "id": "new-3d-printer-remote-controlled-to-produce-christmas-tat-sa",
-      "titre": "New 3D printer remote controlled to produce Christmas tat, Santa’s elves sought for questioning",
-      "url": "https://www.pcgamer.com/software/security/new-3d-printer-remote-controlled-to-produce-christmas-tat-santas-elves-sought-for-questioning/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 10.5,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/security/new-3d-printer-remote-controlled-to-produce-christmas-tat-santas-elves-sought-for-questioning/",
-          "titre": "New 3D printer remote controlled to produce Christmas tat, Santa’s elves sought for questioning"
         }
       ]
     },
@@ -749,8 +803,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 11.0,
-      "chaleur": 4,
+      "heures": 18.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -767,8 +821,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 11.0,
-      "chaleur": 4,
+      "heures": 18.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -785,8 +839,8 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 11.6,
-      "chaleur": 4,
+      "heures": 19.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -803,7 +857,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 12.4,
+      "heures": 20.0,
       "chaleur": 3,
       "liens": [
         {
@@ -821,7 +875,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 12.6,
+      "heures": 20.3,
       "chaleur": 3,
       "liens": [
         {
@@ -839,7 +893,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 12.8,
+      "heures": 20.4,
       "chaleur": 3,
       "liens": [
         {
@@ -857,7 +911,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 13.0,
+      "heures": 20.6,
       "chaleur": 3,
       "liens": [
         {
@@ -875,7 +929,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 17.2,
+      "heures": 24.8,
       "chaleur": 3,
       "liens": [
         {
@@ -893,7 +947,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 21.5,
+      "heures": 29.1,
       "chaleur": 3,
       "liens": [
         {
@@ -911,7 +965,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 22.5,
+      "heures": 30.1,
       "chaleur": 3,
       "liens": [
         {
@@ -920,153 +974,7 @@ const VEILLE = {
           "titre": "SoulCalibur's 30th Anniversary Begins With Official Logo Reveal"
         }
       ]
-    },
-    {
-      "id": "opinion-2026-convinced-me-real-time-day-night-cycles-can-do",
-      "titre": "Opinion: 2026 Convinced Me, Real-Time Day & Night Cycles Can Do One",
-      "url": "https://www.nintendolife.com/features/opinion-2026-convinced-me-real-time-day-and-night-cycles-can-do-one",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 31.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/opinion-2026-convinced-me-real-time-day-and-night-cycles-can-do-one",
-          "titre": "Opinion: 2026 Convinced Me, Real-Time Day & Night Cycles Can Do One"
-        }
-      ]
-    },
-    {
-      "id": "megabonk-developer-vedinad-was-youtuber-dani-all-along-and-h",
-      "titre": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
-      "url": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 31.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
-          "titre": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience"
-        }
-      ]
-    },
-    {
-      "id": "ps5-gets-cosy-with-new-animated-wallpaper-complete-with-asmr",
-      "titre": "PS5 Gets Cosy with New Animated Wallpaper, Complete with ASMR Sounds",
-      "url": "https://www.pushsquare.com/news/2026/12/ps5-gets-cosy-with-new-animated-wallpaper-complete-with-asmr-sounds",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 31.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/ps5-gets-cosy-with-new-animated-wallpaper-complete-with-asmr-sounds",
-          "titre": "PS5 Gets Cosy with New Animated Wallpaper, Complete with ASMR Sounds"
-        }
-      ]
-    },
-    {
-      "id": "tim-sweeney-says-kotaku-s-ai-advice-will-lead-developers-to",
-      "titre": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
-      "url": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 33.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
-          "titre": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\""
-        }
-      ]
-    },
-    {
-      "id": "free-ps5-open-world-ananta-s-microtransactions-revealed",
-      "titre": "Free PS5 Open World Ananta's Microtransactions Revealed",
-      "url": "https://www.pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 33.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed",
-          "titre": "Free PS5 Open World Ananta's Microtransactions Revealed"
-        }
-      ]
-    },
-    {
-      "id": "two-person-indie-hit-queen-s-domain-sells-500-000-copies-in",
-      "titre": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
-      "url": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 34.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
-          "titre": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months"
-        }
-      ]
-    },
-    {
-      "id": "the-hitman-influences-helped-but-007-first-light-was-a-spy-s",
-      "titre": "The Hitman influences helped, but 007 First Light was a spy story all of Bond's own",
-      "url": "https://www.rockpapershotgun.com/the-hitman-influences-helped-but-007-first-light-was-a-spy-story-all-of-bonds-own",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 35.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-hitman-influences-helped-but-007-first-light-was-a-spy-story-all-of-bonds-own",
-          "titre": "The Hitman influences helped, but 007 First Light was a spy story all of Bond's own"
-        }
-      ]
-    },
-    {
-      "id": "like-a-dragon-boss-says-he-s-truly-sorry-for-upsetting-fans",
-      "titre": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\"",
-      "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 35.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
-          "titre": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\""
-        }
-      ]
     }
   ],
-  "alertes": [
-    "Sony beats lawsuit seeking tariff refunds on PlayStation price increases"
-  ]
+  "alertes": []
 };
