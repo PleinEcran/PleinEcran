@@ -1,6 +1,6 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "24/12/2026 à 00h11",
+  "collecte": "24/12/2026 à 08h42",
   "seuil": 14,
   "sujets": [
     {
@@ -15,8 +15,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 5,
-      "heures": 5.3,
-      "chaleur": 16,
+      "heures": 13.8,
+      "chaleur": 15,
       "liens": [
         {
           "source": "Eurogamer",
@@ -46,21 +46,21 @@ const VEILLE = {
       ]
     },
     {
-      "id": "lego-the-incredibles-suddenly-delisted-on-ps4-without-warnin",
-      "titre": "LEGO The Incredibles Suddenly Delisted on PS4 without Warning",
-      "url": "https://www.pushsquare.com/news/2026/12/lego-the-incredibles-suddenly-delisted-on-ps4-without-warning",
+      "id": "lego-the-incredibles-disappears-from-the-switch-eshop",
+      "titre": "LEGO The Incredibles Disappears From The Switch eShop",
+      "url": "https://www.nintendolife.com/news/2026/12/lego-the-incredibles-disappears-from-the-switch-eshop",
       "sources": [
-        "PC Gamer",
-        "Push Square"
+        "Nintendo Life",
+        "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 0.2,
-      "chaleur": 11,
+      "heures": 4.2,
+      "chaleur": 10,
       "liens": [
         {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/lego-the-incredibles-suddenly-delisted-on-ps4-without-warning",
-          "titre": "LEGO The Incredibles Suddenly Delisted on PS4 without Warning"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/lego-the-incredibles-disappears-from-the-switch-eshop",
+          "titre": "LEGO The Incredibles Disappears From The Switch eShop"
         },
         {
           "source": "PC Gamer",
@@ -70,56 +70,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "game-of-the-year-best-ps5-indie-game-of-2026",
-      "titre": "Game of the Year: Best PS5 Indie Game of 2026",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-indie-game-of-2026",
+      "id": "nintendo-s-switch-online-2026-icons-return-for-a-limited-tim",
+      "titre": "Nintendo's Switch Online 2026 Icons Return For A Limited Time",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendos-switch-online-2026-icons-return-for-a-limited-time",
       "sources": [
-        "Nintendo Life",
-        "Push Square"
+        "Nintendo Life"
       ],
-      "reprises": 2,
-      "heures": 4.2,
-      "chaleur": 10,
+      "reprises": 1,
+      "heures": 5.8,
+      "chaleur": 7,
       "liens": [
         {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-indie-game-of-2026",
-          "titre": "Game of the Year: Best PS5 Indie Game of 2026"
-        },
-        {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-games-of-2026",
-          "titre": "Guide: Best Nintendo Switch 1 & 2 Games Of 2026"
-        }
-      ]
-    },
-    {
-      "id": "platinumgames-finally-gives-an-official-update-on-hideki-kam",
-      "titre": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
-      "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
-      "sources": [
-        "Nintendo Life",
-        "PC Gamer",
-        "Push Square"
-      ],
-      "reprises": 3,
-      "heures": 6.8,
-      "chaleur": 10,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
-          "titre": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good"
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/unsurprisingly-platinumgames-halts-development-on-project-g-g",
-          "titre": "Unsurprisingly, PlatinumGames Halts Development On Project G.G."
-        },
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/finally-an-update-on-kairosofts-kochikame-game-for-ps5",
-          "titre": "Finally, an Update on Kairosoft's KochiKame Game for PS5"
+          "url": "https://www.nintendolife.com/news/2026/12/nintendos-switch-online-2026-icons-return-for-a-limited-time",
+          "titre": "Nintendo's Switch Online 2026 Icons Return For A Limited Time"
         }
       ]
     },
@@ -131,8 +95,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 0.0,
-      "chaleur": 9,
+      "heures": 8.2,
+      "chaleur": 7,
       "liens": [
         {
           "source": "Push Square",
@@ -142,26 +106,56 @@ const VEILLE = {
       ]
     },
     {
-      "id": "legend-of-zelda-movie-gets-a-proper-trailer-cast-reveals-and",
-      "titre": "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill",
-      "url": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill",
+      "id": "system-shock-2-s-npcs-had-such-unusual-shooting-animations-b",
+      "titre": "System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns",
+      "url": "https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/",
       "sources": [
-        "Eurogamer",
-        "VGC"
+        "PC Gamer"
       ],
-      "reprises": 2,
-      "heures": 33.6,
-      "chaleur": 9,
+      "reprises": 1,
+      "heures": 6.7,
+      "chaleur": 6,
       "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill",
-          "titre": "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill"
-        },
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/",
+          "titre": "System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns"
+        }
+      ]
+    },
+    {
+      "id": "icymi-here-s-a-look-at-the-legend-of-zelda-s-movie-poster",
+      "titre": "ICYMI: Here's A Look At The Legend Of Zelda's Movie Poster",
+      "url": "https://www.nintendolife.com/news/2026/12/icymi-heres-a-look-at-the-legend-of-zeldas-movie-poster",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 6.8,
+      "chaleur": 6,
+      "liens": [
         {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/",
-          "titre": "Nintendo reveals the first trailer from The Legend of Zelda movie"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/icymi-heres-a-look-at-the-legend-of-zeldas-movie-poster",
+          "titre": "ICYMI: Here's A Look At The Legend Of Zelda's Movie Poster"
+        }
+      ]
+    },
+    {
+      "id": "thq-nordic-is-releasing-two-more-spongebob-squarepants-games",
+      "titre": "THQ Nordic Is Releasing Two More SpongeBob SquarePants Games On Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/12/thq-nordic-is-releasing-two-more-spongebob-squarepants-games-on-switch-2",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 7.8,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/thq-nordic-is-releasing-two-more-spongebob-squarepants-games-on-switch-2",
+          "titre": "THQ Nordic Is Releasing Two More SpongeBob SquarePants Games On Switch 2"
         }
       ]
     },
@@ -174,8 +168,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 2,
-      "heures": 6.0,
-      "chaleur": 7,
+      "heures": 14.6,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Eurogamer",
@@ -190,6 +184,30 @@ const VEILLE = {
       ]
     },
     {
+      "id": "platinumgames-finally-gives-an-official-update-on-hideki-kam",
+      "titre": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
+      "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
+      "sources": [
+        "Nintendo Life",
+        "PC Gamer"
+      ],
+      "reprises": 2,
+      "heures": 15.3,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
+          "titre": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good"
+        },
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/unsurprisingly-platinumgames-halts-development-on-project-g-g",
+          "titre": "Unsurprisingly, PlatinumGames Halts Development On Project G.G."
+        }
+      ]
+    },
+    {
       "id": "sonic-racing-crossworlds-kicks-off-2027-with-the-evangelion",
       "titre": "Sonic Racing: CrossWorlds Kicks Off 2027 with the Evangelion DLC Pack",
       "url": "https://www.pushsquare.com/news/2026/12/sonic-racing-crossworlds-kicks-off-2027-with-the-evangelion-dlc-pack",
@@ -198,8 +216,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 10.2,
-      "chaleur": 7,
+      "heures": 18.7,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Push Square",
@@ -214,20 +232,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "after-suffering-through-two-rpgs-worth-of-chadley-final-fant",
-      "titre": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
-      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
+      "id": "nintendo-switch-sports-resort-update-out-now-for-switch-2-ve",
+      "titre": "Nintendo Switch Sports Resort Update Out Now For Switch 2 (Version 1.1.1)",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-switch-sports-resort-update-out-now-for-switch-2-version-1-1-1",
       "sources": [
-        "Eurogamer"
+        "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 3.2,
+      "heures": 30.6,
       "chaleur": 6,
       "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
-          "titre": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\""
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/nintendo-switch-sports-resort-update-out-now-for-switch-2-version-1-1-1",
+          "titre": "Nintendo Switch Sports Resort Update Out Now For Switch 2 (Version 1.1.1)"
         }
       ]
     },
@@ -239,8 +257,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.4,
-      "chaleur": 6,
+      "heures": 12.9,
+      "chaleur": 5,
       "liens": [
         {
           "source": "PC Gamer",
@@ -257,8 +275,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 9.2,
-      "chaleur": 6,
+      "heures": 17.7,
+      "chaleur": 5,
       "liens": [
         {
           "source": "PC Gamer",
@@ -275,8 +293,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 10.4,
-      "chaleur": 6,
+      "heures": 19.0,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -293,8 +311,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 11.2,
-      "chaleur": 6,
+      "heures": 19.7,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -311,67 +329,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 11.7,
-      "chaleur": 6,
+      "heures": 20.2,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/level-5s-inazuma-eleven-remake-has-been-delayed",
           "titre": "Level-5's Inazuma Eleven Remake Has Been Delayed"
-        }
-      ]
-    },
-    {
-      "id": "nintendo-switch-sports-resort-update-out-now-for-switch-2-ve",
-      "titre": "Nintendo Switch Sports Resort Update Out Now For Switch 2 (Version 1.1.1)",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendo-switch-sports-resort-update-out-now-for-switch-2-version-1-1-1",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 22.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/nintendo-switch-sports-resort-update-out-now-for-switch-2-version-1-1-1",
-          "titre": "Nintendo Switch Sports Resort Update Out Now For Switch 2 (Version 1.1.1)"
-        }
-      ]
-    },
-    {
-      "id": "the-legend-of-zelda-series-has-now-sold-over-163-million-cop",
-      "titre": "The Legend Of Zelda Series Has Now Sold Over 163 Million Copies Globally",
-      "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-series-has-now-sold-over-163-million-copies-globally",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 23.3,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-series-has-now-sold-over-163-million-copies-globally",
-          "titre": "The Legend Of Zelda Series Has Now Sold Over 163 Million Copies Globally"
-        }
-      ]
-    },
-    {
-      "id": "steam-mini-hit-standard-procedures-is-a-hostage-negotiation",
-      "titre": "Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls",
-      "url": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 23.7,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/",
-          "titre": "Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls"
         }
       ]
     },
@@ -383,7 +347,7 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 24.4,
+      "heures": 32.9,
       "chaleur": 5,
       "liens": [
         {
@@ -394,38 +358,56 @@ const VEILLE = {
       ]
     },
     {
-      "id": "japan-s-top-industry-figures-vote-zelda-ocarina-of-time-as-t",
-      "titre": "Japan's Top Industry Figures Vote Zelda: Ocarina Of Time As Their Favourite Game Of The Year",
-      "url": "https://www.nintendolife.com/news/2026/12/japans-top-industry-figures-vote-zelda-ocarina-of-time-as-their-favourite-game-of-the-year",
+      "id": "lego-the-incredibles-suddenly-delisted-on-ps4-without-warnin",
+      "titre": "LEGO The Incredibles Suddenly Delisted on PS4 without Warning",
+      "url": "https://www.pushsquare.com/news/2026/12/lego-the-incredibles-suddenly-delisted-on-ps4-without-warning",
       "sources": [
-        "Nintendo Life"
+        "Push Square"
       ],
       "reprises": 1,
-      "heures": 29.4,
-      "chaleur": 5,
+      "heures": 8.7,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/japans-top-industry-figures-vote-zelda-ocarina-of-time-as-their-favourite-game-of-the-year",
-          "titre": "Japan's Top Industry Figures Vote Zelda: Ocarina Of Time As Their Favourite Game Of The Year"
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/lego-the-incredibles-suddenly-delisted-on-ps4-without-warning",
+          "titre": "LEGO The Incredibles Suddenly Delisted on PS4 without Warning"
         }
       ]
     },
     {
-      "id": "feature-here-are-our-games-of-the-year-2026-nintendo-life-st",
-      "titre": "Feature: Here Are Our Games Of The Year 2026 - Nintendo Life Staff Picks",
-      "url": "https://www.nintendolife.com/features/here-are-our-games-of-the-year-2026-nintendo-life-staff-picks",
+      "id": "after-suffering-through-two-rpgs-worth-of-chadley-final-fant",
+      "titre": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
+      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
       "sources": [
-        "Nintendo Life"
+        "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 30.2,
-      "chaleur": 5,
+      "heures": 11.7,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/here-are-our-games-of-the-year-2026-nintendo-life-staff-picks",
-          "titre": "Feature: Here Are Our Games Of The Year 2026 - Nintendo Life Staff Picks"
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
+          "titre": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\""
+        }
+      ]
+    },
+    {
+      "id": "game-of-the-year-best-ps5-indie-game-of-2026",
+      "titre": "Game of the Year: Best PS5 Indie Game of 2026",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-indie-game-of-2026",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 12.7,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-indie-game-of-2026",
+          "titre": "Game of the Year: Best PS5 Indie Game of 2026"
         }
       ]
     },
@@ -437,8 +419,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.5,
-      "chaleur": 4,
+      "heures": 15.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -455,8 +437,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.9,
-      "chaleur": 4,
+      "heures": 15.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -473,8 +455,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 7.2,
-      "chaleur": 4,
+      "heures": 15.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -491,8 +473,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 7.2,
-      "chaleur": 4,
+      "heures": 15.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -509,8 +491,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 7.4,
-      "chaleur": 4,
+      "heures": 16.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -527,8 +509,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 8.2,
-      "chaleur": 4,
+      "heures": 16.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -545,8 +527,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 8.2,
-      "chaleur": 4,
+      "heures": 16.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -563,8 +545,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 8.4,
-      "chaleur": 4,
+      "heures": 17.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -581,8 +563,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 8.7,
-      "chaleur": 4,
+      "heures": 17.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -599,8 +581,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 9.2,
-      "chaleur": 4,
+      "heures": 17.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -617,8 +599,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 10.0,
-      "chaleur": 4,
+      "heures": 18.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -635,8 +617,8 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 11.1,
-      "chaleur": 4,
+      "heures": 19.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -653,8 +635,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 11.8,
-      "chaleur": 4,
+      "heures": 20.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -671,7 +653,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 12.2,
+      "heures": 20.7,
       "chaleur": 3,
       "liens": [
         {
@@ -689,7 +671,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 12.6,
+      "heures": 21.1,
       "chaleur": 3,
       "liens": [
         {
@@ -707,7 +689,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 12.8,
+      "heures": 21.3,
       "chaleur": 3,
       "liens": [
         {
@@ -725,7 +707,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 12.8,
+      "heures": 21.3,
       "chaleur": 3,
       "liens": [
         {
@@ -743,7 +725,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 13.2,
+      "heures": 21.7,
       "chaleur": 3,
       "liens": [
         {
@@ -761,7 +743,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 13.9,
+      "heures": 22.4,
       "chaleur": 3,
       "liens": [
         {
@@ -779,7 +761,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 14.2,
+      "heures": 22.7,
       "chaleur": 3,
       "liens": [
         {
@@ -797,7 +779,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 14.2,
+      "heures": 22.8,
       "chaleur": 3,
       "liens": [
         {
@@ -815,7 +797,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 14.7,
+      "heures": 23.2,
       "chaleur": 3,
       "liens": [
         {
@@ -833,7 +815,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 15.2,
+      "heures": 23.7,
       "chaleur": 3,
       "liens": [
         {
@@ -851,7 +833,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 20.4,
+      "heures": 28.9,
       "chaleur": 3,
       "liens": [
         {
@@ -869,7 +851,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 22.7,
+      "heures": 31.2,
       "chaleur": 3,
       "liens": [
         {
@@ -887,7 +869,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 25.3,
+      "heures": 33.9,
       "chaleur": 3,
       "liens": [
         {
@@ -905,157 +887,13 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 26.7,
+      "heures": 35.2,
       "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/schnudergoof-is-a-beautifully-incomprehensible-collage-of-y2k-notebook-drawings-and-the-early-internet-viewed-through-the-lens-of-a-phone-with-demonic-secrets",
           "titre": "Schnudergoof is a beautifully incomprehensible collage of Y2K notebook drawings and the early internet viewed through the lens of a phone with demonic secrets"
-        }
-      ]
-    },
-    {
-      "id": "star-citizen-s-alpha-5-0-update-is-here-just-in-time-to-suck",
-      "titre": "Star Citizen's Alpha 5.0 update is here just in time to suck up time you could be spending with friends and family over the holiday season",
-      "url": "https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 29.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season",
-          "titre": "Star Citizen's Alpha 5.0 update is here just in time to suck up time you could be spending with friends and family over the holiday season"
-        }
-      ]
-    },
-    {
-      "id": "judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-bac",
-      "titre": "Judge rules Sony has no obligation to pay tariff refunds back to customers",
-      "url": "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers",
-      "sources": [
-        "Game Developer"
-      ],
-      "reprises": 1,
-      "heures": 30.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers",
-          "titre": "Judge rules Sony has no obligation to pay tariff refunds back to customers"
-        }
-      ]
-    },
-    {
-      "id": "after-a-mission-gone-wrong-you-must-escape-from-an-increasin",
-      "titre": "After a mission gone wrong, you must escape from an increasingly burning woods in the magical, crunchy roguelike Dez Mil (10,000)",
-      "url": "https://www.rockpapershotgun.com/after-a-mission-gone-wrong-you-must-escape-from-an-increasingly-burning-woods-in-the-magical-crunchy-roguelike-dez-mil-10000",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 30.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/after-a-mission-gone-wrong-you-must-escape-from-an-increasingly-burning-woods-in-the-magical-crunchy-roguelike-dez-mil-10000",
-          "titre": "After a mission gone wrong, you must escape from an increasingly burning woods in the magical, crunchy roguelike Dez Mil (10,000)"
-        }
-      ]
-    },
-    {
-      "id": "modders-making-crusader-kings-3-s-the-elder-scrolls-total-co",
-      "titre": "Modders making Crusader Kings 3's The Elder Scrolls total conversion mod announce split from series in protest of Paradox's gen AI use",
-      "url": "https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 32.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use",
-          "titre": "Modders making Crusader Kings 3's The Elder Scrolls total conversion mod announce split from series in protest of Paradox's gen AI use"
-        }
-      ]
-    },
-    {
-      "id": "we-broke-some-bones-to-reset-them-marathon-s-symbiosis-upda",
-      "titre": "\"We broke some bones to reset them\" - Marathon's Symbiosis update and move towards PvE resulted in \"highest in-game satisfaction ever\", Bungie says",
-      "url": "https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 33.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update",
-          "titre": "\"We broke some bones to reset them\" - Marathon's Symbiosis update and move towards PvE resulted in \"highest in-game satisfaction ever\", Bungie says"
-        }
-      ]
-    },
-    {
-      "id": "relaxing-gem-cutting-game-abyssal-lapidary-reminds-me-of-har",
-      "titre": "Relaxing gem cutting game Abyssal Lapidary reminds me of Hardspace Shipbreaker, another game where you become expert in skills you'll never need in real life",
-      "url": "https://www.rockpapershotgun.com/relaxing-gem-cutting-game-abyssal-lapidary-reminds-me-of-hardspace-shipbreaker-another-game-where-you-become-expert-in-skills-youll-never-need-in-real-life",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 34.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/relaxing-gem-cutting-game-abyssal-lapidary-reminds-me-of-hardspace-shipbreaker-another-game-where-you-become-expert-in-skills-youll-never-need-in-real-life",
-          "titre": "Relaxing gem cutting game Abyssal Lapidary reminds me of Hardspace Shipbreaker, another game where you become expert in skills you'll never need in real life"
-        }
-      ]
-    },
-    {
-      "id": "way-of-the-sword-devs-want-more-regular-onimusha-releases",
-      "titre": "Way of the Sword devs want more regular Onimusha releases",
-      "url": "https://www.videogameschronicle.com/news/way-of-the-sword-devs-want-more-regular-onimusha-releases/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 35.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/way-of-the-sword-devs-want-more-regular-onimusha-releases/",
-          "titre": "Way of the Sword devs want more regular Onimusha releases"
-        }
-      ]
-    },
-    {
-      "id": "bioshock-creator-ken-levine-briefly-consulted-on-the-new-rem",
-      "titre": "BioShock creator Ken Levine briefly consulted on the new remake, but says, \"There's always the risk of 'is it going to work?'\"",
-      "url": "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 35.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k",
-          "titre": "BioShock creator Ken Levine briefly consulted on the new remake, but says, \"There's always the risk of 'is it going to work?'\""
         }
       ]
     }
