@@ -1,6 +1,6 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "23/12/2026 à 18h56",
+  "collecte": "24/12/2026 à 00h11",
   "seuil": 14,
   "sujets": [
     {
@@ -15,8 +15,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 5,
-      "heures": 0.1,
-      "chaleur": 18,
+      "heures": 5.3,
+      "chaleur": 16,
       "liens": [
         {
           "source": "Eurogamer",
@@ -46,6 +46,54 @@ const VEILLE = {
       ]
     },
     {
+      "id": "lego-the-incredibles-suddenly-delisted-on-ps4-without-warnin",
+      "titre": "LEGO The Incredibles Suddenly Delisted on PS4 without Warning",
+      "url": "https://www.pushsquare.com/news/2026/12/lego-the-incredibles-suddenly-delisted-on-ps4-without-warning",
+      "sources": [
+        "PC Gamer",
+        "Push Square"
+      ],
+      "reprises": 2,
+      "heures": 0.2,
+      "chaleur": 11,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/lego-the-incredibles-suddenly-delisted-on-ps4-without-warning",
+          "titre": "LEGO The Incredibles Suddenly Delisted on PS4 without Warning"
+        },
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
+          "titre": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale"
+        }
+      ]
+    },
+    {
+      "id": "game-of-the-year-best-ps5-indie-game-of-2026",
+      "titre": "Game of the Year: Best PS5 Indie Game of 2026",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-indie-game-of-2026",
+      "sources": [
+        "Nintendo Life",
+        "Push Square"
+      ],
+      "reprises": 2,
+      "heures": 4.2,
+      "chaleur": 10,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-indie-game-of-2026",
+          "titre": "Game of the Year: Best PS5 Indie Game of 2026"
+        },
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-games-of-2026",
+          "titre": "Guide: Best Nintendo Switch 1 & 2 Games Of 2026"
+        }
+      ]
+    },
+    {
       "id": "platinumgames-finally-gives-an-official-update-on-hideki-kam",
       "titre": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
       "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
@@ -55,8 +103,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 3,
-      "heures": 1.5,
-      "chaleur": 12,
+      "heures": 6.8,
+      "chaleur": 10,
       "liens": [
         {
           "source": "PC Gamer",
@@ -76,27 +124,39 @@ const VEILLE = {
       ]
     },
     {
+      "id": "gta-6-s-lucia-actress-stars-in-new-travis-scott-music-video",
+      "titre": "GTA 6's Lucia Actress Stars in New Travis Scott Music Video",
+      "url": "https://www.pushsquare.com/news/2026/12/gta-6s-lucia-actress-stars-in-new-travis-scott-music-video",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 0.0,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/gta-6s-lucia-actress-stars-in-new-travis-scott-music-video",
+          "titre": "GTA 6's Lucia Actress Stars in New Travis Scott Music Video"
+        }
+      ]
+    },
+    {
       "id": "legend-of-zelda-movie-gets-a-proper-trailer-cast-reveals-and",
       "titre": "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill",
       "url": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill",
       "sources": [
         "Eurogamer",
-        "Push Square",
         "VGC"
       ],
-      "reprises": 3,
-      "heures": 28.3,
-      "chaleur": 12,
+      "reprises": 2,
+      "heures": 33.6,
+      "chaleur": 9,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill",
           "titre": "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill"
-        },
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/sonys-zelda-movie-revealed-in-first-full-trailer-cast-photos-released",
-          "titre": "Sony's Zelda Movie Revealed in First Full Trailer, Cast Photos Released"
         },
         {
           "source": "VGC",
@@ -114,8 +174,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 2,
-      "heures": 0.8,
-      "chaleur": 9,
+      "heures": 6.0,
+      "chaleur": 7,
       "liens": [
         {
           "source": "Eurogamer",
@@ -130,42 +190,6 @@ const VEILLE = {
       ]
     },
     {
-      "id": "guide-best-nintendo-switch-1-2-games-of-2026",
-      "titre": "Guide: Best Nintendo Switch 1 & 2 Games Of 2026",
-      "url": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-games-of-2026",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 2.9,
-      "chaleur": 9,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-games-of-2026",
-          "titre": "Guide: Best Nintendo Switch 1 & 2 Games Of 2026"
-        }
-      ]
-    },
-    {
-      "id": "steam-is-a-strip-mall-now",
-      "titre": "Steam is a strip mall now",
-      "url": "https://www.pcgamer.com/software/platforms/steam-is-a-strip-mall-now/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 3.9,
-      "chaleur": 8,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/platforms/steam-is-a-strip-mall-now/",
-          "titre": "Steam is a strip mall now"
-        }
-      ]
-    },
-    {
       "id": "sonic-racing-crossworlds-kicks-off-2027-with-the-evangelion",
       "titre": "Sonic Racing: CrossWorlds Kicks Off 2027 with the Evangelion DLC Pack",
       "url": "https://www.pushsquare.com/news/2026/12/sonic-racing-crossworlds-kicks-off-2027-with-the-evangelion-dlc-pack",
@@ -174,7 +198,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 4.9,
+      "heures": 10.2,
       "chaleur": 7,
       "liens": [
         {
@@ -190,182 +214,56 @@ const VEILLE = {
       ]
     },
     {
-      "id": "elon-musk-said-he-d-produce-a-great-ai-generated-game-by-the",
-      "titre": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?",
-      "url": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/",
+      "id": "after-suffering-through-two-rpgs-worth-of-chadley-final-fant",
+      "titre": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
+      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
       "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 1.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/",
-          "titre": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?"
-        }
-      ]
-    },
-    {
-      "id": "now-deleted-monster-that-became-an-accidental-final-fantasy",
-      "titre": "Now-deleted monster that became an accidental Final Fantasy 14 hero memorialized with new merch",
-      "url": "https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 1.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch/",
-          "titre": "Now-deleted monster that became an accidental Final Fantasy 14 hero memorialized with new merch"
-        }
-      ]
-    },
-    {
-      "id": "thank-you-for-your-admirable-patience-truck-simulator-devs",
-      "titre": "'Thank You for Your Admirable Patience': Truck Simulator Devs Give Update on PS5 Ports",
-      "url": "https://www.pushsquare.com/news/2026/12/thank-you-for-your-admirable-patience-truck-simulator-devs-give-update-on-ps5-ports",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 1.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/thank-you-for-your-admirable-patience-truck-simulator-devs-give-update-on-ps5-ports",
-          "titre": "'Thank You for Your Admirable Patience': Truck Simulator Devs Give Update on PS5 Ports"
-        }
-      ]
-    },
-    {
-      "id": "nvidia-s-political-melodrama-makes-more-sense-when-you-look",
-      "titre": "Nvidia's political melodrama makes more sense when you look at how it's sold graphics cards for the past 20 years",
-      "url": "https://www.rockpapershotgun.com/nvidias-political-melodrama-makes-more-sense-when-you-look-at-how-its-sold-graphics-cards-for-the-past-20-years",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 2.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/nvidias-political-melodrama-makes-more-sense-when-you-look-at-how-its-sold-graphics-cards-for-the-past-20-years",
-          "titre": "Nvidia's political melodrama makes more sense when you look at how it's sold graphics cards for the past 20 years"
-        }
-      ]
-    },
-    {
-      "id": "hollow-knight-silksong-s-latest-update-is-now-live-here-are",
-      "titre": "Hollow Knight: Silksong's Latest Update Is Now Live, Here Are The Full Patch Notes",
-      "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-latest-update-is-now-live-here-are-the-full-patch-notes",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 2.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-latest-update-is-now-live-here-are-the-full-patch-notes",
-          "titre": "Hollow Knight: Silksong's Latest Update Is Now Live, Here Are The Full Patch Notes"
-        }
-      ]
-    },
-    {
-      "id": "game-of-the-year-9-pragmata-proves-capcom-s-winning-streak-d",
-      "titre": "Game of the Year: #9 - Pragmata Proves Capcom's Winning Streak Doesn't Just Come from the Classics",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-9-pragmata-proves-capcoms-winning-streak-doesnt-just-come-from-the-classics",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 2.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-9-pragmata-proves-capcoms-winning-streak-doesnt-just-come-from-the-classics",
-          "titre": "Game of the Year: #9 - Pragmata Proves Capcom's Winning Streak Doesn't Just Come from the Classics"
-        }
-      ]
-    },
-    {
-      "id": "ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says",
-      "titre": "AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'",
-      "url": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 3.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/",
-          "titre": "AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'"
-        }
-      ]
-    },
-    {
-      "id": "guide-all-ps5-ps4-games-with-mouse-keyboard-controls",
-      "titre": "Guide: All PS5, PS4 Games with Mouse & Keyboard Controls",
-      "url": "https://www.pushsquare.com/guides/ps5-games-with-mouse-and-keyboard-controls",
-      "sources": [
-        "Push Square"
+        "Eurogamer"
       ],
       "reprises": 1,
       "heures": 3.2,
       "chaleur": 6,
       "liens": [
         {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/guides/ps5-games-with-mouse-and-keyboard-controls",
-          "titre": "Guide: All PS5, PS4 Games with Mouse & Keyboard Controls"
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
+          "titre": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\""
         }
       ]
     },
     {
-      "id": "jury-s-still-out-in-this-new-tomb-raider-ps5-greece-gameplay",
-      "titre": "Jury's Still Out in This New Tomb Raider PS5 Greece Gameplay",
-      "url": "https://www.pushsquare.com/news/2026/12/jurys-still-out-in-this-new-tomb-raider-ps5-greece-gameplay",
+      "id": "brotato-suspends-steam-workshop-support-because-of-malicious",
+      "titre": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
+      "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
       "sources": [
-        "Push Square"
+        "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 3.4,
+      "heures": 4.4,
       "chaleur": 6,
       "liens": [
         {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/jurys-still-out-in-this-new-tomb-raider-ps5-greece-gameplay",
-          "titre": "Jury's Still Out in This New Tomb Raider PS5 Greece Gameplay"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
+          "titre": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'"
         }
       ]
     },
     {
-      "id": "resident-evil-requiem-s-grace-becomes-the-fourth-member-of-b",
-      "titre": "Resident Evil Requiem's Grace Becomes the Fourth Member of Babymetal in PS5 DLC",
-      "url": "https://www.pushsquare.com/news/2026/12/resident-evil-requiems-grace-becomes-the-fourth-member-of-babymetal-in-ps5-dlc",
+      "id": "steam-is-a-strip-mall-now",
+      "titre": "Steam is a strip mall now",
+      "url": "https://www.pcgamer.com/software/platforms/steam-is-a-strip-mall-now/",
       "sources": [
-        "Push Square"
+        "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 3.9,
+      "heures": 9.2,
       "chaleur": 6,
       "liens": [
         {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/resident-evil-requiems-grace-becomes-the-fourth-member-of-babymetal-in-ps5-dlc",
-          "titre": "Resident Evil Requiem's Grace Becomes the Fourth Member of Babymetal in PS5 DLC"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/platforms/steam-is-a-strip-mall-now/",
+          "titre": "Steam is a strip mall now"
         }
       ]
     },
@@ -377,7 +275,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 5.2,
+      "heures": 10.4,
       "chaleur": 6,
       "liens": [
         {
@@ -395,7 +293,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 5.9,
+      "heures": 11.2,
       "chaleur": 6,
       "liens": [
         {
@@ -413,7 +311,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 6.4,
+      "heures": 11.7,
       "chaleur": 6,
       "liens": [
         {
@@ -424,62 +322,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "the-6-things-we-want-most-from-gta-6-online",
-      "titre": "The 6 things we want most from GTA 6 Online",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/",
+      "id": "nintendo-switch-sports-resort-update-out-now-for-switch-2-ve",
+      "titre": "Nintendo Switch Sports Resort Update Out Now For Switch 2 (Version 1.1.1)",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-switch-sports-resort-update-out-now-for-switch-2-version-1-1-1",
       "sources": [
-        "PC Gamer"
+        "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 18.6,
+      "heures": 22.1,
       "chaleur": 6,
       "liens": [
         {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/",
-          "titre": "The 6 things we want most from GTA 6 Online"
-        }
-      ]
-    },
-    {
-      "id": "game-of-the-year-10-onimusha-way-of-the-sword-revives-a-clas",
-      "titre": "Game of the Year: #10 - Onimusha: Way of the Sword Revives a Classic Series in Utterly Sublime Style",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-10-onimusha-way-of-the-sword-revives-a-classic-series-in-utterly-sublime-style",
-      "sources": [
-        "Push Square",
-        "VGC"
-      ],
-      "reprises": 2,
-      "heures": 26.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-10-onimusha-way-of-the-sword-revives-a-classic-series-in-utterly-sublime-style",
-          "titre": "Game of the Year: #10 - Onimusha: Way of the Sword Revives a Classic Series in Utterly Sublime Style"
-        },
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/way-of-the-sword-devs-want-more-regular-onimusha-releases/",
-          "titre": "Way of the Sword devs want more regular Onimusha releases"
-        }
-      ]
-    },
-    {
-      "id": "the-gta-6-spoiler-interview-pt-2-rockstar-explains-gta-6-s-e",
-      "titre": "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influences, and more",
-      "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 32.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/",
-          "titre": "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influences, and more"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/nintendo-switch-sports-resort-update-out-now-for-switch-2-version-1-1-1",
+          "titre": "Nintendo Switch Sports Resort Update Out Now For Switch 2 (Version 1.1.1)"
         }
       ]
     },
@@ -491,7 +347,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 18.0,
+      "heures": 23.3,
       "chaleur": 5,
       "liens": [
         {
@@ -509,7 +365,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 18.5,
+      "heures": 23.7,
       "chaleur": 5,
       "liens": [
         {
@@ -527,7 +383,7 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 19.2,
+      "heures": 24.4,
       "chaleur": 5,
       "liens": [
         {
@@ -545,7 +401,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 24.2,
+      "heures": 29.4,
       "chaleur": 5,
       "liens": [
         {
@@ -563,7 +419,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 24.9,
+      "heures": 30.2,
       "chaleur": 5,
       "liens": [
         {
@@ -574,38 +430,182 @@ const VEILLE = {
       ]
     },
     {
-      "id": "playstation-dunked-on-after-asking-players-which-games-they",
-      "titre": "PlayStation dunked on after asking players which games they remember unwrapping at Christmas, apparently forgetting it's ending production of discs",
-      "url": "https://www.eurogamer.net/playstation-germany-x-post-deleted-christmas-tree-disc-memories",
+      "id": "elon-musk-said-he-d-produce-a-great-ai-generated-game-by-the",
+      "titre": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?",
+      "url": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/",
       "sources": [
-        "Eurogamer"
+        "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 31.0,
-      "chaleur": 5,
+      "heures": 6.5,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/playstation-germany-x-post-deleted-christmas-tree-disc-memories",
-          "titre": "PlayStation dunked on after asking players which games they remember unwrapping at Christmas, apparently forgetting it's ending production of discs"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/",
+          "titre": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?"
         }
       ]
     },
     {
-      "id": "alundra-devs-matrix-corporation-warn-of-firm-action-against",
-      "titre": "Alundra devs Matrix Corporation warn of \"firm action\" against the RPG's dodgy-looking Steam remaster, while confirming they weren't involved",
-      "url": "https://www.rockpapershotgun.com/alundra-devs-matrix-corporation-warn-of-firm-action-against-the-rpgs-dodgy-looking-steam-remaster-while-confirming-they-werent-involved",
+      "id": "now-deleted-monster-that-became-an-accidental-final-fantasy",
+      "titre": "Now-deleted monster that became an accidental Final Fantasy 14 hero memorialized with new merch",
+      "url": "https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 6.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch/",
+          "titre": "Now-deleted monster that became an accidental Final Fantasy 14 hero memorialized with new merch"
+        }
+      ]
+    },
+    {
+      "id": "thank-you-for-your-admirable-patience-truck-simulator-devs",
+      "titre": "'Thank You for Your Admirable Patience': Truck Simulator Devs Give Update on PS5 Ports",
+      "url": "https://www.pushsquare.com/news/2026/12/thank-you-for-your-admirable-patience-truck-simulator-devs-give-update-on-ps5-ports",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 7.2,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/thank-you-for-your-admirable-patience-truck-simulator-devs-give-update-on-ps5-ports",
+          "titre": "'Thank You for Your Admirable Patience': Truck Simulator Devs Give Update on PS5 Ports"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-s-political-melodrama-makes-more-sense-when-you-look",
+      "titre": "Nvidia's political melodrama makes more sense when you look at how it's sold graphics cards for the past 20 years",
+      "url": "https://www.rockpapershotgun.com/nvidias-political-melodrama-makes-more-sense-when-you-look-at-how-its-sold-graphics-cards-for-the-past-20-years",
       "sources": [
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 32.4,
-      "chaleur": 5,
+      "heures": 7.2,
+      "chaleur": 4,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/alundra-devs-matrix-corporation-warn-of-firm-action-against-the-rpgs-dodgy-looking-steam-remaster-while-confirming-they-werent-involved",
-          "titre": "Alundra devs Matrix Corporation warn of \"firm action\" against the RPG's dodgy-looking Steam remaster, while confirming they weren't involved"
+          "url": "https://www.rockpapershotgun.com/nvidias-political-melodrama-makes-more-sense-when-you-look-at-how-its-sold-graphics-cards-for-the-past-20-years",
+          "titre": "Nvidia's political melodrama makes more sense when you look at how it's sold graphics cards for the past 20 years"
+        }
+      ]
+    },
+    {
+      "id": "hollow-knight-silksong-s-latest-update-is-now-live-here-are",
+      "titre": "Hollow Knight: Silksong's Latest Update Is Now Live, Here Are The Full Patch Notes",
+      "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-latest-update-is-now-live-here-are-the-full-patch-notes",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 7.4,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-latest-update-is-now-live-here-are-the-full-patch-notes",
+          "titre": "Hollow Knight: Silksong's Latest Update Is Now Live, Here Are The Full Patch Notes"
+        }
+      ]
+    },
+    {
+      "id": "game-of-the-year-9-pragmata-proves-capcom-s-winning-streak-d",
+      "titre": "Game of the Year: #9 - Pragmata Proves Capcom's Winning Streak Doesn't Just Come from the Classics",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-9-pragmata-proves-capcoms-winning-streak-doesnt-just-come-from-the-classics",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 8.2,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-9-pragmata-proves-capcoms-winning-streak-doesnt-just-come-from-the-classics",
+          "titre": "Game of the Year: #9 - Pragmata Proves Capcom's Winning Streak Doesn't Just Come from the Classics"
+        }
+      ]
+    },
+    {
+      "id": "ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says",
+      "titre": "AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'",
+      "url": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 8.2,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/",
+          "titre": "AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'"
+        }
+      ]
+    },
+    {
+      "id": "guide-all-ps5-ps4-games-with-mouse-keyboard-controls",
+      "titre": "Guide: All PS5, PS4 Games with Mouse & Keyboard Controls",
+      "url": "https://www.pushsquare.com/guides/ps5-games-with-mouse-and-keyboard-controls",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 8.4,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/guides/ps5-games-with-mouse-and-keyboard-controls",
+          "titre": "Guide: All PS5, PS4 Games with Mouse & Keyboard Controls"
+        }
+      ]
+    },
+    {
+      "id": "jury-s-still-out-in-this-new-tomb-raider-ps5-greece-gameplay",
+      "titre": "Jury's Still Out in This New Tomb Raider PS5 Greece Gameplay",
+      "url": "https://www.pushsquare.com/news/2026/12/jurys-still-out-in-this-new-tomb-raider-ps5-greece-gameplay",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 8.7,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/jurys-still-out-in-this-new-tomb-raider-ps5-greece-gameplay",
+          "titre": "Jury's Still Out in This New Tomb Raider PS5 Greece Gameplay"
+        }
+      ]
+    },
+    {
+      "id": "resident-evil-requiem-s-grace-becomes-the-fourth-member-of-b",
+      "titre": "Resident Evil Requiem's Grace Becomes the Fourth Member of Babymetal in PS5 DLC",
+      "url": "https://www.pushsquare.com/news/2026/12/resident-evil-requiems-grace-becomes-the-fourth-member-of-babymetal-in-ps5-dlc",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 9.2,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/resident-evil-requiems-grace-becomes-the-fourth-member-of-babymetal-in-ps5-dlc",
+          "titre": "Resident Evil Requiem's Grace Becomes the Fourth Member of Babymetal in PS5 DLC"
         }
       ]
     },
@@ -617,7 +617,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 4.8,
+      "heures": 10.0,
       "chaleur": 4,
       "liens": [
         {
@@ -635,7 +635,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 5.8,
+      "heures": 11.1,
       "chaleur": 4,
       "liens": [
         {
@@ -653,7 +653,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 6.6,
+      "heures": 11.8,
       "chaleur": 4,
       "liens": [
         {
@@ -671,8 +671,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 6.9,
-      "chaleur": 4,
+      "heures": 12.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -689,8 +689,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 7.3,
-      "chaleur": 4,
+      "heures": 12.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -707,8 +707,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.5,
-      "chaleur": 4,
+      "heures": 12.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -725,31 +725,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.6,
-      "chaleur": 4,
+      "heures": 12.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/hardware/gaming-keyboards/best-gaming-keyboard-deals-your-choice-of-thocky-chocky-or-clicky/",
           "titre": "Gaming keyboard deals"
-        }
-      ]
-    },
-    {
-      "id": "game-of-the-year-john-s-top-5-ps5-games-of-2026",
-      "titre": "Game of the Year: John's Top 5 PS5 Games of 2026",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-johns-top-5-ps5-games-of-2026",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 7.9,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-johns-top-5-ps5-games-of-2026",
-          "titre": "Game of the Year: John's Top 5 PS5 Games of 2026"
         }
       ]
     },
@@ -761,8 +743,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.9,
-      "chaleur": 4,
+      "heures": 13.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -779,8 +761,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 8.7,
-      "chaleur": 4,
+      "heures": 13.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "VGC",
@@ -797,8 +779,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 8.9,
-      "chaleur": 4,
+      "heures": 14.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -815,8 +797,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 9.0,
-      "chaleur": 4,
+      "heures": 14.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -833,8 +815,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 9.4,
-      "chaleur": 4,
+      "heures": 14.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -851,8 +833,8 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 9.9,
-      "chaleur": 4,
+      "heures": 15.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -869,7 +851,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 15.1,
+      "heures": 20.4,
       "chaleur": 3,
       "liens": [
         {
@@ -887,7 +869,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 17.4,
+      "heures": 22.7,
       "chaleur": 3,
       "liens": [
         {
@@ -905,7 +887,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 20.1,
+      "heures": 25.3,
       "chaleur": 3,
       "liens": [
         {
@@ -923,31 +905,13 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 21.5,
+      "heures": 26.7,
       "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/schnudergoof-is-a-beautifully-incomprehensible-collage-of-y2k-notebook-drawings-and-the-early-internet-viewed-through-the-lens-of-a-phone-with-demonic-secrets",
           "titre": "Schnudergoof is a beautifully incomprehensible collage of Y2K notebook drawings and the early internet viewed through the lens of a phone with demonic secrets"
-        }
-      ]
-    },
-    {
-      "id": "lost-ark-players-it-s-time-to-get-ready-for-the-big-handover",
-      "titre": "Lost Ark players, it's time to get ready for the big handover in January",
-      "url": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 21.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/",
-          "titre": "Lost Ark players, it's time to get ready for the big handover in January"
         }
       ]
     },
@@ -959,7 +923,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 24.3,
+      "heures": 29.5,
       "chaleur": 3,
       "liens": [
         {
@@ -977,7 +941,7 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 25.3,
+      "heures": 30.6,
       "chaleur": 3,
       "liens": [
         {
@@ -995,7 +959,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 25.7,
+      "heures": 30.9,
       "chaleur": 3,
       "liens": [
         {
@@ -1013,7 +977,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 27.2,
+      "heures": 32.5,
       "chaleur": 3,
       "liens": [
         {
@@ -1031,7 +995,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 28.5,
+      "heures": 33.7,
       "chaleur": 3,
       "liens": [
         {
@@ -1049,13 +1013,31 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 29.6,
+      "heures": 34.9,
       "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/relaxing-gem-cutting-game-abyssal-lapidary-reminds-me-of-hardspace-shipbreaker-another-game-where-you-become-expert-in-skills-youll-never-need-in-real-life",
           "titre": "Relaxing gem cutting game Abyssal Lapidary reminds me of Hardspace Shipbreaker, another game where you become expert in skills you'll never need in real life"
+        }
+      ]
+    },
+    {
+      "id": "way-of-the-sword-devs-want-more-regular-onimusha-releases",
+      "titre": "Way of the Sword devs want more regular Onimusha releases",
+      "url": "https://www.videogameschronicle.com/news/way-of-the-sword-devs-want-more-regular-onimusha-releases/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 35.4,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/way-of-the-sword-devs-want-more-regular-onimusha-releases/",
+          "titre": "Way of the Sword devs want more regular Onimusha releases"
         }
       ]
     },
@@ -1067,7 +1049,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 30.5,
+      "heures": 35.8,
       "chaleur": 3,
       "liens": [
         {
@@ -1076,81 +1058,7 @@ const VEILLE = {
           "titre": "BioShock creator Ken Levine briefly consulted on the new remake, but says, \"There's always the risk of 'is it going to work?'\""
         }
       ]
-    },
-    {
-      "id": "mass-effect-5-footage-appears-online-showing-planned-feature",
-      "titre": "Mass Effect 5 footage appears online, showing planned features",
-      "url": "https://www.videogameschronicle.com/news/mass-effect-5-footage-appears-online-showing-planned-features/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 30.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/mass-effect-5-footage-appears-online-showing-planned-features/",
-          "titre": "Mass Effect 5 footage appears online, showing planned features"
-        }
-      ]
-    },
-    {
-      "id": "world-of-warcraft-forever-review",
-      "titre": "World of Warcraft: Forever review",
-      "url": "https://www.eurogamer.net/world-of-warcraft-forever-review",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 30.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/world-of-warcraft-forever-review",
-          "titre": "World of Warcraft: Forever review"
-        }
-      ]
-    },
-    {
-      "id": "resident-evil-requiem-unleashes-the-spookiest-stalker-i-face",
-      "titre": "Resident Evil Requiem unleashes the spookiest stalker I faced this year, and she's proof Capcom's still got it",
-      "url": "https://www.rockpapershotgun.com/resident-evil-requiem-unleashes-the-spookiest-stalker-i-faced-this-year-and-shes-proof-capcoms-still-got-it",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 30.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/resident-evil-requiem-unleashes-the-spookiest-stalker-i-faced-this-year-and-shes-proof-capcoms-still-got-it",
-          "titre": "Resident Evil Requiem unleashes the spookiest stalker I faced this year, and she's proof Capcom's still got it"
-        }
-      ]
-    },
-    {
-      "id": "arknights-endfield-devs-on-how-they-re-expanding-and-rethink",
-      "titre": "Arknights: Endfield devs on how they’re expanding and rethinking gameplay with Version 2.0",
-      "url": "https://www.videogameschronicle.com/features/arknights-endfield-devs-on-how-theyre-expanding-and-rethinking-gameplay-with-version-2-0/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 31.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/features/arknights-endfield-devs-on-how-theyre-expanding-and-rethinking-gameplay-with-version-2-0/",
-          "titre": "Arknights: Endfield devs on how they’re expanding and rethinking gameplay with Version 2.0"
-        }
-      ]
     }
   ],
-  "alertes": [
-    "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more"
-  ]
+  "alertes": []
 };
