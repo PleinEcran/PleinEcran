@@ -1,30 +1,54 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "24/12/2026 à 17h11",
+  "collecte": "24/12/2026 à 22h45",
   "seuil": 14,
   "sujets": [
     {
-      "id": "2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-s",
-      "titre": "2026 was the year I got into MOBAs, but only one managed to stick",
-      "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick/",
+      "id": "knights-of-the-old-republic-remake-took-5-years-to-resurface",
+      "titre": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
+      "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
       "sources": [
-        "Nintendo Life",
+        "Eurogamer",
         "PC Gamer",
-        "Push Square"
+        "VGC"
       ],
       "reprises": 3,
-      "heures": 0.2,
-      "chaleur": 15,
+      "heures": 0.8,
+      "chaleur": 12,
       "liens": [
         {
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick/",
-          "titre": "2026 was the year I got into MOBAs, but only one managed to stick"
+          "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
+          "titre": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says"
         },
         {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
+          "titre": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\""
+        },
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/",
+          "titre": "Star Wars: KoTOR remake publisher Saber open to Mass Effect revival"
+        }
+      ]
+    },
+    {
+      "id": "game-of-the-year-best-ps5-open-world-game-of-2026",
+      "titre": "Game of the Year: Best PS5 Open World Game of 2026",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-open-world-game-of-2026",
+      "sources": [
+        "Nintendo Life",
+        "Push Square"
+      ],
+      "reprises": 2,
+      "heures": 2.8,
+      "chaleur": 12,
+      "liens": [
+        {
           "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-liams-top-5-ps5-games-of-2026",
-          "titre": "Game of the Year: Liam's Top 5 PS5 Games of 2026"
+          "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-open-world-game-of-2026",
+          "titre": "Game of the Year: Best PS5 Open World Game of 2026"
         },
         {
           "source": "Nintendo Life",
@@ -34,50 +58,26 @@ const VEILLE = {
       ]
     },
     {
-      "id": "new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-co",
-      "titre": "New Tomb Raider Gameplay Gets Mixed Response, But It Looks Cool",
-      "url": "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool",
+      "id": "fortnite-players-get-another-48-million-in-refunds-from-the",
+      "titre": "Fortnite players get another $48 million in refunds from the US government",
+      "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
       "sources": [
-        "Nintendo Life",
-        "Push Square"
+        "Eurogamer",
+        "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 3.4,
+      "heures": 3.2,
       "chaleur": 9,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool",
-          "titre": "New Tomb Raider Gameplay Gets Mixed Response, But It Looks Cool"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
+          "titre": "Fortnite players get another $48 million in refunds from the US government"
         },
         {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/jurys-still-out-in-this-new-tomb-raider-ps5-greece-gameplay",
-          "titre": "Jury's Still Out in This New Tomb Raider PS5 Greece Gameplay"
-        }
-      ]
-    },
-    {
-      "id": "is-call-of-duty-declining-activision-coy-on-modern-warfare-4",
-      "titre": "Is Call of Duty Declining? Activision Coy on Modern Warfare 4's Sales",
-      "url": "https://www.pushsquare.com/news/2026/12/is-call-of-duty-declining-activision-coy-on-modern-warfare-4s-sales",
-      "sources": [
-        "Nintendo Life",
-        "Push Square"
-      ],
-      "reprises": 2,
-      "heures": 3.7,
-      "chaleur": 9,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/is-call-of-duty-declining-activision-coy-on-modern-warfare-4s-sales",
-          "titre": "Is Call of Duty Declining? Activision Coy on Modern Warfare 4's Sales"
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/activision-shares-statement-as-call-of-duty-struggles-against-tough-competition",
-          "titre": "Activision Shares Statement As Call Of Duty Struggles Against Tough Competition"
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
+          "titre": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle"
         }
       ]
     },
@@ -90,7 +90,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 12.7,
+      "heures": 18.3,
       "chaleur": 9,
       "liens": [
         {
@@ -115,7 +115,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 3,
-      "heures": 22.3,
+      "heures": 27.9,
       "chaleur": 9,
       "liens": [
         {
@@ -136,6 +136,90 @@ const VEILLE = {
       ]
     },
     {
+      "id": "new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-co",
+      "titre": "New Tomb Raider Gameplay Gets Mixed Response, But It Looks Cool",
+      "url": "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool",
+      "sources": [
+        "Nintendo Life",
+        "Push Square"
+      ],
+      "reprises": 2,
+      "heures": 9.0,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool",
+          "titre": "New Tomb Raider Gameplay Gets Mixed Response, But It Looks Cool"
+        },
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/jurys-still-out-in-this-new-tomb-raider-ps5-greece-gameplay",
+          "titre": "Jury's Still Out in This New Tomb Raider PS5 Greece Gameplay"
+        }
+      ]
+    },
+    {
+      "id": "is-call-of-duty-declining-activision-coy-on-modern-warfare-4",
+      "titre": "Is Call of Duty Declining? Activision Coy on Modern Warfare 4's Sales",
+      "url": "https://www.pushsquare.com/news/2026/12/is-call-of-duty-declining-activision-coy-on-modern-warfare-4s-sales",
+      "sources": [
+        "Nintendo Life",
+        "Push Square"
+      ],
+      "reprises": 2,
+      "heures": 9.3,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/is-call-of-duty-declining-activision-coy-on-modern-warfare-4s-sales",
+          "titre": "Is Call of Duty Declining? Activision Coy on Modern Warfare 4's Sales"
+        },
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/activision-shares-statement-as-call-of-duty-struggles-against-tough-competition",
+          "titre": "Activision Shares Statement As Call Of Duty Struggles Against Tough Competition"
+        }
+      ]
+    },
+    {
+      "id": "on-saturday-path-of-exile-2-s-karui-faction-is-set-to-unleas",
+      "titre": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
+      "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 0.5,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
+          "titre": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes"
+        }
+      ]
+    },
+    {
+      "id": "fable-4-devs-support-players-who-just-want-to-break-shit-bec",
+      "titre": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
+      "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 0.7,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
+          "titre": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'"
+        }
+      ]
+    },
+    {
       "id": "japanese-charts-nintendo-s-dominance-holds-as-the-year-end-a",
       "titre": "Japanese Charts: Nintendo's Dominance Holds As The Year End Approaches",
       "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
@@ -143,175 +227,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 2.2,
-      "chaleur": 8,
+      "heures": 7.8,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
           "titre": "Japanese Charts: Nintendo's Dominance Holds As The Year End Approaches"
-        }
-      ]
-    },
-    {
-      "id": "feature-the-dark-horse-of-2026-how-a-horror-farm-sim-became",
-      "titre": "Feature: The Dark Horse Of 2026 - How A Horror Farm Sim Became My GOTY",
-      "url": "https://www.nintendolife.com/features/the-dark-horse-of-2026-how-a-horror-farm-sim-became-my-goty",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 1.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/the-dark-horse-of-2026-how-a-horror-farm-sim-became-my-goty",
-          "titre": "Feature: The Dark Horse Of 2026 - How A Horror Farm Sim Became My GOTY"
-        }
-      ]
-    },
-    {
-      "id": "game-of-the-year-8-marathon-shows-bungie-still-has-the-sauce",
-      "titre": "Game of the Year: #8 - Marathon Shows Bungie Still Has the Sauce",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-8-marathon-shows-bungie-still-has-the-sauce",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 1.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-8-marathon-shows-bungie-still-has-the-sauce",
-          "titre": "Game of the Year: #8 - Marathon Shows Bungie Still Has the Sauce"
-        }
-      ]
-    },
-    {
-      "id": "our-goty-2026-list-is-the-best-one-because-we-included-3-who",
-      "titre": "Our GOTY 2026 list is the best one because we included 3 whole strategy games",
-      "url": "https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 1.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games/",
-          "titre": "Our GOTY 2026 list is the best one because we included 3 whole strategy games"
-        }
-      ]
-    },
-    {
-      "id": "gdc-side-quest-what-wordle-and-connections-taught-the-new-yo",
-      "titre": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay",
-      "url": "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
-      "sources": [
-        "Game Developer"
-      ],
-      "reprises": 1,
-      "heures": 1.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
-          "titre": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay"
-        }
-      ]
-    },
-    {
-      "id": "ace-combat-s-excellent-soundtracks-celebrated-in-special-liv",
-      "titre": "Ace Combat's Excellent Soundtracks Celebrated in Special Live Music Fest Video",
-      "url": "https://www.pushsquare.com/news/2026/12/ace-combats-excellent-soundtracks-celebrated-in-special-live-music-fest-video",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 2.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/ace-combats-excellent-soundtracks-celebrated-in-special-live-music-fest-video",
-          "titre": "Ace Combat's Excellent Soundtracks Celebrated in Special Live Music Fest Video"
-        }
-      ]
-    },
-    {
-      "id": "guide-all-ps-plus-games-available-now",
-      "titre": "Guide: All PS Plus Games Available Now",
-      "url": "https://www.pushsquare.com/guides/ps-plus-games",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 2.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/guides/ps-plus-games",
-          "titre": "Guide: All PS Plus Games Available Now"
-        }
-      ]
-    },
-    {
-      "id": "the-simpsons-hit-run-is-finally-coming-back-but-what-kind-of",
-      "titre": "The Simpsons Hit & Run is finally coming back, but what kind of remake are we getting?",
-      "url": "https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 3.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake/",
-          "titre": "The Simpsons Hit & Run is finally coming back, but what kind of remake are we getting?"
-        }
-      ]
-    },
-    {
-      "id": "i-foolishly-thought-valve-s-full-ecosystem-might-just-comple",
-      "titre": "I foolishly thought Valve's full ecosystem might just complete PC gaming this year",
-      "url": "https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 3.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year/",
-          "titre": "I foolishly thought Valve's full ecosystem might just complete PC gaming this year"
-        }
-      ]
-    },
-    {
-      "id": "john-and-brenda-romero-on-the-games-industry-crisis-best-of",
-      "titre": "John and Brenda Romero on the games industry crisis | Best of 2026",
-      "url": "https://www.gamesindustry.biz/john-and-brenda-romero-on-the-games-industry-crisis-best-of-2026",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 3.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/john-and-brenda-romero-on-the-games-industry-crisis-best-of-2026",
-          "titre": "John and Brenda Romero on the games industry crisis | Best of 2026"
         }
       ]
     },
@@ -323,7 +245,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 4.2,
+      "heures": 9.8,
       "chaleur": 6,
       "liens": [
         {
@@ -341,49 +263,13 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 4.5,
+      "heures": 10.1,
       "chaleur": 6,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
           "titre": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page"
-        }
-      ]
-    },
-    {
-      "id": "crimson-desert-is-coming-to-switch-2-and-studio-pearl-abyss",
-      "titre": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
-      "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 7.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
-          "titre": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\""
-        }
-      ]
-    },
-    {
-      "id": "nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-de",
-      "titre": "Nintendo To Acquire New Subsidiary To Strengthen Its Game Development",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 7.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
-          "titre": "Nintendo To Acquire New Subsidiary To Strengthen Its Game Development"
         }
       ]
     },
@@ -395,7 +281,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 13.2,
+      "heures": 18.8,
       "chaleur": 6,
       "liens": [
         {
@@ -413,7 +299,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 14.3,
+      "heures": 19.8,
       "chaleur": 6,
       "liens": [
         {
@@ -431,7 +317,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 16.7,
+      "heures": 22.3,
       "chaleur": 6,
       "liens": [
         {
@@ -442,26 +328,38 @@ const VEILLE = {
       ]
     },
     {
-      "id": "after-waiting-years-for-one-kotor-remake-saber-ceo-says-a-st",
-      "titre": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\"",
-      "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
+      "id": "crimson-desert-is-coming-to-switch-2-and-studio-pearl-abyss",
+      "titre": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
+      "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
       "sources": [
-        "Eurogamer",
-        "VGC"
+        "Eurogamer"
       ],
-      "reprises": 2,
-      "heures": 23.0,
-      "chaleur": 6,
+      "reprises": 1,
+      "heures": 12.7,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
-          "titre": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\""
-        },
+          "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+          "titre": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\""
+        }
+      ]
+    },
+    {
+      "id": "nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-de",
+      "titre": "Nintendo To Acquire New Subsidiary To Strengthen Its Game Development",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 13.3,
+      "chaleur": 5,
+      "liens": [
         {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/",
-          "titre": "Star Wars: KoTOR remake publisher Saber open to Mass Effect revival"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
+          "titre": "Nintendo To Acquire New Subsidiary To Strengthen Its Game Development"
         }
       ]
     },
@@ -473,7 +371,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 15.2,
+      "heures": 20.8,
       "chaleur": 5,
       "liens": [
         {
@@ -491,7 +389,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 15.3,
+      "heures": 20.8,
       "chaleur": 5,
       "liens": [
         {
@@ -509,7 +407,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 16.3,
+      "heures": 21.8,
       "chaleur": 5,
       "liens": [
         {
@@ -527,31 +425,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 21.4,
+      "heures": 26.9,
       "chaleur": 5,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
           "titre": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'"
-        }
-      ]
-    },
-    {
-      "id": "steam-is-a-strip-mall-now",
-      "titre": "Steam is a strip mall now",
-      "url": "https://www.pcgamer.com/software/platforms/steam-is-a-strip-mall-now/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 26.2,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/platforms/steam-is-a-strip-mall-now/",
-          "titre": "Steam is a strip mall now"
         }
       ]
     },
@@ -563,7 +443,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 27.4,
+      "heures": 33.0,
       "chaleur": 5,
       "liens": [
         {
@@ -581,13 +461,247 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 28.2,
+      "heures": 33.8,
       "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/features/opinion-20-years-after-the-best-christmas-ever-i-need-a-different-zelda-remake",
           "titre": "Opinion: 20 Years After The Best Christmas Ever, I Need A Different Zelda Remake"
+        }
+      ]
+    },
+    {
+      "id": "path-of-exile-2-review-the-pinnacle-of-modern-action-rpgs-ha",
+      "titre": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
+      "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 4.7,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
+          "titre": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived"
+        }
+      ]
+    },
+    {
+      "id": "star-wars-galactic-racer-was-such-a-good-time-it-gave-me-a-b",
+      "titre": "Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb",
+      "url": "https://www.pcgamer.com/games/racing/star-wars-galactic-racer-was-such-a-good-time-it-gave-me-a-blister-on-my-thumb/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 4.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/racing/star-wars-galactic-racer-was-such-a-good-time-it-gave-me-a-blister-on-my-thumb/",
+          "titre": "Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb"
+        }
+      ]
+    },
+    {
+      "id": "court-bans-sale-of-meta-smart-glasses-in-the-netherlands-ove",
+      "titre": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns",
+      "url": "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 5.1,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/",
+          "titre": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns"
+        }
+      ]
+    },
+    {
+      "id": "2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-s",
+      "titre": "2026 was the year I got into MOBAs, but only one managed to stick",
+      "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 5.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick/",
+          "titre": "2026 was the year I got into MOBAs, but only one managed to stick"
+        }
+      ]
+    },
+    {
+      "id": "feature-the-dark-horse-of-2026-how-a-horror-farm-sim-became",
+      "titre": "Feature: The Dark Horse Of 2026 - How A Horror Farm Sim Became My GOTY",
+      "url": "https://www.nintendolife.com/features/the-dark-horse-of-2026-how-a-horror-farm-sim-became-my-goty",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 6.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/the-dark-horse-of-2026-how-a-horror-farm-sim-became-my-goty",
+          "titre": "Feature: The Dark Horse Of 2026 - How A Horror Farm Sim Became My GOTY"
+        }
+      ]
+    },
+    {
+      "id": "game-of-the-year-8-marathon-shows-bungie-still-has-the-sauce",
+      "titre": "Game of the Year: #8 - Marathon Shows Bungie Still Has the Sauce",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-8-marathon-shows-bungie-still-has-the-sauce",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 6.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-8-marathon-shows-bungie-still-has-the-sauce",
+          "titre": "Game of the Year: #8 - Marathon Shows Bungie Still Has the Sauce"
+        }
+      ]
+    },
+    {
+      "id": "our-goty-2026-list-is-the-best-one-because-we-included-3-who",
+      "titre": "Our GOTY 2026 list is the best one because we included 3 whole strategy games",
+      "url": "https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 6.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games/",
+          "titre": "Our GOTY 2026 list is the best one because we included 3 whole strategy games"
+        }
+      ]
+    },
+    {
+      "id": "gdc-side-quest-what-wordle-and-connections-taught-the-new-yo",
+      "titre": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay",
+      "url": "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
+      "sources": [
+        "Game Developer"
+      ],
+      "reprises": 1,
+      "heures": 7.2,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
+          "titre": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay"
+        }
+      ]
+    },
+    {
+      "id": "ace-combat-s-excellent-soundtracks-celebrated-in-special-liv",
+      "titre": "Ace Combat's Excellent Soundtracks Celebrated in Special Live Music Fest Video",
+      "url": "https://www.pushsquare.com/news/2026/12/ace-combats-excellent-soundtracks-celebrated-in-special-live-music-fest-video",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 7.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/ace-combats-excellent-soundtracks-celebrated-in-special-live-music-fest-video",
+          "titre": "Ace Combat's Excellent Soundtracks Celebrated in Special Live Music Fest Video"
+        }
+      ]
+    },
+    {
+      "id": "guide-all-ps-plus-games-available-now",
+      "titre": "Guide: All PS Plus Games Available Now",
+      "url": "https://www.pushsquare.com/guides/ps-plus-games",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 8.5,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/guides/ps-plus-games",
+          "titre": "Guide: All PS Plus Games Available Now"
+        }
+      ]
+    },
+    {
+      "id": "the-simpsons-hit-run-is-finally-coming-back-but-what-kind-of",
+      "titre": "The Simpsons Hit & Run is finally coming back, but what kind of remake are we getting?",
+      "url": "https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 8.7,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake/",
+          "titre": "The Simpsons Hit & Run is finally coming back, but what kind of remake are we getting?"
+        }
+      ]
+    },
+    {
+      "id": "i-foolishly-thought-valve-s-full-ecosystem-might-just-comple",
+      "titre": "I foolishly thought Valve's full ecosystem might just complete PC gaming this year",
+      "url": "https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 8.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year/",
+          "titre": "I foolishly thought Valve's full ecosystem might just complete PC gaming this year"
+        }
+      ]
+    },
+    {
+      "id": "john-and-brenda-romero-on-the-games-industry-crisis-best-of",
+      "titre": "John and Brenda Romero on the games industry crisis | Best of 2026",
+      "url": "https://www.gamesindustry.biz/john-and-brenda-romero-on-the-games-industry-crisis-best-of-2026",
+      "sources": [
+        "GamesIndustry.biz"
+      ],
+      "reprises": 1,
+      "heures": 9.5,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/john-and-brenda-romero-on-the-games-industry-crisis-best-of-2026",
+          "titre": "John and Brenda Romero on the games industry crisis | Best of 2026"
         }
       ]
     },
@@ -599,7 +713,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 4.2,
+      "heures": 9.8,
       "chaleur": 4,
       "liens": [
         {
@@ -617,7 +731,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 4.5,
+      "heures": 10.1,
       "chaleur": 4,
       "liens": [
         {
@@ -635,7 +749,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 4.8,
+      "heures": 10.3,
       "chaleur": 4,
       "liens": [
         {
@@ -653,7 +767,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 5.2,
+      "heures": 10.8,
       "chaleur": 4,
       "liens": [
         {
@@ -671,7 +785,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 5.2,
+      "heures": 10.8,
       "chaleur": 4,
       "liens": [
         {
@@ -689,8 +803,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.5,
-      "chaleur": 4,
+      "heures": 12.1,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -707,31 +821,13 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 7.2,
-      "chaleur": 4,
+      "heures": 12.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-best-of-2026",
           "titre": "With a single line of dialogue, Fire Emblem Fortune's Weave has changed the way I play games for good"
-        }
-      ]
-    },
-    {
-      "id": "some-fortnite-players-are-waking-up-to-v-buck-refunds-as-epi",
-      "titre": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
-      "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 7.3,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
-          "titre": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle"
         }
       ]
     },
@@ -743,7 +839,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 17.2,
+      "heures": 22.8,
       "chaleur": 3,
       "liens": [
         {
@@ -761,67 +857,13 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 20.2,
+      "heures": 25.8,
       "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
           "titre": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\""
-        }
-      ]
-    },
-    {
-      "id": "elon-musk-said-he-d-produce-a-great-ai-generated-game-by-the",
-      "titre": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?",
-      "url": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 23.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/",
-          "titre": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?"
-        }
-      ]
-    },
-    {
-      "id": "platinumgames-finally-gives-an-official-update-on-hideki-kam",
-      "titre": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
-      "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 23.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
-          "titre": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good"
-        }
-      ]
-    },
-    {
-      "id": "now-deleted-monster-that-became-an-accidental-final-fantasy",
-      "titre": "Now-deleted monster that became an accidental Final Fantasy 14 hero memorialized with new merch",
-      "url": "https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 23.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch/",
-          "titre": "Now-deleted monster that became an accidental Final Fantasy 14 hero memorialized with new merch"
         }
       ]
     },
@@ -833,7 +875,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 24.2,
+      "heures": 29.8,
       "chaleur": 3,
       "liens": [
         {
@@ -851,7 +893,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 24.2,
+      "heures": 29.8,
       "chaleur": 3,
       "liens": [
         {
@@ -869,7 +911,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 24.4,
+      "heures": 30.0,
       "chaleur": 3,
       "liens": [
         {
@@ -887,49 +929,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 25.2,
+      "heures": 30.8,
       "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/features/game-of-the-year-9-pragmata-proves-capcoms-winning-streak-doesnt-just-come-from-the-classics",
           "titre": "Game of the Year: #9 - Pragmata Proves Capcom's Winning Streak Doesn't Just Come from the Classics"
-        }
-      ]
-    },
-    {
-      "id": "ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says",
-      "titre": "AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'",
-      "url": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 25.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/",
-          "titre": "AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'"
-        }
-      ]
-    },
-    {
-      "id": "resident-evil-requiem-s-grace-becomes-the-fourth-member-of-b",
-      "titre": "Resident Evil Requiem's Grace Becomes the Fourth Member of Babymetal in PS5 DLC",
-      "url": "https://www.pushsquare.com/news/2026/12/resident-evil-requiems-grace-becomes-the-fourth-member-of-babymetal-in-ps5-dlc",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 26.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/resident-evil-requiems-grace-becomes-the-fourth-member-of-babymetal-in-ps5-dlc",
-          "titre": "Resident Evil Requiem's Grace Becomes the Fourth Member of Babymetal in PS5 DLC"
         }
       ]
     },
@@ -941,7 +947,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 27.0,
+      "heures": 32.6,
       "chaleur": 3,
       "liens": [
         {
@@ -959,7 +965,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 28.1,
+      "heures": 33.6,
       "chaleur": 3,
       "liens": [
         {
@@ -977,7 +983,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 28.8,
+      "heures": 34.4,
       "chaleur": 3,
       "liens": [
         {
@@ -995,7 +1001,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 29.2,
+      "heures": 34.7,
       "chaleur": 3,
       "liens": [
         {
@@ -1013,7 +1019,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 29.6,
+      "heures": 35.1,
       "chaleur": 3,
       "liens": [
         {
@@ -1022,117 +1028,7 @@ const VEILLE = {
           "titre": "Mortal Shell 2, one of the most brutal Soulslikes, reaches an \"incredibly rewarding\" sales milestone"
         }
       ]
-    },
-    {
-      "id": "best-cheap-pc-controller-deals",
-      "titre": "Best cheap PC controller deals",
-      "url": "https://www.pcgamer.com/hardware/controllers/best-cheap-pc-controller-deals/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 29.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/controllers/best-cheap-pc-controller-deals/",
-          "titre": "Best cheap PC controller deals"
-        }
-      ]
-    },
-    {
-      "id": "gaming-keyboard-deals",
-      "titre": "Gaming keyboard deals",
-      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/best-gaming-keyboard-deals-your-choice-of-thocky-chocky-or-clicky/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 29.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/gaming-keyboards/best-gaming-keyboard-deals-your-choice-of-thocky-chocky-or-clicky/",
-          "titre": "Gaming keyboard deals"
-        }
-      ]
-    },
-    {
-      "id": "platinum-boss-has-no-regrets-over-major-departures-confirms",
-      "titre": "Platinum boss has ‘no regrets’ over major departures, confirms Project GG ‘on hold’",
-      "url": "https://www.videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 30.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold/",
-          "titre": "Platinum boss has ‘no regrets’ over major departures, confirms Project GG ‘on hold’"
-        }
-      ]
-    },
-    {
-      "id": "a-midnight-knock-at-the-door-turned-village-in-the-shade-s-i",
-      "titre": "A midnight knock at the door turned Village in the Shade's idyllic farming into an unexpectedly thrilling nighttime horror adventure",
-      "url": "https://www.eurogamer.net/village-in-the-shade-best-of-2026",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 31.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/village-in-the-shade-best-of-2026",
-          "titre": "A midnight knock at the door turned Village in the Shade's idyllic farming into an unexpectedly thrilling nighttime horror adventure"
-        }
-      ]
-    },
-    {
-      "id": "platinumgames-suspends-mia-superhero-game-project-g-g-after",
-      "titre": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
-      "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 31.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
-          "titre": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games"
-        }
-      ]
-    },
-    {
-      "id": "do-game-subscription-platforms-owe-developers-more-opinion",
-      "titre": "Do game subscription platforms owe developers more? | Opinion",
-      "url": "https://www.gamesindustry.biz/do-game-subscription-platforms-owe-developers-more-opinion",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 32.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/do-game-subscription-platforms-owe-developers-more-opinion",
-          "titre": "Do game subscription platforms owe developers more? | Opinion"
-        }
-      ]
     }
   ],
-  "alertes": [
-    "2026 was the year I got into MOBAs, but only one managed to stick"
-  ]
+  "alertes": []
 };
