@@ -1,86 +1,8 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "24/12/2026 à 22h45",
+  "collecte": "25/12/2026 à 05h46",
   "seuil": 14,
   "sujets": [
-    {
-      "id": "knights-of-the-old-republic-remake-took-5-years-to-resurface",
-      "titre": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
-      "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
-      "sources": [
-        "Eurogamer",
-        "PC Gamer",
-        "VGC"
-      ],
-      "reprises": 3,
-      "heures": 0.8,
-      "chaleur": 12,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
-          "titre": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says"
-        },
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
-          "titre": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\""
-        },
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/",
-          "titre": "Star Wars: KoTOR remake publisher Saber open to Mass Effect revival"
-        }
-      ]
-    },
-    {
-      "id": "game-of-the-year-best-ps5-open-world-game-of-2026",
-      "titre": "Game of the Year: Best PS5 Open World Game of 2026",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-open-world-game-of-2026",
-      "sources": [
-        "Nintendo Life",
-        "Push Square"
-      ],
-      "reprises": 2,
-      "heures": 2.8,
-      "chaleur": 12,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-open-world-game-of-2026",
-          "titre": "Game of the Year: Best PS5 Open World Game of 2026"
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-games-of-2026",
-          "titre": "Guide: Best Nintendo Switch 1 & 2 Games Of 2026"
-        }
-      ]
-    },
-    {
-      "id": "fortnite-players-get-another-48-million-in-refunds-from-the",
-      "titre": "Fortnite players get another $48 million in refunds from the US government",
-      "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
-      "sources": [
-        "Eurogamer",
-        "PC Gamer"
-      ],
-      "reprises": 2,
-      "heures": 3.2,
-      "chaleur": 9,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
-          "titre": "Fortnite players get another $48 million in refunds from the US government"
-        },
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
-          "titre": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle"
-        }
-      ]
-    },
     {
       "id": "lego-the-incredibles-disappears-from-the-switch-eshop",
       "titre": "LEGO The Incredibles Disappears From The Switch eShop",
@@ -90,7 +12,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 18.3,
+      "heures": 25.3,
       "chaleur": 9,
       "liens": [
         {
@@ -106,56 +28,50 @@ const VEILLE = {
       ]
     },
     {
-      "id": "hollow-knight-silksong-s-second-free-expansion-steelslayer-i",
-      "titre": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more",
-      "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
+      "id": "knights-of-the-old-republic-remake-took-5-years-to-resurface",
+      "titre": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
+      "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
       "sources": [
         "Eurogamer",
-        "PC Gamer",
-        "Rock Paper Shotgun"
+        "PC Gamer"
       ],
-      "reprises": 3,
-      "heures": 27.9,
-      "chaleur": 9,
+      "reprises": 2,
+      "heures": 7.9,
+      "chaleur": 7,
       "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
-          "titre": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more"
-        },
-        {
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
-          "titre": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year"
+          "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
+          "titre": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says"
         },
         {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins",
-          "titre": "Hollow Knight: Silksong's next expansion Steelslayer sees Hornet hunted by mysterious assassins"
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
+          "titre": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\""
         }
       ]
     },
     {
-      "id": "new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-co",
-      "titre": "New Tomb Raider Gameplay Gets Mixed Response, But It Looks Cool",
-      "url": "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool",
+      "id": "fortnite-players-get-another-48-million-in-refunds-from-the",
+      "titre": "Fortnite players get another $48 million in refunds from the US government",
+      "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
       "sources": [
-        "Nintendo Life",
-        "Push Square"
+        "Eurogamer",
+        "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 9.0,
+      "heures": 10.2,
       "chaleur": 7,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool",
-          "titre": "New Tomb Raider Gameplay Gets Mixed Response, But It Looks Cool"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
+          "titre": "Fortnite players get another $48 million in refunds from the US government"
         },
         {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/jurys-still-out-in-this-new-tomb-raider-ps5-greece-gameplay",
-          "titre": "Jury's Still Out in This New Tomb Raider PS5 Greece Gameplay"
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
+          "titre": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle"
         }
       ]
     },
@@ -168,8 +84,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 9.3,
-      "chaleur": 7,
+      "heures": 16.3,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Push Square",
@@ -184,96 +100,6 @@ const VEILLE = {
       ]
     },
     {
-      "id": "on-saturday-path-of-exile-2-s-karui-faction-is-set-to-unleas",
-      "titre": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
-      "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 0.5,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
-          "titre": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes"
-        }
-      ]
-    },
-    {
-      "id": "fable-4-devs-support-players-who-just-want-to-break-shit-bec",
-      "titre": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
-      "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 0.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
-          "titre": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'"
-        }
-      ]
-    },
-    {
-      "id": "japanese-charts-nintendo-s-dominance-holds-as-the-year-end-a",
-      "titre": "Japanese Charts: Nintendo's Dominance Holds As The Year End Approaches",
-      "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 7.8,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
-          "titre": "Japanese Charts: Nintendo's Dominance Holds As The Year End Approaches"
-        }
-      ]
-    },
-    {
-      "id": "feature-making-music-in-ocarina-of-time-using-the-game-the-z",
-      "titre": "Feature: Making Music In Ocarina Of Time Using The Game, The Zelda App & An Actual Instrument",
-      "url": "https://www.nintendolife.com/features/making-music-in-ocarina-of-time-using-the-game-the-zelda-app-and-an-actual-instrument",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 9.8,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/making-music-in-ocarina-of-time-using-the-game-the-zelda-app-and-an-actual-instrument",
-          "titre": "Feature: Making Music In Ocarina Of Time Using The Game, The Zelda App & An Actual Instrument"
-        }
-      ]
-    },
-    {
-      "id": "gen-ai-malware-attacks-claim-two-more-victims-as-2026-draws",
-      "titre": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
-      "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 10.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
-          "titre": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page"
-        }
-      ]
-    },
-    {
       "id": "guide-got-yourself-a-new-nintendo-switch-2-here-s-what-to-do",
       "titre": "Guide: Got Yourself A New Nintendo Switch 2? Here's What To Do First",
       "url": "https://www.nintendolife.com/guides/got-yourself-a-new-nintendo-switch-2-heres-what-to-do-first",
@@ -281,7 +107,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 18.8,
+      "heures": 25.8,
       "chaleur": 6,
       "liens": [
         {
@@ -299,7 +125,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 19.8,
+      "heures": 26.9,
       "chaleur": 6,
       "liens": [
         {
@@ -317,13 +143,91 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 22.3,
+      "heures": 29.3,
       "chaleur": 6,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/gta-6s-lucia-actress-stars-in-new-travis-scott-music-video",
           "titre": "GTA 6's Lucia Actress Stars in New Travis Scott Music Video"
+        }
+      ]
+    },
+    {
+      "id": "hollow-knight-silksong-s-second-free-expansion-steelslayer-i",
+      "titre": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more",
+      "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
+      "sources": [
+        "Eurogamer",
+        "PC Gamer"
+      ],
+      "reprises": 2,
+      "heures": 34.9,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
+          "titre": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more"
+        },
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
+          "titre": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year"
+        }
+      ]
+    },
+    {
+      "id": "japanese-charts-nintendo-s-dominance-holds-as-the-year-end-a",
+      "titre": "Japanese Charts: Nintendo's Dominance Holds As The Year End Approaches",
+      "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 14.8,
+      "chaleur": 5,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
+          "titre": "Japanese Charts: Nintendo's Dominance Holds As The Year End Approaches"
+        }
+      ]
+    },
+    {
+      "id": "feature-making-music-in-ocarina-of-time-using-the-game-the-z",
+      "titre": "Feature: Making Music In Ocarina Of Time Using The Game, The Zelda App & An Actual Instrument",
+      "url": "https://www.nintendolife.com/features/making-music-in-ocarina-of-time-using-the-game-the-zelda-app-and-an-actual-instrument",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 16.8,
+      "chaleur": 5,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/making-music-in-ocarina-of-time-using-the-game-the-zelda-app-and-an-actual-instrument",
+          "titre": "Feature: Making Music In Ocarina Of Time Using The Game, The Zelda App & An Actual Instrument"
+        }
+      ]
+    },
+    {
+      "id": "gen-ai-malware-attacks-claim-two-more-victims-as-2026-draws",
+      "titre": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
+      "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 17.1,
+      "chaleur": 5,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+          "titre": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page"
         }
       ]
     },
@@ -335,7 +239,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 12.7,
+      "heures": 19.8,
       "chaleur": 5,
       "liens": [
         {
@@ -353,7 +257,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 13.3,
+      "heures": 20.3,
       "chaleur": 5,
       "liens": [
         {
@@ -371,7 +275,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 20.8,
+      "heures": 27.8,
       "chaleur": 5,
       "liens": [
         {
@@ -389,7 +293,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 20.8,
+      "heures": 27.9,
       "chaleur": 5,
       "liens": [
         {
@@ -407,7 +311,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 21.8,
+      "heures": 28.9,
       "chaleur": 5,
       "liens": [
         {
@@ -425,7 +329,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 26.9,
+      "heures": 34.0,
       "chaleur": 5,
       "liens": [
         {
@@ -436,38 +340,56 @@ const VEILLE = {
       ]
     },
     {
-      "id": "limitations-breed-creativity-eiji-aonuma-on-why-zelda-major",
-      "titre": "\"Limitations Breed Creativity\" - Eiji Aonuma On Why Zelda: Majora's Mask Positively Influenced His Later Work",
-      "url": "https://www.nintendolife.com/news/2026/12/limitations-breed-creativity-eiji-aonuma-on-why-zelda-majoras-mask-positively-influenced-his-later-work",
+      "id": "on-saturday-path-of-exile-2-s-karui-faction-is-set-to-unleas",
+      "titre": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
+      "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
       "sources": [
-        "Nintendo Life"
+        "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 33.0,
-      "chaleur": 5,
+      "heures": 7.5,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/limitations-breed-creativity-eiji-aonuma-on-why-zelda-majoras-mask-positively-influenced-his-later-work",
-          "titre": "\"Limitations Breed Creativity\" - Eiji Aonuma On Why Zelda: Majora's Mask Positively Influenced His Later Work"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
+          "titre": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes"
         }
       ]
     },
     {
-      "id": "opinion-20-years-after-the-best-christmas-ever-i-need-a-diff",
-      "titre": "Opinion: 20 Years After The Best Christmas Ever, I Need A Different Zelda Remake",
-      "url": "https://www.nintendolife.com/features/opinion-20-years-after-the-best-christmas-ever-i-need-a-different-zelda-remake",
+      "id": "fable-4-devs-support-players-who-just-want-to-break-shit-bec",
+      "titre": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
+      "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
       "sources": [
-        "Nintendo Life"
+        "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 33.8,
-      "chaleur": 5,
+      "heures": 7.7,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/opinion-20-years-after-the-best-christmas-ever-i-need-a-different-zelda-remake",
-          "titre": "Opinion: 20 Years After The Best Christmas Ever, I Need A Different Zelda Remake"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
+          "titre": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'"
+        }
+      ]
+    },
+    {
+      "id": "game-of-the-year-best-ps5-open-world-game-of-2026",
+      "titre": "Game of the Year: Best PS5 Open World Game of 2026",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-open-world-game-of-2026",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 9.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-open-world-game-of-2026",
+          "titre": "Game of the Year: Best PS5 Open World Game of 2026"
         }
       ]
     },
@@ -479,7 +401,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.7,
+      "heures": 11.7,
       "chaleur": 4,
       "liens": [
         {
@@ -497,7 +419,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.8,
+      "heures": 11.8,
       "chaleur": 4,
       "liens": [
         {
@@ -515,8 +437,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.1,
-      "chaleur": 4,
+      "heures": 12.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -533,8 +455,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.8,
-      "chaleur": 4,
+      "heures": 12.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -551,8 +473,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 6.8,
-      "chaleur": 4,
+      "heures": 13.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -569,8 +491,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 6.8,
-      "chaleur": 4,
+      "heures": 13.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -587,8 +509,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.8,
-      "chaleur": 4,
+      "heures": 13.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -605,8 +527,8 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 7.2,
-      "chaleur": 4,
+      "heures": 14.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Game Developer",
@@ -623,8 +545,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 7.8,
-      "chaleur": 4,
+      "heures": 14.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -641,8 +563,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 8.5,
-      "chaleur": 4,
+      "heures": 15.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -659,8 +581,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 8.7,
-      "chaleur": 4,
+      "heures": 15.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "VGC",
@@ -677,13 +599,31 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 8.8,
-      "chaleur": 4,
+      "heures": 15.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year/",
           "titre": "I foolishly thought Valve's full ecosystem might just complete PC gaming this year"
+        }
+      ]
+    },
+    {
+      "id": "new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-co",
+      "titre": "New Tomb Raider Gameplay Gets Mixed Response, But It Looks Cool",
+      "url": "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 16.0,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool",
+          "titre": "New Tomb Raider Gameplay Gets Mixed Response, But It Looks Cool"
         }
       ]
     },
@@ -695,8 +635,8 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 9.5,
-      "chaleur": 4,
+      "heures": 16.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -713,8 +653,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 9.8,
-      "chaleur": 4,
+      "heures": 16.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -731,8 +671,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 10.1,
-      "chaleur": 4,
+      "heures": 17.1,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -749,8 +689,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 10.3,
-      "chaleur": 4,
+      "heures": 17.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "VGC",
@@ -767,8 +707,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 10.8,
-      "chaleur": 4,
+      "heures": 17.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -785,8 +725,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 10.8,
-      "chaleur": 4,
+      "heures": 17.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -803,7 +743,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 12.1,
+      "heures": 19.1,
       "chaleur": 3,
       "liens": [
         {
@@ -821,7 +761,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 12.8,
+      "heures": 19.8,
       "chaleur": 3,
       "liens": [
         {
@@ -839,7 +779,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 22.8,
+      "heures": 29.8,
       "chaleur": 3,
       "liens": [
         {
@@ -857,175 +797,13 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 25.8,
+      "heures": 32.8,
       "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
           "titre": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\""
-        }
-      ]
-    },
-    {
-      "id": "thank-you-for-your-admirable-patience-truck-simulator-devs",
-      "titre": "'Thank You for Your Admirable Patience': Truck Simulator Devs Give Update on PS5 Ports",
-      "url": "https://www.pushsquare.com/news/2026/12/thank-you-for-your-admirable-patience-truck-simulator-devs-give-update-on-ps5-ports",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 29.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/thank-you-for-your-admirable-patience-truck-simulator-devs-give-update-on-ps5-ports",
-          "titre": "'Thank You for Your Admirable Patience': Truck Simulator Devs Give Update on PS5 Ports"
-        }
-      ]
-    },
-    {
-      "id": "nvidia-s-political-melodrama-makes-more-sense-when-you-look",
-      "titre": "Nvidia's political melodrama makes more sense when you look at how it's sold graphics cards for the past 20 years",
-      "url": "https://www.rockpapershotgun.com/nvidias-political-melodrama-makes-more-sense-when-you-look-at-how-its-sold-graphics-cards-for-the-past-20-years",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 29.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/nvidias-political-melodrama-makes-more-sense-when-you-look-at-how-its-sold-graphics-cards-for-the-past-20-years",
-          "titre": "Nvidia's political melodrama makes more sense when you look at how it's sold graphics cards for the past 20 years"
-        }
-      ]
-    },
-    {
-      "id": "hollow-knight-silksong-s-latest-update-is-now-live-here-are",
-      "titre": "Hollow Knight: Silksong's Latest Update Is Now Live, Here Are The Full Patch Notes",
-      "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-latest-update-is-now-live-here-are-the-full-patch-notes",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 30.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-latest-update-is-now-live-here-are-the-full-patch-notes",
-          "titre": "Hollow Knight: Silksong's Latest Update Is Now Live, Here Are The Full Patch Notes"
-        }
-      ]
-    },
-    {
-      "id": "game-of-the-year-9-pragmata-proves-capcom-s-winning-streak-d",
-      "titre": "Game of the Year: #9 - Pragmata Proves Capcom's Winning Streak Doesn't Just Come from the Classics",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-9-pragmata-proves-capcoms-winning-streak-doesnt-just-come-from-the-classics",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 30.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-9-pragmata-proves-capcoms-winning-streak-doesnt-just-come-from-the-classics",
-          "titre": "Game of the Year: #9 - Pragmata Proves Capcom's Winning Streak Doesn't Just Come from the Classics"
-        }
-      ]
-    },
-    {
-      "id": "backlash-erupts-as-popular-streamer-xqc-ai-clones-indie-game",
-      "titre": "Backlash erupts as popular streamer xQc AI-clones indie game live on camera",
-      "url": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 32.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
-          "titre": "Backlash erupts as popular streamer xQc AI-clones indie game live on camera"
-        }
-      ]
-    },
-    {
-      "id": "happy-holidays-from-gamesindustry-biz",
-      "titre": "Happy holidays from GamesIndustry.biz",
-      "url": "https://www.gamesindustry.biz/happy-holidays-from-gamesindustrybiz-1",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 33.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/happy-holidays-from-gamesindustrybiz-1",
-          "titre": "Happy holidays from GamesIndustry.biz"
-        }
-      ]
-    },
-    {
-      "id": "us-federal-trade-commission-sues-roblox-for-putting-children",
-      "titre": "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation",
-      "url": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 34.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
-          "titre": "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation"
-        }
-      ]
-    },
-    {
-      "id": "the-blood-of-dawnwalker-s-volatile-intricate-vampire-realm-h",
-      "titre": "The Blood of Dawnwalker's volatile, intricate vampire realm helped make it one of 2026's most malleable RPGs",
-      "url": "https://www.rockpapershotgun.com/the-blood-of-dawnwalkers-volatile-intricate-vampire-realm-helped-make-it-one-of-2026s-most-malleable-rpgs",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 34.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-blood-of-dawnwalkers-volatile-intricate-vampire-realm-helped-make-it-one-of-2026s-most-malleable-rpgs",
-          "titre": "The Blood of Dawnwalker's volatile, intricate vampire realm helped make it one of 2026's most malleable RPGs"
-        }
-      ]
-    },
-    {
-      "id": "mortal-shell-2-one-of-the-most-brutal-soulslikes-reaches-an",
-      "titre": "Mortal Shell 2, one of the most brutal Soulslikes, reaches an \"incredibly rewarding\" sales milestone",
-      "url": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 35.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
-          "titre": "Mortal Shell 2, one of the most brutal Soulslikes, reaches an \"incredibly rewarding\" sales milestone"
         }
       ]
     }
