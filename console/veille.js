@@ -1,6 +1,6 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "25/12/2026 à 13h32",
+  "collecte": "25/12/2026 à 19h44",
   "seuil": 14,
   "sujets": [
     {
@@ -13,8 +13,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 3,
-      "heures": 1.5,
-      "chaleur": 14,
+      "heures": 7.7,
+      "chaleur": 12,
       "liens": [
         {
           "source": "Push Square",
@@ -34,6 +34,156 @@ const VEILLE = {
       ]
     },
     {
+      "id": "the-rps-selection-box-julian-s-bonus-games-of-the-year-2026",
+      "titre": "The RPS Selection Box: Julian's bonus games of the year 2026",
+      "url": "https://www.rockpapershotgun.com/the-rps-selection-box-julians-bonus-games-of-the-year-2026",
+      "sources": [
+        "Push Square",
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 2,
+      "heures": 3.7,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-rps-selection-box-julians-bonus-games-of-the-year-2026",
+          "titre": "The RPS Selection Box: Julian's bonus games of the year 2026"
+        },
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-liams-top-5-ps5-games-of-2026",
+          "titre": "Game of the Year: Liam's Top 5 PS5 Games of 2026"
+        }
+      ]
+    },
+    {
+      "id": "review-schro-dinger-s-call-switch-2-a-thrillingly-well-told",
+      "titre": "Review: Schrödinger's Call (Switch 2) - A Thrillingly Well-Told Narrative, Weird & Heavy",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/schrodingers-call",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 3.7,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/schrodingers-call",
+          "titre": "Review: Schrödinger's Call (Switch 2) - A Thrillingly Well-Told Narrative, Weird & Heavy"
+        }
+      ]
+    },
+    {
+      "id": "genuine-question-does-anyone-really-care-about-dlss-5-now",
+      "titre": "Genuine question: does anyone really care about DLSS 5 now?",
+      "url": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 1.7,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
+          "titre": "Genuine question: does anyone really care about DLSS 5 now?"
+        }
+      ]
+    },
+    {
+      "id": "paralives-is-the-first-life-sim-i-ve-loved-in-a-long-time-an",
+      "titre": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre",
+      "url": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 1.7,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
+          "titre": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre"
+        }
+      ]
+    },
+    {
+      "id": "james-most-anticipated-pc-games-for-2027",
+      "titre": "James' most anticipated PC games for 2027",
+      "url": "https://www.rockpapershotgun.com/james-most-anticipated-pc-games-for-2027",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 2.7,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/james-most-anticipated-pc-games-for-2027",
+          "titre": "James' most anticipated PC games for 2027"
+        }
+      ]
+    },
+    {
+      "id": "my-favourite-co-op-game-of-the-year-lacks-replayability-but",
+      "titre": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much",
+      "url": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 2.7,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
+          "titre": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much"
+        }
+      ]
+    },
+    {
+      "id": "i-ve-learned-it-s-never-too-late-to-get-weirdly-into-a-nas-a",
+      "titre": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
+      "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 3.7,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
+          "titre": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers"
+        }
+      ]
+    },
+    {
+      "id": "in-2026-ai-reached-its-no-ethical-consumption-under-capitali",
+      "titre": "In 2026 AI reached its no ethical consumption under capitalism moment",
+      "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 3.7,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
+          "titre": "In 2026 AI reached its no ethical consumption under capitalism moment"
+        }
+      ]
+    },
+    {
       "id": "mailbox-key-card-clamour-christmas-oomph-knuckles-chaotix-ni",
       "titre": "Mailbox: Key Card Clamour, Christmas Oomph & Knuckles (Chaotix) - Nintendo Life Letters, Holiday Edition",
       "url": "https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition",
@@ -41,67 +191,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 2.5,
-      "chaleur": 8,
+      "heures": 8.7,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition",
           "titre": "Mailbox: Key Card Clamour, Christmas Oomph & Knuckles (Chaotix) - Nintendo Life Letters, Holiday Edition"
-        }
-      ]
-    },
-    {
-      "id": "feature-jingle-all-the-wii-remembering-the-year-santa-pulled",
-      "titre": "Feature: Jingle All The Wii - Remembering The Year Santa Pulled Off The Impossible",
-      "url": "https://www.nintendolife.com/features/jingle-all-the-wii-remembering-the-year-santa-pulled-off-the-impossible",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 0.5,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/jingle-all-the-wii-remembering-the-year-santa-pulled-off-the-impossible",
-          "titre": "Feature: Jingle All The Wii - Remembering The Year Santa Pulled Off The Impossible"
-        }
-      ]
-    },
-    {
-      "id": "pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-t",
-      "titre": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16",
-      "url": "https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 1.5,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/",
-          "titre": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16"
-        }
-      ]
-    },
-    {
-      "id": "the-first-rps-christmas-cracker-2026",
-      "titre": "The first RPS Christmas Cracker 2026",
-      "url": "https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 3.5,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026",
-          "titre": "The first RPS Christmas Cracker 2026"
         }
       ]
     },
@@ -114,7 +210,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 18.0,
+      "heures": 24.2,
       "chaleur": 6,
       "liens": [
         {
@@ -138,7 +234,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 24.0,
+      "heures": 30.2,
       "chaleur": 6,
       "liens": [
         {
@@ -154,42 +250,6 @@ const VEILLE = {
       ]
     },
     {
-      "id": "guide-got-yourself-a-new-nintendo-switch-2-here-s-what-to-do",
-      "titre": "Guide: Got Yourself A New Nintendo Switch 2? Here's What To Do First",
-      "url": "https://www.nintendolife.com/guides/got-yourself-a-new-nintendo-switch-2-heres-what-to-do-first",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 33.5,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/guides/got-yourself-a-new-nintendo-switch-2-heres-what-to-do-first",
-          "titre": "Guide: Got Yourself A New Nintendo Switch 2? Here's What To Do First"
-        }
-      ]
-    },
-    {
-      "id": "nintendo-s-switch-online-2026-icons-return-for-a-limited-tim",
-      "titre": "Nintendo's Switch Online 2026 Icons Return For A Limited Time",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendos-switch-online-2026-icons-return-for-a-limited-time",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 34.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/nintendos-switch-online-2026-icons-return-for-a-limited-time",
-          "titre": "Nintendo's Switch Online 2026 Icons Return For A Limited Time"
-        }
-      ]
-    },
-    {
       "id": "japanese-charts-nintendo-s-dominance-holds-as-the-year-end-a",
       "titre": "Japanese Charts: Nintendo's Dominance Holds As The Year End Approaches",
       "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
@@ -197,7 +257,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 22.5,
+      "heures": 28.7,
       "chaleur": 5,
       "liens": [
         {
@@ -215,7 +275,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 24.5,
+      "heures": 30.7,
       "chaleur": 5,
       "liens": [
         {
@@ -233,7 +293,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 24.9,
+      "heures": 31.1,
       "chaleur": 5,
       "liens": [
         {
@@ -251,7 +311,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 27.5,
+      "heures": 33.7,
       "chaleur": 5,
       "liens": [
         {
@@ -269,7 +329,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 28.0,
+      "heures": 34.2,
       "chaleur": 5,
       "liens": [
         {
@@ -280,56 +340,92 @@ const VEILLE = {
       ]
     },
     {
-      "id": "lego-the-incredibles-disappears-from-the-switch-eshop",
-      "titre": "LEGO The Incredibles Disappears From The Switch eShop",
-      "url": "https://www.nintendolife.com/news/2026/12/lego-the-incredibles-disappears-from-the-switch-eshop",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 33.0,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/lego-the-incredibles-disappears-from-the-switch-eshop",
-          "titre": "LEGO The Incredibles Disappears From The Switch eShop"
-        }
-      ]
-    },
-    {
-      "id": "system-shock-2-s-npcs-had-such-unusual-shooting-animations-b",
-      "titre": "System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns",
-      "url": "https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/",
+      "id": "the-creators-of-doom-duke-nukem-esoteric-ebb-and-more-share",
+      "titre": "The creators of Doom, Duke Nukem, Esoteric Ebb and more share their fondest PC gaming Christmas memories: 'I think that's when I realized games could be more than just games'",
+      "url": "https://www.pcgamer.com/gaming-industry/the-creators-of-doom-duke-nukem-esoteric-ebb-and-more-share-their-fondest-pc-gaming-christmas-memories-i-think-thats-when-i-realized-games-could-be-more-than-just-games/",
       "sources": [
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 35.6,
-      "chaleur": 5,
+      "heures": 4.7,
+      "chaleur": 4,
       "liens": [
         {
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/",
-          "titre": "System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns"
+          "url": "https://www.pcgamer.com/gaming-industry/the-creators-of-doom-duke-nukem-esoteric-ebb-and-more-share-their-fondest-pc-gaming-christmas-memories-i-think-thats-when-i-realized-games-could-be-more-than-just-games/",
+          "titre": "The creators of Doom, Duke Nukem, Esoteric Ebb and more share their fondest PC gaming Christmas memories: 'I think that's when I realized games could be more than just games'"
         }
       ]
     },
     {
-      "id": "icymi-here-s-a-look-at-the-legend-of-zelda-s-movie-poster",
-      "titre": "ICYMI: Here's A Look At The Legend Of Zelda's Movie Poster",
-      "url": "https://www.nintendolife.com/news/2026/12/icymi-heres-a-look-at-the-legend-of-zeldas-movie-poster",
+      "id": "the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-m",
+      "titre": "The Witcher 3 Songs of the Past looks set to be one of the most impressive DLCs in recent memory",
+      "url": "https://www.videogameschronicle.com/features/the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-most-impressive-dlcs-in-recent-memory/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 5.7,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/features/the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-most-impressive-dlcs-in-recent-memory/",
+          "titre": "The Witcher 3 Songs of the Past looks set to be one of the most impressive DLCs in recent memory"
+        }
+      ]
+    },
+    {
+      "id": "pc-gamer-hardware-awards-the-best-pc-controller-of-2026-is-t",
+      "titre": "PC Gamer Hardware Awards: The best PC controller of 2026 is... the GameSir Nova Lite 2",
+      "url": "https://www.pcgamer.com/hardware/controllers/pc-gamer-hardware-awards-the-best-pc-controller-of-2026-is-the-gamesir-nova-lite-2/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 5.7,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/controllers/pc-gamer-hardware-awards-the-best-pc-controller-of-2026-is-the-gamesir-nova-lite-2/",
+          "titre": "PC Gamer Hardware Awards: The best PC controller of 2026 is... the GameSir Nova Lite 2"
+        }
+      ]
+    },
+    {
+      "id": "this-disturbing-ps5-horror-wants-to-make-you-feel-ill-for-th",
+      "titre": "This Disturbing PS5 Horror Wants to Make You Feel ILL for the Holidays",
+      "url": "https://www.pushsquare.com/news/2026/12/this-disturbing-ps5-horror-wants-to-make-you-feel-ill-for-the-holidays",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 6.2,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/this-disturbing-ps5-horror-wants-to-make-you-feel-ill-for-the-holidays",
+          "titre": "This Disturbing PS5 Horror Wants to Make You Feel ILL for the Holidays"
+        }
+      ]
+    },
+    {
+      "id": "feature-jingle-all-the-wii-remembering-the-year-santa-pulled",
+      "titre": "Feature: Jingle All The Wii - Remembering The Year Santa Pulled Off The Impossible",
+      "url": "https://www.nintendolife.com/features/jingle-all-the-wii-remembering-the-year-santa-pulled-off-the-impossible",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 35.6,
-      "chaleur": 5,
+      "heures": 6.7,
+      "chaleur": 4,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/icymi-heres-a-look-at-the-legend-of-zeldas-movie-poster",
-          "titre": "ICYMI: Here's A Look At The Legend Of Zelda's Movie Poster"
+          "url": "https://www.nintendolife.com/features/jingle-all-the-wii-remembering-the-year-santa-pulled-off-the-impossible",
+          "titre": "Feature: Jingle All The Wii - Remembering The Year Santa Pulled Off The Impossible"
         }
       ]
     },
@@ -341,7 +437,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 5.5,
+      "heures": 11.7,
       "chaleur": 4,
       "liens": [
         {
@@ -359,7 +455,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 15.3,
+      "heures": 21.4,
       "chaleur": 3,
       "liens": [
         {
@@ -377,7 +473,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 15.5,
+      "heures": 21.7,
       "chaleur": 3,
       "liens": [
         {
@@ -395,7 +491,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 15.6,
+      "heures": 21.8,
       "chaleur": 3,
       "liens": [
         {
@@ -413,7 +509,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 17.5,
+      "heures": 23.7,
       "chaleur": 3,
       "liens": [
         {
@@ -431,7 +527,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 19.5,
+      "heures": 25.7,
       "chaleur": 3,
       "liens": [
         {
@@ -449,7 +545,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 19.5,
+      "heures": 25.7,
       "chaleur": 3,
       "liens": [
         {
@@ -467,31 +563,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 19.9,
+      "heures": 26.1,
       "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/",
           "titre": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns"
-        }
-      ]
-    },
-    {
-      "id": "2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-s",
-      "titre": "2026 was the year I got into MOBAs, but only one managed to stick",
-      "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 20.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick/",
-          "titre": "2026 was the year I got into MOBAs, but only one managed to stick"
         }
       ]
     },
@@ -503,7 +581,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 21.5,
+      "heures": 27.7,
       "chaleur": 3,
       "liens": [
         {
@@ -521,31 +599,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 21.5,
+      "heures": 27.7,
       "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/features/game-of-the-year-8-marathon-shows-bungie-still-has-the-sauce",
           "titre": "Game of the Year: #8 - Marathon Shows Bungie Still Has the Sauce"
-        }
-      ]
-    },
-    {
-      "id": "our-goty-2026-list-is-the-best-one-because-we-included-3-who",
-      "titre": "Our GOTY 2026 list is the best one because we included 3 whole strategy games",
-      "url": "https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 21.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games/",
-          "titre": "Our GOTY 2026 list is the best one because we included 3 whole strategy games"
         }
       ]
     },
@@ -557,7 +617,7 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 22.0,
+      "heures": 28.2,
       "chaleur": 3,
       "liens": [
         {
@@ -575,7 +635,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 22.5,
+      "heures": 28.7,
       "chaleur": 3,
       "liens": [
         {
@@ -593,7 +653,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 23.3,
+      "heures": 29.5,
       "chaleur": 3,
       "liens": [
         {
@@ -611,31 +671,13 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 23.5,
+      "heures": 29.7,
       "chaleur": 3,
       "liens": [
         {
           "source": "VGC",
           "url": "https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake/",
           "titre": "The Simpsons Hit & Run is finally coming back, but what kind of remake are we getting?"
-        }
-      ]
-    },
-    {
-      "id": "i-foolishly-thought-valve-s-full-ecosystem-might-just-comple",
-      "titre": "I foolishly thought Valve's full ecosystem might just complete PC gaming this year",
-      "url": "https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 23.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year/",
-          "titre": "I foolishly thought Valve's full ecosystem might just complete PC gaming this year"
         }
       ]
     },
@@ -647,7 +689,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 23.8,
+      "heures": 30.0,
       "chaleur": 3,
       "liens": [
         {
@@ -665,7 +707,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 24.3,
+      "heures": 30.5,
       "chaleur": 3,
       "liens": [
         {
@@ -683,7 +725,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 24.5,
+      "heures": 30.7,
       "chaleur": 3,
       "liens": [
         {
@@ -701,7 +743,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 24.9,
+      "heures": 31.0,
       "chaleur": 3,
       "liens": [
         {
@@ -719,7 +761,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 25.5,
+      "heures": 31.7,
       "chaleur": 3,
       "liens": [
         {
@@ -737,31 +779,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 25.5,
+      "heures": 31.7,
       "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/were-not-five-years-off-anymore-saber-ceo-shares-update-on-jurassic-park-survival",
           "titre": "'We're Not Five Years Off Anymore': Saber CEO Shares Update on Jurassic Park: Survival"
-        }
-      ]
-    },
-    {
-      "id": "valve-is-terrorising-its-own-moba-with-game-breaking-items",
-      "titre": "Valve is terrorising its own MOBA with game-breaking items",
-      "url": "https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 26.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items/",
-          "titre": "Valve is terrorising its own MOBA with game-breaking items"
         }
       ]
     },
@@ -773,7 +797,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 27.5,
+      "heures": 33.7,
       "chaleur": 3,
       "liens": [
         {
@@ -784,7 +808,5 @@ const VEILLE = {
       ]
     }
   ],
-  "alertes": [
-    "Feature: We Wish You a Very Merry Christmas"
-  ]
+  "alertes": []
 };
