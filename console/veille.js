@@ -1,53 +1,107 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "25/12/2026 à 05h46",
+  "collecte": "25/12/2026 à 13h32",
   "seuil": 14,
   "sujets": [
     {
-      "id": "lego-the-incredibles-disappears-from-the-switch-eshop",
-      "titre": "LEGO The Incredibles Disappears From The Switch eShop",
-      "url": "https://www.nintendolife.com/news/2026/12/lego-the-incredibles-disappears-from-the-switch-eshop",
+      "id": "feature-we-wish-you-a-very-merry-christmas",
+      "titre": "Feature: We Wish You a Very Merry Christmas",
+      "url": "https://www.pushsquare.com/features/we-wish-you-a-very-merry-christmas1",
       "sources": [
         "Nintendo Life",
-        "PC Gamer"
+        "Push Square",
+        "VGC"
       ],
-      "reprises": 2,
-      "heures": 25.3,
-      "chaleur": 9,
+      "reprises": 3,
+      "heures": 1.5,
+      "chaleur": 14,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/lego-the-incredibles-disappears-from-the-switch-eshop",
-          "titre": "LEGO The Incredibles Disappears From The Switch eShop"
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/we-wish-you-a-very-merry-christmas1",
+          "titre": "Feature: We Wish You a Very Merry Christmas"
         },
         {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
-          "titre": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/editorial-merry-christmas-and-happy-holidays-to-all-you-lovely-nintendo-lifers",
+          "titre": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers"
+        },
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/merry-christmas-from-vgc-4/",
+          "titre": "Merry Christmas from VGC!"
         }
       ]
     },
     {
-      "id": "knights-of-the-old-republic-remake-took-5-years-to-resurface",
-      "titre": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
-      "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
+      "id": "mailbox-key-card-clamour-christmas-oomph-knuckles-chaotix-ni",
+      "titre": "Mailbox: Key Card Clamour, Christmas Oomph & Knuckles (Chaotix) - Nintendo Life Letters, Holiday Edition",
+      "url": "https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition",
       "sources": [
-        "Eurogamer",
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 2.5,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition",
+          "titre": "Mailbox: Key Card Clamour, Christmas Oomph & Knuckles (Chaotix) - Nintendo Life Letters, Holiday Edition"
+        }
+      ]
+    },
+    {
+      "id": "feature-jingle-all-the-wii-remembering-the-year-santa-pulled",
+      "titre": "Feature: Jingle All The Wii - Remembering The Year Santa Pulled Off The Impossible",
+      "url": "https://www.nintendolife.com/features/jingle-all-the-wii-remembering-the-year-santa-pulled-off-the-impossible",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 0.5,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/jingle-all-the-wii-remembering-the-year-santa-pulled-off-the-impossible",
+          "titre": "Feature: Jingle All The Wii - Remembering The Year Santa Pulled Off The Impossible"
+        }
+      ]
+    },
+    {
+      "id": "pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-t",
+      "titre": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16",
+      "url": "https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/",
+      "sources": [
         "PC Gamer"
       ],
-      "reprises": 2,
-      "heures": 7.9,
-      "chaleur": 7,
+      "reprises": 1,
+      "heures": 1.5,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
-          "titre": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says"
-        },
+          "url": "https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/",
+          "titre": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16"
+        }
+      ]
+    },
+    {
+      "id": "the-first-rps-christmas-cracker-2026",
+      "titre": "The first RPS Christmas Cracker 2026",
+      "url": "https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 3.5,
+      "chaleur": 6,
+      "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
-          "titre": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\""
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026",
+          "titre": "The first RPS Christmas Cracker 2026"
         }
       ]
     },
@@ -60,8 +114,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 10.2,
-      "chaleur": 7,
+      "heures": 18.0,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
@@ -84,7 +138,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 16.3,
+      "heures": 24.0,
       "chaleur": 6,
       "liens": [
         {
@@ -107,7 +161,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 25.8,
+      "heures": 33.5,
       "chaleur": 6,
       "liens": [
         {
@@ -125,55 +179,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 26.9,
+      "heures": 34.6,
       "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/nintendos-switch-online-2026-icons-return-for-a-limited-time",
           "titre": "Nintendo's Switch Online 2026 Icons Return For A Limited Time"
-        }
-      ]
-    },
-    {
-      "id": "gta-6-s-lucia-actress-stars-in-new-travis-scott-music-video",
-      "titre": "GTA 6's Lucia Actress Stars in New Travis Scott Music Video",
-      "url": "https://www.pushsquare.com/news/2026/12/gta-6s-lucia-actress-stars-in-new-travis-scott-music-video",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 29.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/gta-6s-lucia-actress-stars-in-new-travis-scott-music-video",
-          "titre": "GTA 6's Lucia Actress Stars in New Travis Scott Music Video"
-        }
-      ]
-    },
-    {
-      "id": "hollow-knight-silksong-s-second-free-expansion-steelslayer-i",
-      "titre": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more",
-      "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
-      "sources": [
-        "Eurogamer",
-        "PC Gamer"
-      ],
-      "reprises": 2,
-      "heures": 34.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
-          "titre": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more"
-        },
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
-          "titre": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year"
         }
       ]
     },
@@ -185,7 +197,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 14.8,
+      "heures": 22.5,
       "chaleur": 5,
       "liens": [
         {
@@ -203,7 +215,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 16.8,
+      "heures": 24.5,
       "chaleur": 5,
       "liens": [
         {
@@ -221,7 +233,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 17.1,
+      "heures": 24.9,
       "chaleur": 5,
       "liens": [
         {
@@ -239,7 +251,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 19.8,
+      "heures": 27.5,
       "chaleur": 5,
       "liens": [
         {
@@ -257,13 +269,31 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 20.3,
+      "heures": 28.0,
       "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
           "titre": "Nintendo To Acquire New Subsidiary To Strengthen Its Game Development"
+        }
+      ]
+    },
+    {
+      "id": "lego-the-incredibles-disappears-from-the-switch-eshop",
+      "titre": "LEGO The Incredibles Disappears From The Switch eShop",
+      "url": "https://www.nintendolife.com/news/2026/12/lego-the-incredibles-disappears-from-the-switch-eshop",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 33.0,
+      "chaleur": 5,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/lego-the-incredibles-disappears-from-the-switch-eshop",
+          "titre": "LEGO The Incredibles Disappears From The Switch eShop"
         }
       ]
     },
@@ -275,7 +305,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 27.8,
+      "heures": 35.6,
       "chaleur": 5,
       "liens": [
         {
@@ -293,7 +323,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 27.9,
+      "heures": 35.6,
       "chaleur": 5,
       "liens": [
         {
@@ -304,38 +334,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "thq-nordic-is-releasing-two-more-spongebob-squarepants-games",
-      "titre": "THQ Nordic Is Releasing Two More SpongeBob SquarePants Games On Switch 2",
-      "url": "https://www.nintendolife.com/news/2026/12/thq-nordic-is-releasing-two-more-spongebob-squarepants-games-on-switch-2",
+      "id": "what-we-ll-be-playing-this-festive-period-it-is-simply-too-i",
+      "titre": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
+      "url": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
       "sources": [
-        "Nintendo Life"
+        "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 28.9,
-      "chaleur": 5,
+      "heures": 5.5,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/thq-nordic-is-releasing-two-more-spongebob-squarepants-games-on-switch-2",
-          "titre": "THQ Nordic Is Releasing Two More SpongeBob SquarePants Games On Switch 2"
-        }
-      ]
-    },
-    {
-      "id": "brotato-suspends-steam-workshop-support-because-of-malicious",
-      "titre": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
-      "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 34.0,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
-          "titre": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'"
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
+          "titre": "What we'll be playing this festive period - \"It is simply too interesting to ignore\""
         }
       ]
     },
@@ -347,8 +359,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.5,
-      "chaleur": 4,
+      "heures": 15.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -365,13 +377,31 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.7,
-      "chaleur": 4,
+      "heures": 15.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
           "titre": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'"
+        }
+      ]
+    },
+    {
+      "id": "knights-of-the-old-republic-remake-took-5-years-to-resurface",
+      "titre": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
+      "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 15.6,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
+          "titre": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says"
         }
       ]
     },
@@ -383,8 +413,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 9.8,
-      "chaleur": 4,
+      "heures": 17.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -401,8 +431,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 11.7,
-      "chaleur": 4,
+      "heures": 19.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -419,8 +449,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 11.8,
-      "chaleur": 4,
+      "heures": 19.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -437,7 +467,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 12.2,
+      "heures": 19.9,
       "chaleur": 3,
       "liens": [
         {
@@ -455,7 +485,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 12.8,
+      "heures": 20.5,
       "chaleur": 3,
       "liens": [
         {
@@ -473,7 +503,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 13.8,
+      "heures": 21.5,
       "chaleur": 3,
       "liens": [
         {
@@ -491,7 +521,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 13.8,
+      "heures": 21.5,
       "chaleur": 3,
       "liens": [
         {
@@ -509,7 +539,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 13.8,
+      "heures": 21.5,
       "chaleur": 3,
       "liens": [
         {
@@ -527,7 +557,7 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 14.2,
+      "heures": 22.0,
       "chaleur": 3,
       "liens": [
         {
@@ -545,7 +575,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 14.8,
+      "heures": 22.5,
       "chaleur": 3,
       "liens": [
         {
@@ -563,7 +593,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 15.5,
+      "heures": 23.3,
       "chaleur": 3,
       "liens": [
         {
@@ -581,7 +611,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 15.8,
+      "heures": 23.5,
       "chaleur": 3,
       "liens": [
         {
@@ -599,7 +629,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 15.8,
+      "heures": 23.5,
       "chaleur": 3,
       "liens": [
         {
@@ -617,7 +647,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 16.0,
+      "heures": 23.8,
       "chaleur": 3,
       "liens": [
         {
@@ -635,7 +665,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 16.5,
+      "heures": 24.3,
       "chaleur": 3,
       "liens": [
         {
@@ -653,7 +683,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 16.8,
+      "heures": 24.5,
       "chaleur": 3,
       "liens": [
         {
@@ -671,31 +701,13 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 17.1,
+      "heures": 24.9,
       "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
           "titre": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\""
-        }
-      ]
-    },
-    {
-      "id": "merry-christmas-from-vgc",
-      "titre": "Merry Christmas from VGC!",
-      "url": "https://www.videogameschronicle.com/news/merry-christmas-from-vgc-4/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 17.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/merry-christmas-from-vgc-4/",
-          "titre": "Merry Christmas from VGC!"
         }
       ]
     },
@@ -707,7 +719,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 17.8,
+      "heures": 25.5,
       "chaleur": 3,
       "liens": [
         {
@@ -725,7 +737,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 17.8,
+      "heures": 25.5,
       "chaleur": 3,
       "liens": [
         {
@@ -743,7 +755,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 19.1,
+      "heures": 26.9,
       "chaleur": 3,
       "liens": [
         {
@@ -761,7 +773,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 19.8,
+      "heures": 27.5,
       "chaleur": 3,
       "liens": [
         {
@@ -770,43 +782,9 @@ const VEILLE = {
           "titre": "With a single line of dialogue, Fire Emblem Fortune's Weave has changed the way I play games for good"
         }
       ]
-    },
-    {
-      "id": "lego-the-incredibles-suddenly-delisted-on-ps4-without-warnin",
-      "titre": "LEGO The Incredibles Suddenly Delisted on PS4 without Warning",
-      "url": "https://www.pushsquare.com/news/2026/12/lego-the-incredibles-suddenly-delisted-on-ps4-without-warning",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 29.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/lego-the-incredibles-suddenly-delisted-on-ps4-without-warning",
-          "titre": "LEGO The Incredibles Suddenly Delisted on PS4 without Warning"
-        }
-      ]
-    },
-    {
-      "id": "after-suffering-through-two-rpgs-worth-of-chadley-final-fant",
-      "titre": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
-      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 32.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
-          "titre": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\""
-        }
-      ]
     }
   ],
-  "alertes": []
+  "alertes": [
+    "Feature: We Wish You a Very Merry Christmas"
+  ]
 };
