@@ -1,6 +1,6 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "25/12/2026 à 19h44",
+  "collecte": "25/12/2026 à 23h52",
   "seuil": 14,
   "sujets": [
     {
@@ -13,7 +13,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 3,
-      "heures": 7.7,
+      "heures": 11.9,
       "chaleur": 12,
       "liens": [
         {
@@ -34,26 +34,38 @@ const VEILLE = {
       ]
     },
     {
-      "id": "the-rps-selection-box-julian-s-bonus-games-of-the-year-2026",
-      "titre": "The RPS Selection Box: Julian's bonus games of the year 2026",
-      "url": "https://www.rockpapershotgun.com/the-rps-selection-box-julians-bonus-games-of-the-year-2026",
+      "id": "game-of-the-year-best-ps5-art-direction-of-2026",
+      "titre": "Game of the Year: Best PS5 Art Direction of 2026",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-art-direction-of-2026",
       "sources": [
-        "Push Square",
-        "Rock Paper Shotgun"
+        "Push Square"
       ],
-      "reprises": 2,
-      "heures": 3.7,
-      "chaleur": 9,
+      "reprises": 1,
+      "heures": 3.9,
+      "chaleur": 6,
       "liens": [
         {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-rps-selection-box-julians-bonus-games-of-the-year-2026",
-          "titre": "The RPS Selection Box: Julian's bonus games of the year 2026"
-        },
-        {
           "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-liams-top-5-ps5-games-of-2026",
-          "titre": "Game of the Year: Liam's Top 5 PS5 Games of 2026"
+          "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-art-direction-of-2026",
+          "titre": "Game of the Year: Best PS5 Art Direction of 2026"
+        }
+      ]
+    },
+    {
+      "id": "boxing-day-pc-gaming-deals-2026",
+      "titre": "Boxing Day PC gaming deals 2026",
+      "url": "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 3.9,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/",
+          "titre": "Boxing Day PC gaming deals 2026"
         }
       ]
     },
@@ -65,121 +77,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 3.7,
-      "chaleur": 8,
+      "heures": 7.9,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/schrodingers-call",
           "titre": "Review: Schrödinger's Call (Switch 2) - A Thrillingly Well-Told Narrative, Weird & Heavy"
-        }
-      ]
-    },
-    {
-      "id": "genuine-question-does-anyone-really-care-about-dlss-5-now",
-      "titre": "Genuine question: does anyone really care about DLSS 5 now?",
-      "url": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 1.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
-          "titre": "Genuine question: does anyone really care about DLSS 5 now?"
-        }
-      ]
-    },
-    {
-      "id": "paralives-is-the-first-life-sim-i-ve-loved-in-a-long-time-an",
-      "titre": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre",
-      "url": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 1.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
-          "titre": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre"
-        }
-      ]
-    },
-    {
-      "id": "james-most-anticipated-pc-games-for-2027",
-      "titre": "James' most anticipated PC games for 2027",
-      "url": "https://www.rockpapershotgun.com/james-most-anticipated-pc-games-for-2027",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 2.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/james-most-anticipated-pc-games-for-2027",
-          "titre": "James' most anticipated PC games for 2027"
-        }
-      ]
-    },
-    {
-      "id": "my-favourite-co-op-game-of-the-year-lacks-replayability-but",
-      "titre": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much",
-      "url": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 2.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
-          "titre": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much"
-        }
-      ]
-    },
-    {
-      "id": "i-ve-learned-it-s-never-too-late-to-get-weirdly-into-a-nas-a",
-      "titre": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
-      "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 3.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
-          "titre": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers"
-        }
-      ]
-    },
-    {
-      "id": "in-2026-ai-reached-its-no-ethical-consumption-under-capitali",
-      "titre": "In 2026 AI reached its no ethical consumption under capitalism moment",
-      "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 3.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
-          "titre": "In 2026 AI reached its no ethical consumption under capitalism moment"
         }
       ]
     },
@@ -191,61 +95,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 8.7,
-      "chaleur": 6,
+      "heures": 12.9,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition",
           "titre": "Mailbox: Key Card Clamour, Christmas Oomph & Knuckles (Chaotix) - Nintendo Life Letters, Holiday Edition"
-        }
-      ]
-    },
-    {
-      "id": "fortnite-players-get-another-48-million-in-refunds-from-the",
-      "titre": "Fortnite players get another $48 million in refunds from the US government",
-      "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
-      "sources": [
-        "Eurogamer",
-        "PC Gamer"
-      ],
-      "reprises": 2,
-      "heures": 24.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
-          "titre": "Fortnite players get another $48 million in refunds from the US government"
-        },
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
-          "titre": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle"
-        }
-      ]
-    },
-    {
-      "id": "is-call-of-duty-declining-activision-coy-on-modern-warfare-4",
-      "titre": "Is Call of Duty Declining? Activision Coy on Modern Warfare 4's Sales",
-      "url": "https://www.pushsquare.com/news/2026/12/is-call-of-duty-declining-activision-coy-on-modern-warfare-4s-sales",
-      "sources": [
-        "Nintendo Life",
-        "Push Square"
-      ],
-      "reprises": 2,
-      "heures": 30.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/is-call-of-duty-declining-activision-coy-on-modern-warfare-4s-sales",
-          "titre": "Is Call of Duty Declining? Activision Coy on Modern Warfare 4's Sales"
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/activision-shares-statement-as-call-of-duty-struggles-against-tough-competition",
-          "titre": "Activision Shares Statement As Call Of Duty Struggles Against Tough Competition"
         }
       ]
     },
@@ -257,7 +113,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 28.7,
+      "heures": 32.9,
       "chaleur": 5,
       "liens": [
         {
@@ -275,7 +131,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 30.7,
+      "heures": 34.9,
       "chaleur": 5,
       "liens": [
         {
@@ -293,7 +149,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 31.1,
+      "heures": 35.2,
       "chaleur": 5,
       "liens": [
         {
@@ -304,38 +160,128 @@ const VEILLE = {
       ]
     },
     {
-      "id": "crimson-desert-is-coming-to-switch-2-and-studio-pearl-abyss",
-      "titre": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
-      "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+      "id": "genuine-question-does-anyone-really-care-about-dlss-5-now",
+      "titre": "Genuine question: does anyone really care about DLSS 5 now?",
+      "url": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
       "sources": [
-        "Eurogamer"
+        "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 33.7,
-      "chaleur": 5,
+      "heures": 5.9,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
-          "titre": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\""
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
+          "titre": "Genuine question: does anyone really care about DLSS 5 now?"
         }
       ]
     },
     {
-      "id": "nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-de",
-      "titre": "Nintendo To Acquire New Subsidiary To Strengthen Its Game Development",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
+      "id": "paralives-is-the-first-life-sim-i-ve-loved-in-a-long-time-an",
+      "titre": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre",
+      "url": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
       "sources": [
-        "Nintendo Life"
+        "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 34.2,
-      "chaleur": 5,
+      "heures": 5.9,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
-          "titre": "Nintendo To Acquire New Subsidiary To Strengthen Its Game Development"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
+          "titre": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre"
+        }
+      ]
+    },
+    {
+      "id": "james-most-anticipated-pc-games-for-2027",
+      "titre": "James' most anticipated PC games for 2027",
+      "url": "https://www.rockpapershotgun.com/james-most-anticipated-pc-games-for-2027",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 6.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/james-most-anticipated-pc-games-for-2027",
+          "titre": "James' most anticipated PC games for 2027"
+        }
+      ]
+    },
+    {
+      "id": "my-favourite-co-op-game-of-the-year-lacks-replayability-but",
+      "titre": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much",
+      "url": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 6.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
+          "titre": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much"
+        }
+      ]
+    },
+    {
+      "id": "the-rps-selection-box-julian-s-bonus-games-of-the-year-2026",
+      "titre": "The RPS Selection Box: Julian's bonus games of the year 2026",
+      "url": "https://www.rockpapershotgun.com/the-rps-selection-box-julians-bonus-games-of-the-year-2026",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 7.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-rps-selection-box-julians-bonus-games-of-the-year-2026",
+          "titre": "The RPS Selection Box: Julian's bonus games of the year 2026"
+        }
+      ]
+    },
+    {
+      "id": "i-ve-learned-it-s-never-too-late-to-get-weirdly-into-a-nas-a",
+      "titre": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
+      "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 7.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
+          "titre": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers"
+        }
+      ]
+    },
+    {
+      "id": "in-2026-ai-reached-its-no-ethical-consumption-under-capitali",
+      "titre": "In 2026 AI reached its no ethical consumption under capitalism moment",
+      "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 7.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
+          "titre": "In 2026 AI reached its no ethical consumption under capitalism moment"
         }
       ]
     },
@@ -347,7 +293,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.7,
+      "heures": 8.9,
       "chaleur": 4,
       "liens": [
         {
@@ -365,7 +311,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 5.7,
+      "heures": 9.9,
       "chaleur": 4,
       "liens": [
         {
@@ -383,7 +329,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.7,
+      "heures": 9.9,
       "chaleur": 4,
       "liens": [
         {
@@ -401,7 +347,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 6.2,
+      "heures": 10.4,
       "chaleur": 4,
       "liens": [
         {
@@ -419,7 +365,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 6.7,
+      "heures": 10.9,
       "chaleur": 4,
       "liens": [
         {
@@ -437,8 +383,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 11.7,
-      "chaleur": 4,
+      "heures": 15.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -455,7 +401,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 21.4,
+      "heures": 25.6,
       "chaleur": 3,
       "liens": [
         {
@@ -473,7 +419,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 21.7,
+      "heures": 25.8,
       "chaleur": 3,
       "liens": [
         {
@@ -491,7 +437,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 21.8,
+      "heures": 25.9,
       "chaleur": 3,
       "liens": [
         {
@@ -502,20 +448,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "game-of-the-year-best-ps5-open-world-game-of-2026",
-      "titre": "Game of the Year: Best PS5 Open World Game of 2026",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-open-world-game-of-2026",
+      "id": "fortnite-players-get-another-48-million-in-refunds-from-the",
+      "titre": "Fortnite players get another $48 million in refunds from the US government",
+      "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
       "sources": [
-        "Push Square"
+        "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 23.7,
+      "heures": 28.3,
       "chaleur": 3,
       "liens": [
         {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-open-world-game-of-2026",
-          "titre": "Game of the Year: Best PS5 Open World Game of 2026"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
+          "titre": "Fortnite players get another $48 million in refunds from the US government"
         }
       ]
     },
@@ -527,7 +473,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 25.7,
+      "heures": 29.8,
       "chaleur": 3,
       "liens": [
         {
@@ -545,31 +491,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 25.7,
+      "heures": 29.9,
       "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/racing/star-wars-galactic-racer-was-such-a-good-time-it-gave-me-a-blister-on-my-thumb/",
           "titre": "Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb"
-        }
-      ]
-    },
-    {
-      "id": "court-bans-sale-of-meta-smart-glasses-in-the-netherlands-ove",
-      "titre": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns",
-      "url": "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 26.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/",
-          "titre": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns"
         }
       ]
     },
@@ -581,7 +509,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 27.7,
+      "heures": 31.9,
       "chaleur": 3,
       "liens": [
         {
@@ -599,7 +527,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 27.7,
+      "heures": 31.9,
       "chaleur": 3,
       "liens": [
         {
@@ -617,7 +545,7 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 28.2,
+      "heures": 32.3,
       "chaleur": 3,
       "liens": [
         {
@@ -635,7 +563,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 28.7,
+      "heures": 32.9,
       "chaleur": 3,
       "liens": [
         {
@@ -653,7 +581,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 29.5,
+      "heures": 33.6,
       "chaleur": 3,
       "liens": [
         {
@@ -671,7 +599,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 29.7,
+      "heures": 33.9,
       "chaleur": 3,
       "liens": [
         {
@@ -689,13 +617,31 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 30.0,
+      "heures": 34.1,
       "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool",
           "titre": "New Tomb Raider Gameplay Gets Mixed Response, But It Looks Cool"
+        }
+      ]
+    },
+    {
+      "id": "is-call-of-duty-declining-activision-coy-on-modern-warfare-4",
+      "titre": "Is Call of Duty Declining? Activision Coy on Modern Warfare 4's Sales",
+      "url": "https://www.pushsquare.com/news/2026/12/is-call-of-duty-declining-activision-coy-on-modern-warfare-4s-sales",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 34.4,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/is-call-of-duty-declining-activision-coy-on-modern-warfare-4s-sales",
+          "titre": "Is Call of Duty Declining? Activision Coy on Modern Warfare 4's Sales"
         }
       ]
     },
@@ -707,7 +653,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 30.5,
+      "heures": 34.6,
       "chaleur": 3,
       "liens": [
         {
@@ -725,7 +671,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 30.7,
+      "heures": 34.9,
       "chaleur": 3,
       "liens": [
         {
@@ -743,7 +689,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 31.0,
+      "heures": 35.2,
       "chaleur": 3,
       "liens": [
         {
@@ -761,7 +707,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 31.7,
+      "heures": 35.9,
       "chaleur": 3,
       "liens": [
         {
@@ -779,31 +725,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 31.7,
+      "heures": 35.9,
       "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/were-not-five-years-off-anymore-saber-ceo-shares-update-on-jurassic-park-survival",
           "titre": "'We're Not Five Years Off Anymore': Saber CEO Shares Update on Jurassic Park: Survival"
-        }
-      ]
-    },
-    {
-      "id": "with-a-single-line-of-dialogue-fire-emblem-fortune-s-weave-h",
-      "titre": "With a single line of dialogue, Fire Emblem Fortune's Weave has changed the way I play games for good",
-      "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-best-of-2026",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 33.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-best-of-2026",
-          "titre": "With a single line of dialogue, Fire Emblem Fortune's Weave has changed the way I play games for good"
         }
       ]
     }
