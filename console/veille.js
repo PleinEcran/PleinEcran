@@ -1,6 +1,6 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "25/12/2026 à 23h52",
+  "collecte": "26/12/2026 à 05h40",
   "seuil": 14,
   "sujets": [
     {
@@ -9,12 +9,11 @@ const VEILLE = {
       "url": "https://www.pushsquare.com/features/we-wish-you-a-very-merry-christmas1",
       "sources": [
         "Nintendo Life",
-        "Push Square",
-        "VGC"
+        "Push Square"
       ],
-      "reprises": 3,
-      "heures": 11.9,
-      "chaleur": 12,
+      "reprises": 2,
+      "heures": 17.7,
+      "chaleur": 8,
       "liens": [
         {
           "source": "Push Square",
@@ -25,47 +24,6 @@ const VEILLE = {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/features/editorial-merry-christmas-and-happy-holidays-to-all-you-lovely-nintendo-lifers",
           "titre": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers"
-        },
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/news/merry-christmas-from-vgc-4/",
-          "titre": "Merry Christmas from VGC!"
-        }
-      ]
-    },
-    {
-      "id": "game-of-the-year-best-ps5-art-direction-of-2026",
-      "titre": "Game of the Year: Best PS5 Art Direction of 2026",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-art-direction-of-2026",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 3.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-art-direction-of-2026",
-          "titre": "Game of the Year: Best PS5 Art Direction of 2026"
-        }
-      ]
-    },
-    {
-      "id": "boxing-day-pc-gaming-deals-2026",
-      "titre": "Boxing Day PC gaming deals 2026",
-      "url": "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 3.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/",
-          "titre": "Boxing Day PC gaming deals 2026"
         }
       ]
     },
@@ -77,8 +35,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 7.9,
-      "chaleur": 6,
+      "heures": 13.7,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -95,7 +53,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 12.9,
+      "heures": 18.7,
       "chaleur": 5,
       "liens": [
         {
@@ -106,56 +64,56 @@ const VEILLE = {
       ]
     },
     {
-      "id": "japanese-charts-nintendo-s-dominance-holds-as-the-year-end-a",
-      "titre": "Japanese Charts: Nintendo's Dominance Holds As The Year End Approaches",
-      "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
+      "id": "talking-point-what-are-you-playing-this-weekend-issue-664",
+      "titre": "Talking Point: What Are You Playing This Weekend? - Issue 664",
+      "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-664",
       "sources": [
-        "Nintendo Life"
+        "Push Square"
       ],
       "reprises": 1,
-      "heures": 32.9,
-      "chaleur": 5,
+      "heures": 5.7,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
-          "titre": "Japanese Charts: Nintendo's Dominance Holds As The Year End Approaches"
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-664",
+          "titre": "Talking Point: What Are You Playing This Weekend? - Issue 664"
         }
       ]
     },
     {
-      "id": "feature-making-music-in-ocarina-of-time-using-the-game-the-z",
-      "titre": "Feature: Making Music In Ocarina Of Time Using The Game, The Zelda App & An Actual Instrument",
-      "url": "https://www.nintendolife.com/features/making-music-in-ocarina-of-time-using-the-game-the-zelda-app-and-an-actual-instrument",
+      "id": "game-of-the-year-best-ps5-art-direction-of-2026",
+      "titre": "Game of the Year: Best PS5 Art Direction of 2026",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-art-direction-of-2026",
       "sources": [
-        "Nintendo Life"
+        "Push Square"
       ],
       "reprises": 1,
-      "heures": 34.9,
-      "chaleur": 5,
+      "heures": 9.7,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/making-music-in-ocarina-of-time-using-the-game-the-zelda-app-and-an-actual-instrument",
-          "titre": "Feature: Making Music In Ocarina Of Time Using The Game, The Zelda App & An Actual Instrument"
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-art-direction-of-2026",
+          "titre": "Game of the Year: Best PS5 Art Direction of 2026"
         }
       ]
     },
     {
-      "id": "gen-ai-malware-attacks-claim-two-more-victims-as-2026-draws",
-      "titre": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
-      "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+      "id": "boxing-day-pc-gaming-deals-2026",
+      "titre": "Boxing Day PC gaming deals 2026",
+      "url": "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/",
       "sources": [
-        "Eurogamer"
+        "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 35.2,
-      "chaleur": 5,
+      "heures": 9.7,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
-          "titre": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/",
+          "titre": "Boxing Day PC gaming deals 2026"
         }
       ]
     },
@@ -167,7 +125,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.9,
+      "heures": 11.7,
       "chaleur": 4,
       "liens": [
         {
@@ -185,7 +143,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.9,
+      "heures": 11.7,
       "chaleur": 4,
       "liens": [
         {
@@ -203,8 +161,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 6.9,
-      "chaleur": 4,
+      "heures": 12.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -221,8 +179,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.9,
-      "chaleur": 4,
+      "heures": 12.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -239,31 +197,13 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 7.9,
-      "chaleur": 4,
+      "heures": 13.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/the-rps-selection-box-julians-bonus-games-of-the-year-2026",
           "titre": "The RPS Selection Box: Julian's bonus games of the year 2026"
-        }
-      ]
-    },
-    {
-      "id": "i-ve-learned-it-s-never-too-late-to-get-weirdly-into-a-nas-a",
-      "titre": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
-      "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 7.9,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
-          "titre": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers"
         }
       ]
     },
@@ -275,13 +215,31 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.9,
-      "chaleur": 4,
+      "heures": 13.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
           "titre": "In 2026 AI reached its no ethical consumption under capitalism moment"
+        }
+      ]
+    },
+    {
+      "id": "i-ve-learned-it-s-never-too-late-to-get-weirdly-into-a-nas-a",
+      "titre": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
+      "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 13.7,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
+          "titre": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers"
         }
       ]
     },
@@ -293,8 +251,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 8.9,
-      "chaleur": 4,
+      "heures": 14.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -311,8 +269,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 9.9,
-      "chaleur": 4,
+      "heures": 15.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "VGC",
@@ -329,8 +287,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 9.9,
-      "chaleur": 4,
+      "heures": 15.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -347,8 +305,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 10.4,
-      "chaleur": 4,
+      "heures": 16.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -365,8 +323,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 10.9,
-      "chaleur": 4,
+      "heures": 16.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -383,7 +341,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 15.9,
+      "heures": 21.7,
       "chaleur": 3,
       "liens": [
         {
@@ -401,7 +359,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 25.6,
+      "heures": 31.4,
       "chaleur": 3,
       "liens": [
         {
@@ -419,7 +377,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 25.8,
+      "heures": 31.6,
       "chaleur": 3,
       "liens": [
         {
@@ -437,7 +395,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 25.9,
+      "heures": 31.8,
       "chaleur": 3,
       "liens": [
         {
@@ -455,7 +413,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 28.3,
+      "heures": 34.1,
       "chaleur": 3,
       "liens": [
         {
@@ -473,7 +431,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 29.8,
+      "heures": 35.6,
       "chaleur": 3,
       "liens": [
         {
@@ -491,247 +449,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 29.9,
+      "heures": 35.7,
       "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/racing/star-wars-galactic-racer-was-such-a-good-time-it-gave-me-a-blister-on-my-thumb/",
           "titre": "Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb"
-        }
-      ]
-    },
-    {
-      "id": "feature-the-dark-horse-of-2026-how-a-horror-farm-sim-became",
-      "titre": "Feature: The Dark Horse Of 2026 - How A Horror Farm Sim Became My GOTY",
-      "url": "https://www.nintendolife.com/features/the-dark-horse-of-2026-how-a-horror-farm-sim-became-my-goty",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 31.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/the-dark-horse-of-2026-how-a-horror-farm-sim-became-my-goty",
-          "titre": "Feature: The Dark Horse Of 2026 - How A Horror Farm Sim Became My GOTY"
-        }
-      ]
-    },
-    {
-      "id": "game-of-the-year-8-marathon-shows-bungie-still-has-the-sauce",
-      "titre": "Game of the Year: #8 - Marathon Shows Bungie Still Has the Sauce",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-8-marathon-shows-bungie-still-has-the-sauce",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 31.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-8-marathon-shows-bungie-still-has-the-sauce",
-          "titre": "Game of the Year: #8 - Marathon Shows Bungie Still Has the Sauce"
-        }
-      ]
-    },
-    {
-      "id": "gdc-side-quest-what-wordle-and-connections-taught-the-new-yo",
-      "titre": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay",
-      "url": "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
-      "sources": [
-        "Game Developer"
-      ],
-      "reprises": 1,
-      "heures": 32.3,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
-          "titre": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay"
-        }
-      ]
-    },
-    {
-      "id": "ace-combat-s-excellent-soundtracks-celebrated-in-special-liv",
-      "titre": "Ace Combat's Excellent Soundtracks Celebrated in Special Live Music Fest Video",
-      "url": "https://www.pushsquare.com/news/2026/12/ace-combats-excellent-soundtracks-celebrated-in-special-live-music-fest-video",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 32.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/ace-combats-excellent-soundtracks-celebrated-in-special-live-music-fest-video",
-          "titre": "Ace Combat's Excellent Soundtracks Celebrated in Special Live Music Fest Video"
-        }
-      ]
-    },
-    {
-      "id": "guide-all-ps-plus-games-available-now",
-      "titre": "Guide: All PS Plus Games Available Now",
-      "url": "https://www.pushsquare.com/guides/ps-plus-games",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 33.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/guides/ps-plus-games",
-          "titre": "Guide: All PS Plus Games Available Now"
-        }
-      ]
-    },
-    {
-      "id": "the-simpsons-hit-run-is-finally-coming-back-but-what-kind-of",
-      "titre": "The Simpsons Hit & Run is finally coming back, but what kind of remake are we getting?",
-      "url": "https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 33.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/features/the-simpsons-hit-run-remake/",
-          "titre": "The Simpsons Hit & Run is finally coming back, but what kind of remake are we getting?"
-        }
-      ]
-    },
-    {
-      "id": "new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-co",
-      "titre": "New Tomb Raider Gameplay Gets Mixed Response, But It Looks Cool",
-      "url": "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 34.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool",
-          "titre": "New Tomb Raider Gameplay Gets Mixed Response, But It Looks Cool"
-        }
-      ]
-    },
-    {
-      "id": "is-call-of-duty-declining-activision-coy-on-modern-warfare-4",
-      "titre": "Is Call of Duty Declining? Activision Coy on Modern Warfare 4's Sales",
-      "url": "https://www.pushsquare.com/news/2026/12/is-call-of-duty-declining-activision-coy-on-modern-warfare-4s-sales",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 34.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/is-call-of-duty-declining-activision-coy-on-modern-warfare-4s-sales",
-          "titre": "Is Call of Duty Declining? Activision Coy on Modern Warfare 4's Sales"
-        }
-      ]
-    },
-    {
-      "id": "john-and-brenda-romero-on-the-games-industry-crisis-best-of",
-      "titre": "John and Brenda Romero on the games industry crisis | Best of 2026",
-      "url": "https://www.gamesindustry.biz/john-and-brenda-romero-on-the-games-industry-crisis-best-of-2026",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 34.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/john-and-brenda-romero-on-the-games-industry-crisis-best-of-2026",
-          "titre": "John and Brenda Romero on the games industry crisis | Best of 2026"
-        }
-      ]
-    },
-    {
-      "id": "i-recreated-it-gran-turismo-creator-under-fire-for-ai-slop",
-      "titre": "'I Recreated It': Gran Turismo Creator Under Fire for AI Slop Anniversary Post",
-      "url": "https://www.pushsquare.com/news/2026/12/i-recreated-it-gran-turismo-creator-under-fire-for-ai-slop-anniversary-post",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 34.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/i-recreated-it-gran-turismo-creator-under-fire-for-ai-slop-anniversary-post",
-          "titre": "'I Recreated It': Gran Turismo Creator Under Fire for AI Slop Anniversary Post"
-        }
-      ]
-    },
-    {
-      "id": "what-s-the-secret-of-capcom-s-recent-success-good-qa-company",
-      "titre": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
-      "url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 35.2,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
-          "titre": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\""
-        }
-      ]
-    },
-    {
-      "id": "mortal-shell-2-is-a-crushing-action-rpg-triumph-and-our-favo",
-      "titre": "Mortal Shell 2 is a crushing action-RPG triumph, and our favourite game of 2026",
-      "url": "https://www.rockpapershotgun.com/mortal-shell-2-is-a-crushing-action-rpg-triumph-and-our-favourite-game-of-2026",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 35.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/mortal-shell-2-is-a-crushing-action-rpg-triumph-and-our-favourite-game-of-2026",
-          "titre": "Mortal Shell 2 is a crushing action-RPG triumph, and our favourite game of 2026"
-        }
-      ]
-    },
-    {
-      "id": "we-re-not-five-years-off-anymore-saber-ceo-shares-update-on",
-      "titre": "'We're Not Five Years Off Anymore': Saber CEO Shares Update on Jurassic Park: Survival",
-      "url": "https://www.pushsquare.com/news/2026/12/were-not-five-years-off-anymore-saber-ceo-shares-update-on-jurassic-park-survival",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 35.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/were-not-five-years-off-anymore-saber-ceo-shares-update-on-jurassic-park-survival",
-          "titre": "'We're Not Five Years Off Anymore': Saber CEO Shares Update on Jurassic Park: Survival"
         }
       ]
     }
