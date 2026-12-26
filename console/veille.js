@@ -1,6 +1,6 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "26/12/2026 à 18h46",
+  "collecte": "26/12/2026 à 23h34",
   "seuil": 14,
   "sujets": [
     {
@@ -13,8 +13,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 3,
-      "heures": 8.8,
-      "chaleur": 10,
+      "heures": 13.6,
+      "chaleur": 9,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -41,8 +41,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 0.8,
-      "chaleur": 9,
+      "heures": 5.6,
+      "chaleur": 7,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -60,8 +60,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 1.8,
-      "chaleur": 9,
+      "heures": 6.6,
+      "chaleur": 7,
       "liens": [
         {
           "source": "PC Gamer",
@@ -84,8 +84,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 2.8,
-      "chaleur": 9,
+      "heures": 7.6,
+      "chaleur": 7,
       "liens": [
         {
           "source": "PC Gamer",
@@ -100,6 +100,60 @@ const VEILLE = {
       ]
     },
     {
+      "id": "feature-thank-you-mum-for-the-last-ocarina-of-time",
+      "titre": "Feature: Thank You, Mum, For The Last Ocarina Of Time",
+      "url": "https://www.nintendolife.com/features/thank-you-mum-for-the-last-ocarina-of-time",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 3.6,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/thank-you-mum-for-the-last-ocarina-of-time",
+          "titre": "Feature: Thank You, Mum, For The Last Ocarina Of Time"
+        }
+      ]
+    },
+    {
+      "id": "feature-going-platinum-i-don-t-really-know-why-i-bothered-wi",
+      "titre": "Feature: Going Platinum: I Don't Really Know Why I Bothered with Sonic Frontiers",
+      "url": "https://www.pushsquare.com/features/going-platinum-i-dont-really-know-why-i-bothered-with-sonic-frontiers",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 3.6,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/going-platinum-i-dont-really-know-why-i-bothered-with-sonic-frontiers",
+          "titre": "Feature: Going Platinum: I Don't Really Know Why I Bothered with Sonic Frontiers"
+        }
+      ]
+    },
+    {
+      "id": "the-criminally-overlooked-jak-daxter-racing-game-has-joined",
+      "titre": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
+      "url": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 3.8,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
+          "titre": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port"
+        }
+      ]
+    },
+    {
       "id": "feature-nintendo-life-s-alternative-game-awards-2026",
       "titre": "Feature: Nintendo Life's Alternative Game Awards 2026",
       "url": "https://www.nintendolife.com/features/nintendo-lifes-alternative-game-awards-2026",
@@ -107,181 +161,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 3.8,
-      "chaleur": 8,
+      "heures": 8.6,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/features/nintendo-lifes-alternative-game-awards-2026",
           "titre": "Feature: Nintendo Life's Alternative Game Awards 2026"
-        }
-      ]
-    },
-    {
-      "id": "feature-we-wish-you-a-very-merry-christmas",
-      "titre": "Feature: We Wish You a Very Merry Christmas",
-      "url": "https://www.pushsquare.com/features/we-wish-you-a-very-merry-christmas1",
-      "sources": [
-        "Nintendo Life",
-        "Push Square"
-      ],
-      "reprises": 2,
-      "heures": 30.8,
-      "chaleur": 8,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/we-wish-you-a-very-merry-christmas1",
-          "titre": "Feature: We Wish You a Very Merry Christmas"
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/editorial-merry-christmas-and-happy-holidays-to-all-you-lovely-nintendo-lifers",
-          "titre": "Editorial: Merry Christmas & Happy Holidays To All You Lovely Nintendo Lifers"
-        }
-      ]
-    },
-    {
-      "id": "spike-chunsoft-says-it-will-take-firm-action-against-leaked",
-      "titre": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
-      "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 0.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
-          "titre": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases"
-        }
-      ]
-    },
-    {
-      "id": "insect-brains-playing-doom-binocular-overlap-and-dancing-ama",
-      "titre": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
-      "url": "https://www.pcgamer.com/hardware/insect-brains-playing-doom-binocular-overlap-and-dancing-amazon-speakers-were-just-some-of-our-hardware-highlights-of-2026/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 0.8,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/insect-brains-playing-doom-binocular-overlap-and-dancing-amazon-speakers-were-just-some-of-our-hardware-highlights-of-2026/",
-          "titre": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026"
-        }
-      ]
-    },
-    {
-      "id": "thief-the-tarnished-mirror-is-the-best-official-addition-to",
-      "titre": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
-      "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 0.8,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
-          "titre": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions"
-        }
-      ]
-    },
-    {
-      "id": "virtua-fighter-crossroads-looks-like-the-fighting-game-to-wa",
-      "titre": "Virtua Fighter Crossroads looks like the fighting game to watch in 2027",
-      "url": "https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 2.8,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/",
-          "titre": "Virtua Fighter Crossroads looks like the fighting game to watch in 2027"
-        }
-      ]
-    },
-    {
-      "id": "the-rps-selection-box-callum-s-bonus-games-of-the-year-2026",
-      "titre": "The RPS Selection Box: Callum's bonus games of the year 2026",
-      "url": "https://www.rockpapershotgun.com/the-rps-selection-box-callum-bonus-games-of-the-year-2026",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 2.8,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-rps-selection-box-callum-bonus-games-of-the-year-2026",
-          "titre": "The RPS Selection Box: Callum's bonus games of the year 2026"
-        }
-      ]
-    },
-    {
-      "id": "game-of-the-year-7-phantom-blade-zero-is-intense-flashy-and",
-      "titre": "Game of the Year: #7 - Phantom Blade Zero Is Intense, Flashy, and Incredible",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-7-phantom-blade-zero-is-intense-flashy-and-incredible",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 2.8,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-7-phantom-blade-zero-is-intense-flashy-and-incredible",
-          "titre": "Game of the Year: #7 - Phantom Blade Zero Is Intense, Flashy, and Incredible"
-        }
-      ]
-    },
-    {
-      "id": "stardew-valley-is-still-king-of-cozy-gaming-and-that-s-healt",
-      "titre": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
-      "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 2.8,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
-          "titre": "Stardew Valley is still king of cozy gaming and that's healthy, actually"
-        }
-      ]
-    },
-    {
-      "id": "remember-when-copy-protection-was-fun",
-      "titre": "Remember when copy protection was fun?",
-      "url": "https://www.pcgamer.com/gaming-industry/remember-when-copy-protection-was-fun/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 3.8,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/remember-when-copy-protection-was-fun/",
-          "titre": "Remember when copy protection was fun?"
         }
       ]
     },
@@ -293,7 +179,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 4.8,
+      "heures": 9.6,
       "chaleur": 6,
       "liens": [
         {
@@ -311,7 +197,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.8,
+      "heures": 9.6,
       "chaleur": 6,
       "liens": [
         {
@@ -329,8 +215,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 8.8,
-      "chaleur": 6,
+      "heures": 13.6,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Eurogamer",
@@ -347,7 +233,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 26.8,
+      "heures": 31.6,
       "chaleur": 5,
       "liens": [
         {
@@ -358,20 +244,146 @@ const VEILLE = {
       ]
     },
     {
-      "id": "mailbox-key-card-clamour-christmas-oomph-knuckles-chaotix-ni",
-      "titre": "Mailbox: Key Card Clamour, Christmas Oomph & Knuckles (Chaotix) - Nintendo Life Letters, Holiday Edition",
-      "url": "https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition",
+      "id": "spike-chunsoft-says-it-will-take-firm-action-against-leaked",
+      "titre": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
+      "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
       "sources": [
-        "Nintendo Life"
+        "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 31.8,
-      "chaleur": 5,
+      "heures": 5.1,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition",
-          "titre": "Mailbox: Key Card Clamour, Christmas Oomph & Knuckles (Chaotix) - Nintendo Life Letters, Holiday Edition"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
+          "titre": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases"
+        }
+      ]
+    },
+    {
+      "id": "thief-the-tarnished-mirror-is-the-best-official-addition-to",
+      "titre": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
+      "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 5.6,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
+          "titre": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions"
+        }
+      ]
+    },
+    {
+      "id": "insect-brains-playing-doom-binocular-overlap-and-dancing-ama",
+      "titre": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
+      "url": "https://www.pcgamer.com/hardware/insect-brains-playing-doom-binocular-overlap-and-dancing-amazon-speakers-were-just-some-of-our-hardware-highlights-of-2026/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 5.6,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/insect-brains-playing-doom-binocular-overlap-and-dancing-amazon-speakers-were-just-some-of-our-hardware-highlights-of-2026/",
+          "titre": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026"
+        }
+      ]
+    },
+    {
+      "id": "virtua-fighter-crossroads-looks-like-the-fighting-game-to-wa",
+      "titre": "Virtua Fighter Crossroads looks like the fighting game to watch in 2027",
+      "url": "https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 7.6,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/",
+          "titre": "Virtua Fighter Crossroads looks like the fighting game to watch in 2027"
+        }
+      ]
+    },
+    {
+      "id": "the-rps-selection-box-callum-s-bonus-games-of-the-year-2026",
+      "titre": "The RPS Selection Box: Callum's bonus games of the year 2026",
+      "url": "https://www.rockpapershotgun.com/the-rps-selection-box-callum-bonus-games-of-the-year-2026",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 7.6,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-rps-selection-box-callum-bonus-games-of-the-year-2026",
+          "titre": "The RPS Selection Box: Callum's bonus games of the year 2026"
+        }
+      ]
+    },
+    {
+      "id": "game-of-the-year-7-phantom-blade-zero-is-intense-flashy-and",
+      "titre": "Game of the Year: #7 - Phantom Blade Zero Is Intense, Flashy, and Incredible",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-7-phantom-blade-zero-is-intense-flashy-and-incredible",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 7.6,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-7-phantom-blade-zero-is-intense-flashy-and-incredible",
+          "titre": "Game of the Year: #7 - Phantom Blade Zero Is Intense, Flashy, and Incredible"
+        }
+      ]
+    },
+    {
+      "id": "stardew-valley-is-still-king-of-cozy-gaming-and-that-s-healt",
+      "titre": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
+      "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 7.6,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
+          "titre": "Stardew Valley is still king of cozy gaming and that's healthy, actually"
+        }
+      ]
+    },
+    {
+      "id": "remember-when-copy-protection-was-fun",
+      "titre": "Remember when copy protection was fun?",
+      "url": "https://www.pcgamer.com/gaming-industry/remember-when-copy-protection-was-fun/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 8.6,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/remember-when-copy-protection-was-fun/",
+          "titre": "Remember when copy protection was fun?"
         }
       ]
     },
@@ -383,7 +395,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 4.2,
+      "heures": 9.0,
       "chaleur": 4,
       "liens": [
         {
@@ -401,7 +413,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 4.8,
+      "heures": 9.6,
       "chaleur": 4,
       "liens": [
         {
@@ -419,7 +431,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 4.8,
+      "heures": 9.6,
       "chaleur": 4,
       "liens": [
         {
@@ -437,7 +449,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 5.8,
+      "heures": 10.6,
       "chaleur": 4,
       "liens": [
         {
@@ -455,7 +467,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 6.8,
+      "heures": 11.6,
       "chaleur": 4,
       "liens": [
         {
@@ -473,7 +485,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 6.9,
+      "heures": 11.7,
       "chaleur": 4,
       "liens": [
         {
@@ -491,7 +503,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 24.8,
+      "heures": 29.6,
       "chaleur": 3,
       "liens": [
         {
@@ -509,7 +521,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 24.8,
+      "heures": 29.6,
       "chaleur": 3,
       "liens": [
         {
@@ -527,31 +539,13 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 25.8,
+      "heures": 30.6,
       "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/james-most-anticipated-pc-games-for-2027",
           "titre": "James' most anticipated PC games for 2027"
-        }
-      ]
-    },
-    {
-      "id": "my-favourite-co-op-game-of-the-year-lacks-replayability-but",
-      "titre": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much",
-      "url": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 25.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
-          "titre": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much"
         }
       ]
     },
@@ -563,7 +557,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 28.8,
+      "heures": 33.6,
       "chaleur": 3,
       "liens": [
         {
@@ -581,7 +575,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 29.3,
+      "heures": 34.1,
       "chaleur": 3,
       "liens": [
         {
@@ -599,7 +593,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 29.8,
+      "heures": 34.6,
       "chaleur": 3,
       "liens": [
         {
@@ -610,20 +604,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "what-we-ll-be-playing-this-festive-period-it-is-simply-too-i",
-      "titre": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
-      "url": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
+      "id": "feature-we-wish-you-a-very-merry-christmas",
+      "titre": "Feature: We Wish You a Very Merry Christmas",
+      "url": "https://www.pushsquare.com/features/we-wish-you-a-very-merry-christmas1",
       "sources": [
-        "Eurogamer"
+        "Push Square"
       ],
       "reprises": 1,
-      "heures": 34.8,
+      "heures": 35.6,
       "chaleur": 3,
       "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
-          "titre": "What we'll be playing this festive period - \"It is simply too interesting to ignore\""
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/we-wish-you-a-very-merry-christmas1",
+          "titre": "Feature: We Wish You a Very Merry Christmas"
         }
       ]
     }
