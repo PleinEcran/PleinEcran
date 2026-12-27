@@ -1,6 +1,6 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "26/12/2026 à 23h34",
+  "collecte": "27/12/2026 à 05h30",
   "seuil": 14,
   "sujets": [
     {
@@ -13,7 +13,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 3,
-      "heures": 13.6,
+      "heures": 19.5,
       "chaleur": 9,
       "liens": [
         {
@@ -41,13 +41,67 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 5.6,
+      "heures": 11.5,
       "chaleur": 7,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/features/four-swords-four-nights-for-glory-finally-tackling-nintendos-wildest-zelda-adventure-as-intended",
           "titre": "Feature: Four Swords, Four Nights, For Glory - Finally Tackling Nintendo's Wildest Zelda Adventure As Intended"
+        }
+      ]
+    },
+    {
+      "id": "psa-sonic-s-first-live-action-movie-is-apparently-leaving-pa",
+      "titre": "PSA: Sonic's First Live-Action Movie Is Apparently Leaving Paramount+ (US)",
+      "url": "https://www.nintendolife.com/news/2026/12/psa-sonics-first-live-action-movie-is-apparently-leaving-paramountplus-us",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 2.5,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/psa-sonics-first-live-action-movie-is-apparently-leaving-paramountplus-us",
+          "titre": "PSA: Sonic's First Live-Action Movie Is Apparently Leaving Paramount+ (US)"
+        }
+      ]
+    },
+    {
+      "id": "mega-man-team-hopes-to-celebrate-series-40th-anniversary-wit",
+      "titre": "Mega Man Team Hopes To Celebrate Series' 40th Anniversary With \"Lots Of Good News\"",
+      "url": "https://www.nintendolife.com/news/2026/12/mega-man-team-hopes-to-celebrate-series-40th-anniversary-with-lots-of-good-news",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 3.5,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/mega-man-team-hopes-to-celebrate-series-40th-anniversary-with-lots-of-good-news",
+          "titre": "Mega Man Team Hopes To Celebrate Series' 40th Anniversary With \"Lots Of Good News\""
+        }
+      ]
+    },
+    {
+      "id": "nintendo-music-celebrates-the-holiday-season-with-a-wii-u-so",
+      "titre": "Nintendo Music Celebrates The Holiday Season With A Wii U Soundtrack",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-music-celebrates-the-holiday-season-with-a-wii-u-soundtrack",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 5.5,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/nintendo-music-celebrates-the-holiday-season-with-a-wii-u-soundtrack",
+          "titre": "Nintendo Music Celebrates The Holiday Season With A Wii U Soundtrack"
         }
       ]
     },
@@ -60,8 +114,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 6.6,
-      "chaleur": 7,
+      "heures": 12.5,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
@@ -84,8 +138,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 7.6,
-      "chaleur": 7,
+      "heures": 13.5,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
@@ -100,60 +154,6 @@ const VEILLE = {
       ]
     },
     {
-      "id": "feature-thank-you-mum-for-the-last-ocarina-of-time",
-      "titre": "Feature: Thank You, Mum, For The Last Ocarina Of Time",
-      "url": "https://www.nintendolife.com/features/thank-you-mum-for-the-last-ocarina-of-time",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 3.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/thank-you-mum-for-the-last-ocarina-of-time",
-          "titre": "Feature: Thank You, Mum, For The Last Ocarina Of Time"
-        }
-      ]
-    },
-    {
-      "id": "feature-going-platinum-i-don-t-really-know-why-i-bothered-wi",
-      "titre": "Feature: Going Platinum: I Don't Really Know Why I Bothered with Sonic Frontiers",
-      "url": "https://www.pushsquare.com/features/going-platinum-i-dont-really-know-why-i-bothered-with-sonic-frontiers",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 3.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/going-platinum-i-dont-really-know-why-i-bothered-with-sonic-frontiers",
-          "titre": "Feature: Going Platinum: I Don't Really Know Why I Bothered with Sonic Frontiers"
-        }
-      ]
-    },
-    {
-      "id": "the-criminally-overlooked-jak-daxter-racing-game-has-joined",
-      "titre": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
-      "url": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 3.8,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
-          "titre": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port"
-        }
-      ]
-    },
-    {
       "id": "feature-nintendo-life-s-alternative-game-awards-2026",
       "titre": "Feature: Nintendo Life's Alternative Game Awards 2026",
       "url": "https://www.nintendolife.com/features/nintendo-lifes-alternative-game-awards-2026",
@@ -161,8 +161,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 8.6,
-      "chaleur": 6,
+      "heures": 14.5,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -179,8 +179,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 9.6,
-      "chaleur": 6,
+      "heures": 15.5,
+      "chaleur": 5,
       "liens": [
         {
           "source": "VGC",
@@ -197,8 +197,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 9.6,
-      "chaleur": 6,
+      "heures": 15.5,
+      "chaleur": 5,
       "liens": [
         {
           "source": "PC Gamer",
@@ -215,7 +215,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 13.6,
+      "heures": 19.5,
       "chaleur": 5,
       "liens": [
         {
@@ -226,20 +226,74 @@ const VEILLE = {
       ]
     },
     {
-      "id": "review-schro-dinger-s-call-switch-2-a-thrillingly-well-told",
-      "titre": "Review: Schrödinger's Call (Switch 2) - A Thrillingly Well-Told Narrative, Weird & Heavy",
-      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/schrodingers-call",
+      "id": "the-lord-of-the-rings-journeys-into-fortnite-s-next-update",
+      "titre": "The Lord Of The Rings Journeys Into Fortnite's Next Update",
+      "url": "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 31.6,
-      "chaleur": 5,
+      "heures": 4.5,
+      "chaleur": 4,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/schrodingers-call",
-          "titre": "Review: Schrödinger's Call (Switch 2) - A Thrillingly Well-Told Narrative, Weird & Heavy"
+          "url": "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
+          "titre": "The Lord Of The Rings Journeys Into Fortnite's Next Update"
+        }
+      ]
+    },
+    {
+      "id": "feature-thank-you-mum-for-the-last-ocarina-of-time",
+      "titre": "Feature: Thank You, Mum, For The Last Ocarina Of Time",
+      "url": "https://www.nintendolife.com/features/thank-you-mum-for-the-last-ocarina-of-time",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 9.5,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/thank-you-mum-for-the-last-ocarina-of-time",
+          "titre": "Feature: Thank You, Mum, For The Last Ocarina Of Time"
+        }
+      ]
+    },
+    {
+      "id": "feature-going-platinum-i-don-t-really-know-why-i-bothered-wi",
+      "titre": "Feature: Going Platinum: I Don't Really Know Why I Bothered with Sonic Frontiers",
+      "url": "https://www.pushsquare.com/features/going-platinum-i-dont-really-know-why-i-bothered-with-sonic-frontiers",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 9.5,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/going-platinum-i-dont-really-know-why-i-bothered-with-sonic-frontiers",
+          "titre": "Feature: Going Platinum: I Don't Really Know Why I Bothered with Sonic Frontiers"
+        }
+      ]
+    },
+    {
+      "id": "the-criminally-overlooked-jak-daxter-racing-game-has-joined",
+      "titre": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
+      "url": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 9.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
+          "titre": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port"
         }
       ]
     },
@@ -251,31 +305,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.1,
+      "heures": 11.0,
       "chaleur": 4,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
           "titre": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases"
-        }
-      ]
-    },
-    {
-      "id": "thief-the-tarnished-mirror-is-the-best-official-addition-to",
-      "titre": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
-      "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 5.6,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
-          "titre": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions"
         }
       ]
     },
@@ -287,13 +323,31 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.6,
+      "heures": 11.5,
       "chaleur": 4,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/hardware/insect-brains-playing-doom-binocular-overlap-and-dancing-amazon-speakers-were-just-some-of-our-hardware-highlights-of-2026/",
           "titre": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026"
+        }
+      ]
+    },
+    {
+      "id": "thief-the-tarnished-mirror-is-the-best-official-addition-to",
+      "titre": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
+      "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 11.5,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
+          "titre": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions"
         }
       ]
     },
@@ -305,8 +359,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 7.6,
-      "chaleur": 4,
+      "heures": 13.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "VGC",
@@ -323,8 +377,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 7.6,
-      "chaleur": 4,
+      "heures": 13.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -341,8 +395,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 7.6,
-      "chaleur": 4,
+      "heures": 13.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -359,8 +413,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.6,
-      "chaleur": 4,
+      "heures": 13.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -377,8 +431,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 8.6,
-      "chaleur": 4,
+      "heures": 14.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -395,8 +449,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 9.0,
-      "chaleur": 4,
+      "heures": 14.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -413,8 +467,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 9.6,
-      "chaleur": 4,
+      "heures": 15.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -431,8 +485,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 9.6,
-      "chaleur": 4,
+      "heures": 15.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -449,8 +503,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 10.6,
-      "chaleur": 4,
+      "heures": 16.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -467,8 +521,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 11.6,
-      "chaleur": 4,
+      "heures": 17.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -485,8 +539,8 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 11.7,
-      "chaleur": 4,
+      "heures": 17.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -503,7 +557,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 29.6,
+      "heures": 35.5,
       "chaleur": 3,
       "liens": [
         {
@@ -521,103 +575,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 29.6,
+      "heures": 35.5,
       "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
           "titre": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre"
-        }
-      ]
-    },
-    {
-      "id": "james-most-anticipated-pc-games-for-2027",
-      "titre": "James' most anticipated PC games for 2027",
-      "url": "https://www.rockpapershotgun.com/james-most-anticipated-pc-games-for-2027",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 30.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/james-most-anticipated-pc-games-for-2027",
-          "titre": "James' most anticipated PC games for 2027"
-        }
-      ]
-    },
-    {
-      "id": "the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-m",
-      "titre": "The Witcher 3 Songs of the Past looks set to be one of the most impressive DLCs in recent memory",
-      "url": "https://www.videogameschronicle.com/features/the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-most-impressive-dlcs-in-recent-memory/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 33.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/features/the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-most-impressive-dlcs-in-recent-memory/",
-          "titre": "The Witcher 3 Songs of the Past looks set to be one of the most impressive DLCs in recent memory"
-        }
-      ]
-    },
-    {
-      "id": "this-disturbing-ps5-horror-wants-to-make-you-feel-ill-for-th",
-      "titre": "This Disturbing PS5 Horror Wants to Make You Feel ILL for the Holidays",
-      "url": "https://www.pushsquare.com/news/2026/12/this-disturbing-ps5-horror-wants-to-make-you-feel-ill-for-the-holidays",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 34.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/this-disturbing-ps5-horror-wants-to-make-you-feel-ill-for-the-holidays",
-          "titre": "This Disturbing PS5 Horror Wants to Make You Feel ILL for the Holidays"
-        }
-      ]
-    },
-    {
-      "id": "feature-jingle-all-the-wii-remembering-the-year-santa-pulled",
-      "titre": "Feature: Jingle All The Wii - Remembering The Year Santa Pulled Off The Impossible",
-      "url": "https://www.nintendolife.com/features/jingle-all-the-wii-remembering-the-year-santa-pulled-off-the-impossible",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 34.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/jingle-all-the-wii-remembering-the-year-santa-pulled-off-the-impossible",
-          "titre": "Feature: Jingle All The Wii - Remembering The Year Santa Pulled Off The Impossible"
-        }
-      ]
-    },
-    {
-      "id": "feature-we-wish-you-a-very-merry-christmas",
-      "titre": "Feature: We Wish You a Very Merry Christmas",
-      "url": "https://www.pushsquare.com/features/we-wish-you-a-very-merry-christmas1",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 35.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/we-wish-you-a-very-merry-christmas1",
-          "titre": "Feature: We Wish You a Very Merry Christmas"
         }
       ]
     }
