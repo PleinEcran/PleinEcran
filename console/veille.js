@@ -1,53 +1,257 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "27/12/2026 à 13h00",
+  "collecte": "27/12/2026 à 18h49",
   "seuil": 14,
   "sujets": [
     {
-      "id": "pc-gamer-hardware-awards-the-best-gaming-keyboard-of-2026-is",
-      "titre": "PC Gamer Hardware Awards: The best gaming keyboard of 2026 is... the Wooting 60HE v2",
-      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/pc-gamer-hardware-awards-the-best-gaming-keyboard-of-2026-is-the-wooting-60he-v2/",
+      "id": "the-rise-of-the-grey-gamers-best-of-2026",
+      "titre": "The rise of the grey gamers | Best of 2026",
+      "url": "https://www.gamesindustry.biz/the-rise-of-the-grey-gamers-best-of-2026",
       "sources": [
         "Eurogamer",
-        "PC Gamer"
+        "GamesIndustry.biz",
+        "Nintendo Life"
       ],
-      "reprises": 2,
-      "heures": 1.0,
-      "chaleur": 9,
+      "reprises": 3,
+      "heures": 2.6,
+      "chaleur": 14,
       "liens": [
         {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/gaming-keyboards/pc-gamer-hardware-awards-the-best-gaming-keyboard-of-2026-is-the-wooting-60he-v2/",
-          "titre": "PC Gamer Hardware Awards: The best gaming keyboard of 2026 is... the Wooting 60HE v2"
+          "source": "GamesIndustry.biz",
+          "url": "https://www.gamesindustry.biz/the-rise-of-the-grey-gamers-best-of-2026",
+          "titre": "The rise of the grey gamers | Best of 2026"
+        },
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/opinion-2026s-best-zelda-game-isnt-even-a-zelda-game",
+          "titre": "Opinion: 2026's Best Zelda Game Isn't Even A Zelda Game"
         },
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
-          "titre": "The 50 best games of 2026, ranked: 50-41"
+          "titre": "The 50 best games of 2026, ranked: 40-31"
         }
       ]
     },
     {
-      "id": "game-of-the-year-robert-s-top-5-ps5-games-of-2026",
-      "titre": "Game of the Year: Robert's Top 5 PS5 Games of 2026",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-roberts-top-5-ps5-games-of-2026",
+      "id": "pc-gamer-crafting-menace-andrea-shearon-s-top-10-games-of-20",
+      "titre": "PC Gamer crafting menace Andrea Shearon's top 10 games of 2026",
+      "url": "https://www.pcgamer.com/games/pc-gamer-crafting-menace-andrea-shearons-top-10-games-of-2026/",
       "sources": [
         "PC Gamer",
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 2.0,
+      "heures": 1.8,
       "chaleur": 9,
       "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/pc-gamer-crafting-menace-andrea-shearons-top-10-games-of-2026/",
+          "titre": "PC Gamer crafting menace Andrea Shearon's top 10 games of 2026"
+        },
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/features/game-of-the-year-roberts-top-5-ps5-games-of-2026",
           "titre": "Game of the Year: Robert's Top 5 PS5 Games of 2026"
-        },
+        }
+      ]
+    },
+    {
+      "id": "vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-s",
+      "titre": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
+      "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 0.8,
+      "chaleur": 8,
+      "liens": [
         {
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/pc-gamer-fps-expert-morgan-parks-top-10-games-of-the-year/",
-          "titre": "PC Gamer FPS expert Morgan Park's top 10 games of the year"
+          "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
+          "titre": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release"
+        }
+      ]
+    },
+    {
+      "id": "doja-cat-has-spoken-square-enix-your-website-is-so-garbage",
+      "titre": "Doja Cat has spoken: 'Square Enix your website is so garbage'",
+      "url": "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 0.8,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/",
+          "titre": "Doja Cat has spoken: 'Square Enix your website is so garbage'"
+        }
+      ]
+    },
+    {
+      "id": "i-have-a-crush-on-nivalis-nights-and-all-the-saucy-sarcastic",
+      "titre": "I have a crush on Nivalis Nights and all the saucy, sarcastic, fascinating folks who live there",
+      "url": "https://www.pcgamer.com/games/life-sim/i-have-a-crush-on-nivalis-nights-and-all-the-saucy-sarcastic-fascinating-folks-who-live-there/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 0.8,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/life-sim/i-have-a-crush-on-nivalis-nights-and-all-the-saucy-sarcastic-fascinating-folks-who-live-there/",
+          "titre": "I have a crush on Nivalis Nights and all the saucy, sarcastic, fascinating folks who live there"
+        }
+      ]
+    },
+    {
+      "id": "julian-s-most-anticipated-pc-games-for-2027",
+      "titre": "Julian's most anticipated PC games for 2027",
+      "url": "https://www.rockpapershotgun.com/julians-most-anticipated-pc-games-for-2027",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 1.8,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/julians-most-anticipated-pc-games-for-2027",
+          "titre": "Julian's most anticipated PC games for 2027"
+        }
+      ]
+    },
+    {
+      "id": "will-resident-evil-veronica-finally-give-the-dreamcast-class",
+      "titre": "Will Resident Evil Veronica finally give the Dreamcast classic the mainstream recognition it deserves?",
+      "url": "https://www.videogameschronicle.com/features/will-resident-evil-veronica-finally-give-the-dreamcast-classic-the-mainstream-recognition-it-deserves/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 2.8,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/features/will-resident-evil-veronica-finally-give-the-dreamcast-classic-the-mainstream-recognition-it-deserves/",
+          "titre": "Will Resident Evil Veronica finally give the Dreamcast classic the mainstream recognition it deserves?"
+        }
+      ]
+    },
+    {
+      "id": "the-rps-selection-box-mark-s-bonus-games-of-the-year-2026",
+      "titre": "The RPS Selection Box: Mark's bonus games of the year 2026",
+      "url": "https://www.rockpapershotgun.com/the-rps-selection-box-marks-bonus-games-of-the-year-2026",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 2.8,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-rps-selection-box-marks-bonus-games-of-the-year-2026",
+          "titre": "The RPS Selection Box: Mark's bonus games of the year 2026"
+        }
+      ]
+    },
+    {
+      "id": "feature-my-parents-bought-an-n64-to-stay-sane-with-a-nightma",
+      "titre": "Feature: My Parents Bought An N64 To Stay Sane With A Nightmare Newborn (Me)",
+      "url": "https://www.nintendolife.com/features/my-parents-bought-an-n64-to-stay-sane-with-a-nightmare-newborn-me",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 2.8,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/my-parents-bought-an-n64-to-stay-sane-with-a-nightmare-newborn-me",
+          "titre": "Feature: My Parents Bought An N64 To Stay Sane With A Nightmare Newborn (Me)"
+        }
+      ]
+    },
+    {
+      "id": "game-of-the-year-6-saros-is-a-dazzling-second-act-in-housema",
+      "titre": "Game of the Year: #6 - Saros Is a Dazzling Second Act in Housemarque's Generational Shooter Duology",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-6-saros-is-a-dazzling-second-act-in-housemarques-generational-shooter-duology",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 2.8,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-6-saros-is-a-dazzling-second-act-in-housemarques-generational-shooter-duology",
+          "titre": "Game of the Year: #6 - Saros Is a Dazzling Second Act in Housemarque's Generational Shooter Duology"
+        }
+      ]
+    },
+    {
+      "id": "games-are-better-when-they-don-t-worry-whether-you-ll-see-ev",
+      "titre": "Games are better when they don't worry whether you'll see everything",
+      "url": "https://www.pcgamer.com/games/games-are-better-when-they-dont-worry-whether-youll-see-everything/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 2.8,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/games-are-better-when-they-dont-worry-whether-youll-see-everything/",
+          "titre": "Games are better when they don't worry whether you'll see everything"
+        }
+      ]
+    },
+    {
+      "id": "it-may-not-be-the-most-powerful-gaming-handheld-i-used-this",
+      "titre": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling",
+      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 2.8,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/",
+          "titre": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling"
+        }
+      ]
+    },
+    {
+      "id": "silent-hill-townfall-was-robbed-of-its-rightful-place-in-the",
+      "titre": "Silent Hill: Townfall was robbed of its rightful place in the limelight this awards season—I blame myself",
+      "url": "https://www.pcgamer.com/games/horror/silent-hill-townfall-was-robbed-of-its-rightful-place-in-the-limelight-this-awards-season-i-blame-myself/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 3.8,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/horror/silent-hill-townfall-was-robbed-of-its-rightful-place-in-the-limelight-this-awards-season-i-blame-myself/",
+          "titre": "Silent Hill: Townfall was robbed of its rightful place in the limelight this awards season—I blame myself"
         }
       ]
     },
@@ -59,8 +263,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 1.0,
-      "chaleur": 8,
+      "heures": 6.8,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -77,67 +281,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 3.0,
-      "chaleur": 8,
+      "heures": 8.8,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/features/poll-which-nintendo-2026-box-art-is-the-best",
           "titre": "Poll: Which Nintendo 2026 Box Art Is The Best?"
-        }
-      ]
-    },
-    {
-      "id": "zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of",
-      "titre": "Zelda Producer Eiji Aonuma Says Switch 2 \"Still Has A Lot Of Untapped Potential\"",
-      "url": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 7.0,
-      "chaleur": 7,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
-          "titre": "Zelda Producer Eiji Aonuma Says Switch 2 \"Still Has A Lot Of Untapped Potential\""
-        }
-      ]
-    },
-    {
-      "id": "i-always-thought-sekiro-would-keep-the-crown-but-onimusha-wa",
-      "titre": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever",
-      "url": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 3.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
-          "titre": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever"
-        }
-      ]
-    },
-    {
-      "id": "the-third-rps-christmas-cracker-2026",
-      "titre": "The third RPS Christmas Cracker 2026",
-      "url": "https://www.rockpapershotgun.com/the-third-rps-christmas-cracker-2026",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 3.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-third-rps-christmas-cracker-2026",
-          "titre": "The third RPS Christmas Cracker 2026"
         }
       ]
     },
@@ -149,13 +299,31 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 6.0,
+      "heures": 11.8,
       "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/marvel-rivals-switch-2-accessory-pack-supposedly-spotted-in-stores",
           "titre": "Marvel Rivals Switch 2 Accessory Pack Supposedly Spotted In Stores"
+        }
+      ]
+    },
+    {
+      "id": "zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of",
+      "titre": "Zelda Producer Eiji Aonuma Says Switch 2 \"Still Has A Lot Of Untapped Potential\"",
+      "url": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 12.8,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
+          "titre": "Zelda Producer Eiji Aonuma Says Switch 2 \"Still Has A Lot Of Untapped Potential\""
         }
       ]
     },
@@ -167,37 +335,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 19.0,
+      "heures": 24.8,
       "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/features/four-swords-four-nights-for-glory-finally-tackling-nintendos-wildest-zelda-adventure-as-intended",
           "titre": "Feature: Four Swords, Four Nights, For Glory - Finally Tackling Nintendo's Wildest Zelda Adventure As Intended"
-        }
-      ]
-    },
-    {
-      "id": "talking-point-what-are-you-playing-this-weekend-26th-decembe",
-      "titre": "Talking Point: What Are You Playing This Weekend? (26th December)",
-      "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-26th-december",
-      "sources": [
-        "Nintendo Life",
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 2,
-      "heures": 27.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-26th-december",
-          "titre": "Talking Point: What Are You Playing This Weekend? (26th December)"
-        },
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-414",
-          "titre": "What are we all playing this weekend?"
         }
       ]
     },
@@ -209,7 +353,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 13.0,
+      "heures": 18.8,
       "chaleur": 5,
       "liens": [
         {
@@ -227,7 +371,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 22.0,
+      "heures": 27.8,
       "chaleur": 5,
       "liens": [
         {
@@ -245,31 +389,13 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 23.0,
+      "heures": 28.8,
       "chaleur": 5,
       "liens": [
         {
           "source": "VGC",
           "url": "https://www.videogameschronicle.com/features/fable-2027/",
           "titre": "After years of delays, will Playground’s Fable deliver the same magic as Lionhead’s classics?"
-        }
-      ]
-    },
-    {
-      "id": "i-bloody-love-my-steam-machine-no-matter-what-the-internet-s",
-      "titre": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
-      "url": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 23.0,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/",
-          "titre": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns"
         }
       ]
     },
@@ -281,13 +407,103 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 27.0,
+      "heures": 32.8,
       "chaleur": 5,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026",
           "titre": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest"
+        }
+      ]
+    },
+    {
+      "id": "kirby-and-the-world-beyond-looks-set-to-fulfil-the-3d-kirby",
+      "titre": "Kirby and the World Beyond looks set to fulfil the 3D Kirby promise that Forgotten Land started",
+      "url": "https://www.videogameschronicle.com/features/kirby-and-the-world-beyond/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 4.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/features/kirby-and-the-world-beyond/",
+          "titre": "Kirby and the World Beyond looks set to fulfil the 3D Kirby promise that Forgotten Land started"
+        }
+      ]
+    },
+    {
+      "id": "there-were-some-positives-about-pc-hardware-in-2026",
+      "titre": "There were some positives about PC hardware in 2026",
+      "url": "https://www.pcgamer.com/hardware/there-were-some-positives-about-pc-hardware-in-2026/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 4.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/there-were-some-positives-about-pc-hardware-in-2026/",
+          "titre": "There were some positives about PC hardware in 2026"
+        }
+      ]
+    },
+    {
+      "id": "pc-gamer-hardware-awards-the-best-gaming-headset-of-2026-is",
+      "titre": "PC Gamer Hardware Awards: The best gaming headset of 2026 is... the PowerA LucidSound LS500",
+      "url": "https://www.pcgamer.com/hardware/gaming-headsets/pc-gamer-hardware-awards-the-best-gaming-headset-of-2026-is-the-powera-lucidsound-ls500/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 4.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/gaming-headsets/pc-gamer-hardware-awards-the-best-gaming-headset-of-2026-is-the-powera-lucidsound-ls500/",
+          "titre": "PC Gamer Hardware Awards: The best gaming headset of 2026 is... the PowerA LucidSound LS500"
+        }
+      ]
+    },
+    {
+      "id": "rumour-naughty-dog-s-intergalactic-ps5-release-date-narrowed",
+      "titre": "Rumour: Naughty Dog's Intergalactic PS5 Release Date Narrowed Down",
+      "url": "https://www.pushsquare.com/news/2026/12/rumour-naughty-dogs-intergalactic-ps5-release-date-narrowed-down",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 5.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/rumour-naughty-dogs-intergalactic-ps5-release-date-narrowed-down",
+          "titre": "Rumour: Naughty Dog's Intergalactic PS5 Release Date Narrowed Down"
+        }
+      ]
+    },
+    {
+      "id": "i-always-thought-sekiro-would-keep-the-crown-but-onimusha-wa",
+      "titre": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever",
+      "url": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 8.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
+          "titre": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever"
         }
       ]
     },
@@ -299,8 +515,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 10.0,
-      "chaleur": 4,
+      "heures": 15.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -317,8 +533,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 11.0,
-      "chaleur": 4,
+      "heures": 16.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -335,7 +551,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 12.0,
+      "heures": 17.8,
       "chaleur": 3,
       "liens": [
         {
@@ -353,7 +569,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 17.0,
+      "heures": 22.8,
       "chaleur": 3,
       "liens": [
         {
@@ -371,7 +587,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 17.0,
+      "heures": 22.8,
       "chaleur": 3,
       "liens": [
         {
@@ -389,7 +605,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 17.3,
+      "heures": 23.1,
       "chaleur": 3,
       "liens": [
         {
@@ -401,19 +617,19 @@ const VEILLE = {
     },
     {
       "id": "spike-chunsoft-says-it-will-take-firm-action-against-leaked",
-      "titre": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
+      "titre": "Spike Chunsoft says it will take 'firm action' against leaked Danganronpa 2x2 footage and 'pursue further legal action' in the most serious cases",
       "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
       "sources": [
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 18.5,
+      "heures": 24.3,
       "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
-          "titre": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases"
+          "titre": "Spike Chunsoft says it will take 'firm action' against leaked Danganronpa 2x2 footage and 'pursue further legal action' in the most serious cases"
         }
       ]
     },
@@ -425,31 +641,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 19.0,
+      "heures": 24.8,
       "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
           "titre": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions"
-        }
-      ]
-    },
-    {
-      "id": "insect-brains-playing-doom-binocular-overlap-and-dancing-ama",
-      "titre": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
-      "url": "https://www.pcgamer.com/hardware/insect-brains-playing-doom-binocular-overlap-and-dancing-amazon-speakers-were-just-some-of-our-hardware-highlights-of-2026/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 19.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/insect-brains-playing-doom-binocular-overlap-and-dancing-amazon-speakers-were-just-some-of-our-hardware-highlights-of-2026/",
-          "titre": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026"
         }
       ]
     },
@@ -461,7 +659,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 21.0,
+      "heures": 26.8,
       "chaleur": 3,
       "liens": [
         {
@@ -479,67 +677,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 21.0,
+      "heures": 26.8,
       "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/features/game-of-the-year-7-phantom-blade-zero-is-intense-flashy-and-incredible",
           "titre": "Game of the Year: #7 - Phantom Blade Zero Is Intense, Flashy, and Incredible"
-        }
-      ]
-    },
-    {
-      "id": "stardew-valley-is-still-king-of-cozy-gaming-and-that-s-healt",
-      "titre": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
-      "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 21.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
-          "titre": "Stardew Valley is still king of cozy gaming and that's healthy, actually"
-        }
-      ]
-    },
-    {
-      "id": "the-razer-wolverine-v4-pro-is-the-best-thing-i-ve-tested-in",
-      "titre": "The Razer Wolverine V4 Pro is the best thing I've tested in 2026, improving on the old model while adding a hefty sprinkle of customisation to the pot",
-      "url": "https://www.pcgamer.com/hardware/controllers/the-razer-wolverine-v4-pro-is-the-best-thing-ive-tested-in-2026-improving-on-the-old-model-while-adding-a-hefty-sprinkle-of-customisation-to-the-pot/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 21.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/controllers/the-razer-wolverine-v4-pro-is-the-best-thing-ive-tested-in-2026-improving-on-the-old-model-while-adding-a-hefty-sprinkle-of-customisation-to-the-pot/",
-          "titre": "The Razer Wolverine V4 Pro is the best thing I've tested in 2026, improving on the old model while adding a hefty sprinkle of customisation to the pot"
-        }
-      ]
-    },
-    {
-      "id": "remember-when-copy-protection-was-fun",
-      "titre": "Remember when copy protection was fun?",
-      "url": "https://www.pcgamer.com/gaming-industry/remember-when-copy-protection-was-fun/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 22.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/remember-when-copy-protection-was-fun/",
-          "titre": "Remember when copy protection was fun?"
         }
       ]
     },
@@ -551,7 +695,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 22.4,
+      "heures": 28.2,
       "chaleur": 3,
       "liens": [
         {
@@ -569,7 +713,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 23.0,
+      "heures": 28.8,
       "chaleur": 3,
       "liens": [
         {
@@ -587,7 +731,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 24.0,
+      "heures": 29.8,
       "chaleur": 3,
       "liens": [
         {
@@ -605,7 +749,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 25.0,
+      "heures": 30.8,
       "chaleur": 3,
       "liens": [
         {
@@ -623,7 +767,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 25.1,
+      "heures": 30.9,
       "chaleur": 3,
       "liens": [
         {
@@ -632,7 +776,27 @@ const VEILLE = {
           "titre": "Joe Brammer, CEO of Wardogs studio Bulkhead, on going independent from Tencent | Best of 2026"
         }
       ]
+    },
+    {
+      "id": "what-are-we-all-playing-this-weekend",
+      "titre": "What are we all playing this weekend?",
+      "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-414",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 34.8,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-414",
+          "titre": "What are we all playing this weekend?"
+        }
+      ]
     }
   ],
-  "alertes": []
+  "alertes": [
+    "The rise of the grey gamers | Best of 2026"
+  ]
 };
