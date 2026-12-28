@@ -1,6 +1,6 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "27/12/2026 à 23h43",
+  "collecte": "28/12/2026 à 06h01",
   "seuil": 14,
   "sujets": [
     {
@@ -8,13 +8,12 @@ const VEILLE = {
       "titre": "Game of the Year: Best PS5 RPG of 2026",
       "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-rpg-of-2026",
       "sources": [
-        "Eurogamer",
         "GamesIndustry.biz",
         "Push Square"
       ],
-      "reprises": 3,
-      "heures": 3.7,
-      "chaleur": 12,
+      "reprises": 2,
+      "heures": 10.0,
+      "chaleur": 7,
       "liens": [
         {
           "source": "Push Square",
@@ -25,11 +24,42 @@ const VEILLE = {
           "source": "GamesIndustry.biz",
           "url": "https://www.gamesindustry.biz/the-rise-of-the-grey-gamers-best-of-2026",
           "titre": "The rise of the grey gamers | Best of 2026"
-        },
+        }
+      ]
+    },
+    {
+      "id": "star-wars-knights-of-the-old-republic-remake-dev-says-it-wou",
+      "titre": "Star Wars: Knights Of The Old Republic Remake Dev Says It Would Be Interested In Reviving Mass Effect",
+      "url": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-dev-says-it-would-be-interested-in-reviving-mass-effect",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 3.0,
+      "chaleur": 6,
+      "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
-          "titre": "The 50 best games of 2026, ranked: 40-31"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-dev-says-it-would-be-interested-in-reviving-mass-effect",
+          "titre": "Star Wars: Knights Of The Old Republic Remake Dev Says It Would Be Interested In Reviving Mass Effect"
+        }
+      ]
+    },
+    {
+      "id": "zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of",
+      "titre": "Zelda Producer Eiji Aonuma Says Switch 2 \"Still Has A Lot Of Untapped Potential\"",
+      "url": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 24.0,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
+          "titre": "Zelda Producer Eiji Aonuma Says Switch 2 \"Still Has A Lot Of Untapped Potential\""
         }
       ]
     },
@@ -41,8 +71,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.7,
-      "chaleur": 6,
+      "heures": 12.0,
+      "chaleur": 5,
       "liens": [
         {
           "source": "PC Gamer",
@@ -59,8 +89,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 9.7,
-      "chaleur": 6,
+      "heures": 16.0,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -77,49 +107,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 11.7,
-      "chaleur": 6,
+      "heures": 18.0,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/features/community-which-switch-2-games-are-you-wishlisting-for-2027",
           "titre": "Community: Which Switch 2 Games Are You Wishlisting For 2027?"
-        }
-      ]
-    },
-    {
-      "id": "zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of",
-      "titre": "Zelda Producer Eiji Aonuma Says Switch 2 \"Still Has A Lot Of Untapped Potential\"",
-      "url": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 17.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
-          "titre": "Zelda Producer Eiji Aonuma Says Switch 2 \"Still Has A Lot Of Untapped Potential\""
-        }
-      ]
-    },
-    {
-      "id": "feature-four-swords-four-nights-for-glory-finally-tackling-n",
-      "titre": "Feature: Four Swords, Four Nights, For Glory - Finally Tackling Nintendo's Wildest Zelda Adventure As Intended",
-      "url": "https://www.nintendolife.com/features/four-swords-four-nights-for-glory-finally-tackling-nintendos-wildest-zelda-adventure-as-intended",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 29.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/four-swords-four-nights-for-glory-finally-tackling-nintendos-wildest-zelda-adventure-as-intended",
-          "titre": "Feature: Four Swords, Four Nights, For Glory - Finally Tackling Nintendo's Wildest Zelda Adventure As Intended"
         }
       ]
     },
@@ -131,7 +125,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 13.7,
+      "heures": 20.0,
       "chaleur": 5,
       "liens": [
         {
@@ -149,7 +143,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 16.7,
+      "heures": 23.0,
       "chaleur": 5,
       "liens": [
         {
@@ -167,7 +161,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 23.7,
+      "heures": 30.0,
       "chaleur": 5,
       "liens": [
         {
@@ -178,38 +172,56 @@ const VEILLE = {
       ]
     },
     {
-      "id": "feature-nintendo-life-s-alternative-game-awards-2026",
-      "titre": "Feature: Nintendo Life's Alternative Game Awards 2026",
-      "url": "https://www.nintendolife.com/features/nintendo-lifes-alternative-game-awards-2026",
+      "id": "sonic-racing-crossworlds-year-two-might-be-getting-more-free",
+      "titre": "Sonic Racing: CrossWorlds 'Year Two' Might Be Getting More Free Characters Than Expected",
+      "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 32.7,
-      "chaleur": 5,
+      "heures": 4.0,
+      "chaleur": 4,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/nintendo-lifes-alternative-game-awards-2026",
-          "titre": "Feature: Nintendo Life's Alternative Game Awards 2026"
+          "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected",
+          "titre": "Sonic Racing: CrossWorlds 'Year Two' Might Be Getting More Free Characters Than Expected"
         }
       ]
     },
     {
-      "id": "after-years-of-delays-will-playground-s-fable-deliver-the-sa",
-      "titre": "After years of delays, will Playground’s Fable deliver the same magic as Lionhead’s classics?",
-      "url": "https://www.videogameschronicle.com/features/fable-2027/",
+      "id": "atlus-to-celebrate-35-years-of-shin-megami-tensei-in-2027",
+      "titre": "Atlus To Celebrate 35 Years Of Shin Megami Tensei In 2027",
+      "url": "https://www.nintendolife.com/news/2026/12/atlus-to-celebrate-35-years-of-shin-megami-tensei-in-2027",
       "sources": [
-        "VGC"
+        "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 33.7,
-      "chaleur": 5,
+      "heures": 5.0,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/features/fable-2027/",
-          "titre": "After years of delays, will Playground’s Fable deliver the same magic as Lionhead’s classics?"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/atlus-to-celebrate-35-years-of-shin-megami-tensei-in-2027",
+          "titre": "Atlus To Celebrate 35 Years Of Shin Megami Tensei In 2027"
+        }
+      ]
+    },
+    {
+      "id": "rune-factory-dev-says-fans-will-have-to-wait-just-a-little-l",
+      "titre": "Rune Factory Dev Says Fans Will Have To Wait \"Just A Little Longer\" For Rune Factory 6",
+      "url": "https://www.nintendolife.com/news/2026/12/rune-factory-dev-says-fans-will-have-to-wait-just-a-little-longer-for-rune-factory-6",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 6.0,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/rune-factory-dev-says-fans-will-have-to-wait-just-a-little-longer-for-rune-factory-6",
+          "titre": "Rune Factory Dev Says Fans Will Have To Wait \"Just A Little Longer\" For Rune Factory 6"
         }
       ]
     },
@@ -221,7 +233,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.7,
+      "heures": 12.0,
       "chaleur": 4,
       "liens": [
         {
@@ -239,8 +251,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.7,
-      "chaleur": 4,
+      "heures": 12.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -257,8 +269,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 6.7,
-      "chaleur": 4,
+      "heures": 13.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -275,8 +287,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.7,
-      "chaleur": 4,
+      "heures": 13.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -293,8 +305,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 7.7,
-      "chaleur": 4,
+      "heures": 14.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "VGC",
@@ -311,8 +323,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 7.7,
-      "chaleur": 4,
+      "heures": 14.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -329,8 +341,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 7.7,
-      "chaleur": 4,
+      "heures": 14.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -347,8 +359,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 7.7,
-      "chaleur": 4,
+      "heures": 14.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -365,8 +377,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.7,
-      "chaleur": 4,
+      "heures": 14.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -383,8 +395,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.7,
-      "chaleur": 4,
+      "heures": 14.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -401,8 +413,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 8.7,
-      "chaleur": 4,
+      "heures": 15.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -419,8 +431,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 9.7,
-      "chaleur": 4,
+      "heures": 16.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "VGC",
@@ -437,8 +449,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 9.7,
-      "chaleur": 4,
+      "heures": 16.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -455,8 +467,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 9.7,
-      "chaleur": 4,
+      "heures": 16.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -473,8 +485,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 10.7,
-      "chaleur": 4,
+      "heures": 17.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -491,7 +503,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 13.7,
+      "heures": 20.0,
       "chaleur": 3,
       "liens": [
         {
@@ -509,7 +521,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 20.7,
+      "heures": 27.0,
       "chaleur": 3,
       "liens": [
         {
@@ -527,7 +539,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 21.7,
+      "heures": 28.0,
       "chaleur": 3,
       "liens": [
         {
@@ -545,7 +557,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 22.7,
+      "heures": 29.0,
       "chaleur": 3,
       "liens": [
         {
@@ -563,7 +575,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 27.7,
+      "heures": 34.0,
       "chaleur": 3,
       "liens": [
         {
@@ -581,7 +593,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 27.7,
+      "heures": 34.0,
       "chaleur": 3,
       "liens": [
         {
@@ -599,7 +611,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 28.0,
+      "heures": 34.3,
       "chaleur": 3,
       "liens": [
         {
@@ -617,175 +629,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 29.2,
+      "heures": 35.5,
       "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
           "titre": "Spike Chunsoft says it will take 'firm action' against leaked Danganronpa 2x2 footage and 'pursue further legal action' in the most serious cases"
-        }
-      ]
-    },
-    {
-      "id": "thief-the-tarnished-mirror-is-the-best-official-addition-to",
-      "titre": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
-      "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 29.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
-          "titre": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions"
-        }
-      ]
-    },
-    {
-      "id": "pc-gamer-fps-expert-morgan-park-s-top-10-games-of-the-year",
-      "titre": "PC Gamer FPS expert Morgan Park's top 10 games of the year",
-      "url": "https://www.pcgamer.com/games/pc-gamer-fps-expert-morgan-parks-top-10-games-of-the-year/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 30.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/pc-gamer-fps-expert-morgan-parks-top-10-games-of-the-year/",
-          "titre": "PC Gamer FPS expert Morgan Park's top 10 games of the year"
-        }
-      ]
-    },
-    {
-      "id": "virtua-fighter-crossroads-looks-like-the-fighting-game-to-wa",
-      "titre": "Virtua Fighter Crossroads looks like the fighting game to watch in 2027",
-      "url": "https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 31.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/",
-          "titre": "Virtua Fighter Crossroads looks like the fighting game to watch in 2027"
-        }
-      ]
-    },
-    {
-      "id": "game-of-the-year-7-phantom-blade-zero-is-intense-flashy-and",
-      "titre": "Game of the Year: #7 - Phantom Blade Zero Is Intense, Flashy, and Incredible",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-7-phantom-blade-zero-is-intense-flashy-and-incredible",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 31.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-7-phantom-blade-zero-is-intense-flashy-and-incredible",
-          "titre": "Game of the Year: #7 - Phantom Blade Zero Is Intense, Flashy, and Incredible"
-        }
-      ]
-    },
-    {
-      "id": "guide-pok-mon-pokopia-delibird-s-gift-swap-event-guide-from",
-      "titre": "Guide: Pokémon Pokopia Delibird's Gift Swap Event Guide, From White & Red Gift Boxes To New Year's Party",
-      "url": "https://www.nintendolife.com/guides/pokemon-pokopia-delibirds-gift-swap-event-guide",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 33.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/guides/pokemon-pokopia-delibirds-gift-swap-event-guide",
-          "titre": "Guide: Pokémon Pokopia Delibird's Gift Swap Event Guide, From White & Red Gift Boxes To New Year's Party"
-        }
-      ]
-    },
-    {
-      "id": "these-3-ps5-games-will-be-delisted-or-disabled-in-january-fe",
-      "titre": "These 3+ PS5 Games Will Be Delisted or Disabled in January & February 2027",
-      "url": "https://www.pushsquare.com/news/2026/12/these-3plus-ps5-games-will-be-delisted-or-disabled-in-january-and-february-2027",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 33.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/these-3plus-ps5-games-will-be-delisted-or-disabled-in-january-and-february-2027",
-          "titre": "These 3+ PS5 Games Will Be Delisted or Disabled in January & February 2027"
-        }
-      ]
-    },
-    {
-      "id": "feature-the-bittersweet-business-of-recalling-pok-mania",
-      "titre": "Feature: The Bittersweet Business Of Recalling Pokémania",
-      "url": "https://www.nintendolife.com/features/the-bittersweet-business-of-recalling-pokemania",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 34.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/the-bittersweet-business-of-recalling-pokemania",
-          "titre": "Feature: The Bittersweet Business Of Recalling Pokémania"
-        }
-      ]
-    },
-    {
-      "id": "the-rps-100-reader-edition-2026-your-favourite-games-of-all",
-      "titre": "The RPS 100: Reader Edition (2026) - your favourite games of all time",
-      "url": "https://www.rockpapershotgun.com/the-rps-100-reader-edition-2025-your-favourite-games-of-all-time-1",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 35.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-rps-100-reader-edition-2025-your-favourite-games-of-all-time-1",
-          "titre": "The RPS 100: Reader Edition (2026) - your favourite games of all time"
-        }
-      ]
-    },
-    {
-      "id": "joe-brammer-ceo-of-wardogs-studio-bulkhead-on-going-independ",
-      "titre": "Joe Brammer, CEO of Wardogs studio Bulkhead, on going independent from Tencent | Best of 2026",
-      "url": "https://www.gamesindustry.biz/joe-brammer-ceo-of-wardogs-studio-bulkhead-on-going-independent-from-tencent-best-of-2026",
-      "sources": [
-        "GamesIndustry.biz"
-      ],
-      "reprises": 1,
-      "heures": 35.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/joe-brammer-ceo-of-wardogs-studio-bulkhead-on-going-independent-from-tencent-best-of-2026",
-          "titre": "Joe Brammer, CEO of Wardogs studio Bulkhead, on going independent from Tencent | Best of 2026"
         }
       ]
     }
