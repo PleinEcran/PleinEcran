@@ -1,6 +1,6 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "29/12/2026 à 01h45",
+  "collecte": "29/12/2026 à 09h24",
   "seuil": 14,
   "sujets": [
     {
@@ -8,13 +8,12 @@ const VEILLE = {
       "titre": "Game of the Year: Best PS5 Story Game of 2026",
       "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-story-game-of-2026",
       "sources": [
-        "GamesIndustry.biz",
         "PC Gamer",
         "Push Square"
       ],
-      "reprises": 3,
-      "heures": 5.8,
-      "chaleur": 13,
+      "reprises": 2,
+      "heures": 13.4,
+      "chaleur": 9,
       "liens": [
         {
           "source": "Push Square",
@@ -25,11 +24,24 @@ const VEILLE = {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech/",
           "titre": "It might not be the best gaming mouse to launch in 2026, but my heart is with the Logitech G Pro X2 Superstrike and its revolutionary analog click tech"
-        },
+        }
+      ]
+    },
+    {
+      "id": "nintendo-reveals-japan-s-most-downloaded-switch-2-games-in-2",
+      "titre": "Nintendo Reveals Japan's Most-Downloaded Switch 2 Games In 2026",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 5.4,
+      "chaleur": 7,
+      "liens": [
         {
-          "source": "GamesIndustry.biz",
-          "url": "https://www.gamesindustry.biz/the-rise-of-the-grey-gamers-best-of-2026",
-          "titre": "The rise of the grey gamers | Best of 2026"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026",
+          "titre": "Nintendo Reveals Japan's Most-Downloaded Switch 2 Games In 2026"
         }
       ]
     },
@@ -41,8 +53,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 1.8,
-      "chaleur": 9,
+      "heures": 9.4,
+      "chaleur": 7,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -59,8 +71,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 0.8,
-      "chaleur": 8,
+      "heures": 8.4,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -70,20 +82,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "tabletop-simulator-dev-uses-ai-assisted-programming-but-deni",
-      "titre": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions",
-      "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
+      "id": "talking-point-our-2027-nintendo-and-switch-2-predictions",
+      "titre": "Talking Point: Our 2027 Nintendo And Switch 2 Predictions",
+      "url": "https://www.nintendolife.com/features/talking-point-our-2027-nintendo-and-switch-2-predictions",
       "sources": [
-        "PC Gamer"
+        "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 3.1,
+      "heures": 21.4,
       "chaleur": 6,
       "liens": [
         {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
-          "titre": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/talking-point-our-2027-nintendo-and-switch-2-predictions",
+          "titre": "Talking Point: Our 2027 Nintendo And Switch 2 Predictions"
         }
       ]
     },
@@ -95,8 +107,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 9.8,
-      "chaleur": 6,
+      "heures": 17.4,
+      "chaleur": 5,
       "liens": [
         {
           "source": "VGC",
@@ -113,31 +125,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 10.8,
-      "chaleur": 6,
+      "heures": 18.4,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/features/the-best-hidden-gems-and-underrated-switch-1-and-2-games-of-2026",
           "titre": "Feature: The Best Hidden Gems & Underrated Switch 1 & 2 Games Of 2026"
-        }
-      ]
-    },
-    {
-      "id": "talking-point-our-2027-nintendo-and-switch-2-predictions",
-      "titre": "Talking Point: Our 2027 Nintendo And Switch 2 Predictions",
-      "url": "https://www.nintendolife.com/features/talking-point-our-2027-nintendo-and-switch-2-predictions",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 13.8,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/talking-point-our-2027-nintendo-and-switch-2-predictions",
-          "titre": "Talking Point: Our 2027 Nintendo And Switch 2 Predictions"
         }
       ]
     },
@@ -149,7 +143,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 12.9,
+      "heures": 20.6,
       "chaleur": 5,
       "liens": [
         {
@@ -167,7 +161,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 19.8,
+      "heures": 27.4,
       "chaleur": 5,
       "liens": [
         {
@@ -178,38 +172,56 @@ const VEILLE = {
       ]
     },
     {
-      "id": "vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-s",
-      "titre": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
-      "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 31.7,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
-          "titre": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release"
-        }
-      ]
-    },
-    {
-      "id": "opinion-2026-s-best-zelda-game-isn-t-even-a-zelda-game",
-      "titre": "Opinion: 2026's Best Zelda Game Isn't Even A Zelda Game",
-      "url": "https://www.nintendolife.com/features/opinion-2026s-best-zelda-game-isnt-even-a-zelda-game",
+      "id": "final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new",
+      "titre": "Final Fantasy Tactics: Ivalice Chronicles Team To Unveil New Content In 2027",
+      "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 35.8,
-      "chaleur": 5,
+      "heures": 4.4,
+      "chaleur": 4,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/opinion-2026s-best-zelda-game-isnt-even-a-zelda-game",
-          "titre": "Opinion: 2026's Best Zelda Game Isn't Even A Zelda Game"
+          "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027",
+          "titre": "Final Fantasy Tactics: Ivalice Chronicles Team To Unveil New Content In 2027"
+        }
+      ]
+    },
+    {
+      "id": "dragon-ball-fighterz-continues-the-fight-in-2027-with-a-new",
+      "titre": "Dragon Ball FighterZ Continues The Fight In 2027 With A New Balance Patch",
+      "url": "https://www.nintendolife.com/news/2026/12/dragon-ball-fighterz-continues-the-fight-in-2027-with-a-new-balance-patch",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 7.4,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/dragon-ball-fighterz-continues-the-fight-in-2027-with-a-new-balance-patch",
+          "titre": "Dragon Ball FighterZ Continues The Fight In 2027 With A New Balance Patch"
+        }
+      ]
+    },
+    {
+      "id": "tabletop-simulator-dev-uses-ai-assisted-programming-but-deni",
+      "titre": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions",
+      "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 10.7,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
+          "titre": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions"
         }
       ]
     },
@@ -221,8 +233,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 8.3,
-      "chaleur": 4,
+      "heures": 15.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -239,8 +251,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 8.8,
-      "chaleur": 4,
+      "heures": 16.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -257,8 +269,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 8.8,
-      "chaleur": 4,
+      "heures": 16.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -275,8 +287,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 9.8,
-      "chaleur": 4,
+      "heures": 17.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -293,8 +305,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 9.8,
-      "chaleur": 4,
+      "heures": 17.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -311,8 +323,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 10.8,
-      "chaleur": 4,
+      "heures": 18.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -329,8 +341,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 11.3,
-      "chaleur": 4,
+      "heures": 18.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -347,8 +359,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 11.8,
-      "chaleur": 4,
+      "heures": 19.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "VGC",
@@ -365,31 +377,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 11.8,
-      "chaleur": 4,
+      "heures": 19.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/updated-ps5-privacy-policy-allows-your-personal-data-to-be-used-for-ai-training",
           "titre": "Updated PS5 Privacy Policy Allows Your Personal Data to Be Used for AI Training"
-        }
-      ]
-    },
-    {
-      "id": "pc-gamer-hardware-awards-the-best-gaming-monitor-of-2026-is",
-      "titre": "PC Gamer Hardware Awards: The best gaming monitor of 2026 is… the Alienware AW3426DW",
-      "url": "https://www.pcgamer.com/hardware/gaming-monitors/pc-gamer-hardware-awards-the-best-gaming-monitor-of-2026-is-the-alienware-aw3426dw/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 11.8,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/gaming-monitors/pc-gamer-hardware-awards-the-best-gaming-monitor-of-2026-is-the-alienware-aw3426dw/",
-          "titre": "PC Gamer Hardware Awards: The best gaming monitor of 2026 is… the Alienware AW3426DW"
         }
       ]
     },
@@ -401,13 +395,31 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 11.8,
-      "chaleur": 4,
+      "heures": 19.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/the-elder-scrolls/the-future-of-fallout-and-the-elder-scrolls-everything-bethesda-announced-in-2026/",
           "titre": "The future of Fallout and The Elder Scrolls: Everything Bethesda announced in 2026"
+        }
+      ]
+    },
+    {
+      "id": "pc-gamer-hardware-awards-the-best-gaming-monitor-of-2026-is",
+      "titre": "PC Gamer Hardware Awards: The best gaming monitor of 2026 is… the Alienware AW3426DW",
+      "url": "https://www.pcgamer.com/hardware/gaming-monitors/pc-gamer-hardware-awards-the-best-gaming-monitor-of-2026-is-the-alienware-aw3426dw/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 19.4,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/gaming-monitors/pc-gamer-hardware-awards-the-best-gaming-monitor-of-2026-is-the-alienware-aw3426dw/",
+          "titre": "PC Gamer Hardware Awards: The best gaming monitor of 2026 is… the Alienware AW3426DW"
         }
       ]
     },
@@ -419,7 +431,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 13.4,
+      "heures": 21.1,
       "chaleur": 3,
       "liens": [
         {
@@ -437,7 +449,7 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 14.7,
+      "heures": 22.4,
       "chaleur": 3,
       "liens": [
         {
@@ -455,7 +467,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 14.8,
+      "heures": 22.4,
       "chaleur": 3,
       "liens": [
         {
@@ -473,7 +485,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 15.8,
+      "heures": 23.4,
       "chaleur": 3,
       "liens": [
         {
@@ -491,7 +503,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 15.8,
+      "heures": 23.4,
       "chaleur": 3,
       "liens": [
         {
@@ -509,7 +521,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 22.8,
+      "heures": 30.4,
       "chaleur": 3,
       "liens": [
         {
@@ -527,7 +539,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 23.8,
+      "heures": 31.4,
       "chaleur": 3,
       "liens": [
         {
@@ -545,7 +557,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 24.8,
+      "heures": 32.4,
       "chaleur": 3,
       "liens": [
         {
@@ -563,175 +575,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 25.8,
+      "heures": 33.4,
       "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/rune-factory-dev-says-fans-will-have-to-wait-just-a-little-longer-for-rune-factory-6",
           "titre": "Rune Factory Dev Says Fans Will Have To Wait \"Just A Little Longer\" For Rune Factory 6"
-        }
-      ]
-    },
-    {
-      "id": "doja-cat-has-spoken-square-enix-your-website-is-so-garbage",
-      "titre": "Doja Cat has spoken: 'Square Enix your website is so garbage'",
-      "url": "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 31.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/",
-          "titre": "Doja Cat has spoken: 'Square Enix your website is so garbage'"
-        }
-      ]
-    },
-    {
-      "id": "i-have-a-crush-on-nivalis-nights-and-all-the-saucy-sarcastic",
-      "titre": "I have a crush on Nivalis Nights and all the saucy, sarcastic, fascinating folks who live there",
-      "url": "https://www.pcgamer.com/games/life-sim/i-have-a-crush-on-nivalis-nights-and-all-the-saucy-sarcastic-fascinating-folks-who-live-there/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 31.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/life-sim/i-have-a-crush-on-nivalis-nights-and-all-the-saucy-sarcastic-fascinating-folks-who-live-there/",
-          "titre": "I have a crush on Nivalis Nights and all the saucy, sarcastic, fascinating folks who live there"
-        }
-      ]
-    },
-    {
-      "id": "pc-gamer-crafting-menace-andrea-shearon-s-top-10-games-of-20",
-      "titre": "PC Gamer crafting menace Andrea Shearon's top 10 games of 2026",
-      "url": "https://www.pcgamer.com/games/pc-gamer-crafting-menace-andrea-shearons-top-10-games-of-2026/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 32.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/pc-gamer-crafting-menace-andrea-shearons-top-10-games-of-2026/",
-          "titre": "PC Gamer crafting menace Andrea Shearon's top 10 games of 2026"
-        }
-      ]
-    },
-    {
-      "id": "will-resident-evil-veronica-finally-give-the-dreamcast-class",
-      "titre": "Will Resident Evil Veronica finally give the Dreamcast classic the mainstream recognition it deserves?",
-      "url": "https://www.videogameschronicle.com/features/will-resident-evil-veronica-finally-give-the-dreamcast-classic-the-mainstream-recognition-it-deserves/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 33.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/features/will-resident-evil-veronica-finally-give-the-dreamcast-classic-the-mainstream-recognition-it-deserves/",
-          "titre": "Will Resident Evil Veronica finally give the Dreamcast classic the mainstream recognition it deserves?"
-        }
-      ]
-    },
-    {
-      "id": "feature-my-parents-bought-an-n64-to-stay-sane-with-a-nightma",
-      "titre": "Feature: My Parents Bought An N64 To Stay Sane With A Nightmare Newborn (Me)",
-      "url": "https://www.nintendolife.com/features/my-parents-bought-an-n64-to-stay-sane-with-a-nightmare-newborn-me",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 33.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/my-parents-bought-an-n64-to-stay-sane-with-a-nightmare-newborn-me",
-          "titre": "Feature: My Parents Bought An N64 To Stay Sane With A Nightmare Newborn (Me)"
-        }
-      ]
-    },
-    {
-      "id": "game-of-the-year-6-saros-is-a-dazzling-second-act-in-housema",
-      "titre": "Game of the Year: #6 - Saros Is a Dazzling Second Act in Housemarque's Generational Shooter Duology",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-6-saros-is-a-dazzling-second-act-in-housemarques-generational-shooter-duology",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 33.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-6-saros-is-a-dazzling-second-act-in-housemarques-generational-shooter-duology",
-          "titre": "Game of the Year: #6 - Saros Is a Dazzling Second Act in Housemarque's Generational Shooter Duology"
-        }
-      ]
-    },
-    {
-      "id": "games-are-better-when-they-don-t-worry-whether-you-ll-see-ev",
-      "titre": "Games are better when they don't worry whether you'll see everything",
-      "url": "https://www.pcgamer.com/games/games-are-better-when-they-dont-worry-whether-youll-see-everything/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 33.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/games-are-better-when-they-dont-worry-whether-youll-see-everything/",
-          "titre": "Games are better when they don't worry whether you'll see everything"
-        }
-      ]
-    },
-    {
-      "id": "it-may-not-be-the-most-powerful-gaming-handheld-i-used-this",
-      "titre": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling",
-      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 33.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/",
-          "titre": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling"
-        }
-      ]
-    },
-    {
-      "id": "kirby-and-the-world-beyond-looks-set-to-fulfil-the-3d-kirby",
-      "titre": "Kirby and the World Beyond looks set to fulfil the 3D Kirby promise that Forgotten Land started",
-      "url": "https://www.videogameschronicle.com/features/kirby-and-the-world-beyond/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 35.8,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/features/kirby-and-the-world-beyond/",
-          "titre": "Kirby and the World Beyond looks set to fulfil the 3D Kirby promise that Forgotten Land started"
         }
       ]
     }
