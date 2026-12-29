@@ -1,30 +1,30 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "28/12/2026 à 16h22",
+  "collecte": "29/12/2026 à 01h45",
   "seuil": 14,
   "sujets": [
     {
-      "id": "it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but",
-      "titre": "It might not be the best gaming mouse to launch in 2026, but my heart is with the Logitech G Pro X2 Superstrike and its revolutionary analog click tech",
-      "url": "https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech/",
+      "id": "game-of-the-year-best-ps5-story-game-of-2026",
+      "titre": "Game of the Year: Best PS5 Story Game of 2026",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-story-game-of-2026",
       "sources": [
         "GamesIndustry.biz",
         "PC Gamer",
         "Push Square"
       ],
       "reprises": 3,
-      "heures": 0.4,
-      "chaleur": 15,
+      "heures": 5.8,
+      "chaleur": 13,
       "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-story-game-of-2026",
+          "titre": "Game of the Year: Best PS5 Story Game of 2026"
+        },
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech/",
           "titre": "It might not be the best gaming mouse to launch in 2026, but my heart is with the Logitech G Pro X2 Superstrike and its revolutionary analog click tech"
-        },
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-rpg-of-2026",
-          "titre": "Game of the Year: Best PS5 RPG of 2026"
         },
         {
           "source": "GamesIndustry.biz",
@@ -34,26 +34,56 @@ const VEILLE = {
       ]
     },
     {
-      "id": "2026-was-the-year-of-deadlock-a-high-quality-live-service-an",
-      "titre": "2026 was the year of Deadlock—a high-quality live service antidote, lifted high by the power of fanart",
-      "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-of-deadlock-a-high-quality-live-service-antidote-lifted-high-by-the-power-of-fanart/",
+      "id": "slime-rancher-2-launches-for-switch-2-early-next-month-inclu",
+      "titre": "Slime Rancher 2 Launches For Switch 2 Early Next Month, Includes Nintendo-Exclusive In-Game Toy",
+      "url": "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy",
       "sources": [
-        "PC Gamer",
-        "Push Square"
+        "Nintendo Life"
       ],
-      "reprises": 2,
-      "heures": 1.4,
+      "reprises": 1,
+      "heures": 1.8,
       "chaleur": 9,
       "liens": [
         {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-of-deadlock-a-high-quality-live-service-antidote-lifted-high-by-the-power-of-fanart/",
-          "titre": "2026 was the year of Deadlock—a high-quality live service antidote, lifted high by the power of fanart"
-        },
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy",
+          "titre": "Slime Rancher 2 Launches For Switch 2 Early Next Month, Includes Nintendo-Exclusive In-Game Toy"
+        }
+      ]
+    },
+    {
+      "id": "metroid-ravenous-switch-2-eshop-download-card-includes-lenti",
+      "titre": "Metroid Ravenous Switch 2 eShop Download Card Includes Lenticular Art",
+      "url": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-switch-2-eshop-download-card-includes-lenticular-art",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 0.8,
+      "chaleur": 8,
+      "liens": [
         {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-stephens-top-5-ps5-games-of-2026",
-          "titre": "Game of the Year: Stephen's Top 5 PS5 Games of 2026"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-switch-2-eshop-download-card-includes-lenticular-art",
+          "titre": "Metroid Ravenous Switch 2 eShop Download Card Includes Lenticular Art"
+        }
+      ]
+    },
+    {
+      "id": "tabletop-simulator-dev-uses-ai-assisted-programming-but-deni",
+      "titre": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions",
+      "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 3.1,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
+          "titre": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions"
         }
       ]
     },
@@ -65,8 +95,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 0.4,
-      "chaleur": 8,
+      "heures": 9.8,
+      "chaleur": 6,
       "liens": [
         {
           "source": "VGC",
@@ -83,31 +113,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 1.4,
-      "chaleur": 8,
+      "heures": 10.8,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/features/the-best-hidden-gems-and-underrated-switch-1-and-2-games-of-2026",
           "titre": "Feature: The Best Hidden Gems & Underrated Switch 1 & 2 Games Of 2026"
-        }
-      ]
-    },
-    {
-      "id": "playstation-uk-tells-fans-to-throw-away-their-ps5-boxes-and",
-      "titre": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
-      "url": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 3.5,
-      "chaleur": 8,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
-          "titre": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy"
         }
       ]
     },
@@ -119,8 +131,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 4.4,
-      "chaleur": 7,
+      "heures": 13.8,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -130,128 +142,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "game-of-the-year-5-control-resonant-is-brilliant-remedy-quir",
-      "titre": "Game of the Year: #5 - Control Resonant Is Brilliant Remedy Quirkiness",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-5-control-resonant-is-brilliant-remedy-quirkiness",
+      "id": "playstation-uk-tells-fans-to-throw-away-their-ps5-boxes-and",
+      "titre": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
+      "url": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
       "sources": [
-        "Push Square"
+        "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 0.4,
-      "chaleur": 6,
+      "heures": 12.9,
+      "chaleur": 5,
       "liens": [
         {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-5-control-resonant-is-brilliant-remedy-quirkiness",
-          "titre": "Game of the Year: #5 - Control Resonant Is Brilliant Remedy Quirkiness"
-        }
-      ]
-    },
-    {
-      "id": "deus-ex-would-have-had-to-think-about-marxism-if-it-was-made",
-      "titre": "Deus Ex 'would have had to think about Marxism' if it was made in the age of AI, says one of its writers, but instead it came at 'the end of history'",
-      "url": "https://www.pcgamer.com/games/rpg/deus-ex-would-have-had-to-think-about-marxism-if-it-was-made-in-the-age-of-ai-says-one-of-its-writers-but-instead-it-came-at-the-end-of-history/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 0.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/deus-ex-would-have-had-to-think-about-marxism-if-it-was-made-in-the-age-of-ai-says-one-of-its-writers-but-instead-it-came-at-the-end-of-history/",
-          "titre": "Deus Ex 'would have had to think about Marxism' if it was made in the age of AI, says one of its writers, but instead it came at 'the end of history'"
-        }
-      ]
-    },
-    {
-      "id": "ananta-s-watch-dogs-inspired-gameplay-revealed-in-new-ps5-pr",
-      "titre": "Ananta's Watch Dogs-Inspired Gameplay Revealed in New PS5 Promo Video",
-      "url": "https://www.pushsquare.com/news/2026/12/anantas-watch-dogs-inspired-gameplay-revealed-in-new-ps5-promo-video",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 1.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/anantas-watch-dogs-inspired-gameplay-revealed-in-new-ps5-promo-video",
-          "titre": "Ananta's Watch Dogs-Inspired Gameplay Revealed in New PS5 Promo Video"
-        }
-      ]
-    },
-    {
-      "id": "final-fantasy-7-revelation-finally-ends-a-story-announced-11",
-      "titre": "Final Fantasy 7 Revelation finally ends a story announced 11 years ago, and everyone’s invited",
-      "url": "https://www.videogameschronicle.com/features/final-fantasy-7-revelation-2027/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 2.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/features/final-fantasy-7-revelation-2027/",
-          "titre": "Final Fantasy 7 Revelation finally ends a story announced 11 years ago, and everyone’s invited"
-        }
-      ]
-    },
-    {
-      "id": "updated-ps5-privacy-policy-allows-your-personal-data-to-be-u",
-      "titre": "Updated PS5 Privacy Policy Allows Your Personal Data to Be Used for AI Training",
-      "url": "https://www.pushsquare.com/news/2026/12/updated-ps5-privacy-policy-allows-your-personal-data-to-be-used-for-ai-training",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 2.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/updated-ps5-privacy-policy-allows-your-personal-data-to-be-used-for-ai-training",
-          "titre": "Updated PS5 Privacy Policy Allows Your Personal Data to Be Used for AI Training"
-        }
-      ]
-    },
-    {
-      "id": "pc-gamer-hardware-awards-the-best-gaming-monitor-of-2026-is",
-      "titre": "PC Gamer Hardware Awards: The best gaming monitor of 2026 is… the Alienware AW3426DW",
-      "url": "https://www.pcgamer.com/hardware/gaming-monitors/pc-gamer-hardware-awards-the-best-gaming-monitor-of-2026-is-the-alienware-aw3426dw/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 2.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/gaming-monitors/pc-gamer-hardware-awards-the-best-gaming-monitor-of-2026-is-the-alienware-aw3426dw/",
-          "titre": "PC Gamer Hardware Awards: The best gaming monitor of 2026 is… the Alienware AW3426DW"
-        }
-      ]
-    },
-    {
-      "id": "the-future-of-fallout-and-the-elder-scrolls-everything-bethe",
-      "titre": "The future of Fallout and The Elder Scrolls: Everything Bethesda announced in 2026",
-      "url": "https://www.pcgamer.com/games/the-elder-scrolls/the-future-of-fallout-and-the-elder-scrolls-everything-bethesda-announced-in-2026/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 2.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-elder-scrolls/the-future-of-fallout-and-the-elder-scrolls-everything-bethesda-announced-in-2026/",
-          "titre": "The future of Fallout and The Elder Scrolls: Everything Bethesda announced in 2026"
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
+          "titre": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy"
         }
       ]
     },
@@ -263,31 +167,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 10.4,
-      "chaleur": 6,
+      "heures": 19.8,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/switch-2-game-publisher-pm-studios-says-its-convinced-a-lot-of-its-partners-to-avoid-game-key-cards",
           "titre": "Switch 2 Game Publisher PM Studios Says It's Convinced \"A Lot\" Of Its Partners To Avoid Game-Key Cards"
-        }
-      ]
-    },
-    {
-      "id": "zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of",
-      "titre": "Zelda Producer Eiji Aonuma Says Switch 2 \"Still Has A Lot Of Untapped Potential\"",
-      "url": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 34.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
-          "titre": "Zelda Producer Eiji Aonuma Says Switch 2 \"Still Has A Lot Of Untapped Potential\""
         }
       ]
     },
@@ -299,7 +185,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 22.3,
+      "heures": 31.7,
       "chaleur": 5,
       "liens": [
         {
@@ -317,7 +203,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 26.4,
+      "heures": 35.8,
       "chaleur": 5,
       "liens": [
         {
@@ -328,56 +214,200 @@ const VEILLE = {
       ]
     },
     {
-      "id": "community-which-switch-2-games-are-you-wishlisting-for-2027",
-      "titre": "Community: Which Switch 2 Games Are You Wishlisting For 2027?",
-      "url": "https://www.nintendolife.com/features/community-which-switch-2-games-are-you-wishlisting-for-2027",
+      "id": "in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-si",
+      "titre": "In a year of great 80+ hour games, Creature Kitchen is bite-sized but plenty fulfilling",
+      "url": "https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling/",
       "sources": [
-        "Nintendo Life"
+        "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 28.4,
-      "chaleur": 5,
+      "heures": 8.3,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/community-which-switch-2-games-are-you-wishlisting-for-2027",
-          "titre": "Community: Which Switch 2 Games Are You Wishlisting For 2027?"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling/",
+          "titre": "In a year of great 80+ hour games, Creature Kitchen is bite-sized but plenty fulfilling"
         }
       ]
     },
     {
-      "id": "poll-which-nintendo-2026-box-art-is-the-best",
-      "titre": "Poll: Which Nintendo 2026 Box Art Is The Best?",
-      "url": "https://www.nintendolife.com/features/poll-which-nintendo-2026-box-art-is-the-best",
+      "id": "callum-s-most-anticipated-pc-games-for-2027",
+      "titre": "Callum's most anticipated PC games for 2027",
+      "url": "https://www.rockpapershotgun.com/callum-most-anticipated-pc-games-for-2027",
       "sources": [
-        "Nintendo Life"
+        "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 30.4,
-      "chaleur": 5,
+      "heures": 8.8,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/poll-which-nintendo-2026-box-art-is-the-best",
-          "titre": "Poll: Which Nintendo 2026 Box Art Is The Best?"
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/callum-most-anticipated-pc-games-for-2027",
+          "titre": "Callum's most anticipated PC games for 2027"
         }
       ]
     },
     {
-      "id": "marvel-rivals-switch-2-accessory-pack-supposedly-spotted-in",
-      "titre": "Marvel Rivals Switch 2 Accessory Pack Supposedly Spotted In Stores",
-      "url": "https://www.nintendolife.com/news/2026/12/marvel-rivals-switch-2-accessory-pack-supposedly-spotted-in-stores",
+      "id": "pc-gamer-s-hardware-reviews-of-2026-the-pc-gear-which-scored",
+      "titre": "PC Gamer's hardware reviews of 2026: The PC gear which scored the highest... and the pariahs which scored the lowest",
+      "url": "https://www.pcgamer.com/hardware/pc-gamers-hardware-reviews-of-2026-the-pc-gear-which-scored-the-highest-and-the-pariahs-which-scored-the-lowest/",
       "sources": [
-        "Nintendo Life"
+        "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 33.4,
-      "chaleur": 5,
+      "heures": 8.8,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/marvel-rivals-switch-2-accessory-pack-supposedly-spotted-in-stores",
-          "titre": "Marvel Rivals Switch 2 Accessory Pack Supposedly Spotted In Stores"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/pc-gamers-hardware-reviews-of-2026-the-pc-gear-which-scored-the-highest-and-the-pariahs-which-scored-the-lowest/",
+          "titre": "PC Gamer's hardware reviews of 2026: The PC gear which scored the highest... and the pariahs which scored the lowest"
+        }
+      ]
+    },
+    {
+      "id": "game-of-the-year-5-control-resonant-is-brilliant-remedy-quir",
+      "titre": "Game of the Year: #5 - Control Resonant Is Brilliant Remedy Quirkiness",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-5-control-resonant-is-brilliant-remedy-quirkiness",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 9.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-5-control-resonant-is-brilliant-remedy-quirkiness",
+          "titre": "Game of the Year: #5 - Control Resonant Is Brilliant Remedy Quirkiness"
+        }
+      ]
+    },
+    {
+      "id": "deus-ex-would-have-had-to-think-about-marxism-if-it-was-made",
+      "titre": "Deus Ex 'would have had to think about Marxism' if it was made in the age of AI, says one of its writers, but instead it came at 'the end of history'",
+      "url": "https://www.pcgamer.com/games/rpg/deus-ex-would-have-had-to-think-about-marxism-if-it-was-made-in-the-age-of-ai-says-one-of-its-writers-but-instead-it-came-at-the-end-of-history/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 9.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/deus-ex-would-have-had-to-think-about-marxism-if-it-was-made-in-the-age-of-ai-says-one-of-its-writers-but-instead-it-came-at-the-end-of-history/",
+          "titre": "Deus Ex 'would have had to think about Marxism' if it was made in the age of AI, says one of its writers, but instead it came at 'the end of history'"
+        }
+      ]
+    },
+    {
+      "id": "2026-was-the-year-of-deadlock-a-high-quality-live-service-an",
+      "titre": "2026 was the year of Deadlock—a high-quality live service antidote, lifted high by the power of fanart",
+      "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-of-deadlock-a-high-quality-live-service-antidote-lifted-high-by-the-power-of-fanart/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 10.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-of-deadlock-a-high-quality-live-service-antidote-lifted-high-by-the-power-of-fanart/",
+          "titre": "2026 was the year of Deadlock—a high-quality live service antidote, lifted high by the power of fanart"
+        }
+      ]
+    },
+    {
+      "id": "ananta-s-watch-dogs-inspired-gameplay-revealed-in-new-ps5-pr",
+      "titre": "Ananta's Watch Dogs-Inspired Gameplay Revealed in New PS5 Promo Video",
+      "url": "https://www.pushsquare.com/news/2026/12/anantas-watch-dogs-inspired-gameplay-revealed-in-new-ps5-promo-video",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 11.3,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/anantas-watch-dogs-inspired-gameplay-revealed-in-new-ps5-promo-video",
+          "titre": "Ananta's Watch Dogs-Inspired Gameplay Revealed in New PS5 Promo Video"
+        }
+      ]
+    },
+    {
+      "id": "final-fantasy-7-revelation-finally-ends-a-story-announced-11",
+      "titre": "Final Fantasy 7 Revelation finally ends a story announced 11 years ago, and everyone’s invited",
+      "url": "https://www.videogameschronicle.com/features/final-fantasy-7-revelation-2027/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 11.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/features/final-fantasy-7-revelation-2027/",
+          "titre": "Final Fantasy 7 Revelation finally ends a story announced 11 years ago, and everyone’s invited"
+        }
+      ]
+    },
+    {
+      "id": "updated-ps5-privacy-policy-allows-your-personal-data-to-be-u",
+      "titre": "Updated PS5 Privacy Policy Allows Your Personal Data to Be Used for AI Training",
+      "url": "https://www.pushsquare.com/news/2026/12/updated-ps5-privacy-policy-allows-your-personal-data-to-be-used-for-ai-training",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 11.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/updated-ps5-privacy-policy-allows-your-personal-data-to-be-used-for-ai-training",
+          "titre": "Updated PS5 Privacy Policy Allows Your Personal Data to Be Used for AI Training"
+        }
+      ]
+    },
+    {
+      "id": "pc-gamer-hardware-awards-the-best-gaming-monitor-of-2026-is",
+      "titre": "PC Gamer Hardware Awards: The best gaming monitor of 2026 is… the Alienware AW3426DW",
+      "url": "https://www.pcgamer.com/hardware/gaming-monitors/pc-gamer-hardware-awards-the-best-gaming-monitor-of-2026-is-the-alienware-aw3426dw/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 11.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/gaming-monitors/pc-gamer-hardware-awards-the-best-gaming-monitor-of-2026-is-the-alienware-aw3426dw/",
+          "titre": "PC Gamer Hardware Awards: The best gaming monitor of 2026 is… the Alienware AW3426DW"
+        }
+      ]
+    },
+    {
+      "id": "the-future-of-fallout-and-the-elder-scrolls-everything-bethe",
+      "titre": "The future of Fallout and The Elder Scrolls: Everything Bethesda announced in 2026",
+      "url": "https://www.pcgamer.com/games/the-elder-scrolls/the-future-of-fallout-and-the-elder-scrolls-everything-bethesda-announced-in-2026/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 11.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-elder-scrolls/the-future-of-fallout-and-the-elder-scrolls-everything-bethesda-announced-in-2026/",
+          "titre": "The future of Fallout and The Elder Scrolls: Everything Bethesda announced in 2026"
         }
       ]
     },
@@ -389,8 +419,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 4.0,
-      "chaleur": 4,
+      "heures": 13.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -407,8 +437,8 @@ const VEILLE = {
         "GamesIndustry.biz"
       ],
       "reprises": 1,
-      "heures": 5.4,
-      "chaleur": 4,
+      "heures": 14.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "GamesIndustry.biz",
@@ -425,8 +455,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 5.4,
-      "chaleur": 4,
+      "heures": 14.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -443,8 +473,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 6.4,
-      "chaleur": 4,
+      "heures": 15.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -461,8 +491,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 6.4,
-      "chaleur": 4,
+      "heures": 15.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -479,7 +509,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 13.4,
+      "heures": 22.8,
       "chaleur": 3,
       "liens": [
         {
@@ -497,7 +527,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 14.4,
+      "heures": 23.8,
       "chaleur": 3,
       "liens": [
         {
@@ -515,7 +545,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 15.4,
+      "heures": 24.8,
       "chaleur": 3,
       "liens": [
         {
@@ -533,7 +563,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 16.4,
+      "heures": 25.8,
       "chaleur": 3,
       "liens": [
         {
@@ -551,7 +581,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 22.3,
+      "heures": 31.7,
       "chaleur": 3,
       "liens": [
         {
@@ -569,31 +599,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 22.4,
+      "heures": 31.8,
       "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/life-sim/i-have-a-crush-on-nivalis-nights-and-all-the-saucy-sarcastic-fascinating-folks-who-live-there/",
           "titre": "I have a crush on Nivalis Nights and all the saucy, sarcastic, fascinating folks who live there"
-        }
-      ]
-    },
-    {
-      "id": "julian-s-most-anticipated-pc-games-for-2027",
-      "titre": "Julian's most anticipated PC games for 2027",
-      "url": "https://www.rockpapershotgun.com/julians-most-anticipated-pc-games-for-2027",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 23.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/julians-most-anticipated-pc-games-for-2027",
-          "titre": "Julian's most anticipated PC games for 2027"
         }
       ]
     },
@@ -605,7 +617,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 23.4,
+      "heures": 32.8,
       "chaleur": 3,
       "liens": [
         {
@@ -623,7 +635,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 24.4,
+      "heures": 33.7,
       "chaleur": 3,
       "liens": [
         {
@@ -641,7 +653,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 24.4,
+      "heures": 33.8,
       "chaleur": 3,
       "liens": [
         {
@@ -659,31 +671,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 24.4,
+      "heures": 33.8,
       "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/features/game-of-the-year-6-saros-is-a-dazzling-second-act-in-housemarques-generational-shooter-duology",
           "titre": "Game of the Year: #6 - Saros Is a Dazzling Second Act in Housemarque's Generational Shooter Duology"
-        }
-      ]
-    },
-    {
-      "id": "it-may-not-be-the-most-powerful-gaming-handheld-i-used-this",
-      "titre": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling",
-      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 24.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/",
-          "titre": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling"
         }
       ]
     },
@@ -695,7 +689,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 24.4,
+      "heures": 33.8,
       "chaleur": 3,
       "liens": [
         {
@@ -706,20 +700,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "silent-hill-townfall-was-robbed-of-its-rightful-place-in-the",
-      "titre": "Silent Hill: Townfall was robbed of its rightful place in the limelight this awards season—I blame myself",
-      "url": "https://www.pcgamer.com/games/horror/silent-hill-townfall-was-robbed-of-its-rightful-place-in-the-limelight-this-awards-season-i-blame-myself/",
+      "id": "it-may-not-be-the-most-powerful-gaming-handheld-i-used-this",
+      "titre": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling",
+      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/",
       "sources": [
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 25.4,
+      "heures": 33.8,
       "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/horror/silent-hill-townfall-was-robbed-of-its-rightful-place-in-the-limelight-this-awards-season-i-blame-myself/",
-          "titre": "Silent Hill: Townfall was robbed of its rightful place in the limelight this awards season—I blame myself"
+          "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/",
+          "titre": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling"
         }
       ]
     },
@@ -731,7 +725,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 26.4,
+      "heures": 35.8,
       "chaleur": 3,
       "liens": [
         {
@@ -740,63 +734,7 @@ const VEILLE = {
           "titre": "Kirby and the World Beyond looks set to fulfil the 3D Kirby promise that Forgotten Land started"
         }
       ]
-    },
-    {
-      "id": "there-were-some-positives-about-pc-hardware-in-2026",
-      "titre": "There were some positives about PC hardware in 2026",
-      "url": "https://www.pcgamer.com/hardware/there-were-some-positives-about-pc-hardware-in-2026/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 26.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/there-were-some-positives-about-pc-hardware-in-2026/",
-          "titre": "There were some positives about PC hardware in 2026"
-        }
-      ]
-    },
-    {
-      "id": "rumour-naughty-dog-s-intergalactic-ps5-release-date-narrowed",
-      "titre": "Rumour: Naughty Dog's Intergalactic PS5 Release Date Narrowed Down",
-      "url": "https://www.pushsquare.com/news/2026/12/rumour-naughty-dogs-intergalactic-ps5-release-date-narrowed-down",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 27.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/rumour-naughty-dogs-intergalactic-ps5-release-date-narrowed-down",
-          "titre": "Rumour: Naughty Dog's Intergalactic PS5 Release Date Narrowed Down"
-        }
-      ]
-    },
-    {
-      "id": "i-always-thought-sekiro-would-keep-the-crown-but-onimusha-wa",
-      "titre": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever",
-      "url": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 30.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
-          "titre": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever"
-        }
-      ]
     }
   ],
-  "alertes": [
-    "It might not be the best gaming mouse to launch in 2026, but my heart is with the Logitech G Pro X2 Superstrike and its revolutionary analog click tech"
-  ]
+  "alertes": []
 };
