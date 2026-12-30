@@ -1,8 +1,50 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "29/12/2026 à 23h26",
+  "collecte": "30/12/2026 à 06h01",
   "seuil": 14,
   "sujets": [
+    {
+      "id": "professor-layton-and-the-new-world-of-steam-update-announced",
+      "titre": "Professor Layton And The New World Of Steam Update Announced For Switch 1 & 2, Here Are The Patch Notes",
+      "url": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-announced-for-switch-1-and-2-here-are-the-patch-notes",
+      "sources": [
+        "Nintendo Life",
+        "Push Square"
+      ],
+      "reprises": 2,
+      "heures": 4.0,
+      "chaleur": 10,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-announced-for-switch-1-and-2-here-are-the-patch-notes",
+          "titre": "Professor Layton And The New World Of Steam Update Announced For Switch 1 & 2, Here Are The Patch Notes"
+        },
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-khayls-top-5-ps5-games-of-2026",
+          "titre": "Game of the Year: Khayl's Top 5 PS5 Games of 2026"
+        }
+      ]
+    },
+    {
+      "id": "gta-6-s-credited-boobie-ike-hits-back-at-lawsuit-claiming-th",
+      "titre": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
+      "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 14.8,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
+          "titre": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else"
+        }
+      ]
+    },
     {
       "id": "game-of-the-year-best-ps5-action-game-of-2026",
       "titre": "Game of the Year: Best PS5 Action Game of 2026",
@@ -12,8 +54,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 2,
-      "heures": 3.4,
-      "chaleur": 9,
+      "heures": 10.0,
+      "chaleur": 7,
       "liens": [
         {
           "source": "Push Square",
@@ -28,20 +70,38 @@ const VEILLE = {
       ]
     },
     {
-      "id": "gta-6-s-credited-boobie-ike-hits-back-at-lawsuit-claiming-th",
-      "titre": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
-      "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
+      "id": "digimon-story-time-stranger-a-hero-s-eternal-legacy-story-tr",
+      "titre": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released",
+      "url": "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released",
       "sources": [
-        "Eurogamer"
+        "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 8.2,
-      "chaleur": 9,
+      "heures": 1.0,
+      "chaleur": 6,
       "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
-          "titre": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released",
+          "titre": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released"
+        }
+      ]
+    },
+    {
+      "id": "street-fighter-s-40th-anniversary-celebrations-start-very-so",
+      "titre": "Street Fighter's 40th Anniversary Celebrations Start Very Soon",
+      "url": "https://www.nintendolife.com/news/2026/12/street-fighters-40th-anniversary-celebrations-start-very-soon",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 3.0,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/street-fighters-40th-anniversary-celebrations-start-very-soon",
+          "titre": "Street Fighter's 40th Anniversary Celebrations Start Very Soon"
         }
       ]
     },
@@ -53,13 +113,31 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 3.4,
-      "chaleur": 8,
+      "heures": 10.0,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
           "titre": "Steam slop is a problem, but stricter Valve curation is a fraught solution"
+        }
+      ]
+    },
+    {
+      "id": "sony-updates-playstation-privacy-policy-allowing-it-to-devel",
+      "titre": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
+      "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 11.1,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+          "titre": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out"
         }
       ]
     },
@@ -71,8 +149,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.4,
-      "chaleur": 7,
+      "heures": 12.0,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
@@ -89,8 +167,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 10.2,
-      "chaleur": 7,
+      "heures": 16.8,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Push Square",
@@ -100,74 +178,74 @@ const VEILLE = {
       ]
     },
     {
-      "id": "playing-james-bond-in-a-videogame-felt-the-closest-thing-to",
-      "titre": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
-      "url": "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 0.3,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
-          "titre": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson"
-        }
-      ]
-    },
-    {
-      "id": "sonic-4-movie-toys-are-already-showing-up-in-stores",
-      "titre": "Sonic 4 Movie Toys Are Already Showing Up In Stores",
-      "url": "https://www.nintendolife.com/news/2026/12/sonic-4-movie-toys-are-already-showing-up-in-stores",
+      "id": "uk-charts-switch-sports-resort-ocarina-of-time-top-nintendo",
+      "titre": "UK Charts: Switch Sports Resort & Ocarina Of Time Top Nintendo's Christmas Week",
+      "url": "https://www.nintendolife.com/news/2026/12/uk-charts-switch-sports-resort-and-ocarina-of-time-top-nintendos-christmas-week",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 2.4,
+      "heures": 17.5,
       "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/sonic-4-movie-toys-are-already-showing-up-in-stores",
-          "titre": "Sonic 4 Movie Toys Are Already Showing Up In Stores"
+          "url": "https://www.nintendolife.com/news/2026/12/uk-charts-switch-sports-resort-and-ocarina-of-time-top-nintendos-christmas-week",
+          "titre": "UK Charts: Switch Sports Resort & Ocarina Of Time Top Nintendo's Christmas Week"
         }
       ]
     },
     {
-      "id": "the-five-major-events-that-shaped-the-game-industry-in-2026",
-      "titre": "The five major events that shaped the game industry in 2026",
-      "url": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
+      "id": "my-favourite-moment-of-the-year-was-the-worst-part-of-gta-6",
+      "titre": "My favourite moment of the year was the worst part of GTA 6",
+      "url": "https://www.eurogamer.net/gta-6-best-of-2026",
       "sources": [
-        "Game Developer"
+        "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 2.6,
+      "heures": 20.0,
       "chaleur": 6,
       "liens": [
         {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
-          "titre": "The five major events that shaped the game industry in 2026"
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/gta-6-best-of-2026",
+          "titre": "My favourite moment of the year was the worst part of GTA 6"
         }
       ]
     },
     {
-      "id": "sony-updates-playstation-privacy-policy-allowing-it-to-devel",
-      "titre": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
-      "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+      "id": "nintendo-reveals-japan-s-most-downloaded-switch-2-games-in-2",
+      "titre": "Nintendo Reveals Japan's Most-Downloaded Switch 2 Games In 2026",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026",
       "sources": [
-        "PC Gamer"
+        "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 4.5,
+      "heures": 26.0,
       "chaleur": 6,
       "liens": [
         {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
-          "titre": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026",
+          "titre": "Nintendo Reveals Japan's Most-Downloaded Switch 2 Games In 2026"
+        }
+      ]
+    },
+    {
+      "id": "slime-rancher-2-launches-for-switch-2-early-next-month-inclu",
+      "titre": "Slime Rancher 2 Launches For Switch 2 Early Next Month, Includes Nintendo-Exclusive In-Game Toy",
+      "url": "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 30.0,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy",
+          "titre": "Slime Rancher 2 Launches For Switch 2 Early Next Month, Includes Nintendo-Exclusive In-Game Toy"
         }
       ]
     },
@@ -179,8 +257,8 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 7.2,
-      "chaleur": 6,
+      "heures": 13.7,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Game Developer",
@@ -197,31 +275,13 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 7.6,
-      "chaleur": 6,
+      "heures": 14.1,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
           "titre": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash"
-        }
-      ]
-    },
-    {
-      "id": "video-here-are-mai-s-top-5-switch-2-games-of-2026",
-      "titre": "Video: Here Are Mai's Top 5 Switch 2 Games Of 2026",
-      "url": "https://www.nintendolife.com/news/2026/12/video-here-are-mais-top-5-switch-2-games-of-2026",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 9.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/video-here-are-mais-top-5-switch-2-games-of-2026",
-          "titre": "Video: Here Are Mai's Top 5 Switch 2 Games Of 2026"
         }
       ]
     },
@@ -233,8 +293,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 9.4,
-      "chaleur": 6,
+      "heures": 16.0,
+      "chaleur": 5,
       "liens": [
         {
           "source": "PC Gamer",
@@ -251,67 +311,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 11.4,
-      "chaleur": 6,
+      "heures": 18.0,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/features/opinion-metroid-prime-4-does-this-one-thing-better-than-any-other-nintendo-game",
           "titre": "Opinion: Metroid Prime 4 Does This One Thing Better Than Any Other Nintendo Game"
-        }
-      ]
-    },
-    {
-      "id": "my-favourite-moment-of-the-year-was-the-worst-part-of-gta-6",
-      "titre": "My favourite moment of the year was the worst part of GTA 6",
-      "url": "https://www.eurogamer.net/gta-6-best-of-2026",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 13.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/gta-6-best-of-2026",
-          "titre": "My favourite moment of the year was the worst part of GTA 6"
-        }
-      ]
-    },
-    {
-      "id": "slime-rancher-2-launches-for-switch-2-early-next-month-inclu",
-      "titre": "Slime Rancher 2 Launches For Switch 2 Early Next Month, Includes Nintendo-Exclusive In-Game Toy",
-      "url": "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 23.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy",
-          "titre": "Slime Rancher 2 Launches For Switch 2 Early Next Month, Includes Nintendo-Exclusive In-Game Toy"
-        }
-      ]
-    },
-    {
-      "id": "talking-point-our-2027-nintendo-and-switch-2-predictions",
-      "titre": "Talking Point: Our 2027 Nintendo And Switch 2 Predictions",
-      "url": "https://www.nintendolife.com/features/talking-point-our-2027-nintendo-and-switch-2-predictions",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 35.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/talking-point-our-2027-nintendo-and-switch-2-predictions",
-          "titre": "Talking Point: Our 2027 Nintendo And Switch 2 Predictions"
         }
       ]
     },
@@ -323,7 +329,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 22.4,
+      "heures": 29.0,
       "chaleur": 5,
       "liens": [
         {
@@ -334,56 +340,74 @@ const VEILLE = {
       ]
     },
     {
-      "id": "pok-mon-winds-and-waves-needs-to-avoid-scarlet-and-violet-s",
-      "titre": "Pokémon Winds and Waves needs to avoid Scarlet and Violet’s biggest mistakes on Switch 2",
-      "url": "https://www.videogameschronicle.com/features/pokemon-winds-and-waves/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 31.4,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/features/pokemon-winds-and-waves/",
-          "titre": "Pokémon Winds and Waves needs to avoid Scarlet and Violet’s biggest mistakes on Switch 2"
-        }
-      ]
-    },
-    {
-      "id": "feature-the-best-hidden-gems-underrated-switch-1-2-games-of",
-      "titre": "Feature: The Best Hidden Gems & Underrated Switch 1 & 2 Games Of 2026",
-      "url": "https://www.nintendolife.com/features/the-best-hidden-gems-and-underrated-switch-1-and-2-games-of-2026",
+      "id": "rumour-another-lego-smart-play-pok-mon-set-might-have-been-l",
+      "titre": "Rumour: Another LEGO 'Smart Play' Pokémon Set Might Have Been Leaked",
+      "url": "https://www.nintendolife.com/news/2026/12/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 32.4,
-      "chaleur": 5,
+      "heures": 5.0,
+      "chaleur": 4,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/the-best-hidden-gems-and-underrated-switch-1-and-2-games-of-2026",
-          "titre": "Feature: The Best Hidden Gems & Underrated Switch 1 & 2 Games Of 2026"
+          "url": "https://www.nintendolife.com/news/2026/12/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked",
+          "titre": "Rumour: Another LEGO 'Smart Play' Pokémon Set Might Have Been Leaked"
         }
       ]
     },
     {
-      "id": "playstation-uk-tells-fans-to-throw-away-their-ps5-boxes-and",
-      "titre": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
-      "url": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
+      "id": "sonic-4-movie-toys-are-already-showing-up-in-stores",
+      "titre": "Sonic 4 Movie Toys Are Already Showing Up In Stores",
+      "url": "https://www.nintendolife.com/news/2026/12/sonic-4-movie-toys-are-already-showing-up-in-stores",
       "sources": [
-        "Eurogamer"
+        "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 34.6,
-      "chaleur": 5,
+      "heures": 6.0,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
-          "titre": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/sonic-4-movie-toys-are-already-showing-up-in-stores",
+          "titre": "Sonic 4 Movie Toys Are Already Showing Up In Stores"
+        }
+      ]
+    },
+    {
+      "id": "playing-james-bond-in-a-videogame-felt-the-closest-thing-to",
+      "titre": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
+      "url": "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 6.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
+          "titre": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson"
+        }
+      ]
+    },
+    {
+      "id": "the-five-major-events-that-shaped-the-game-industry-in-2026",
+      "titre": "The five major events that shaped the game industry in 2026",
+      "url": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
+      "sources": [
+        "Game Developer"
+      ],
+      "reprises": 1,
+      "heures": 9.2,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
+          "titre": "The five major events that shaped the game industry in 2026"
         }
       ]
     },
@@ -395,8 +419,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 6.4,
-      "chaleur": 4,
+      "heures": 13.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -413,8 +437,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 7.4,
-      "chaleur": 4,
+      "heures": 14.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "VGC",
@@ -431,8 +455,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 7.4,
-      "chaleur": 4,
+      "heures": 14.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -449,8 +473,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 7.4,
-      "chaleur": 4,
+      "heures": 14.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -467,8 +491,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.4,
-      "chaleur": 4,
+      "heures": 14.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -485,8 +509,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 7.9,
-      "chaleur": 4,
+      "heures": 14.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -503,8 +527,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 8.4,
-      "chaleur": 4,
+      "heures": 15.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -521,8 +545,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 8.9,
-      "chaleur": 4,
+      "heures": 15.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -539,8 +563,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 8.9,
-      "chaleur": 4,
+      "heures": 15.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -557,8 +581,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 9.4,
-      "chaleur": 4,
+      "heures": 16.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "VGC",
@@ -575,8 +599,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 9.4,
-      "chaleur": 4,
+      "heures": 16.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -593,8 +617,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 10.4,
-      "chaleur": 4,
+      "heures": 17.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -611,7 +635,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 12.9,
+      "heures": 19.5,
       "chaleur": 3,
       "liens": [
         {
@@ -629,7 +653,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 18.4,
+      "heures": 25.0,
       "chaleur": 3,
       "liens": [
         {
@@ -647,7 +671,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 21.4,
+      "heures": 28.0,
       "chaleur": 3,
       "liens": [
         {
@@ -665,157 +689,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 24.7,
+      "heures": 31.3,
       "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
           "titre": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions"
-        }
-      ]
-    },
-    {
-      "id": "in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-si",
-      "titre": "In a year of great 80+ hour games, Creature Kitchen is bite-sized but plenty fulfilling",
-      "url": "https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 30.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling/",
-          "titre": "In a year of great 80+ hour games, Creature Kitchen is bite-sized but plenty fulfilling"
-        }
-      ]
-    },
-    {
-      "id": "pc-gamer-s-hardware-reviews-of-2026-the-pc-gear-which-scored",
-      "titre": "PC Gamer's hardware reviews of 2026: The PC gear which scored the highest... and the pariahs which scored the lowest",
-      "url": "https://www.pcgamer.com/hardware/pc-gamers-hardware-reviews-of-2026-the-pc-gear-which-scored-the-highest-and-the-pariahs-which-scored-the-lowest/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 30.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/pc-gamers-hardware-reviews-of-2026-the-pc-gear-which-scored-the-highest-and-the-pariahs-which-scored-the-lowest/",
-          "titre": "PC Gamer's hardware reviews of 2026: The PC gear which scored the highest... and the pariahs which scored the lowest"
-        }
-      ]
-    },
-    {
-      "id": "game-of-the-year-5-control-resonant-is-brilliant-remedy-quir",
-      "titre": "Game of the Year: #5 - Control Resonant Is Brilliant Remedy Quirkiness",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-5-control-resonant-is-brilliant-remedy-quirkiness",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 31.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-5-control-resonant-is-brilliant-remedy-quirkiness",
-          "titre": "Game of the Year: #5 - Control Resonant Is Brilliant Remedy Quirkiness"
-        }
-      ]
-    },
-    {
-      "id": "deus-ex-would-have-had-to-think-about-marxism-if-it-was-made",
-      "titre": "Deus Ex 'would have had to think about Marxism' if it was made in the age of AI, says one of its writers, but instead it came at 'the end of history'",
-      "url": "https://www.pcgamer.com/games/rpg/deus-ex-would-have-had-to-think-about-marxism-if-it-was-made-in-the-age-of-ai-says-one-of-its-writers-but-instead-it-came-at-the-end-of-history/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 31.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/deus-ex-would-have-had-to-think-about-marxism-if-it-was-made-in-the-age-of-ai-says-one-of-its-writers-but-instead-it-came-at-the-end-of-history/",
-          "titre": "Deus Ex 'would have had to think about Marxism' if it was made in the age of AI, says one of its writers, but instead it came at 'the end of history'"
-        }
-      ]
-    },
-    {
-      "id": "ananta-s-watch-dogs-inspired-gameplay-revealed-in-new-ps5-pr",
-      "titre": "Ananta's Watch Dogs-Inspired Gameplay Revealed in New PS5 Promo Video",
-      "url": "https://www.pushsquare.com/news/2026/12/anantas-watch-dogs-inspired-gameplay-revealed-in-new-ps5-promo-video",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 32.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/anantas-watch-dogs-inspired-gameplay-revealed-in-new-ps5-promo-video",
-          "titre": "Ananta's Watch Dogs-Inspired Gameplay Revealed in New PS5 Promo Video"
-        }
-      ]
-    },
-    {
-      "id": "final-fantasy-7-revelation-finally-ends-a-story-announced-11",
-      "titre": "Final Fantasy 7 Revelation finally ends a story announced 11 years ago, and everyone’s invited",
-      "url": "https://www.videogameschronicle.com/features/final-fantasy-7-revelation-2027/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 33.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/features/final-fantasy-7-revelation-2027/",
-          "titre": "Final Fantasy 7 Revelation finally ends a story announced 11 years ago, and everyone’s invited"
-        }
-      ]
-    },
-    {
-      "id": "updated-ps5-privacy-policy-allows-your-personal-data-to-be-u",
-      "titre": "Updated PS5 Privacy Policy Allows Your Personal Data to Be Used for AI Training",
-      "url": "https://www.pushsquare.com/news/2026/12/updated-ps5-privacy-policy-allows-your-personal-data-to-be-used-for-ai-training",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 33.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/updated-ps5-privacy-policy-allows-your-personal-data-to-be-used-for-ai-training",
-          "titre": "Updated PS5 Privacy Policy Allows Your Personal Data to Be Used for AI Training"
-        }
-      ]
-    },
-    {
-      "id": "game-freak-says-pok-mon-winds-and-waves-development-is-going",
-      "titre": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
-      "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 35.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
-          "titre": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas"
         }
       ]
     }
