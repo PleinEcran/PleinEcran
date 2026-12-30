@@ -1,30 +1,30 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "30/12/2026 à 14h05",
+  "collecte": "30/12/2026 à 21h59",
   "seuil": 14,
   "sujets": [
     {
-      "id": "game-of-the-year-sammy-s-top-5-ps5-games-of-2026",
-      "titre": "Game of the Year: Sammy's Top 5 PS5 Games of 2026",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-sammys-top-5-ps5-games-of-2026",
+      "id": "game-of-the-year-best-ps5-developer-of-2026",
+      "titre": "Game of the Year: Best PS5 Developer of 2026",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-developer-of-2026",
       "sources": [
         "Nintendo Life",
         "Push Square",
         "Rock Paper Shotgun"
       ],
       "reprises": 3,
-      "heures": 3.1,
+      "heures": 2.0,
       "chaleur": 14,
       "liens": [
         {
           "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-sammys-top-5-ps5-games-of-2026",
-          "titre": "Game of the Year: Sammy's Top 5 PS5 Games of 2026"
+          "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-developer-of-2026",
+          "titre": "Game of the Year: Best PS5 Developer of 2026"
         },
         {
           "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-rps-selection-box-james-bonus-games-of-the-year-2026",
-          "titre": "The RPS Selection Box: James' bonus games of the year 2026"
+          "url": "https://www.rockpapershotgun.com/the-rps-selection-box-jeremys-bonus-games-of-the-year-2026",
+          "titre": "The RPS Selection Box: Jeremy's bonus games of the year 2026"
         },
         {
           "source": "Nintendo Life",
@@ -34,26 +34,68 @@ const VEILLE = {
       ]
     },
     {
-      "id": "pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-cor",
-      "titre": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400",
-      "url": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400/",
+      "id": "playstation-s-new-privacy-policy-lets-sony-use-your-data-to",
+      "titre": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
+      "url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
       "sources": [
-        "PC Gamer",
-        "Push Square"
+        "Eurogamer",
+        "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 0.1,
+      "heures": 5.7,
       "chaleur": 9,
       "liens": [
         {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400/",
-          "titre": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400"
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
+          "titre": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out"
         },
         {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-action-game-of-2026",
-          "titre": "Game of the Year: Best PS5 Action Game of 2026"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+          "titre": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out"
+        }
+      ]
+    },
+    {
+      "id": "valve-s-best-of-2026-list-confirms-steam-s-most-played-games",
+      "titre": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
+      "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
+      "sources": [
+        "Eurogamer",
+        "PC Gamer"
+      ],
+      "reprises": 2,
+      "heures": 7.0,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
+          "titre": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones"
+        },
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
+          "titre": "PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame"
+        }
+      ]
+    },
+    {
+      "id": "gta-6-s-credited-boobie-ike-hits-back-at-lawsuit-claiming-th",
+      "titre": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
+      "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 30.7,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
+          "titre": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else"
         }
       ]
     },
@@ -65,8 +107,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 0.1,
-      "chaleur": 9,
+      "heures": 8.0,
+      "chaleur": 7,
       "liens": [
         {
           "source": "PC Gamer",
@@ -83,8 +125,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 1.1,
-      "chaleur": 9,
+      "heures": 9.0,
+      "chaleur": 7,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -101,13 +143,49 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 1.6,
-      "chaleur": 9,
+      "heures": 9.5,
+      "chaleur": 7,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/gta-6s-relationship-now-much-more-difficult-to-maintain-in-secret-rockstar-tweak",
           "titre": "GTA 6's Relationship Now Much More Difficult to Maintain in Secret Rockstar Tweak"
+        }
+      ]
+    },
+    {
+      "id": "warhammer-40-000-dark-heresy-delayed-by-four-weeks-as-owlcat",
+      "titre": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
+      "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 4.8,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+          "titre": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish"
+        }
+      ]
+    },
+    {
+      "id": "video-check-out-alex-s-top-5-switch-2-games-of-2026",
+      "titre": "Video: Check Out Alex's Top 5 Switch 2 Games Of 2026",
+      "url": "https://www.nintendolife.com/news/2026/12/video-check-out-alexs-top-5-switch-2-games-of-2026",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 7.0,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/video-check-out-alexs-top-5-switch-2-games-of-2026",
+          "titre": "Video: Check Out Alex's Top 5 Switch 2 Games Of 2026"
         }
       ]
     },
@@ -119,67 +197,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 2.1,
-      "chaleur": 8,
+      "heures": 10.0,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/features/demoralisation-is-a-strong-word-but-it-accurately-describes-the-situation-why-do-so-many-games-get-delayed",
           "titre": "Feature: \"Demoralisation Is A Strong Word, But It Accurately Describes The Situation\" - Why Do So Many Games Get Delayed?"
-        }
-      ]
-    },
-    {
-      "id": "gta-6-s-credited-boobie-ike-hits-back-at-lawsuit-claiming-th",
-      "titre": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
-      "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 22.9,
-      "chaleur": 8,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
-          "titre": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else"
-        }
-      ]
-    },
-    {
-      "id": "kingdom-hearts-4-could-be-the-series-most-important-entry-si",
-      "titre": "Kingdom Hearts 4 could be the series’ most important entry since the original",
-      "url": "https://www.videogameschronicle.com/features/kingdom-hearts-4-could-be-the-series-most-important-entry-since-the-original/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 0.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/features/kingdom-hearts-4-could-be-the-series-most-important-entry-since-the-original/",
-          "titre": "Kingdom Hearts 4 could be the series’ most important entry since the original"
-        }
-      ]
-    },
-    {
-      "id": "queen-s-domain-a-very-big-hole-and-the-brilliant-moment-that",
-      "titre": "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
-      "url": "https://www.eurogamer.net/queens-domain-best-of-2026",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 3.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/queens-domain-best-of-2026",
-          "titre": "Queen's Domain, a very big hole, and the brilliant moment that changed everything"
         }
       ]
     },
@@ -191,7 +215,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 12.1,
+      "heures": 20.0,
       "chaleur": 6,
       "liens": [
         {
@@ -209,7 +233,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 20.1,
+      "heures": 28.0,
       "chaleur": 6,
       "liens": [
         {
@@ -227,7 +251,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 24.8,
+      "heures": 32.7,
       "chaleur": 6,
       "liens": [
         {
@@ -245,7 +269,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 25.6,
+      "heures": 33.5,
       "chaleur": 6,
       "liens": [
         {
@@ -263,31 +287,13 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 28.1,
+      "heures": 36.0,
       "chaleur": 6,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/gta-6-best-of-2026",
           "titre": "My favourite moment of the year was the worst part of GTA 6"
-        }
-      ]
-    },
-    {
-      "id": "nintendo-reveals-japan-s-most-downloaded-switch-2-games-in-2",
-      "titre": "Nintendo Reveals Japan's Most-Downloaded Switch 2 Games In 2026",
-      "url": "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 34.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/nintendo-reveals-japans-most-downloaded-switch-2-games-in-2026",
-          "titre": "Nintendo Reveals Japan's Most-Downloaded Switch 2 Games In 2026"
         }
       ]
     },
@@ -299,31 +305,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 18.1,
+      "heures": 26.0,
       "chaleur": 5,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
           "titre": "Steam slop is a problem, but stricter Valve curation is a fraught solution"
-        }
-      ]
-    },
-    {
-      "id": "sony-updates-playstation-privacy-policy-allowing-it-to-devel",
-      "titre": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
-      "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 19.2,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
-          "titre": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out"
         }
       ]
     },
@@ -335,7 +323,7 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 21.8,
+      "heures": 29.7,
       "chaleur": 5,
       "liens": [
         {
@@ -353,7 +341,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 22.2,
+      "heures": 30.1,
       "chaleur": 5,
       "liens": [
         {
@@ -371,7 +359,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 26.1,
+      "heures": 34.0,
       "chaleur": 5,
       "liens": [
         {
@@ -382,20 +370,200 @@ const VEILLE = {
       ]
     },
     {
-      "id": "the-sixth-rps-christmas-cracker-2026",
-      "titre": "The sixth RPS Christmas Cracker 2026",
-      "url": "https://www.rockpapershotgun.com/the-sixth-rps-christmas-cracker-2026",
+      "id": "mark-s-most-anticipated-pc-games-for-2027",
+      "titre": "Mark's most anticipated PC games for 2027",
+      "url": "https://www.rockpapershotgun.com/marks-most-anticipated-pc-games-for-2027",
       "sources": [
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 4.1,
+      "heures": 5.0,
       "chaleur": 4,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-sixth-rps-christmas-cracker-2026",
-          "titre": "The sixth RPS Christmas Cracker 2026"
+          "url": "https://www.rockpapershotgun.com/marks-most-anticipated-pc-games-for-2027",
+          "titre": "Mark's most anticipated PC games for 2027"
+        }
+      ]
+    },
+    {
+      "id": "ps-plus-essential-games-for-january-2027-announced",
+      "titre": "PS Plus Essential Games for January 2027 Announced",
+      "url": "https://www.pushsquare.com/news/2026/12/ps-plus-essential-games-for-january-2027-announced",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 5.5,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/ps-plus-essential-games-for-january-2027-announced",
+          "titre": "PS Plus Essential Games for January 2027 Announced"
+        }
+      ]
+    },
+    {
+      "id": "my-favorite-game-of-2026-looks-like-it-comes-from-1996",
+      "titre": "My favorite game of 2026 looks like it comes from 1996",
+      "url": "https://www.pcgamer.com/games/my-favorite-game-of-2026-looks-like-it-comes-from-1996/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 5.7,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/my-favorite-game-of-2026-looks-like-it-comes-from-1996/",
+          "titre": "My favorite game of 2026 looks like it comes from 1996"
+        }
+      ]
+    },
+    {
+      "id": "the-definition-of-a-pc-is-changing-and-i-don-t-mind",
+      "titre": "The definition of a PC is changing, and I don't mind",
+      "url": "https://www.pcgamer.com/hardware/the-definition-of-a-pc-is-changing-and-i-dont-mind/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 5.7,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/the-definition-of-a-pc-is-changing-and-i-dont-mind/",
+          "titre": "The definition of a PC is changing, and I don't mind"
+        }
+      ]
+    },
+    {
+      "id": "game-of-the-year-3-resident-evil-requiem-weds-the-series-gre",
+      "titre": "Game of the Year: #3 - Resident Evil Requiem Weds the Series' Greatest Pillars Under One Roof",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-3-resident-evil-requiem-weds-the-series-greatest-pillars-under-one-roof",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 6.0,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-3-resident-evil-requiem-weds-the-series-greatest-pillars-under-one-roof",
+          "titre": "Game of the Year: #3 - Resident Evil Requiem Weds the Series' Greatest Pillars Under One Roof"
+        }
+      ]
+    },
+    {
+      "id": "can-crazy-taxi-world-tour-deliver-the-goods-as-well-as-it-de",
+      "titre": "Can Crazy Taxi World Tour deliver the goods as well as it delivers passengers?",
+      "url": "https://www.videogameschronicle.com/features/crazy-taxi-world-tour-2027/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 6.0,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/features/crazy-taxi-world-tour-2027/",
+          "titre": "Can Crazy Taxi World Tour deliver the goods as well as it delivers passengers?"
+        }
+      ]
+    },
+    {
+      "id": "it-s-not-a-great-sign-that-the-most-exciting-mmo-of-2026-was",
+      "titre": "It's not a great sign that the most exciting MMO of 2026 was a restart of a 22 year old game",
+      "url": "https://www.pcgamer.com/games/mmo/its-not-a-great-sign-that-the-most-exciting-mmo-of-2026-was-a-restart-of-a-22-year-old-game/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 6.0,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/mmo/its-not-a-great-sign-that-the-most-exciting-mmo-of-2026-was-a-restart-of-a-22-year-old-game/",
+          "titre": "It's not a great sign that the most exciting MMO of 2026 was a restart of a 22 year old game"
+        }
+      ]
+    },
+    {
+      "id": "pc-gamer-chief-cozy-officer-lauren-morton-s-top-10-games-of",
+      "titre": "PC Gamer chief cozy officer Lauren Morton's top 10 games of 2026",
+      "url": "https://www.pcgamer.com/games/pc-gamer-chief-cozy-officer-lauren-mortons-top-10-games-of-2026/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 7.0,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/pc-gamer-chief-cozy-officer-lauren-mortons-top-10-games-of-2026/",
+          "titre": "PC Gamer chief cozy officer Lauren Morton's top 10 games of 2026"
+        }
+      ]
+    },
+    {
+      "id": "kingdom-hearts-4-could-be-the-series-most-important-entry-si",
+      "titre": "Kingdom Hearts 4 could be the series’ most important entry since the original",
+      "url": "https://www.videogameschronicle.com/features/kingdom-hearts-4-could-be-the-series-most-important-entry-since-the-original/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 8.0,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/features/kingdom-hearts-4-could-be-the-series-most-important-entry-since-the-original/",
+          "titre": "Kingdom Hearts 4 could be the series’ most important entry since the original"
+        }
+      ]
+    },
+    {
+      "id": "pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-cor",
+      "titre": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400",
+      "url": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 8.0,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400/",
+          "titre": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400"
+        }
+      ]
+    },
+    {
+      "id": "queen-s-domain-a-very-big-hole-and-the-brilliant-moment-that",
+      "titre": "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
+      "url": "https://www.eurogamer.net/queens-domain-best-of-2026",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 11.8,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/queens-domain-best-of-2026",
+          "titre": "Queen's Domain, a very big hole, and the brilliant moment that changed everything"
         }
       ]
     },
@@ -407,8 +575,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 9.1,
-      "chaleur": 4,
+      "heures": 17.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -425,8 +593,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 11.1,
-      "chaleur": 4,
+      "heures": 19.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -443,7 +611,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 13.1,
+      "heures": 21.0,
       "chaleur": 3,
       "liens": [
         {
@@ -461,7 +629,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 14.1,
+      "heures": 22.0,
       "chaleur": 3,
       "liens": [
         {
@@ -479,7 +647,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 15.0,
+      "heures": 22.9,
       "chaleur": 3,
       "liens": [
         {
@@ -497,31 +665,13 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 17.2,
+      "heures": 25.1,
       "chaleur": 3,
       "liens": [
         {
           "source": "Game Developer",
           "url": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
           "titre": "The five major events that shaped the game industry in 2026"
-        }
-      ]
-    },
-    {
-      "id": "edwin-s-most-anticipated-pc-games-for-2027",
-      "titre": "Edwin's most anticipated PC games for 2027",
-      "url": "https://www.rockpapershotgun.com/edwins-most-anticipated-pc-games-for-2027",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 21.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/edwins-most-anticipated-pc-games-for-2027",
-          "titre": "Edwin's most anticipated PC games for 2027"
         }
       ]
     },
@@ -533,7 +683,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 22.1,
+      "heures": 30.0,
       "chaleur": 3,
       "liens": [
         {
@@ -551,7 +701,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 22.1,
+      "heures": 30.0,
       "chaleur": 3,
       "liens": [
         {
@@ -569,7 +719,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 22.1,
+      "heures": 30.0,
       "chaleur": 3,
       "liens": [
         {
@@ -587,7 +737,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 22.1,
+      "heures": 30.0,
       "chaleur": 3,
       "liens": [
         {
@@ -605,7 +755,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 22.6,
+      "heures": 30.5,
       "chaleur": 3,
       "liens": [
         {
@@ -623,7 +773,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 23.1,
+      "heures": 31.0,
       "chaleur": 3,
       "liens": [
         {
@@ -641,7 +791,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 23.6,
+      "heures": 31.5,
       "chaleur": 3,
       "liens": [
         {
@@ -659,7 +809,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 23.6,
+      "heures": 31.5,
       "chaleur": 3,
       "liens": [
         {
@@ -677,7 +827,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 24.1,
+      "heures": 32.0,
       "chaleur": 3,
       "liens": [
         {
@@ -695,31 +845,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 24.1,
+      "heures": 32.0,
       "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/hardware/having-correctly-predicted-every-beat-of-pc-gaming-in-2026-i-am-once-more-using-my-prophetic-powers-to-manifest-a-banging-2027/",
           "titre": "Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027"
-        }
-      ]
-    },
-    {
-      "id": "pc-gamer-survival-sicko-christopher-livingston-s-top-10-game",
-      "titre": "PC Gamer survival sicko Christopher Livingston's top 10 games of the year",
-      "url": "https://www.pcgamer.com/games/pc-gamer-survival-dweeb-christopher-livingstons-top-10-games-of-the-year/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 25.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/pc-gamer-survival-dweeb-christopher-livingstons-top-10-games-of-the-year/",
-          "titre": "PC Gamer survival sicko Christopher Livingston's top 10 games of the year"
         }
       ]
     },
@@ -731,7 +863,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 27.6,
+      "heures": 35.5,
       "chaleur": 3,
       "liens": [
         {
@@ -740,27 +872,9 @@ const VEILLE = {
           "titre": "Feature: 60+ PS5 Games to Buy in PS Store's Massive January Sale (North America/Europe)"
         }
       ]
-    },
-    {
-      "id": "final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new",
-      "titre": "Final Fantasy Tactics: Ivalice Chronicles Team To Unveil New Content In 2027",
-      "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 33.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027",
-          "titre": "Final Fantasy Tactics: Ivalice Chronicles Team To Unveil New Content In 2027"
-        }
-      ]
     }
   ],
   "alertes": [
-    "Game of the Year: Sammy's Top 5 PS5 Games of 2026"
+    "Game of the Year: Best PS5 Developer of 2026"
   ]
 };
