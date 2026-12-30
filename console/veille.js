@@ -1,29 +1,131 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "30/12/2026 à 06h01",
+  "collecte": "30/12/2026 à 14h05",
   "seuil": 14,
   "sujets": [
     {
-      "id": "professor-layton-and-the-new-world-of-steam-update-announced",
-      "titre": "Professor Layton And The New World Of Steam Update Announced For Switch 1 & 2, Here Are The Patch Notes",
-      "url": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-announced-for-switch-1-and-2-here-are-the-patch-notes",
+      "id": "game-of-the-year-sammy-s-top-5-ps5-games-of-2026",
+      "titre": "Game of the Year: Sammy's Top 5 PS5 Games of 2026",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-sammys-top-5-ps5-games-of-2026",
       "sources": [
         "Nintendo Life",
+        "Push Square",
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 3,
+      "heures": 3.1,
+      "chaleur": 14,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-sammys-top-5-ps5-games-of-2026",
+          "titre": "Game of the Year: Sammy's Top 5 PS5 Games of 2026"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-rps-selection-box-james-bonus-games-of-the-year-2026",
+          "titre": "The RPS Selection Box: James' bonus games of the year 2026"
+        },
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/video-here-are-mais-top-5-switch-2-games-of-2026",
+          "titre": "Video: Here Are Mai's Top 5 Switch 2 Games Of 2026"
+        }
+      ]
+    },
+    {
+      "id": "pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-cor",
+      "titre": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400",
+      "url": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400/",
+      "sources": [
+        "PC Gamer",
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 4.0,
-      "chaleur": 10,
+      "heures": 0.1,
+      "chaleur": 9,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-announced-for-switch-1-and-2-here-are-the-patch-notes",
-          "titre": "Professor Layton And The New World Of Steam Update Announced For Switch 1 & 2, Here Are The Patch Notes"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400/",
+          "titre": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400"
         },
         {
           "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-khayls-top-5-ps5-games-of-2026",
-          "titre": "Game of the Year: Khayl's Top 5 PS5 Games of 2026"
+          "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-action-game-of-2026",
+          "titre": "Game of the Year: Best PS5 Action Game of 2026"
+        }
+      ]
+    },
+    {
+      "id": "pc-gamer-s-most-read-news-stories-of-2026-fallout-layoffs-cr",
+      "titre": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout",
+      "url": "https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 0.1,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout/",
+          "titre": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout"
+        }
+      ]
+    },
+    {
+      "id": "feature-12-nintendo-switch-2-ports-we-d-love-to-see-in-2027",
+      "titre": "Feature: 12 Nintendo Switch 2 Ports We'd Love To See In 2027",
+      "url": "https://www.nintendolife.com/features/12-nintendo-switch-2-ports-wed-love-to-see-in-2027",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 1.1,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/12-nintendo-switch-2-ports-wed-love-to-see-in-2027",
+          "titre": "Feature: 12 Nintendo Switch 2 Ports We'd Love To See In 2027"
+        }
+      ]
+    },
+    {
+      "id": "gta-6-s-relationship-now-much-more-difficult-to-maintain-in",
+      "titre": "GTA 6's Relationship Now Much More Difficult to Maintain in Secret Rockstar Tweak",
+      "url": "https://www.pushsquare.com/news/2026/12/gta-6s-relationship-now-much-more-difficult-to-maintain-in-secret-rockstar-tweak",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 1.6,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/gta-6s-relationship-now-much-more-difficult-to-maintain-in-secret-rockstar-tweak",
+          "titre": "GTA 6's Relationship Now Much More Difficult to Maintain in Secret Rockstar Tweak"
+        }
+      ]
+    },
+    {
+      "id": "feature-demoralisation-is-a-strong-word-but-it-accurately-de",
+      "titre": "Feature: \"Demoralisation Is A Strong Word, But It Accurately Describes The Situation\" - Why Do So Many Games Get Delayed?",
+      "url": "https://www.nintendolife.com/features/demoralisation-is-a-strong-word-but-it-accurately-describes-the-situation-why-do-so-many-games-get-delayed",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 2.1,
+      "chaleur": 8,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/demoralisation-is-a-strong-word-but-it-accurately-describes-the-situation-why-do-so-many-games-get-delayed",
+          "titre": "Feature: \"Demoralisation Is A Strong Word, But It Accurately Describes The Situation\" - Why Do So Many Games Get Delayed?"
         }
       ]
     },
@@ -35,7 +137,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 14.8,
+      "heures": 22.9,
       "chaleur": 8,
       "liens": [
         {
@@ -46,98 +148,56 @@ const VEILLE = {
       ]
     },
     {
-      "id": "game-of-the-year-best-ps5-action-game-of-2026",
-      "titre": "Game of the Year: Best PS5 Action Game of 2026",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-action-game-of-2026",
+      "id": "kingdom-hearts-4-could-be-the-series-most-important-entry-si",
+      "titre": "Kingdom Hearts 4 could be the series’ most important entry since the original",
+      "url": "https://www.videogameschronicle.com/features/kingdom-hearts-4-could-be-the-series-most-important-entry-since-the-original/",
       "sources": [
-        "Push Square",
-        "Rock Paper Shotgun"
+        "VGC"
       ],
-      "reprises": 2,
-      "heures": 10.0,
-      "chaleur": 7,
+      "reprises": 1,
+      "heures": 0.1,
+      "chaleur": 6,
       "liens": [
         {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-action-game-of-2026",
-          "titre": "Game of the Year: Best PS5 Action Game of 2026"
-        },
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-rps-selection-box-james-bonus-games-of-the-year-2026",
-          "titre": "The RPS Selection Box: James' bonus games of the year 2026"
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/features/kingdom-hearts-4-could-be-the-series-most-important-entry-since-the-original/",
+          "titre": "Kingdom Hearts 4 could be the series’ most important entry since the original"
         }
       ]
     },
     {
-      "id": "digimon-story-time-stranger-a-hero-s-eternal-legacy-story-tr",
-      "titre": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released",
-      "url": "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released",
+      "id": "queen-s-domain-a-very-big-hole-and-the-brilliant-moment-that",
+      "titre": "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
+      "url": "https://www.eurogamer.net/queens-domain-best-of-2026",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 3.9,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/queens-domain-best-of-2026",
+          "titre": "Queen's Domain, a very big hole, and the brilliant moment that changed everything"
+        }
+      ]
+    },
+    {
+      "id": "professor-layton-and-the-new-world-of-steam-update-announced",
+      "titre": "Professor Layton And The New World Of Steam Update Announced For Switch 1 & 2, Here Are The Patch Notes",
+      "url": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-announced-for-switch-1-and-2-here-are-the-patch-notes",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 1.0,
+      "heures": 12.1,
       "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released",
-          "titre": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released"
-        }
-      ]
-    },
-    {
-      "id": "street-fighter-s-40th-anniversary-celebrations-start-very-so",
-      "titre": "Street Fighter's 40th Anniversary Celebrations Start Very Soon",
-      "url": "https://www.nintendolife.com/news/2026/12/street-fighters-40th-anniversary-celebrations-start-very-soon",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 3.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/street-fighters-40th-anniversary-celebrations-start-very-soon",
-          "titre": "Street Fighter's 40th Anniversary Celebrations Start Very Soon"
-        }
-      ]
-    },
-    {
-      "id": "steam-slop-is-a-problem-but-stricter-valve-curation-is-a-fra",
-      "titre": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
-      "url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 10.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
-          "titre": "Steam slop is a problem, but stricter Valve curation is a fraught solution"
-        }
-      ]
-    },
-    {
-      "id": "sony-updates-playstation-privacy-policy-allowing-it-to-devel",
-      "titre": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
-      "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 11.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
-          "titre": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out"
+          "url": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-announced-for-switch-1-and-2-here-are-the-patch-notes",
+          "titre": "Professor Layton And The New World Of Steam Update Announced For Switch 1 & 2, Here Are The Patch Notes"
         }
       ]
     },
@@ -149,7 +209,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 12.0,
+      "heures": 20.1,
       "chaleur": 6,
       "liens": [
         {
@@ -167,7 +227,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 16.8,
+      "heures": 24.8,
       "chaleur": 6,
       "liens": [
         {
@@ -185,7 +245,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 17.5,
+      "heures": 25.6,
       "chaleur": 6,
       "liens": [
         {
@@ -203,7 +263,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 20.0,
+      "heures": 28.1,
       "chaleur": 6,
       "liens": [
         {
@@ -221,7 +281,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 26.0,
+      "heures": 34.1,
       "chaleur": 6,
       "liens": [
         {
@@ -232,20 +292,38 @@ const VEILLE = {
       ]
     },
     {
-      "id": "slime-rancher-2-launches-for-switch-2-early-next-month-inclu",
-      "titre": "Slime Rancher 2 Launches For Switch 2 Early Next Month, Includes Nintendo-Exclusive In-Game Toy",
-      "url": "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy",
+      "id": "steam-slop-is-a-problem-but-stricter-valve-curation-is-a-fra",
+      "titre": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
+      "url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
       "sources": [
-        "Nintendo Life"
+        "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 30.0,
-      "chaleur": 6,
+      "heures": 18.1,
+      "chaleur": 5,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy",
-          "titre": "Slime Rancher 2 Launches For Switch 2 Early Next Month, Includes Nintendo-Exclusive In-Game Toy"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
+          "titre": "Steam slop is a problem, but stricter Valve curation is a fraught solution"
+        }
+      ]
+    },
+    {
+      "id": "sony-updates-playstation-privacy-policy-allowing-it-to-devel",
+      "titre": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
+      "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 19.2,
+      "chaleur": 5,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+          "titre": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out"
         }
       ]
     },
@@ -257,7 +335,7 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 13.7,
+      "heures": 21.8,
       "chaleur": 5,
       "liens": [
         {
@@ -275,31 +353,13 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 14.1,
+      "heures": 22.2,
       "chaleur": 5,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
           "titre": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash"
-        }
-      ]
-    },
-    {
-      "id": "pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the",
-      "titre": "PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame",
-      "url": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 16.0,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
-          "titre": "PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame"
         }
       ]
     },
@@ -311,7 +371,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 18.0,
+      "heures": 26.1,
       "chaleur": 5,
       "liens": [
         {
@@ -322,20 +382,56 @@ const VEILLE = {
       ]
     },
     {
-      "id": "metroid-ravenous-switch-2-eshop-download-card-includes-lenti",
-      "titre": "Metroid Ravenous Switch 2 eShop Download Card Includes Lenticular Art",
-      "url": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-switch-2-eshop-download-card-includes-lenticular-art",
+      "id": "the-sixth-rps-christmas-cracker-2026",
+      "titre": "The sixth RPS Christmas Cracker 2026",
+      "url": "https://www.rockpapershotgun.com/the-sixth-rps-christmas-cracker-2026",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 4.1,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-sixth-rps-christmas-cracker-2026",
+          "titre": "The sixth RPS Christmas Cracker 2026"
+        }
+      ]
+    },
+    {
+      "id": "digimon-story-time-stranger-a-hero-s-eternal-legacy-story-tr",
+      "titre": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released",
+      "url": "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 29.0,
-      "chaleur": 5,
+      "heures": 9.1,
+      "chaleur": 4,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-switch-2-eshop-download-card-includes-lenticular-art",
-          "titre": "Metroid Ravenous Switch 2 eShop Download Card Includes Lenticular Art"
+          "url": "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released",
+          "titre": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released"
+        }
+      ]
+    },
+    {
+      "id": "street-fighter-s-40th-anniversary-celebrations-start-very-so",
+      "titre": "Street Fighter's 40th Anniversary Celebrations Start Very Soon",
+      "url": "https://www.nintendolife.com/news/2026/12/street-fighters-40th-anniversary-celebrations-start-very-soon",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 11.1,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/street-fighters-40th-anniversary-celebrations-start-very-soon",
+          "titre": "Street Fighter's 40th Anniversary Celebrations Start Very Soon"
         }
       ]
     },
@@ -347,8 +443,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 5.0,
-      "chaleur": 4,
+      "heures": 13.1,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -365,8 +461,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 6.0,
-      "chaleur": 4,
+      "heures": 14.1,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -383,8 +479,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.9,
-      "chaleur": 4,
+      "heures": 15.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -401,8 +497,8 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 9.2,
-      "chaleur": 4,
+      "heures": 17.2,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Game Developer",
@@ -419,7 +515,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 13.0,
+      "heures": 21.1,
       "chaleur": 3,
       "liens": [
         {
@@ -437,7 +533,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 14.0,
+      "heures": 22.1,
       "chaleur": 3,
       "liens": [
         {
@@ -455,7 +551,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 14.0,
+      "heures": 22.1,
       "chaleur": 3,
       "liens": [
         {
@@ -473,7 +569,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 14.0,
+      "heures": 22.1,
       "chaleur": 3,
       "liens": [
         {
@@ -491,7 +587,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 14.0,
+      "heures": 22.1,
       "chaleur": 3,
       "liens": [
         {
@@ -509,7 +605,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 14.5,
+      "heures": 22.6,
       "chaleur": 3,
       "liens": [
         {
@@ -527,7 +623,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 15.0,
+      "heures": 23.1,
       "chaleur": 3,
       "liens": [
         {
@@ -545,7 +641,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 15.5,
+      "heures": 23.6,
       "chaleur": 3,
       "liens": [
         {
@@ -563,7 +659,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 15.5,
+      "heures": 23.6,
       "chaleur": 3,
       "liens": [
         {
@@ -581,7 +677,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 16.0,
+      "heures": 24.1,
       "chaleur": 3,
       "liens": [
         {
@@ -599,7 +695,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 16.0,
+      "heures": 24.1,
       "chaleur": 3,
       "liens": [
         {
@@ -617,7 +713,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 17.0,
+      "heures": 25.1,
       "chaleur": 3,
       "liens": [
         {
@@ -635,7 +731,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 19.5,
+      "heures": 27.6,
       "chaleur": 3,
       "liens": [
         {
@@ -653,7 +749,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 25.0,
+      "heures": 33.1,
       "chaleur": 3,
       "liens": [
         {
@@ -662,43 +758,9 @@ const VEILLE = {
           "titre": "Final Fantasy Tactics: Ivalice Chronicles Team To Unveil New Content In 2027"
         }
       ]
-    },
-    {
-      "id": "dragon-ball-fighterz-continues-the-fight-in-2027-with-a-new",
-      "titre": "Dragon Ball FighterZ Continues The Fight In 2027 With A New Balance Patch",
-      "url": "https://www.nintendolife.com/news/2026/12/dragon-ball-fighterz-continues-the-fight-in-2027-with-a-new-balance-patch",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 28.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/dragon-ball-fighterz-continues-the-fight-in-2027-with-a-new-balance-patch",
-          "titre": "Dragon Ball FighterZ Continues The Fight In 2027 With A New Balance Patch"
-        }
-      ]
-    },
-    {
-      "id": "tabletop-simulator-dev-uses-ai-assisted-programming-but-deni",
-      "titre": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions",
-      "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 31.3,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
-          "titre": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions"
-        }
-      ]
     }
   ],
-  "alertes": []
+  "alertes": [
+    "Game of the Year: Sammy's Top 5 PS5 Games of 2026"
+  ]
 };
