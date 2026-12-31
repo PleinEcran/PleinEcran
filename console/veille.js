@@ -1,24 +1,24 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "31/12/2026 à 02h29",
+  "collecte": "31/12/2026 à 12h08",
   "seuil": 14,
   "sujets": [
     {
-      "id": "here-are-japan-s-best-selling-physical-games-of-2026",
-      "titre": "Here Are Japan's Best-Selling Physical Games Of 2026",
-      "url": "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026",
+      "id": "pc-gamer-hardware-awards-2026-all-the-best-hardware-from-wha",
+      "titre": "PC Gamer Hardware Awards 2026: All the best hardware from what's been a tough year for PC gamers",
+      "url": "https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/",
       "sources": [
-        "Nintendo Life",
+        "PC Gamer",
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 2.5,
+      "heures": 0.1,
       "chaleur": 9,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026",
-          "titre": "Here Are Japan's Best-Selling Physical Games Of 2026"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/",
+          "titre": "PC Gamer Hardware Awards 2026: All the best hardware from what's been a tough year for PC gamers"
         },
         {
           "source": "Push Square",
@@ -28,170 +28,134 @@ const VEILLE = {
       ]
     },
     {
-      "id": "playstation-s-new-privacy-policy-lets-sony-use-your-data-to",
-      "titre": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
-      "url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
+      "id": "gta-6-is-eurogamer-s-game-of-the-year-2026-five-developers-f",
+      "titre": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special",
+      "url": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
       "sources": [
-        "Eurogamer",
-        "PC Gamer"
+        "Eurogamer"
       ],
-      "reprises": 2,
-      "heures": 10.3,
+      "reprises": 1,
+      "heures": 0.6,
       "chaleur": 9,
       "liens": [
         {
           "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
-          "titre": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out"
+          "url": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
+          "titre": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special"
+        }
+      ]
+    },
+    {
+      "id": "sonic-racing-crossworlds-balance-update-announced-for-januar",
+      "titre": "Sonic Racing: CrossWorlds Balance Update Announced For January",
+      "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january",
+      "sources": [
+        "Nintendo Life",
+        "Push Square"
+      ],
+      "reprises": 2,
+      "heures": 9.1,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january",
+          "titre": "Sonic Racing: CrossWorlds Balance Update Announced For January"
         },
         {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
-          "titre": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out"
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/ps-plus-essential-games-for-january-2027-announced",
+          "titre": "PS Plus Essential Games for January 2027 Announced"
         }
       ]
     },
     {
-      "id": "gta-6-s-credited-boobie-ike-hits-back-at-lawsuit-claiming-th",
-      "titre": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
-      "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 35.3,
-      "chaleur": 8,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
-          "titre": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else"
-        }
-      ]
-    },
-    {
-      "id": "hamster-corporation-releases-its-final-arcade-archives-game",
-      "titre": "Hamster Corporation Releases Its Final Arcade Archives Game Of 2026",
-      "url": "https://www.nintendolife.com/news/2026/12/hamster-corporation-releases-its-final-arcade-archives-game-of-2026",
+      "id": "opinion-i-ve-had-enough-i-m-binning-the-backlog-in-2027",
+      "titre": "Opinion: I've Had Enough, I'm Binning The Backlog In 2027",
+      "url": "https://www.nintendolife.com/features/opinion-ive-had-enough-im-binning-the-backlog-in-2027",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 0.5,
+      "heures": 0.1,
       "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/hamster-corporation-releases-its-final-arcade-archives-game-of-2026",
-          "titre": "Hamster Corporation Releases Its Final Arcade Archives Game Of 2026"
+          "url": "https://www.nintendolife.com/features/opinion-ive-had-enough-im-binning-the-backlog-in-2027",
+          "titre": "Opinion: I've Had Enough, I'm Binning The Backlog In 2027"
         }
       ]
     },
     {
-      "id": "we-will-take-firm-action-spike-chunsoft-responds-to-danganr",
-      "titre": "\"We Will Take Firm Action\" - Spike Chunsoft Responds To Danganronpa 2x2 Leaks",
-      "url": "https://www.nintendolife.com/news/2026/12/we-will-take-firm-action-spike-chunsoft-responds-to-danganronpa-2x2-leaks",
+      "id": "final-fantasy-vii-nearly-got-a-remake-years-before-trilogy",
+      "titre": "Final Fantasy VII Nearly Got A Remake Years Before Trilogy",
+      "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-vii-nearly-got-a-remake-years-before-trilogy",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 1.5,
+      "heures": 0.6,
       "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/we-will-take-firm-action-spike-chunsoft-responds-to-danganronpa-2x2-leaks",
-          "titre": "\"We Will Take Firm Action\" - Spike Chunsoft Responds To Danganronpa 2x2 Leaks"
+          "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-vii-nearly-got-a-remake-years-before-trilogy",
+          "titre": "Final Fantasy VII Nearly Got A Remake Years Before Trilogy"
         }
       ]
     },
     {
-      "id": "ghost-of-yotei-legends-getting-standalone-ps5-release-for-ps",
-      "titre": "Ghost of Yotei Legends Getting Standalone PS5 Release for PS Plus",
-      "url": "https://www.pushsquare.com/news/2026/12/ghost-of-yotei-legends-getting-standalone-ps5-release-for-ps-plus",
+      "id": "feature-our-ps5-predictions-for-2026-results-revealed",
+      "titre": "Feature: Our PS5 Predictions for 2026 - Results Revealed",
+      "url": "https://www.pushsquare.com/features/our-ps5-predictions-for-2026-results-revealed",
       "sources": [
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 2.5,
+      "heures": 1.1,
       "chaleur": 6,
       "liens": [
         {
           "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/ghost-of-yotei-legends-getting-standalone-ps5-release-for-ps-plus",
-          "titre": "Ghost of Yotei Legends Getting Standalone PS5 Release for PS Plus"
+          "url": "https://www.pushsquare.com/features/our-ps5-predictions-for-2026-results-revealed",
+          "titre": "Feature: Our PS5 Predictions for 2026 - Results Revealed"
         }
       ]
     },
     {
-      "id": "wow-forever-uber-style-taxi-mod-caught-giving-advantages-to",
-      "titre": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 3.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
-          "titre": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters"
-        }
-      ]
-    },
-    {
-      "id": "warhammer-40-000-dark-heresy-delayed-by-four-weeks-as-owlcat",
-      "titre": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
-      "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+      "id": "we-cannot-allow-grand-theft-auto-6-to-be-the-last-game-of-it",
+      "titre": "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
+      "url": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
       "sources": [
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 9.3,
+      "heures": 2.1,
       "chaleur": 6,
       "liens": [
         {
           "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
-          "titre": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish"
+          "url": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
+          "titre": "We cannot allow Grand Theft Auto 6 to be the last game of its kind"
         }
       ]
     },
     {
-      "id": "valve-s-best-of-2026-list-confirms-steam-s-most-played-games",
-      "titre": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
-      "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
+      "id": "the-seventh-rps-christmas-cracker-2026",
+      "titre": "The seventh RPS Christmas Cracker 2026",
+      "url": "https://www.rockpapershotgun.com/the-seventh-rps-christmas-cracker-2026",
       "sources": [
-        "Eurogamer"
+        "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 11.5,
+      "heures": 2.1,
       "chaleur": 6,
       "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
-          "titre": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones"
-        }
-      ]
-    },
-    {
-      "id": "video-check-out-alex-s-top-5-switch-2-games-of-2026",
-      "titre": "Video: Check Out Alex's Top 5 Switch 2 Games Of 2026",
-      "url": "https://www.nintendolife.com/news/2026/12/video-check-out-alexs-top-5-switch-2-games-of-2026",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 11.5,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/video-check-out-alexs-top-5-switch-2-games-of-2026",
-          "titre": "Video: Check Out Alex's Top 5 Switch 2 Games Of 2026"
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-seventh-rps-christmas-cracker-2026",
+          "titre": "The seventh RPS Christmas Cracker 2026"
         }
       ]
     },
@@ -203,7 +167,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 12.5,
+      "heures": 22.1,
       "chaleur": 6,
       "liens": [
         {
@@ -221,7 +185,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 13.5,
+      "heures": 23.1,
       "chaleur": 6,
       "liens": [
         {
@@ -239,7 +203,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 14.0,
+      "heures": 23.6,
       "chaleur": 6,
       "liens": [
         {
@@ -257,7 +221,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 24.5,
+      "heures": 34.1,
       "chaleur": 6,
       "liens": [
         {
@@ -268,20 +232,74 @@ const VEILLE = {
       ]
     },
     {
-      "id": "gta-6-just-made-me-love-crimson-desert-even-more",
-      "titre": "GTA 6 just made me love Crimson Desert even more",
-      "url": "https://www.pcgamer.com/games/rpg/gta-6-just-made-me-love-crimson-desert-even-more/",
+      "id": "warhammer-40-000-dark-heresy-delayed-by-four-weeks-as-owlcat",
+      "titre": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
+      "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
       "sources": [
-        "PC Gamer"
+        "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 32.5,
-      "chaleur": 6,
+      "heures": 18.9,
+      "chaleur": 5,
       "liens": [
         {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/gta-6-just-made-me-love-crimson-desert-even-more/",
-          "titre": "GTA 6 just made me love Crimson Desert even more"
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+          "titre": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish"
+        }
+      ]
+    },
+    {
+      "id": "playstation-s-new-privacy-policy-lets-sony-use-your-data-to",
+      "titre": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
+      "url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 19.9,
+      "chaleur": 5,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
+          "titre": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out"
+        }
+      ]
+    },
+    {
+      "id": "valve-s-best-of-2026-list-confirms-steam-s-most-played-games",
+      "titre": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
+      "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 21.1,
+      "chaleur": 5,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
+          "titre": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones"
+        }
+      ]
+    },
+    {
+      "id": "video-check-out-alex-s-top-5-switch-2-games-of-2026",
+      "titre": "Video: Check Out Alex's Top 5 Switch 2 Games Of 2026",
+      "url": "https://www.nintendolife.com/news/2026/12/video-check-out-alexs-top-5-switch-2-games-of-2026",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 21.1,
+      "chaleur": 5,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/video-check-out-alexs-top-5-switch-2-games-of-2026",
+          "titre": "Video: Check Out Alex's Top 5 Switch 2 Games Of 2026"
         }
       ]
     },
@@ -293,7 +311,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 14.5,
+      "heures": 24.1,
       "chaleur": 5,
       "liens": [
         {
@@ -304,56 +322,110 @@ const VEILLE = {
       ]
     },
     {
-      "id": "steam-slop-is-a-problem-but-stricter-valve-curation-is-a-fra",
-      "titre": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
-      "url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
+      "id": "this-is-a-call-to-arms-says-game-ui-database-creator-after",
+      "titre": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
+      "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
       "sources": [
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 30.5,
-      "chaleur": 5,
+      "heures": 9.0,
+      "chaleur": 4,
       "liens": [
         {
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
-          "titre": "Steam slop is a problem, but stricter Valve curation is a fraught solution"
+          "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+          "titre": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up"
         }
       ]
     },
     {
-      "id": "paradox-interactive-reportedly-mandates-generative-ai-usage",
-      "titre": "Paradox Interactive reportedly mandates generative AI usage in game development",
-      "url": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
+      "id": "hamster-corporation-releases-its-final-arcade-archives-game",
+      "titre": "Hamster Corporation Releases Its Final Arcade Archives Game Of 2026",
+      "url": "https://www.nintendolife.com/news/2026/12/hamster-corporation-releases-its-final-arcade-archives-game-of-2026",
       "sources": [
-        "Game Developer"
+        "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 34.2,
-      "chaleur": 5,
+      "heures": 10.1,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
-          "titre": "Paradox Interactive reportedly mandates generative AI usage in game development"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/hamster-corporation-releases-its-final-arcade-archives-game-of-2026",
+          "titre": "Hamster Corporation Releases Its Final Arcade Archives Game Of 2026"
         }
       ]
     },
     {
-      "id": "marbles-on-stream-developer-says-it-won-t-abandon-ai-tools-a",
-      "titre": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
-      "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
+      "id": "we-will-take-firm-action-spike-chunsoft-responds-to-danganr",
+      "titre": "\"We Will Take Firm Action\" - Spike Chunsoft Responds To Danganronpa 2x2 Leaks",
+      "url": "https://www.nintendolife.com/news/2026/12/we-will-take-firm-action-spike-chunsoft-responds-to-danganronpa-2x2-leaks",
       "sources": [
-        "Eurogamer"
+        "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 34.6,
-      "chaleur": 5,
+      "heures": 11.1,
+      "chaleur": 4,
       "liens": [
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
-          "titre": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/we-will-take-firm-action-spike-chunsoft-responds-to-danganronpa-2x2-leaks",
+          "titre": "\"We Will Take Firm Action\" - Spike Chunsoft Responds To Danganronpa 2x2 Leaks"
+        }
+      ]
+    },
+    {
+      "id": "here-are-japan-s-best-selling-physical-games-of-2026",
+      "titre": "Here Are Japan's Best-Selling Physical Games Of 2026",
+      "url": "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 12.1,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026",
+          "titre": "Here Are Japan's Best-Selling Physical Games Of 2026"
+        }
+      ]
+    },
+    {
+      "id": "ghost-of-yotei-legends-getting-standalone-ps5-release-for-ps",
+      "titre": "Ghost of Yotei Legends Getting Standalone PS5 Release for PS Plus",
+      "url": "https://www.pushsquare.com/news/2026/12/ghost-of-yotei-legends-getting-standalone-ps5-release-for-ps-plus",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 12.1,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/ghost-of-yotei-legends-getting-standalone-ps5-release-for-ps-plus",
+          "titre": "Ghost of Yotei Legends Getting Standalone PS5 Release for PS Plus"
+        }
+      ]
+    },
+    {
+      "id": "wow-forever-uber-style-taxi-mod-caught-giving-advantages-to",
+      "titre": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 12.9,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
+          "titre": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters"
         }
       ]
     },
@@ -365,31 +437,13 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 9.5,
-      "chaleur": 4,
+      "heures": 19.1,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/marks-most-anticipated-pc-games-for-2027",
           "titre": "Mark's most anticipated PC games for 2027"
-        }
-      ]
-    },
-    {
-      "id": "ps-plus-essential-games-for-january-2027-announced",
-      "titre": "PS Plus Essential Games for January 2027 Announced",
-      "url": "https://www.pushsquare.com/news/2026/12/ps-plus-essential-games-for-january-2027-announced",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 10.0,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/ps-plus-essential-games-for-january-2027-announced",
-          "titre": "PS Plus Essential Games for January 2027 Announced"
         }
       ]
     },
@@ -401,8 +455,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 10.2,
-      "chaleur": 4,
+      "heures": 19.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -419,31 +473,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 10.2,
-      "chaleur": 4,
+      "heures": 19.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/hardware/the-definition-of-a-pc-is-changing-and-i-dont-mind/",
           "titre": "The definition of a PC is changing, and I don't mind"
-        }
-      ]
-    },
-    {
-      "id": "the-rps-selection-box-jeremy-s-bonus-games-of-the-year-2026",
-      "titre": "The RPS Selection Box: Jeremy's bonus games of the year 2026",
-      "url": "https://www.rockpapershotgun.com/the-rps-selection-box-jeremys-bonus-games-of-the-year-2026",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 10.5,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-rps-selection-box-jeremys-bonus-games-of-the-year-2026",
-          "titre": "The RPS Selection Box: Jeremy's bonus games of the year 2026"
         }
       ]
     },
@@ -455,8 +491,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 10.5,
-      "chaleur": 4,
+      "heures": 20.1,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -473,8 +509,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 10.5,
-      "chaleur": 4,
+      "heures": 20.1,
+      "chaleur": 3,
       "liens": [
         {
           "source": "VGC",
@@ -491,8 +527,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 10.5,
-      "chaleur": 4,
+      "heures": 20.1,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -509,8 +545,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 11.5,
-      "chaleur": 4,
+      "heures": 21.1,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -527,31 +563,13 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 12.5,
+      "heures": 22.1,
       "chaleur": 3,
       "liens": [
         {
           "source": "VGC",
           "url": "https://www.videogameschronicle.com/features/kingdom-hearts-4-could-be-the-series-most-important-entry-since-the-original/",
           "titre": "Kingdom Hearts 4 could be the series’ most important entry since the original"
-        }
-      ]
-    },
-    {
-      "id": "pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-cor",
-      "titre": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400",
-      "url": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 12.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400/",
-          "titre": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400"
         }
       ]
     },
@@ -563,7 +581,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 16.3,
+      "heures": 26.0,
       "chaleur": 3,
       "liens": [
         {
@@ -581,7 +599,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 21.5,
+      "heures": 31.1,
       "chaleur": 3,
       "liens": [
         {
@@ -599,7 +617,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 23.5,
+      "heures": 33.1,
       "chaleur": 3,
       "liens": [
         {
@@ -617,211 +635,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 25.5,
+      "heures": 35.1,
       "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked",
           "titre": "Rumour: Another LEGO 'Smart Play' Pokémon Set Might Have Been Leaked"
-        }
-      ]
-    },
-    {
-      "id": "sonic-4-movie-toys-are-already-showing-up-in-stores",
-      "titre": "Sonic 4 Movie Toys Are Already Showing Up In Stores",
-      "url": "https://www.nintendolife.com/news/2026/12/sonic-4-movie-toys-are-already-showing-up-in-stores",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 26.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/sonic-4-movie-toys-are-already-showing-up-in-stores",
-          "titre": "Sonic 4 Movie Toys Are Already Showing Up In Stores"
-        }
-      ]
-    },
-    {
-      "id": "playing-james-bond-in-a-videogame-felt-the-closest-thing-to",
-      "titre": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
-      "url": "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 27.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
-          "titre": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson"
-        }
-      ]
-    },
-    {
-      "id": "the-five-major-events-that-shaped-the-game-industry-in-2026",
-      "titre": "The five major events that shaped the game industry in 2026",
-      "url": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
-      "sources": [
-        "Game Developer"
-      ],
-      "reprises": 1,
-      "heures": 29.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
-          "titre": "The five major events that shaped the game industry in 2026"
-        }
-      ]
-    },
-    {
-      "id": "intergalactic-the-heretic-prophet-could-mark-naughty-dog-s-b",
-      "titre": "Intergalactic: The Heretic Prophet could mark Naughty Dog’s biggest creative risk in decades",
-      "url": "https://www.videogameschronicle.com/features/intergalactic-the-heretic-prophet/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 34.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/features/intergalactic-the-heretic-prophet/",
-          "titre": "Intergalactic: The Heretic Prophet could mark Naughty Dog’s biggest creative risk in decades"
-        }
-      ]
-    },
-    {
-      "id": "feature-love-thy-timburr-or-how-i-learned-to-love-all-pok-mo",
-      "titre": "Feature: Love Thy Timburr, Or How I Learned To Love All Pokémon In Pokopia",
-      "url": "https://www.nintendolife.com/features/love-thy-timburr-or-how-i-learned-to-love-all-pokemon-in-pokopia",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 34.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/love-thy-timburr-or-how-i-learned-to-love-all-pokemon-in-pokopia",
-          "titre": "Feature: Love Thy Timburr, Or How I Learned To Love All Pokémon In Pokopia"
-        }
-      ]
-    },
-    {
-      "id": "game-of-the-year-4-star-wars-galactic-racer-is-one-of-ps5-s",
-      "titre": "Game of the Year: #4 - Star Wars: Galactic Racer Is One of PS5's Absolute Best Racing Games",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-4-star-wars-galactic-racer-is-one-of-ps5s-absolute-best-racing-games",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 34.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-4-star-wars-galactic-racer-is-one-of-ps5s-absolute-best-racing-games",
-          "titre": "Game of the Year: #4 - Star Wars: Galactic Racer Is One of PS5's Absolute Best Racing Games"
-        }
-      ]
-    },
-    {
-      "id": "i-ve-loved-a-few-painfully-expensive-laptops-this-year-but-t",
-      "titre": "I've loved a few painfully expensive laptops this year, but the utterly endearing Framework 13 Pro still has hold of my heart",
-      "url": "https://www.pcgamer.com/hardware/gaming-laptops/ive-loved-a-few-painfully-expensive-laptops-this-year-but-the-utterly-endearing-framework-13-pro-still-has-hold-of-my-heart/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 34.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/gaming-laptops/ive-loved-a-few-painfully-expensive-laptops-this-year-but-the-utterly-endearing-framework-13-pro-still-has-hold-of-my-heart/",
-          "titre": "I've loved a few painfully expensive laptops this year, but the utterly endearing Framework 13 Pro still has hold of my heart"
-        }
-      ]
-    },
-    {
-      "id": "anticipated-warhammer-rpg-dark-heresy-retreats-from-january",
-      "titre": "Anticipated Warhammer RPG Dark Heresy Retreats from January Release Date",
-      "url": "https://www.pushsquare.com/news/2026/12/anticipated-warhammer-rpg-dark-heresy-retreats-from-january-release-date",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 35.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/anticipated-warhammer-rpg-dark-heresy-retreats-from-january-release-date",
-          "titre": "Anticipated Warhammer RPG Dark Heresy Retreats from January Release Date"
-        }
-      ]
-    },
-    {
-      "id": "2026-was-an-all-timer-year-for-classic-games-including-some",
-      "titre": "2026 was an all-timer year for classic games, including some that seemed totally dead",
-      "url": "https://www.pcgamer.com/games/2026-was-an-all-timer-year-for-classic-games-including-some-that-seemed-totally-dead/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 35.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/2026-was-an-all-timer-year-for-classic-games-including-some-that-seemed-totally-dead/",
-          "titre": "2026 was an all-timer year for classic games, including some that seemed totally dead"
-        }
-      ]
-    },
-    {
-      "id": "konami-wants-second-and-third-waves-of-silent-hill-games-wit",
-      "titre": "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
-      "url": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 36.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
-          "titre": "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come"
-        }
-      ]
-    },
-    {
-      "id": "guide-all-120fps-ps5-games",
-      "titre": "Guide: All 120fps PS5 Games",
-      "url": "https://www.pushsquare.com/guides/120fps-ps5-games",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 36.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/guides/120fps-ps5-games",
-          "titre": "Guide: All 120fps PS5 Games"
         }
       ]
     }
