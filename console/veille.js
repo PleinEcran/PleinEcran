@@ -1,35 +1,29 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "30/12/2026 à 21h59",
+  "collecte": "31/12/2026 à 02h29",
   "seuil": 14,
   "sujets": [
     {
-      "id": "game-of-the-year-best-ps5-developer-of-2026",
-      "titre": "Game of the Year: Best PS5 Developer of 2026",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-developer-of-2026",
+      "id": "here-are-japan-s-best-selling-physical-games-of-2026",
+      "titre": "Here Are Japan's Best-Selling Physical Games Of 2026",
+      "url": "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026",
       "sources": [
         "Nintendo Life",
-        "Push Square",
-        "Rock Paper Shotgun"
+        "Push Square"
       ],
-      "reprises": 3,
-      "heures": 2.0,
-      "chaleur": 14,
+      "reprises": 2,
+      "heures": 2.5,
+      "chaleur": 9,
       "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026",
+          "titre": "Here Are Japan's Best-Selling Physical Games Of 2026"
+        },
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-developer-of-2026",
           "titre": "Game of the Year: Best PS5 Developer of 2026"
-        },
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-rps-selection-box-jeremys-bonus-games-of-the-year-2026",
-          "titre": "The RPS Selection Box: Jeremy's bonus games of the year 2026"
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/video-here-are-mais-top-5-switch-2-games-of-2026",
-          "titre": "Video: Here Are Mai's Top 5 Switch 2 Games Of 2026"
         }
       ]
     },
@@ -42,7 +36,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 5.7,
+      "heures": 10.3,
       "chaleur": 9,
       "liens": [
         {
@@ -58,30 +52,6 @@ const VEILLE = {
       ]
     },
     {
-      "id": "valve-s-best-of-2026-list-confirms-steam-s-most-played-games",
-      "titre": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
-      "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
-      "sources": [
-        "Eurogamer",
-        "PC Gamer"
-      ],
-      "reprises": 2,
-      "heures": 7.0,
-      "chaleur": 9,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
-          "titre": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones"
-        },
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
-          "titre": "PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame"
-        }
-      ]
-    },
-    {
       "id": "gta-6-s-credited-boobie-ike-hits-back-at-lawsuit-claiming-th",
       "titre": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
       "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
@@ -89,13 +59,139 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 30.7,
+      "heures": 35.3,
       "chaleur": 8,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
           "titre": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else"
+        }
+      ]
+    },
+    {
+      "id": "hamster-corporation-releases-its-final-arcade-archives-game",
+      "titre": "Hamster Corporation Releases Its Final Arcade Archives Game Of 2026",
+      "url": "https://www.nintendolife.com/news/2026/12/hamster-corporation-releases-its-final-arcade-archives-game-of-2026",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 0.5,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/hamster-corporation-releases-its-final-arcade-archives-game-of-2026",
+          "titre": "Hamster Corporation Releases Its Final Arcade Archives Game Of 2026"
+        }
+      ]
+    },
+    {
+      "id": "we-will-take-firm-action-spike-chunsoft-responds-to-danganr",
+      "titre": "\"We Will Take Firm Action\" - Spike Chunsoft Responds To Danganronpa 2x2 Leaks",
+      "url": "https://www.nintendolife.com/news/2026/12/we-will-take-firm-action-spike-chunsoft-responds-to-danganronpa-2x2-leaks",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 1.5,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/we-will-take-firm-action-spike-chunsoft-responds-to-danganronpa-2x2-leaks",
+          "titre": "\"We Will Take Firm Action\" - Spike Chunsoft Responds To Danganronpa 2x2 Leaks"
+        }
+      ]
+    },
+    {
+      "id": "ghost-of-yotei-legends-getting-standalone-ps5-release-for-ps",
+      "titre": "Ghost of Yotei Legends Getting Standalone PS5 Release for PS Plus",
+      "url": "https://www.pushsquare.com/news/2026/12/ghost-of-yotei-legends-getting-standalone-ps5-release-for-ps-plus",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 2.5,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/ghost-of-yotei-legends-getting-standalone-ps5-release-for-ps-plus",
+          "titre": "Ghost of Yotei Legends Getting Standalone PS5 Release for PS Plus"
+        }
+      ]
+    },
+    {
+      "id": "wow-forever-uber-style-taxi-mod-caught-giving-advantages-to",
+      "titre": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 3.2,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
+          "titre": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters"
+        }
+      ]
+    },
+    {
+      "id": "warhammer-40-000-dark-heresy-delayed-by-four-weeks-as-owlcat",
+      "titre": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
+      "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 9.3,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+          "titre": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish"
+        }
+      ]
+    },
+    {
+      "id": "valve-s-best-of-2026-list-confirms-steam-s-most-played-games",
+      "titre": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
+      "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 11.5,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
+          "titre": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones"
+        }
+      ]
+    },
+    {
+      "id": "video-check-out-alex-s-top-5-switch-2-games-of-2026",
+      "titre": "Video: Check Out Alex's Top 5 Switch 2 Games Of 2026",
+      "url": "https://www.nintendolife.com/news/2026/12/video-check-out-alexs-top-5-switch-2-games-of-2026",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 11.5,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/video-check-out-alexs-top-5-switch-2-games-of-2026",
+          "titre": "Video: Check Out Alex's Top 5 Switch 2 Games Of 2026"
         }
       ]
     },
@@ -107,8 +203,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 8.0,
-      "chaleur": 7,
+      "heures": 12.5,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
@@ -125,8 +221,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 9.0,
-      "chaleur": 7,
+      "heures": 13.5,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -143,67 +239,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 9.5,
-      "chaleur": 7,
+      "heures": 14.0,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/gta-6s-relationship-now-much-more-difficult-to-maintain-in-secret-rockstar-tweak",
           "titre": "GTA 6's Relationship Now Much More Difficult to Maintain in Secret Rockstar Tweak"
-        }
-      ]
-    },
-    {
-      "id": "warhammer-40-000-dark-heresy-delayed-by-four-weeks-as-owlcat",
-      "titre": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
-      "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 4.8,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
-          "titre": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish"
-        }
-      ]
-    },
-    {
-      "id": "video-check-out-alex-s-top-5-switch-2-games-of-2026",
-      "titre": "Video: Check Out Alex's Top 5 Switch 2 Games Of 2026",
-      "url": "https://www.nintendolife.com/news/2026/12/video-check-out-alexs-top-5-switch-2-games-of-2026",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 7.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/video-check-out-alexs-top-5-switch-2-games-of-2026",
-          "titre": "Video: Check Out Alex's Top 5 Switch 2 Games Of 2026"
-        }
-      ]
-    },
-    {
-      "id": "feature-demoralisation-is-a-strong-word-but-it-accurately-de",
-      "titre": "Feature: \"Demoralisation Is A Strong Word, But It Accurately Describes The Situation\" - Why Do So Many Games Get Delayed?",
-      "url": "https://www.nintendolife.com/features/demoralisation-is-a-strong-word-but-it-accurately-describes-the-situation-why-do-so-many-games-get-delayed",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 10.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/demoralisation-is-a-strong-word-but-it-accurately-describes-the-situation-why-do-so-many-games-get-delayed",
-          "titre": "Feature: \"Demoralisation Is A Strong Word, But It Accurately Describes The Situation\" - Why Do So Many Games Get Delayed?"
         }
       ]
     },
@@ -215,7 +257,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 20.0,
+      "heures": 24.5,
       "chaleur": 6,
       "liens": [
         {
@@ -233,7 +275,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 28.0,
+      "heures": 32.5,
       "chaleur": 6,
       "liens": [
         {
@@ -244,56 +286,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "upcoming-gta-6-patch-could-fix-one-of-fans-biggest-complaint",
-      "titre": "Upcoming GTA 6 Patch Could Fix One of Fans' Biggest Complaints",
-      "url": "https://www.pushsquare.com/news/2026/12/upcoming-gta-6-patch-could-fix-one-of-fans-biggest-complaints",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 32.7,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/upcoming-gta-6-patch-could-fix-one-of-fans-biggest-complaints",
-          "titre": "Upcoming GTA 6 Patch Could Fix One of Fans' Biggest Complaints"
-        }
-      ]
-    },
-    {
-      "id": "uk-charts-switch-sports-resort-ocarina-of-time-top-nintendo",
-      "titre": "UK Charts: Switch Sports Resort & Ocarina Of Time Top Nintendo's Christmas Week",
-      "url": "https://www.nintendolife.com/news/2026/12/uk-charts-switch-sports-resort-and-ocarina-of-time-top-nintendos-christmas-week",
+      "id": "feature-demoralisation-is-a-strong-word-but-it-accurately-de",
+      "titre": "Feature: \"Demoralisation Is A Strong Word, But It Accurately Describes The Situation\" - Why Do So Many Games Get Delayed?",
+      "url": "https://www.nintendolife.com/features/demoralisation-is-a-strong-word-but-it-accurately-describes-the-situation-why-do-so-many-games-get-delayed",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 33.5,
-      "chaleur": 6,
+      "heures": 14.5,
+      "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/uk-charts-switch-sports-resort-and-ocarina-of-time-top-nintendos-christmas-week",
-          "titre": "UK Charts: Switch Sports Resort & Ocarina Of Time Top Nintendo's Christmas Week"
-        }
-      ]
-    },
-    {
-      "id": "my-favourite-moment-of-the-year-was-the-worst-part-of-gta-6",
-      "titre": "My favourite moment of the year was the worst part of GTA 6",
-      "url": "https://www.eurogamer.net/gta-6-best-of-2026",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 36.0,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/gta-6-best-of-2026",
-          "titre": "My favourite moment of the year was the worst part of GTA 6"
+          "url": "https://www.nintendolife.com/features/demoralisation-is-a-strong-word-but-it-accurately-describes-the-situation-why-do-so-many-games-get-delayed",
+          "titre": "Feature: \"Demoralisation Is A Strong Word, But It Accurately Describes The Situation\" - Why Do So Many Games Get Delayed?"
         }
       ]
     },
@@ -305,7 +311,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 26.0,
+      "heures": 30.5,
       "chaleur": 5,
       "liens": [
         {
@@ -323,7 +329,7 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 29.7,
+      "heures": 34.2,
       "chaleur": 5,
       "liens": [
         {
@@ -341,31 +347,13 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 30.1,
+      "heures": 34.6,
       "chaleur": 5,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
           "titre": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash"
-        }
-      ]
-    },
-    {
-      "id": "opinion-metroid-prime-4-does-this-one-thing-better-than-any",
-      "titre": "Opinion: Metroid Prime 4 Does This One Thing Better Than Any Other Nintendo Game",
-      "url": "https://www.nintendolife.com/features/opinion-metroid-prime-4-does-this-one-thing-better-than-any-other-nintendo-game",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 34.0,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/opinion-metroid-prime-4-does-this-one-thing-better-than-any-other-nintendo-game",
-          "titre": "Opinion: Metroid Prime 4 Does This One Thing Better Than Any Other Nintendo Game"
         }
       ]
     },
@@ -377,7 +365,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 5.0,
+      "heures": 9.5,
       "chaleur": 4,
       "liens": [
         {
@@ -395,7 +383,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 5.5,
+      "heures": 10.0,
       "chaleur": 4,
       "liens": [
         {
@@ -413,7 +401,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.7,
+      "heures": 10.2,
       "chaleur": 4,
       "liens": [
         {
@@ -431,13 +419,31 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 5.7,
+      "heures": 10.2,
       "chaleur": 4,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/hardware/the-definition-of-a-pc-is-changing-and-i-dont-mind/",
           "titre": "The definition of a PC is changing, and I don't mind"
+        }
+      ]
+    },
+    {
+      "id": "the-rps-selection-box-jeremy-s-bonus-games-of-the-year-2026",
+      "titre": "The RPS Selection Box: Jeremy's bonus games of the year 2026",
+      "url": "https://www.rockpapershotgun.com/the-rps-selection-box-jeremys-bonus-games-of-the-year-2026",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 10.5,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-rps-selection-box-jeremys-bonus-games-of-the-year-2026",
+          "titre": "The RPS Selection Box: Jeremy's bonus games of the year 2026"
         }
       ]
     },
@@ -449,7 +455,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 6.0,
+      "heures": 10.5,
       "chaleur": 4,
       "liens": [
         {
@@ -467,7 +473,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 6.0,
+      "heures": 10.5,
       "chaleur": 4,
       "liens": [
         {
@@ -485,7 +491,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.0,
+      "heures": 10.5,
       "chaleur": 4,
       "liens": [
         {
@@ -503,7 +509,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 7.0,
+      "heures": 11.5,
       "chaleur": 4,
       "liens": [
         {
@@ -521,8 +527,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 8.0,
-      "chaleur": 4,
+      "heures": 12.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "VGC",
@@ -539,8 +545,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 8.0,
-      "chaleur": 4,
+      "heures": 12.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -557,8 +563,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 11.8,
-      "chaleur": 4,
+      "heures": 16.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -575,7 +581,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 17.0,
+      "heures": 21.5,
       "chaleur": 3,
       "liens": [
         {
@@ -593,7 +599,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 19.0,
+      "heures": 23.5,
       "chaleur": 3,
       "liens": [
         {
@@ -611,7 +617,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 21.0,
+      "heures": 25.5,
       "chaleur": 3,
       "liens": [
         {
@@ -629,7 +635,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 22.0,
+      "heures": 26.5,
       "chaleur": 3,
       "liens": [
         {
@@ -647,7 +653,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 22.9,
+      "heures": 27.4,
       "chaleur": 3,
       "liens": [
         {
@@ -665,7 +671,7 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 1,
-      "heures": 25.1,
+      "heures": 29.6,
       "chaleur": 3,
       "liens": [
         {
@@ -683,7 +689,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 30.0,
+      "heures": 34.5,
       "chaleur": 3,
       "liens": [
         {
@@ -701,7 +707,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 30.0,
+      "heures": 34.5,
       "chaleur": 3,
       "liens": [
         {
@@ -719,7 +725,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 30.0,
+      "heures": 34.5,
       "chaleur": 3,
       "liens": [
         {
@@ -737,7 +743,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 30.0,
+      "heures": 34.5,
       "chaleur": 3,
       "liens": [
         {
@@ -755,7 +761,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 30.5,
+      "heures": 35.0,
       "chaleur": 3,
       "liens": [
         {
@@ -773,7 +779,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 31.0,
+      "heures": 35.5,
       "chaleur": 3,
       "liens": [
         {
@@ -791,7 +797,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 31.5,
+      "heures": 36.0,
       "chaleur": 3,
       "liens": [
         {
@@ -809,7 +815,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 31.5,
+      "heures": 36.0,
       "chaleur": 3,
       "liens": [
         {
@@ -818,63 +824,7 @@ const VEILLE = {
           "titre": "Guide: All 120fps PS5 Games"
         }
       ]
-    },
-    {
-      "id": "will-third-time-be-the-charm-for-tomb-raider-legacy-of-atlan",
-      "titre": "Will third time be the charm for Tomb Raider: Legacy of Atlantis?",
-      "url": "https://www.videogameschronicle.com/features/will-third-time-be-the-charm-for-tomb-raider-legacy-of-atlantis/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 32.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/features/will-third-time-be-the-charm-for-tomb-raider-legacy-of-atlantis/",
-          "titre": "Will third time be the charm for Tomb Raider: Legacy of Atlantis?"
-        }
-      ]
-    },
-    {
-      "id": "having-correctly-predicted-every-beat-of-pc-gaming-in-2026-i",
-      "titre": "Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027",
-      "url": "https://www.pcgamer.com/hardware/having-correctly-predicted-every-beat-of-pc-gaming-in-2026-i-am-once-more-using-my-prophetic-powers-to-manifest-a-banging-2027/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 32.0,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/having-correctly-predicted-every-beat-of-pc-gaming-in-2026-i-am-once-more-using-my-prophetic-powers-to-manifest-a-banging-2027/",
-          "titre": "Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027"
-        }
-      ]
-    },
-    {
-      "id": "feature-60-ps5-games-to-buy-in-ps-store-s-massive-january-sa",
-      "titre": "Feature: 60+ PS5 Games to Buy in PS Store's Massive January Sale (North America/Europe)",
-      "url": "https://www.pushsquare.com/features/60plus-ps5-games-to-buy-in-ps-stores-massive-january-sale-north-americaeurope",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 35.5,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/60plus-ps5-games-to-buy-in-ps-stores-massive-january-sale-north-americaeurope",
-          "titre": "Feature: 60+ PS5 Games to Buy in PS Store's Massive January Sale (North America/Europe)"
-        }
-      ]
     }
   ],
-  "alertes": [
-    "Game of the Year: Best PS5 Developer of 2026"
-  ]
+  "alertes": []
 };
