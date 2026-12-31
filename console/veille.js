@@ -1,29 +1,137 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "31/12/2026 à 12h08",
+  "collecte": "31/12/2026 à 20h52",
   "seuil": 14,
   "sujets": [
     {
-      "id": "pc-gamer-hardware-awards-2026-all-the-best-hardware-from-wha",
-      "titre": "PC Gamer Hardware Awards 2026: All the best hardware from what's been a tough year for PC gamers",
-      "url": "https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/",
+      "id": "jeremy-s-most-anticipated-pc-games-for-2027",
+      "titre": "Jeremy's most anticipated PC games for 2027",
+      "url": "https://www.rockpapershotgun.com/jeremys-most-anticipated-pc-games-for-2027",
+      "sources": [
+        "Nintendo Life",
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 2,
+      "heures": 3.9,
+      "chaleur": 12,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/jeremys-most-anticipated-pc-games-for-2027",
+          "titre": "Jeremy's most anticipated PC games for 2027"
+        },
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/guides/our-most-anticipated-nintendo-switch-1-and-2-games-in-2027",
+          "titre": "Guide: Our Most Anticipated Nintendo Switch 1 & 2 Games In 2027"
+        }
+      ]
+    },
+    {
+      "id": "feature-here-are-our-3-best-switch-eshop-games-from-december",
+      "titre": "Feature: Here Are Our 3 Best Switch eShop Games From December 2026",
+      "url": "https://www.nintendolife.com/features/here-are-our-3-best-switch-eshop-games-from-december-2026",
+      "sources": [
+        "Nintendo Life",
+        "Push Square"
+      ],
+      "reprises": 2,
+      "heures": 3.9,
+      "chaleur": 11,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/here-are-our-3-best-switch-eshop-games-from-december-2026",
+          "titre": "Feature: Here Are Our 3 Best Switch eShop Games From December 2026"
+        },
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/our-ps5-predictions-for-2026-results-revealed",
+          "titre": "Feature: Our PS5 Predictions for 2026 - Results Revealed"
+        }
+      ]
+    },
+    {
+      "id": "queen-s-domain-devs-agreed-on-no-sequels-but-want-to-make-a",
+      "titre": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
+      "url": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
+      "sources": [
+        "Nintendo Life",
+        "PC Gamer"
+      ],
+      "reprises": 2,
+      "heures": 0.2,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
+          "titre": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next"
+        },
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/queens-domain-sequel-is-unlikely-but-next-game-will-take-place-in-connected-universe",
+          "titre": "Queen's Domain Sequel Is Unlikely, But Next Game Will Take Place In \"Connected Universe\""
+        }
+      ]
+    },
+    {
+      "id": "game-of-the-year-top-10-ps5-soundtracks-of-2026",
+      "titre": "Game of the Year: Top 10 PS5 Soundtracks of 2026",
+      "url": "https://www.pushsquare.com/news/2026/12/game-of-the-year-top-10-ps5-soundtracks-of-2026",
       "sources": [
         "PC Gamer",
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 0.1,
+      "heures": 0.9,
       "chaleur": 9,
       "liens": [
         {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/",
-          "titre": "PC Gamer Hardware Awards 2026: All the best hardware from what's been a tough year for PC gamers"
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/game-of-the-year-top-10-ps5-soundtracks-of-2026",
+          "titre": "Game of the Year: Top 10 PS5 Soundtracks of 2026"
         },
         {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-developer-of-2026",
-          "titre": "Game of the Year: Best PS5 Developer of 2026"
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/",
+          "titre": "2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back"
+        }
+      ]
+    },
+    {
+      "id": "gta-6-has-sold-over-65-million-copies-according-to-new-analy",
+      "titre": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
+      "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 3.5,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
+          "titre": "GTA 6 has sold over 65 million copies, according to new analyst estimates"
+        }
+      ]
+    },
+    {
+      "id": "there-might-never-be-another-nintendo-switch-2-game-like-the",
+      "titre": "There might never be another Nintendo Switch 2 game like The Duskbloods",
+      "url": "https://www.videogameschronicle.com/features/there-might-never-be-another-nintendo-switch-2-game-like-the-duskbloods/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 6.9,
+      "chaleur": 7,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/features/there-might-never-be-another-nintendo-switch-2-game-like-the-duskbloods/",
+          "titre": "There might never be another Nintendo Switch 2 game like The Duskbloods"
         }
       ]
     },
@@ -35,13 +143,67 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 0.6,
-      "chaleur": 9,
+      "heures": 9.3,
+      "chaleur": 7,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
           "titre": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special"
+        }
+      ]
+    },
+    {
+      "id": "the-music-of-mother-will-celebrate-mother-3-s-20th-anniversa",
+      "titre": "The Music Of Mother Will Celebrate Mother 3's 20th Anniversary With Concert Livestream",
+      "url": "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 2.4,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream",
+          "titre": "The Music Of Mother Will Celebrate Mother 3's 20th Anniversary With Concert Livestream"
+        }
+      ]
+    },
+    {
+      "id": "russia-declares-metro-developer-4a-games-undesirable-weeks-b",
+      "titre": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release",
+      "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 3.9,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
+          "titre": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release"
+        }
+      ]
+    },
+    {
+      "id": "silent-hill-creator-s-body-swapping-horror-has-been-rated-fo",
+      "titre": "Silent Hill Creator's Body-Swapping Horror Has Been Rated For Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 5.9,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2",
+          "titre": "Silent Hill Creator's Body-Swapping Horror Has Been Rated For Switch 2"
         }
       ]
     },
@@ -54,8 +216,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 9.1,
-      "chaleur": 7,
+      "heures": 17.9,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -70,96 +232,6 @@ const VEILLE = {
       ]
     },
     {
-      "id": "opinion-i-ve-had-enough-i-m-binning-the-backlog-in-2027",
-      "titre": "Opinion: I've Had Enough, I'm Binning The Backlog In 2027",
-      "url": "https://www.nintendolife.com/features/opinion-ive-had-enough-im-binning-the-backlog-in-2027",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 0.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/opinion-ive-had-enough-im-binning-the-backlog-in-2027",
-          "titre": "Opinion: I've Had Enough, I'm Binning The Backlog In 2027"
-        }
-      ]
-    },
-    {
-      "id": "final-fantasy-vii-nearly-got-a-remake-years-before-trilogy",
-      "titre": "Final Fantasy VII Nearly Got A Remake Years Before Trilogy",
-      "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-vii-nearly-got-a-remake-years-before-trilogy",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 0.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-vii-nearly-got-a-remake-years-before-trilogy",
-          "titre": "Final Fantasy VII Nearly Got A Remake Years Before Trilogy"
-        }
-      ]
-    },
-    {
-      "id": "feature-our-ps5-predictions-for-2026-results-revealed",
-      "titre": "Feature: Our PS5 Predictions for 2026 - Results Revealed",
-      "url": "https://www.pushsquare.com/features/our-ps5-predictions-for-2026-results-revealed",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 1.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/our-ps5-predictions-for-2026-results-revealed",
-          "titre": "Feature: Our PS5 Predictions for 2026 - Results Revealed"
-        }
-      ]
-    },
-    {
-      "id": "we-cannot-allow-grand-theft-auto-6-to-be-the-last-game-of-it",
-      "titre": "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
-      "url": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 2.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
-          "titre": "We cannot allow Grand Theft Auto 6 to be the last game of its kind"
-        }
-      ]
-    },
-    {
-      "id": "the-seventh-rps-christmas-cracker-2026",
-      "titre": "The seventh RPS Christmas Cracker 2026",
-      "url": "https://www.rockpapershotgun.com/the-seventh-rps-christmas-cracker-2026",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 2.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-seventh-rps-christmas-cracker-2026",
-          "titre": "The seventh RPS Christmas Cracker 2026"
-        }
-      ]
-    },
-    {
       "id": "pc-gamer-s-most-read-news-stories-of-2026-fallout-layoffs-cr",
       "titre": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout",
       "url": "https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout/",
@@ -167,31 +239,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 22.1,
+      "heures": 30.9,
       "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout/",
           "titre": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout"
-        }
-      ]
-    },
-    {
-      "id": "feature-12-nintendo-switch-2-ports-we-d-love-to-see-in-2027",
-      "titre": "Feature: 12 Nintendo Switch 2 Ports We'd Love To See In 2027",
-      "url": "https://www.nintendolife.com/features/12-nintendo-switch-2-ports-wed-love-to-see-in-2027",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 23.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/12-nintendo-switch-2-ports-wed-love-to-see-in-2027",
-          "titre": "Feature: 12 Nintendo Switch 2 Ports We'd Love To See In 2027"
         }
       ]
     },
@@ -203,31 +257,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 23.6,
+      "heures": 32.4,
       "chaleur": 6,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/gta-6s-relationship-now-much-more-difficult-to-maintain-in-secret-rockstar-tweak",
           "titre": "GTA 6's Relationship Now Much More Difficult to Maintain in Secret Rockstar Tweak"
-        }
-      ]
-    },
-    {
-      "id": "professor-layton-and-the-new-world-of-steam-update-announced",
-      "titre": "Professor Layton And The New World Of Steam Update Announced For Switch 1 & 2, Here Are The Patch Notes",
-      "url": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-announced-for-switch-1-and-2-here-are-the-patch-notes",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 34.1,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-announced-for-switch-1-and-2-here-are-the-patch-notes",
-          "titre": "Professor Layton And The New World Of Steam Update Announced For Switch 1 & 2, Here Are The Patch Notes"
         }
       ]
     },
@@ -239,7 +275,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 18.9,
+      "heures": 27.7,
       "chaleur": 5,
       "liens": [
         {
@@ -257,7 +293,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 19.9,
+      "heures": 28.6,
       "chaleur": 5,
       "liens": [
         {
@@ -275,7 +311,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 21.1,
+      "heures": 29.8,
       "chaleur": 5,
       "liens": [
         {
@@ -293,7 +329,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 21.1,
+      "heures": 29.9,
       "chaleur": 5,
       "liens": [
         {
@@ -304,20 +340,218 @@ const VEILLE = {
       ]
     },
     {
-      "id": "feature-demoralisation-is-a-strong-word-but-it-accurately-de",
-      "titre": "Feature: \"Demoralisation Is A Strong Word, But It Accurately Describes The Situation\" - Why Do So Many Games Get Delayed?",
-      "url": "https://www.nintendolife.com/features/demoralisation-is-a-strong-word-but-it-accurately-describes-the-situation-why-do-so-many-games-get-delayed",
+      "id": "mega-man-dual-override-is-giving-fans-what-they-wanted-but-i",
+      "titre": "Mega Man: Dual Override is giving fans what they wanted, but is it one-and-done?",
+      "url": "https://www.videogameschronicle.com/features/mega-man-dual-override-is-giving-fans-what-they-wanted-but-is-it-one-and-done/",
+      "sources": [
+        "VGC"
+      ],
+      "reprises": 1,
+      "heures": 4.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/features/mega-man-dual-override-is-giving-fans-what-they-wanted-but-is-it-one-and-done/",
+          "titre": "Mega Man: Dual Override is giving fans what they wanted, but is it one-and-done?"
+        }
+      ]
+    },
+    {
+      "id": "the-rps-selection-box-edwin-s-bonus-games-of-the-year-2026",
+      "titre": "The RPS Selection Box: Edwin's bonus games of the year 2026",
+      "url": "https://www.rockpapershotgun.com/the-rps-selection-box-edwins-bonus-games-of-the-year-2026",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 4.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-rps-selection-box-edwins-bonus-games-of-the-year-2026",
+          "titre": "The RPS Selection Box: Edwin's bonus games of the year 2026"
+        }
+      ]
+    },
+    {
+      "id": "game-of-the-year-2-007-first-light-brings-the-best-of-hitman",
+      "titre": "Game of the Year: #2 - 007 First Light Brings the Best of Hitman and Uncharted in One Chaotic Campaign",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-2-007-first-light-brings-the-best-of-hitman-and-uncharted-in-one-chaotic-campaign",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 4.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-2-007-first-light-brings-the-best-of-hitman-and-uncharted-in-one-chaotic-campaign",
+          "titre": "Game of the Year: #2 - 007 First Light Brings the Best of Hitman and Uncharted in One Chaotic Campaign"
+        }
+      ]
+    },
+    {
+      "id": "stalker-2-s-next-chapter-teased-in-cryptic-new-year-video-po",
+      "titre": "Stalker 2's next chapter teased in cryptic New Year video pointing to 2027",
+      "url": "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 5.2,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith",
+          "titre": "Stalker 2's next chapter teased in cryptic New Year video pointing to 2027"
+        }
+      ]
+    },
+    {
+      "id": "zenless-zone-zero-teases-its-new-cast-of-characters-as-compe",
+      "titre": "Zenless Zone Zero Teases Its New Cast of Characters as Competition Hots Up in 2027",
+      "url": "https://www.pushsquare.com/news/2026/12/zenless-zone-zero-teases-its-new-cast-of-characters-as-competition-hots-up-in-2027",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 5.4,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/zenless-zone-zero-teases-its-new-cast-of-characters-as-competition-hots-up-in-2027",
+          "titre": "Zenless Zone Zero Teases Its New Cast of Characters as Competition Hots Up in 2027"
+        }
+      ]
+    },
+    {
+      "id": "warren-spector-s-thick-as-thieves-goes-open-source-now-that",
+      "titre": "Warren Spector's Thick as Thieves goes open source now that development has ended",
+      "url": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 5.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
+          "titre": "Warren Spector's Thick as Thieves goes open source now that development has ended"
+        }
+      ]
+    },
+    {
+      "id": "pc-gamer-indie-fanatic-jody-macgregor-s-top-10-games-of-2026",
+      "titre": "PC Gamer indie fanatic Jody Macgregor's top 10 games of 2026",
+      "url": "https://www.pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 6.0,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026/",
+          "titre": "PC Gamer indie fanatic Jody Macgregor's top 10 games of 2026"
+        }
+      ]
+    },
+    {
+      "id": "kingdom-come-deliverance-2-director-daniel-v-vra-is-building",
+      "titre": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI",
+      "url": "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 6.6,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
+          "titre": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI"
+        }
+      ]
+    },
+    {
+      "id": "opinion-i-ve-had-enough-i-m-binning-the-backlog-in-2027",
+      "titre": "Opinion: I've Had Enough, I'm Binning The Backlog In 2027",
+      "url": "https://www.nintendolife.com/features/opinion-ive-had-enough-im-binning-the-backlog-in-2027",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 24.1,
-      "chaleur": 5,
+      "heures": 8.9,
+      "chaleur": 4,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/demoralisation-is-a-strong-word-but-it-accurately-describes-the-situation-why-do-so-many-games-get-delayed",
-          "titre": "Feature: \"Demoralisation Is A Strong Word, But It Accurately Describes The Situation\" - Why Do So Many Games Get Delayed?"
+          "url": "https://www.nintendolife.com/features/opinion-ive-had-enough-im-binning-the-backlog-in-2027",
+          "titre": "Opinion: I've Had Enough, I'm Binning The Backlog In 2027"
+        }
+      ]
+    },
+    {
+      "id": "pc-gamer-hardware-awards-2026-all-the-best-hardware-from-wha",
+      "titre": "PC Gamer Hardware Awards 2026: All the best hardware from what's been a tough year for PC gamers",
+      "url": "https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 8.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/",
+          "titre": "PC Gamer Hardware Awards 2026: All the best hardware from what's been a tough year for PC gamers"
+        }
+      ]
+    },
+    {
+      "id": "final-fantasy-vii-nearly-got-a-remake-years-before-trilogy",
+      "titre": "Final Fantasy VII Nearly Got A Remake Years Before Trilogy",
+      "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-vii-nearly-got-a-remake-years-before-trilogy",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 9.4,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-vii-nearly-got-a-remake-years-before-trilogy",
+          "titre": "Final Fantasy VII Nearly Got A Remake Years Before Trilogy"
+        }
+      ]
+    },
+    {
+      "id": "we-cannot-allow-grand-theft-auto-6-to-be-the-last-game-of-it",
+      "titre": "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
+      "url": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 10.9,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
+          "titre": "We cannot allow Grand Theft Auto 6 to be the last game of its kind"
         }
       ]
     },
@@ -329,8 +563,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 9.0,
-      "chaleur": 4,
+      "heures": 17.8,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -347,8 +581,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 10.1,
-      "chaleur": 4,
+      "heures": 18.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -365,31 +599,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 11.1,
-      "chaleur": 4,
+      "heures": 19.9,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/we-will-take-firm-action-spike-chunsoft-responds-to-danganronpa-2x2-leaks",
           "titre": "\"We Will Take Firm Action\" - Spike Chunsoft Responds To Danganronpa 2x2 Leaks"
-        }
-      ]
-    },
-    {
-      "id": "here-are-japan-s-best-selling-physical-games-of-2026",
-      "titre": "Here Are Japan's Best-Selling Physical Games Of 2026",
-      "url": "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 12.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026",
-          "titre": "Here Are Japan's Best-Selling Physical Games Of 2026"
         }
       ]
     },
@@ -401,7 +617,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 12.1,
+      "heures": 20.9,
       "chaleur": 3,
       "liens": [
         {
@@ -419,31 +635,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 12.9,
+      "heures": 21.6,
       "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
           "titre": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters"
-        }
-      ]
-    },
-    {
-      "id": "mark-s-most-anticipated-pc-games-for-2027",
-      "titre": "Mark's most anticipated PC games for 2027",
-      "url": "https://www.rockpapershotgun.com/marks-most-anticipated-pc-games-for-2027",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 19.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/marks-most-anticipated-pc-games-for-2027",
-          "titre": "Mark's most anticipated PC games for 2027"
         }
       ]
     },
@@ -455,7 +653,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 19.8,
+      "heures": 28.6,
       "chaleur": 3,
       "liens": [
         {
@@ -473,7 +671,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 19.8,
+      "heures": 28.6,
       "chaleur": 3,
       "liens": [
         {
@@ -491,7 +689,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 20.1,
+      "heures": 28.9,
       "chaleur": 3,
       "liens": [
         {
@@ -509,7 +707,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 20.1,
+      "heures": 28.9,
       "chaleur": 3,
       "liens": [
         {
@@ -527,31 +725,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 20.1,
+      "heures": 28.9,
       "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/mmo/its-not-a-great-sign-that-the-most-exciting-mmo-of-2026-was-a-restart-of-a-22-year-old-game/",
           "titre": "It's not a great sign that the most exciting MMO of 2026 was a restart of a 22 year old game"
-        }
-      ]
-    },
-    {
-      "id": "pc-gamer-chief-cozy-officer-lauren-morton-s-top-10-games-of",
-      "titre": "PC Gamer chief cozy officer Lauren Morton's top 10 games of 2026",
-      "url": "https://www.pcgamer.com/games/pc-gamer-chief-cozy-officer-lauren-mortons-top-10-games-of-2026/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 21.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/pc-gamer-chief-cozy-officer-lauren-mortons-top-10-games-of-2026/",
-          "titre": "PC Gamer chief cozy officer Lauren Morton's top 10 games of 2026"
         }
       ]
     },
@@ -563,7 +743,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 22.1,
+      "heures": 30.9,
       "chaleur": 3,
       "liens": [
         {
@@ -581,67 +761,13 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 26.0,
+      "heures": 34.7,
       "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/queens-domain-best-of-2026",
           "titre": "Queen's Domain, a very big hole, and the brilliant moment that changed everything"
-        }
-      ]
-    },
-    {
-      "id": "digimon-story-time-stranger-a-hero-s-eternal-legacy-story-tr",
-      "titre": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released",
-      "url": "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 31.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released",
-          "titre": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released"
-        }
-      ]
-    },
-    {
-      "id": "street-fighter-s-40th-anniversary-celebrations-start-very-so",
-      "titre": "Street Fighter's 40th Anniversary Celebrations Start Very Soon",
-      "url": "https://www.nintendolife.com/news/2026/12/street-fighters-40th-anniversary-celebrations-start-very-soon",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 33.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/street-fighters-40th-anniversary-celebrations-start-very-soon",
-          "titre": "Street Fighter's 40th Anniversary Celebrations Start Very Soon"
-        }
-      ]
-    },
-    {
-      "id": "rumour-another-lego-smart-play-pok-mon-set-might-have-been-l",
-      "titre": "Rumour: Another LEGO 'Smart Play' Pokémon Set Might Have Been Leaked",
-      "url": "https://www.nintendolife.com/news/2026/12/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 35.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked",
-          "titre": "Rumour: Another LEGO 'Smart Play' Pokémon Set Might Have Been Leaked"
         }
       ]
     }
