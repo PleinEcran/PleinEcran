@@ -1,8 +1,80 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "01/01/2027 à 02h38",
+  "collecte": "01/01/2027 à 12h38",
   "seuil": 14,
   "sujets": [
+    {
+      "id": "eurogamer-readers-top-50-games-of-2026-i-really-didn-t-want",
+      "titre": "Eurogamer readers' top 50 games of 2026 - \"I really didn't want to be this basic\"",
+      "url": "https://www.eurogamer.net/eurogamer-readers-top-50-best-games-of-2026",
+      "sources": [
+        "Eurogamer",
+        "Game Developer",
+        "Push Square"
+      ],
+      "reprises": 3,
+      "heures": 2.6,
+      "chaleur": 12,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/eurogamer-readers-top-50-best-games-of-2026",
+          "titre": "Eurogamer readers' top 50 games of 2026 - \"I really didn't want to be this basic\""
+        },
+        {
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/design/bryant-francis-top-10-games-of-the-year-2026-wrap-up",
+          "titre": "Bryant Francis' top 10 games of 2026"
+        },
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/game-of-the-year-top-10-ps5-soundtracks-of-2026",
+          "titre": "Game of the Year: Top 10 PS5 Soundtracks of 2026"
+        }
+      ]
+    },
+    {
+      "id": "feature-happy-new-year-from-the-push-square-team",
+      "titre": "Feature: Happy New Year from the Push Square Team",
+      "url": "https://www.pushsquare.com/features/happy-new-year-from-the-push-square-team3",
+      "sources": [
+        "Nintendo Life",
+        "Push Square"
+      ],
+      "reprises": 2,
+      "heures": 0.6,
+      "chaleur": 11,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/happy-new-year-from-the-push-square-team3",
+          "titre": "Feature: Happy New Year from the Push Square Team"
+        },
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/editorial-happy-2027-from-team-nintendo-life",
+          "titre": "Editorial: Happy 2027 From Team Nintendo Life"
+        }
+      ]
+    },
+    {
+      "id": "guide-upcoming-nintendo-switch-2-games-accessories-for-janua",
+      "titre": "Guide: Upcoming Nintendo Switch 2 Games & Accessories For January & February 2027",
+      "url": "https://www.nintendolife.com/guides/upcoming-nintendo-switch-2-games-and-accessories-for-january-and-february-2027",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 0.6,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/guides/upcoming-nintendo-switch-2-games-and-accessories-for-january-and-february-2027",
+          "titre": "Guide: Upcoming Nintendo Switch 2 Games & Accessories For January & February 2027"
+        }
+      ]
+    },
     {
       "id": "warren-spector-s-cancelled-stealth-game-goes-open-source-as",
       "titre": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
@@ -12,8 +84,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 4.6,
-      "chaleur": 10,
+      "heures": 14.6,
+      "chaleur": 9,
       "liens": [
         {
           "source": "PC Gamer",
@@ -28,54 +100,6 @@ const VEILLE = {
       ]
     },
     {
-      "id": "jeremy-s-most-anticipated-pc-games-for-2027",
-      "titre": "Jeremy's most anticipated PC games for 2027",
-      "url": "https://www.rockpapershotgun.com/jeremys-most-anticipated-pc-games-for-2027",
-      "sources": [
-        "Nintendo Life",
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 2,
-      "heures": 9.6,
-      "chaleur": 10,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/jeremys-most-anticipated-pc-games-for-2027",
-          "titre": "Jeremy's most anticipated PC games for 2027"
-        },
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/guides/our-most-anticipated-nintendo-switch-1-and-2-games-in-2027",
-          "titre": "Guide: Our Most Anticipated Nintendo Switch 1 & 2 Games In 2027"
-        }
-      ]
-    },
-    {
-      "id": "bryant-francis-top-10-games-of-2026",
-      "titre": "Bryant Francis' top 10 games of 2026",
-      "url": "https://www.gamedeveloper.com/design/bryant-francis-top-10-games-of-the-year-2026-wrap-up",
-      "sources": [
-        "Game Developer",
-        "Push Square"
-      ],
-      "reprises": 2,
-      "heures": 3.3,
-      "chaleur": 9,
-      "liens": [
-        {
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/design/bryant-francis-top-10-games-of-the-year-2026-wrap-up",
-          "titre": "Bryant Francis' top 10 games of 2026"
-        },
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/game-of-the-year-top-10-ps5-soundtracks-of-2026",
-          "titre": "Game of the Year: Top 10 PS5 Soundtracks of 2026"
-        }
-      ]
-    },
-    {
       "id": "feature-here-are-our-3-best-switch-eshop-games-from-december",
       "titre": "Feature: Here Are Our 3 Best Switch eShop Games From December 2026",
       "url": "https://www.nintendolife.com/features/here-are-our-3-best-switch-eshop-games-from-december-2026",
@@ -84,8 +108,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 9.6,
-      "chaleur": 9,
+      "heures": 19.6,
+      "chaleur": 8,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -100,6 +124,24 @@ const VEILLE = {
       ]
     },
     {
+      "id": "the-final-rps-christmas-cracker-2026",
+      "titre": "The final RPS Christmas Cracker 2026",
+      "url": "https://www.rockpapershotgun.com/the-final-rps-christmas-cracker-2026",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 2.6,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-final-rps-christmas-cracker-2026",
+          "titre": "The final RPS Christmas Cracker 2026"
+        }
+      ]
+    },
+    {
       "id": "queen-s-domain-devs-agreed-on-no-sequels-but-want-to-make-a",
       "titre": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
       "url": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
@@ -108,8 +150,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 5.9,
-      "chaleur": 7,
+      "heures": 15.9,
+      "chaleur": 6,
       "liens": [
         {
           "source": "PC Gamer",
@@ -131,31 +173,13 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 9.2,
-      "chaleur": 7,
+      "heures": 19.2,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
           "titre": "GTA 6 has sold over 65 million copies, according to new analyst estimates"
-        }
-      ]
-    },
-    {
-      "id": "silent-hill-creator-s-body-swapping-horror-has-been-rated-fo",
-      "titre": "Silent Hill Creator's Body-Swapping Horror Has Been Rated For Switch 2",
-      "url": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 11.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2",
-          "titre": "Silent Hill Creator's Body-Swapping Horror Has Been Rated For Switch 2"
         }
       ]
     },
@@ -167,13 +191,31 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 12.6,
+      "heures": 22.6,
       "chaleur": 6,
       "liens": [
         {
           "source": "VGC",
           "url": "https://www.videogameschronicle.com/features/there-might-never-be-another-nintendo-switch-2-game-like-the-duskbloods/",
           "titre": "There might never be another Nintendo Switch 2 game like The Duskbloods"
+        }
+      ]
+    },
+    {
+      "id": "guide-60-of-the-best-switch-1-2-games-discounted-in-nintendo",
+      "titre": "Guide: 60+ Of The Best Switch 1 & 2 Games Discounted In Nintendo's 'Play The Hits' Sale (North America)",
+      "url": "https://www.nintendolife.com/guides/60plus-of-the-best-switch-1-and-2-games-discounted-in-nintendos-play-the-hits-sale-north-america",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 23.6,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/guides/60plus-of-the-best-switch-1-and-2-games-discounted-in-nintendos-play-the-hits-sale-north-america",
+          "titre": "Guide: 60+ Of The Best Switch 1 & 2 Games Discounted In Nintendo's 'Play The Hits' Sale (North America)"
         }
       ]
     },
@@ -185,7 +227,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 15.1,
+      "heures": 25.1,
       "chaleur": 6,
       "liens": [
         {
@@ -196,98 +238,20 @@ const VEILLE = {
       ]
     },
     {
-      "id": "sonic-racing-crossworlds-balance-update-announced-for-januar",
-      "titre": "Sonic Racing: CrossWorlds Balance Update Announced For January",
-      "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january",
-      "sources": [
-        "Nintendo Life",
-        "Push Square"
-      ],
-      "reprises": 2,
-      "heures": 23.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january",
-          "titre": "Sonic Racing: CrossWorlds Balance Update Announced For January"
-        },
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/ps-plus-essential-games-for-january-2027-announced",
-          "titre": "PS Plus Essential Games for January 2027 Announced"
-        }
-      ]
-    },
-    {
-      "id": "warhammer-40-000-dark-heresy-delayed-by-four-weeks-as-owlcat",
-      "titre": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
-      "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 33.4,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
-          "titre": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish"
-        }
-      ]
-    },
-    {
-      "id": "playstation-s-new-privacy-policy-lets-sony-use-your-data-to",
-      "titre": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
-      "url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 34.4,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
-          "titre": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out"
-        }
-      ]
-    },
-    {
-      "id": "valve-s-best-of-2026-list-confirms-steam-s-most-played-games",
-      "titre": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
-      "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 35.6,
-      "chaleur": 5,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
-          "titre": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones"
-        }
-      ]
-    },
-    {
-      "id": "video-check-out-alex-s-top-5-switch-2-games-of-2026",
-      "titre": "Video: Check Out Alex's Top 5 Switch 2 Games Of 2026",
-      "url": "https://www.nintendolife.com/news/2026/12/video-check-out-alexs-top-5-switch-2-games-of-2026",
+      "id": "silent-hill-creator-s-body-swapping-horror-has-been-rated-fo",
+      "titre": "Silent Hill Creator's Body-Swapping Horror Has Been Rated For Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 35.6,
+      "heures": 21.6,
       "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/video-check-out-alexs-top-5-switch-2-games-of-2026",
-          "titre": "Video: Check Out Alex's Top 5 Switch 2 Games Of 2026"
+          "url": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2",
+          "titre": "Silent Hill Creator's Body-Swapping Horror Has Been Rated For Switch 2"
         }
       ]
     },
@@ -299,13 +263,31 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 8.1,
-      "chaleur": 4,
+      "heures": 18.1,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream",
           "titre": "The Music Of Mother Will Celebrate Mother 3's 20th Anniversary With Concert Livestream"
+        }
+      ]
+    },
+    {
+      "id": "jeremy-s-most-anticipated-pc-games-for-2027",
+      "titre": "Jeremy's most anticipated PC games for 2027",
+      "url": "https://www.rockpapershotgun.com/jeremys-most-anticipated-pc-games-for-2027",
+      "sources": [
+        "Rock Paper Shotgun"
+      ],
+      "reprises": 1,
+      "heures": 19.6,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/jeremys-most-anticipated-pc-games-for-2027",
+          "titre": "Jeremy's most anticipated PC games for 2027"
         }
       ]
     },
@@ -317,8 +299,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 9.6,
-      "chaleur": 4,
+      "heures": 19.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -335,8 +317,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 9.7,
-      "chaleur": 4,
+      "heures": 19.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -353,31 +335,13 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 10.6,
-      "chaleur": 4,
+      "heures": 20.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "VGC",
           "url": "https://www.videogameschronicle.com/features/mega-man-dual-override-is-giving-fans-what-they-wanted-but-is-it-one-and-done/",
           "titre": "Mega Man: Dual Override is giving fans what they wanted, but is it one-and-done?"
-        }
-      ]
-    },
-    {
-      "id": "the-rps-selection-box-edwin-s-bonus-games-of-the-year-2026",
-      "titre": "The RPS Selection Box: Edwin's bonus games of the year 2026",
-      "url": "https://www.rockpapershotgun.com/the-rps-selection-box-edwins-bonus-games-of-the-year-2026",
-      "sources": [
-        "Rock Paper Shotgun"
-      ],
-      "reprises": 1,
-      "heures": 10.6,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-rps-selection-box-edwins-bonus-games-of-the-year-2026",
-          "titre": "The RPS Selection Box: Edwin's bonus games of the year 2026"
         }
       ]
     },
@@ -389,8 +353,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 10.6,
-      "chaleur": 4,
+      "heures": 20.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -407,8 +371,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 11.0,
-      "chaleur": 4,
+      "heures": 21.0,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -425,8 +389,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 11.1,
-      "chaleur": 4,
+      "heures": 21.1,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -443,8 +407,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 11.7,
-      "chaleur": 4,
+      "heures": 21.7,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -461,7 +425,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 12.4,
+      "heures": 22.4,
       "chaleur": 3,
       "liens": [
         {
@@ -479,7 +443,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 14.6,
+      "heures": 24.6,
       "chaleur": 3,
       "liens": [
         {
@@ -497,7 +461,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 14.6,
+      "heures": 24.6,
       "chaleur": 3,
       "liens": [
         {
@@ -515,7 +479,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 15.1,
+      "heures": 25.1,
       "chaleur": 3,
       "liens": [
         {
@@ -533,7 +497,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 16.6,
+      "heures": 26.6,
       "chaleur": 3,
       "liens": [
         {
@@ -551,13 +515,31 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 23.5,
+      "heures": 33.5,
       "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
           "titre": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up"
+        }
+      ]
+    },
+    {
+      "id": "sonic-racing-crossworlds-balance-update-announced-for-januar",
+      "titre": "Sonic Racing: CrossWorlds Balance Update Announced For January",
+      "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 33.6,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january",
+          "titre": "Sonic Racing: CrossWorlds Balance Update Announced For January"
         }
       ]
     },
@@ -569,7 +551,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 24.6,
+      "heures": 34.6,
       "chaleur": 3,
       "liens": [
         {
@@ -587,139 +569,13 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 25.6,
+      "heures": 35.6,
       "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/we-will-take-firm-action-spike-chunsoft-responds-to-danganronpa-2x2-leaks",
           "titre": "\"We Will Take Firm Action\" - Spike Chunsoft Responds To Danganronpa 2x2 Leaks"
-        }
-      ]
-    },
-    {
-      "id": "ghost-of-yotei-legends-getting-standalone-ps5-release-for-ps",
-      "titre": "Ghost of Yotei Legends Getting Standalone PS5 Release for PS Plus",
-      "url": "https://www.pushsquare.com/news/2026/12/ghost-of-yotei-legends-getting-standalone-ps5-release-for-ps-plus",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 26.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/ghost-of-yotei-legends-getting-standalone-ps5-release-for-ps-plus",
-          "titre": "Ghost of Yotei Legends Getting Standalone PS5 Release for PS Plus"
-        }
-      ]
-    },
-    {
-      "id": "wow-forever-uber-style-taxi-mod-caught-giving-advantages-to",
-      "titre": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 27.4,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
-          "titre": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters"
-        }
-      ]
-    },
-    {
-      "id": "my-favorite-game-of-2026-looks-like-it-comes-from-1996",
-      "titre": "My favorite game of 2026 looks like it comes from 1996",
-      "url": "https://www.pcgamer.com/games/my-favorite-game-of-2026-looks-like-it-comes-from-1996/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 34.3,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/my-favorite-game-of-2026-looks-like-it-comes-from-1996/",
-          "titre": "My favorite game of 2026 looks like it comes from 1996"
-        }
-      ]
-    },
-    {
-      "id": "the-definition-of-a-pc-is-changing-and-i-don-t-mind",
-      "titre": "The definition of a PC is changing, and I don't mind",
-      "url": "https://www.pcgamer.com/hardware/the-definition-of-a-pc-is-changing-and-i-dont-mind/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 34.3,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/the-definition-of-a-pc-is-changing-and-i-dont-mind/",
-          "titre": "The definition of a PC is changing, and I don't mind"
-        }
-      ]
-    },
-    {
-      "id": "game-of-the-year-3-resident-evil-requiem-weds-the-series-gre",
-      "titre": "Game of the Year: #3 - Resident Evil Requiem Weds the Series' Greatest Pillars Under One Roof",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-3-resident-evil-requiem-weds-the-series-greatest-pillars-under-one-roof",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 34.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-3-resident-evil-requiem-weds-the-series-greatest-pillars-under-one-roof",
-          "titre": "Game of the Year: #3 - Resident Evil Requiem Weds the Series' Greatest Pillars Under One Roof"
-        }
-      ]
-    },
-    {
-      "id": "can-crazy-taxi-world-tour-deliver-the-goods-as-well-as-it-de",
-      "titre": "Can Crazy Taxi World Tour deliver the goods as well as it delivers passengers?",
-      "url": "https://www.videogameschronicle.com/features/crazy-taxi-world-tour-2027/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 34.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/features/crazy-taxi-world-tour-2027/",
-          "titre": "Can Crazy Taxi World Tour deliver the goods as well as it delivers passengers?"
-        }
-      ]
-    },
-    {
-      "id": "it-s-not-a-great-sign-that-the-most-exciting-mmo-of-2026-was",
-      "titre": "It's not a great sign that the most exciting MMO of 2026 was a restart of a 22 year old game",
-      "url": "https://www.pcgamer.com/games/mmo/its-not-a-great-sign-that-the-most-exciting-mmo-of-2026-was-a-restart-of-a-22-year-old-game/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 34.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/mmo/its-not-a-great-sign-that-the-most-exciting-mmo-of-2026-was-a-restart-of-a-22-year-old-game/",
-          "titre": "It's not a great sign that the most exciting MMO of 2026 was a restart of a 22 year old game"
         }
       ]
     }
