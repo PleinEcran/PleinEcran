@@ -1,8 +1,32 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "31/12/2026 à 20h52",
+  "collecte": "01/01/2027 à 02h38",
   "seuil": 14,
   "sujets": [
+    {
+      "id": "warren-spector-s-cancelled-stealth-game-goes-open-source-as",
+      "titre": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
+      "url": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+      "sources": [
+        "Eurogamer",
+        "PC Gamer"
+      ],
+      "reprises": 2,
+      "heures": 4.6,
+      "chaleur": 10,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+          "titre": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown"
+        },
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
+          "titre": "Warren Spector's Thick as Thieves goes open source now that development has ended"
+        }
+      ]
+    },
     {
       "id": "jeremy-s-most-anticipated-pc-games-for-2027",
       "titre": "Jeremy's most anticipated PC games for 2027",
@@ -12,8 +36,8 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 2,
-      "heures": 3.9,
-      "chaleur": 12,
+      "heures": 9.6,
+      "chaleur": 10,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
@@ -28,6 +52,30 @@ const VEILLE = {
       ]
     },
     {
+      "id": "bryant-francis-top-10-games-of-2026",
+      "titre": "Bryant Francis' top 10 games of 2026",
+      "url": "https://www.gamedeveloper.com/design/bryant-francis-top-10-games-of-the-year-2026-wrap-up",
+      "sources": [
+        "Game Developer",
+        "Push Square"
+      ],
+      "reprises": 2,
+      "heures": 3.3,
+      "chaleur": 9,
+      "liens": [
+        {
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/design/bryant-francis-top-10-games-of-the-year-2026-wrap-up",
+          "titre": "Bryant Francis' top 10 games of 2026"
+        },
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/game-of-the-year-top-10-ps5-soundtracks-of-2026",
+          "titre": "Game of the Year: Top 10 PS5 Soundtracks of 2026"
+        }
+      ]
+    },
+    {
       "id": "feature-here-are-our-3-best-switch-eshop-games-from-december",
       "titre": "Feature: Here Are Our 3 Best Switch eShop Games From December 2026",
       "url": "https://www.nintendolife.com/features/here-are-our-3-best-switch-eshop-games-from-december-2026",
@@ -36,8 +84,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 3.9,
-      "chaleur": 11,
+      "heures": 9.6,
+      "chaleur": 9,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -60,8 +108,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 2,
-      "heures": 0.2,
-      "chaleur": 9,
+      "heures": 5.9,
+      "chaleur": 7,
       "liens": [
         {
           "source": "PC Gamer",
@@ -76,30 +124,6 @@ const VEILLE = {
       ]
     },
     {
-      "id": "game-of-the-year-top-10-ps5-soundtracks-of-2026",
-      "titre": "Game of the Year: Top 10 PS5 Soundtracks of 2026",
-      "url": "https://www.pushsquare.com/news/2026/12/game-of-the-year-top-10-ps5-soundtracks-of-2026",
-      "sources": [
-        "PC Gamer",
-        "Push Square"
-      ],
-      "reprises": 2,
-      "heures": 0.9,
-      "chaleur": 9,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/game-of-the-year-top-10-ps5-soundtracks-of-2026",
-          "titre": "Game of the Year: Top 10 PS5 Soundtracks of 2026"
-        },
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/",
-          "titre": "2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back"
-        }
-      ]
-    },
-    {
       "id": "gta-6-has-sold-over-65-million-copies-according-to-new-analy",
       "titre": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
       "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
@@ -107,13 +131,31 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 3.5,
-      "chaleur": 9,
+      "heures": 9.2,
+      "chaleur": 7,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
           "titre": "GTA 6 has sold over 65 million copies, according to new analyst estimates"
+        }
+      ]
+    },
+    {
+      "id": "silent-hill-creator-s-body-swapping-horror-has-been-rated-fo",
+      "titre": "Silent Hill Creator's Body-Swapping Horror Has Been Rated For Switch 2",
+      "url": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 11.6,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2",
+          "titre": "Silent Hill Creator's Body-Swapping Horror Has Been Rated For Switch 2"
         }
       ]
     },
@@ -125,8 +167,8 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 6.9,
-      "chaleur": 7,
+      "heures": 12.6,
+      "chaleur": 6,
       "liens": [
         {
           "source": "VGC",
@@ -143,67 +185,13 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 9.3,
-      "chaleur": 7,
+      "heures": 15.1,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Eurogamer",
           "url": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
           "titre": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special"
-        }
-      ]
-    },
-    {
-      "id": "the-music-of-mother-will-celebrate-mother-3-s-20th-anniversa",
-      "titre": "The Music Of Mother Will Celebrate Mother 3's 20th Anniversary With Concert Livestream",
-      "url": "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 2.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream",
-          "titre": "The Music Of Mother Will Celebrate Mother 3's 20th Anniversary With Concert Livestream"
-        }
-      ]
-    },
-    {
-      "id": "russia-declares-metro-developer-4a-games-undesirable-weeks-b",
-      "titre": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release",
-      "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 3.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
-          "titre": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release"
-        }
-      ]
-    },
-    {
-      "id": "silent-hill-creator-s-body-swapping-horror-has-been-rated-fo",
-      "titre": "Silent Hill Creator's Body-Swapping Horror Has Been Rated For Switch 2",
-      "url": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 5.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2",
-          "titre": "Silent Hill Creator's Body-Swapping Horror Has Been Rated For Switch 2"
         }
       ]
     },
@@ -216,7 +204,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 17.9,
+      "heures": 23.6,
       "chaleur": 6,
       "liens": [
         {
@@ -232,42 +220,6 @@ const VEILLE = {
       ]
     },
     {
-      "id": "pc-gamer-s-most-read-news-stories-of-2026-fallout-layoffs-cr",
-      "titre": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout",
-      "url": "https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 30.9,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout/",
-          "titre": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout"
-        }
-      ]
-    },
-    {
-      "id": "gta-6-s-relationship-now-much-more-difficult-to-maintain-in",
-      "titre": "GTA 6's Relationship Now Much More Difficult to Maintain in Secret Rockstar Tweak",
-      "url": "https://www.pushsquare.com/news/2026/12/gta-6s-relationship-now-much-more-difficult-to-maintain-in-secret-rockstar-tweak",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 32.4,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/gta-6s-relationship-now-much-more-difficult-to-maintain-in-secret-rockstar-tweak",
-          "titre": "GTA 6's Relationship Now Much More Difficult to Maintain in Secret Rockstar Tweak"
-        }
-      ]
-    },
-    {
       "id": "warhammer-40-000-dark-heresy-delayed-by-four-weeks-as-owlcat",
       "titre": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
       "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
@@ -275,7 +227,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 27.7,
+      "heures": 33.4,
       "chaleur": 5,
       "liens": [
         {
@@ -293,7 +245,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 28.6,
+      "heures": 34.4,
       "chaleur": 5,
       "liens": [
         {
@@ -311,7 +263,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 29.8,
+      "heures": 35.6,
       "chaleur": 5,
       "liens": [
         {
@@ -329,13 +281,67 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 29.9,
+      "heures": 35.6,
       "chaleur": 5,
       "liens": [
         {
           "source": "Nintendo Life",
           "url": "https://www.nintendolife.com/news/2026/12/video-check-out-alexs-top-5-switch-2-games-of-2026",
           "titre": "Video: Check Out Alex's Top 5 Switch 2 Games Of 2026"
+        }
+      ]
+    },
+    {
+      "id": "the-music-of-mother-will-celebrate-mother-3-s-20th-anniversa",
+      "titre": "The Music Of Mother Will Celebrate Mother 3's 20th Anniversary With Concert Livestream",
+      "url": "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 8.1,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream",
+          "titre": "The Music Of Mother Will Celebrate Mother 3's 20th Anniversary With Concert Livestream"
+        }
+      ]
+    },
+    {
+      "id": "2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-wil",
+      "titre": "2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back",
+      "url": "https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/",
+      "sources": [
+        "PC Gamer"
+      ],
+      "reprises": 1,
+      "heures": 9.6,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/",
+          "titre": "2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back"
+        }
+      ]
+    },
+    {
+      "id": "russia-declares-metro-developer-4a-games-undesirable-weeks-b",
+      "titre": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release",
+      "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
+      "sources": [
+        "Eurogamer"
+      ],
+      "reprises": 1,
+      "heures": 9.7,
+      "chaleur": 4,
+      "liens": [
+        {
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
+          "titre": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release"
         }
       ]
     },
@@ -347,7 +353,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 4.9,
+      "heures": 10.6,
       "chaleur": 4,
       "liens": [
         {
@@ -365,7 +371,7 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 4.9,
+      "heures": 10.6,
       "chaleur": 4,
       "liens": [
         {
@@ -383,7 +389,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 4.9,
+      "heures": 10.6,
       "chaleur": 4,
       "liens": [
         {
@@ -401,7 +407,7 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 5.2,
+      "heures": 11.0,
       "chaleur": 4,
       "liens": [
         {
@@ -419,31 +425,13 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 5.4,
+      "heures": 11.1,
       "chaleur": 4,
       "liens": [
         {
           "source": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/zenless-zone-zero-teases-its-new-cast-of-characters-as-competition-hots-up-in-2027",
           "titre": "Zenless Zone Zero Teases Its New Cast of Characters as Competition Hots Up in 2027"
-        }
-      ]
-    },
-    {
-      "id": "warren-spector-s-thick-as-thieves-goes-open-source-now-that",
-      "titre": "Warren Spector's Thick as Thieves goes open source now that development has ended",
-      "url": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 5.9,
-      "chaleur": 4,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
-          "titre": "Warren Spector's Thick as Thieves goes open source now that development has ended"
         }
       ]
     },
@@ -455,7 +443,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 6.0,
+      "heures": 11.7,
       "chaleur": 4,
       "liens": [
         {
@@ -473,8 +461,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 6.6,
-      "chaleur": 4,
+      "heures": 12.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -491,8 +479,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 8.9,
-      "chaleur": 4,
+      "heures": 14.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -509,8 +497,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 8.9,
-      "chaleur": 4,
+      "heures": 14.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -527,8 +515,8 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 9.4,
-      "chaleur": 4,
+      "heures": 15.1,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Nintendo Life",
@@ -545,8 +533,8 @@ const VEILLE = {
         "Eurogamer"
       ],
       "reprises": 1,
-      "heures": 10.9,
-      "chaleur": 4,
+      "heures": 16.6,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Eurogamer",
@@ -563,7 +551,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 17.8,
+      "heures": 23.5,
       "chaleur": 3,
       "liens": [
         {
@@ -581,7 +569,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 18.9,
+      "heures": 24.6,
       "chaleur": 3,
       "liens": [
         {
@@ -599,7 +587,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 19.9,
+      "heures": 25.6,
       "chaleur": 3,
       "liens": [
         {
@@ -617,7 +605,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 20.9,
+      "heures": 26.6,
       "chaleur": 3,
       "liens": [
         {
@@ -635,7 +623,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 21.6,
+      "heures": 27.4,
       "chaleur": 3,
       "liens": [
         {
@@ -653,7 +641,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 28.6,
+      "heures": 34.3,
       "chaleur": 3,
       "liens": [
         {
@@ -671,7 +659,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 28.6,
+      "heures": 34.3,
       "chaleur": 3,
       "liens": [
         {
@@ -689,7 +677,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 28.9,
+      "heures": 34.6,
       "chaleur": 3,
       "liens": [
         {
@@ -707,7 +695,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 28.9,
+      "heures": 34.6,
       "chaleur": 3,
       "liens": [
         {
@@ -725,49 +713,13 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 28.9,
+      "heures": 34.6,
       "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/mmo/its-not-a-great-sign-that-the-most-exciting-mmo-of-2026-was-a-restart-of-a-22-year-old-game/",
           "titre": "It's not a great sign that the most exciting MMO of 2026 was a restart of a 22 year old game"
-        }
-      ]
-    },
-    {
-      "id": "kingdom-hearts-4-could-be-the-series-most-important-entry-si",
-      "titre": "Kingdom Hearts 4 could be the series’ most important entry since the original",
-      "url": "https://www.videogameschronicle.com/features/kingdom-hearts-4-could-be-the-series-most-important-entry-since-the-original/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 30.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/features/kingdom-hearts-4-could-be-the-series-most-important-entry-since-the-original/",
-          "titre": "Kingdom Hearts 4 could be the series’ most important entry since the original"
-        }
-      ]
-    },
-    {
-      "id": "queen-s-domain-a-very-big-hole-and-the-brilliant-moment-that",
-      "titre": "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
-      "url": "https://www.eurogamer.net/queens-domain-best-of-2026",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 34.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/queens-domain-best-of-2026",
-          "titre": "Queen's Domain, a very big hole, and the brilliant moment that changed everything"
         }
       ]
     }
