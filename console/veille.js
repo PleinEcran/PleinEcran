@@ -1,47 +1,53 @@
 /* Généré par veille.py — ne pas modifier à la main. */
 const VEILLE = {
-  "collecte": "02/01/2027 à 02h37",
+  "collecte": "02/01/2027 à 11h18",
   "seuil": 14,
   "sujets": [
     {
-      "id": "warren-spector-s-cancelled-stealth-game-goes-open-source-as",
-      "titre": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
-      "url": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+      "id": "talking-point-what-are-you-playing-this-weekend-2nd-january",
+      "titre": "Talking Point: What Are You Playing This Weekend? (2nd January)",
+      "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-2nd-january",
       "sources": [
-        "Eurogamer",
-        "PC Gamer"
+        "Nintendo Life",
+        "Push Square",
+        "Rock Paper Shotgun"
       ],
-      "reprises": 2,
-      "heures": 28.6,
-      "chaleur": 9,
+      "reprises": 3,
+      "heures": 1.3,
+      "chaleur": 12,
       "liens": [
         {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
-          "titre": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-2nd-january",
+          "titre": "Talking Point: What Are You Playing This Weekend? (2nd January)"
         },
         {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
-          "titre": "Warren Spector's Thick as Thieves goes open source now that development has ended"
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-415",
+          "titre": "What are we all playing this weekend?"
+        },
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-665",
+          "titre": "Talking Point: What Are You Playing This Weekend? - Issue 665"
         }
       ]
     },
     {
-      "id": "switch-1-2-f2p-the-new-denpa-men-is-getting-an-offline-versi",
-      "titre": "Switch 1 & 2 F2P 'The New Denpa Men' Is Getting An Offline Version",
-      "url": "https://www.nintendolife.com/news/2027/01/switch-1-and-2-f2p-the-new-denpa-men-is-getting-an-offline-version",
+      "id": "playstation-plus-s-monthly-games-for-january-2027-include-gh",
+      "titre": "PlayStation Plus’s Monthly Games for January 2027 include Ghost of Yotei Legends",
+      "url": "https://www.videogameschronicle.com/news/playstation-pluss-monthly-games-for-january-2027/",
       "sources": [
-        "Nintendo Life"
+        "VGC"
       ],
       "reprises": 1,
-      "heures": 1.6,
+      "heures": 0.2,
       "chaleur": 8,
       "liens": [
         {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2027/01/switch-1-and-2-f2p-the-new-denpa-men-is-getting-an-offline-version",
-          "titre": "Switch 1 & 2 F2P 'The New Denpa Men' Is Getting An Offline Version"
+          "source": "VGC",
+          "url": "https://www.videogameschronicle.com/news/playstation-pluss-monthly-games-for-january-2027/",
+          "titre": "PlayStation Plus’s Monthly Games for January 2027 include Ghost of Yotei Legends"
         }
       ]
     },
@@ -54,7 +60,7 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 2,
-      "heures": 14.6,
+      "heures": 23.3,
       "chaleur": 8,
       "liens": [
         {
@@ -70,26 +76,56 @@ const VEILLE = {
       ]
     },
     {
-      "id": "game-of-the-year-20-most-anticipated-ps5-games-of-2027",
-      "titre": "Game of the Year: 20 Most Anticipated PS5 Games of 2027",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-20-most-anticipated-ps5-games-of-2027",
+      "id": "smashing-the-forces-of-ai-slop-developers-tell-us-their-fav",
+      "titre": "\"Smashing the forces of AI slop\" - developers tell us their favourite video games of 2026",
+      "url": "https://www.eurogamer.net/developers-tell-us-their-favourite-games-2026",
       "sources": [
-        "Push Square",
-        "Rock Paper Shotgun"
+        "Eurogamer"
       ],
-      "reprises": 2,
-      "heures": 6.6,
-      "chaleur": 7,
+      "reprises": 1,
+      "heures": 1.2,
+      "chaleur": 6,
       "liens": [
         {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-20-most-anticipated-ps5-games-of-2027",
-          "titre": "Game of the Year: 20 Most Anticipated PS5 Games of 2027"
-        },
+          "source": "Eurogamer",
+          "url": "https://www.eurogamer.net/developers-tell-us-their-favourite-games-2026",
+          "titre": "\"Smashing the forces of AI slop\" - developers tell us their favourite video games of 2026"
+        }
+      ]
+    },
+    {
+      "id": "rumour-lego-star-wars-the-skywalker-saga-switch-2-physical-r",
+      "titre": "Rumour: LEGO Star Wars: The Skywalker Saga Switch 2 Physical Release Spotted",
+      "url": "https://www.nintendolife.com/news/2027/01/rumour-lego-star-wars-the-skywalker-saga-switch-2-physical-release-spotted",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 4.3,
+      "chaleur": 6,
+      "liens": [
         {
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/jeremys-most-anticipated-pc-games-for-2027",
-          "titre": "Jeremy's most anticipated PC games for 2027"
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2027/01/rumour-lego-star-wars-the-skywalker-saga-switch-2-physical-release-spotted",
+          "titre": "Rumour: LEGO Star Wars: The Skywalker Saga Switch 2 Physical Release Spotted"
+        }
+      ]
+    },
+    {
+      "id": "switch-1-2-f2p-the-new-denpa-men-is-getting-an-offline-versi",
+      "titre": "Switch 1 & 2 F2P 'The New Denpa Men' Is Getting An Offline Version",
+      "url": "https://www.nintendolife.com/news/2027/01/switch-1-and-2-f2p-the-new-denpa-men-is-getting-an-offline-version",
+      "sources": [
+        "Nintendo Life"
+      ],
+      "reprises": 1,
+      "heures": 10.3,
+      "chaleur": 6,
+      "liens": [
+        {
+          "source": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2027/01/switch-1-and-2-f2p-the-new-denpa-men-is-getting-an-offline-version",
+          "titre": "Switch 1 & 2 F2P 'The New Denpa Men' Is Getting An Offline Version"
         }
       ]
     },
@@ -101,8 +137,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 10.6,
-      "chaleur": 7,
+      "heures": 19.3,
+      "chaleur": 6,
       "liens": [
         {
           "source": "Push Square",
@@ -119,67 +155,13 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 11.6,
-      "chaleur": 7,
+      "heures": 20.3,
+      "chaleur": 6,
       "liens": [
         {
           "source": "VGC",
           "url": "https://www.videogameschronicle.com/news/toshihiro-nagoshi-breaks-silence-after-seeing-his-studio-closed/",
           "titre": "‘I’m doing fine’: Toshihiro Nagoshi breaks silence on studio closure, vows to return to his roots"
-        }
-      ]
-    },
-    {
-      "id": "video-melty-blood-twi-lumina-official-opening-animation-unve",
-      "titre": "Video: Melty Blood: Twi-Lumina Official Opening Animation Unveiled",
-      "url": "https://www.nintendolife.com/news/2027/01/video-melty-blood-twi-lumina-official-opening-animation-unveiled",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 0.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2027/01/video-melty-blood-twi-lumina-official-opening-animation-unveiled",
-          "titre": "Video: Melty Blood: Twi-Lumina Official Opening Animation Unveiled"
-        }
-      ]
-    },
-    {
-      "id": "rumour-another-lego-smart-play-pok-mon-set-might-have-been-l",
-      "titre": "Rumour: Another LEGO 'Smart Play' Pokémon Set Might Have Been Leaked",
-      "url": "https://www.nintendolife.com/news/2027/01/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 2.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2027/01/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked",
-          "titre": "Rumour: Another LEGO 'Smart Play' Pokémon Set Might Have Been Leaked"
-        }
-      ]
-    },
-    {
-      "id": "talking-point-what-are-you-playing-this-weekend-issue-665",
-      "titre": "Talking Point: What Are You Playing This Weekend? - Issue 665",
-      "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-665",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 2.6,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-665",
-          "titre": "Talking Point: What Are You Playing This Weekend? - Issue 665"
         }
       ]
     },
@@ -191,7 +173,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 14.6,
+      "heures": 23.3,
       "chaleur": 6,
       "liens": [
         {
@@ -210,7 +192,7 @@ const VEILLE = {
         "Game Developer"
       ],
       "reprises": 2,
-      "heures": 16.6,
+      "heures": 25.3,
       "chaleur": 6,
       "liens": [
         {
@@ -226,56 +208,56 @@ const VEILLE = {
       ]
     },
     {
-      "id": "gta-6-has-sold-over-65-million-copies-according-to-new-analy",
-      "titre": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
-      "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 33.2,
-      "chaleur": 6,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
-          "titre": "GTA 6 has sold over 65 million copies, according to new analyst estimates"
-        }
-      ]
-    },
-    {
-      "id": "feature-here-are-our-3-best-switch-eshop-games-from-december",
-      "titre": "Feature: Here Are Our 3 Best Switch eShop Games From December 2026",
-      "url": "https://www.nintendolife.com/features/here-are-our-3-best-switch-eshop-games-from-december-2026",
+      "id": "video-melty-blood-twi-lumina-official-opening-animation-unve",
+      "titre": "Video: Melty Blood: Twi-Lumina Official Opening Animation Unveiled",
+      "url": "https://www.nintendolife.com/news/2027/01/video-melty-blood-twi-lumina-official-opening-animation-unveiled",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 33.6,
-      "chaleur": 5,
+      "heures": 9.3,
+      "chaleur": 4,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/features/here-are-our-3-best-switch-eshop-games-from-december-2026",
-          "titre": "Feature: Here Are Our 3 Best Switch eShop Games From December 2026"
+          "url": "https://www.nintendolife.com/news/2027/01/video-melty-blood-twi-lumina-official-opening-animation-unveiled",
+          "titre": "Video: Melty Blood: Twi-Lumina Official Opening Animation Unveiled"
         }
       ]
     },
     {
-      "id": "silent-hill-creator-s-body-swapping-horror-has-been-rated-fo",
-      "titre": "Silent Hill Creator's Body-Swapping Horror Has Been Rated For Switch 2",
-      "url": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2",
+      "id": "rumour-another-lego-smart-play-pok-mon-set-might-have-been-l",
+      "titre": "Rumour: Another LEGO 'Smart Play' Pokémon Set Might Have Been Leaked",
+      "url": "https://www.nintendolife.com/news/2027/01/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked",
       "sources": [
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 35.6,
-      "chaleur": 5,
+      "heures": 11.3,
+      "chaleur": 4,
       "liens": [
         {
           "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2",
-          "titre": "Silent Hill Creator's Body-Swapping Horror Has Been Rated For Switch 2"
+          "url": "https://www.nintendolife.com/news/2027/01/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked",
+          "titre": "Rumour: Another LEGO 'Smart Play' Pokémon Set Might Have Been Leaked"
+        }
+      ]
+    },
+    {
+      "id": "game-of-the-year-20-most-anticipated-ps5-games-of-2027",
+      "titre": "Game of the Year: 20 Most Anticipated PS5 Games of 2027",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-20-most-anticipated-ps5-games-of-2027",
+      "sources": [
+        "Push Square"
+      ],
+      "reprises": 1,
+      "heures": 15.3,
+      "chaleur": 3,
+      "liens": [
+        {
+          "source": "Push Square",
+          "url": "https://www.pushsquare.com/features/game-of-the-year-20-most-anticipated-ps5-games-of-2027",
+          "titre": "Game of the Year: 20 Most Anticipated PS5 Games of 2027"
         }
       ]
     },
@@ -287,8 +269,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 7.6,
-      "chaleur": 4,
+      "heures": 16.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -305,8 +287,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 8.6,
-      "chaleur": 4,
+      "heures": 17.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -323,8 +305,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 8.8,
-      "chaleur": 4,
+      "heures": 17.5,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -341,8 +323,8 @@ const VEILLE = {
         "Push Square"
       ],
       "reprises": 1,
-      "heures": 9.6,
-      "chaleur": 4,
+      "heures": 18.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "Push Square",
@@ -359,8 +341,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 10.7,
-      "chaleur": 4,
+      "heures": 19.4,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -377,8 +359,8 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 11.6,
-      "chaleur": 4,
+      "heures": 20.3,
+      "chaleur": 3,
       "liens": [
         {
           "source": "PC Gamer",
@@ -395,7 +377,7 @@ const VEILLE = {
         "VGC"
       ],
       "reprises": 1,
-      "heures": 12.6,
+      "heures": 21.3,
       "chaleur": 3,
       "liens": [
         {
@@ -413,7 +395,7 @@ const VEILLE = {
         "Nintendo Life"
       ],
       "reprises": 1,
-      "heures": 12.6,
+      "heures": 21.3,
       "chaleur": 3,
       "liens": [
         {
@@ -431,7 +413,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 12.6,
+      "heures": 21.3,
       "chaleur": 3,
       "liens": [
         {
@@ -449,7 +431,7 @@ const VEILLE = {
         "PC Gamer"
       ],
       "reprises": 1,
-      "heures": 12.6,
+      "heures": 21.3,
       "chaleur": 3,
       "liens": [
         {
@@ -467,175 +449,13 @@ const VEILLE = {
         "Rock Paper Shotgun"
       ],
       "reprises": 1,
-      "heures": 16.6,
+      "heures": 25.3,
       "chaleur": 3,
       "liens": [
         {
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/the-final-rps-christmas-cracker-2026",
           "titre": "The final RPS Christmas Cracker 2026"
-        }
-      ]
-    },
-    {
-      "id": "queen-s-domain-devs-agreed-on-no-sequels-but-want-to-make-a",
-      "titre": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
-      "url": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 29.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
-          "titre": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next"
-        }
-      ]
-    },
-    {
-      "id": "the-music-of-mother-will-celebrate-mother-3-s-20th-anniversa",
-      "titre": "The Music Of Mother Will Celebrate Mother 3's 20th Anniversary With Concert Livestream",
-      "url": "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream",
-      "sources": [
-        "Nintendo Life"
-      ],
-      "reprises": 1,
-      "heures": 32.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream",
-          "titre": "The Music Of Mother Will Celebrate Mother 3's 20th Anniversary With Concert Livestream"
-        }
-      ]
-    },
-    {
-      "id": "2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-wil",
-      "titre": "2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back",
-      "url": "https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 33.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/",
-          "titre": "2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back"
-        }
-      ]
-    },
-    {
-      "id": "russia-declares-metro-developer-4a-games-undesirable-weeks-b",
-      "titre": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release",
-      "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 33.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
-          "titre": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release"
-        }
-      ]
-    },
-    {
-      "id": "mega-man-dual-override-is-giving-fans-what-they-wanted-but-i",
-      "titre": "Mega Man: Dual Override is giving fans what they wanted, but is it one-and-done?",
-      "url": "https://www.videogameschronicle.com/features/mega-man-dual-override-is-giving-fans-what-they-wanted-but-is-it-one-and-done/",
-      "sources": [
-        "VGC"
-      ],
-      "reprises": 1,
-      "heures": 34.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "VGC",
-          "url": "https://www.videogameschronicle.com/features/mega-man-dual-override-is-giving-fans-what-they-wanted-but-is-it-one-and-done/",
-          "titre": "Mega Man: Dual Override is giving fans what they wanted, but is it one-and-done?"
-        }
-      ]
-    },
-    {
-      "id": "game-of-the-year-2-007-first-light-brings-the-best-of-hitman",
-      "titre": "Game of the Year: #2 - 007 First Light Brings the Best of Hitman and Uncharted in One Chaotic Campaign",
-      "url": "https://www.pushsquare.com/features/game-of-the-year-2-007-first-light-brings-the-best-of-hitman-and-uncharted-in-one-chaotic-campaign",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 34.6,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/features/game-of-the-year-2-007-first-light-brings-the-best-of-hitman-and-uncharted-in-one-chaotic-campaign",
-          "titre": "Game of the Year: #2 - 007 First Light Brings the Best of Hitman and Uncharted in One Chaotic Campaign"
-        }
-      ]
-    },
-    {
-      "id": "stalker-2-s-next-chapter-teased-in-cryptic-new-year-video-po",
-      "titre": "Stalker 2's next chapter teased in cryptic New Year video pointing to 2027",
-      "url": "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith",
-      "sources": [
-        "Eurogamer"
-      ],
-      "reprises": 1,
-      "heures": 34.9,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Eurogamer",
-          "url": "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith",
-          "titre": "Stalker 2's next chapter teased in cryptic New Year video pointing to 2027"
-        }
-      ]
-    },
-    {
-      "id": "zenless-zone-zero-teases-its-new-cast-of-characters-as-compe",
-      "titre": "Zenless Zone Zero Teases Its New Cast of Characters as Competition Hots Up in 2027",
-      "url": "https://www.pushsquare.com/news/2026/12/zenless-zone-zero-teases-its-new-cast-of-characters-as-competition-hots-up-in-2027",
-      "sources": [
-        "Push Square"
-      ],
-      "reprises": 1,
-      "heures": 35.1,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "Push Square",
-          "url": "https://www.pushsquare.com/news/2026/12/zenless-zone-zero-teases-its-new-cast-of-characters-as-competition-hots-up-in-2027",
-          "titre": "Zenless Zone Zero Teases Its New Cast of Characters as Competition Hots Up in 2027"
-        }
-      ]
-    },
-    {
-      "id": "pc-gamer-indie-fanatic-jody-macgregor-s-top-10-games-of-2026",
-      "titre": "PC Gamer indie fanatic Jody Macgregor's top 10 games of 2026",
-      "url": "https://www.pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026/",
-      "sources": [
-        "PC Gamer"
-      ],
-      "reprises": 1,
-      "heures": 35.7,
-      "chaleur": 3,
-      "liens": [
-        {
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026/",
-          "titre": "PC Gamer indie fanatic Jody Macgregor's top 10 games of 2026"
         }
       ]
     }
